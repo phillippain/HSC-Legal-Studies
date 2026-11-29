@@ -1094,3 +1094,46 @@ Cases/Family/Ridley & Hanegan [2026] FedCFamC1F 695 - Case Summary.pdf | fam.2.2
 Crime/Media/Crime - NSW Police Toll Camera and Phone Access Laws Evidence Summary.pdf | crime.2.1, crime.2.3
 Human Rights/HR - Armed Drones and Autonomous Weapons Evidence Summary.pdf | hr.2.2, hr.2.3
 Crime/Media/Crime - Good Character at Sentencing Act 2026 Themed Commentary Evidence Summary.pdf | crime.4.3, crime.4.1
+Crime/Media/Crime - ABC Patterson Appeal High Court Bid Evidence Summary.pdf | crime.4.5
+Crime/Media/Crime - Schoolies Bashing Remand Thirteen Charged Evidence Summary.pdf | crime.5.3
+Crime/Media/Crime - Govendir Cold Case Murder Verdict Evidence Summary.pdf | crime.3.6, crime.3.9
+Crime/Media/Crime - Operation Rail Guard Police Powers Evidence Summary.pdf | crime.2.1
+Family/Evidence Summaries/Family - Sam Wood Strangulation Bail Refused Court of Appeal Evidence Summary.pdf | crime.2.5
+Cases/Crime/LS v R [2026] NSWCCA 204 - Case Summary.pdf | crime.3.9, crime.4.5
+Cases/Crime/R v Govendir (Nos 1 and 2) [2026] NSWSC 1251 - Case Summary.pdf | crime.3.7
+Cases/Crime/State of NSW v McCarthy [2026] NSWSC 1511 - Case Summary.pdf | crime.4.8
+Cases/Crime/R v Young [2026] NSWDC 432 - Case Summary.pdf | crime.4.3, crime.4.1
+Family/Evidence Summaries/Family - Economic Abuse After Separation Evidence Summary.pdf | fam.2.4, fam.2.3
+Family/Evidence Summaries/Family - Tasmania Family Violence Definition Reforms Bill Evidence Summary.pdf | fam.2.4
+Family/Evidence Summaries/Family - Unnamed Domestic and Family Violence Evidence Summary.pdf | fam.2.4
+Human Rights/HR - Victorian Election and Treaty Future Evidence Summary.pdf | hr.3.1, hr.2.9
+Shelter/Evidence Sheets/Shelter - Aged Care Higher Everyday Living Fees Evidence Summary.pdf | shel.2.4
+Shelter/Evidence Sheets/Shelter - Developers Perfect Storm Housing Supply Evidence Summary.pdf | shel.3.1
+Shelter/Evidence Sheets/Shelter - Renters Mental Health Study Evidence Summary.pdf | shel.3.1, shel.2.2
+Cases/Year 11/Year 11 - 2108387 (Refugee) [2026] ARTA 2874 - Case Summary.pdf | hr.3.1, exp.5.3
+Cases/Year 11/Year 11 - 2416519 (Migration) and Minister for Immigration and Citizenship [2026] ARTA 2872 - Case Summary.pdf | dis.3.4, dis.3.1
+Cases/Year 11/Year 11 - 2503680 (Refugee) and Minister for Immigration and Citizenship [2026] ARTA 2875 - Case Summary.pdf | dis.3.4, exp.5.3
+Cases/Year 11/Year 11 - 2506144 (Refugee) [2026] ARTA 2876 - Case Summary.pdf | hr.3.1, exp.5.3
+Cases/Year 11/Year 11 - 2537995 (Refugee) [2026] ARTA 2873 - Case Summary.pdf | hr.3.1, hr.1.3
+Cases/Year 11/Year 11 - AA Molilupe (Migration) and Minister for Immigration and Citizenship [2026] ARTA 2883 - Case Summary.pdf | dis.3.4
+Cases/Year 11/Year 11 - DJF18 v Minister for Immigration and Multicultural Affairs [2026] FCA 1803 - Case Summary.pdf | dis.3.4, inv.4.1
+Cases/Year 11/Year 11 - FRN24 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2348 - Case Summary.pdf | dis.3.4
+Cases/Year 11/Year 11 - Fetelika v Assistant Minister for Immigration [2026] FCAFC 153 - Case Summary.pdf | dis.3.4, dis.3.1
+Cases/Year 11/Year 11 - GJO24 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2349 - Case Summary.pdf | dis.3.4
+Cases/Year 11/Year 11 - Gade (Migration) [2026] ARTA 2877 - Case Summary.pdf | dis.3.4
+Cases/Year 11/Year 11 - Hung v Minister for Immigration and Citizenship [2026] FCAFC 152 - Case Summary.pdf | dis.3.4, inv.3.3
+Cases/Year 11/Year 11 - LS v R [2026] NSWCCA 204 - Case Summary.pdf | crime.3.9, crime.4.5
+Cases/Year 11/Year 11 - Metwalli v Minister for Immigration and Citizenship [2026] FCA 1808 - Case Summary.pdf | dis.3.4, dis.3.8
+Cases/Year 11/Year 11 - Mohammed v Minister for Immigration and Citizenship [2026] FedCFamC2G 2338 - Case Summary.pdf | dis.3.4
+Cases/Year 11/Year 11 - QLZD and Minister for Immigration and Citizenship (Migration) [2026] ARTA 2890 - Case Summary.pdf | dis.3.4, dis.3.1
+Cases/Year 11/Year 11 - R v Govendir (Nos 1 and 2) [2026] NSWSC 1251 - Case Summary.pdf | crime.3.7
+Cases/Year 11/Year 11 - R v Rokomaqisa [2026] NSWSC 448 - Case Summary.pdf | dis.1.5, inv.1.4
+Cases/Year 11/Year 11 - R v Young [2026] NSWDC 432 - Case Summary.pdf | crime.4.3, crime.4.1
+Cases/Year 11/Year 11 - Rao v Minister for Immigration and Citizenship [2026] FCA 1837 - Case Summary.pdf | dis.3.4, inv.4.1
+Cases/Year 11/Year 11 - Sidhu and ASIC [2026] ARTA 2892 - Case Summary.pdf | dis.3.4, dis.3.1
+Cases/Year 11/Year 11 - Singh (Migration) [2026] ARTA 2879 - Case Summary.pdf | dis.3.4
+Cases/Year 11/Year 11 - Singh v Minister for Immigration and Citizenship [2026] FedCFamC2G 2346 - Case Summary.pdf | dis.3.4
+Cases/Year 11/Year 11 - State of NSW v McCarthy [2026] NSWSC 1511 - Case Summary.pdf | crime.4.8
+Cases/Human Rights/2537995 (Refugee) [2026] ARTA 2873 - Case Summary.pdf | hr.3.1, hr.1.3
+Cases/Human Rights/2506144 (Refugee) [2026] ARTA 2876 - Case Summary.pdf | hr.3.1, exp.5.3
+Cases/Human Rights/2108387 (Refugee) [2026] ARTA 2874 - Case Summary.pdf | hr.3.1, exp.5.3

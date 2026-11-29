@@ -15,7 +15,7 @@ source: https://www.abc.net.au/news/2026-11-25/qld-schoolies-grievous-bodily-har
 related: qld-breach-bail-go-to-jail-2026, queensland-adult-crime-adult-time
 added: 2026-11-27
 added_at: 2026-11-27 07:10
-updated_at: 2026-11-27 07:10
+updated_at: 2026-11-30 09:06
 ---
 
 Seven were 17 and four were 18 or 19. The s 317 charge (intent to cause grievous bodily harm, maximum life) is already an Adult Crime, Adult Time offence. 92% of children in Queensland detention in 2024–25 were on remand. All charges are unproven.
@@ -26,6 +26,11 @@ Seven were 17 and four were 18 or 19. The s 317 charge (intent to cause grievous
 |---|---|
 | Southport Childrens Court | Southport Magistrates Court |
 | Youth Justice Act bail rules | Bail Act 1980 (Qld) directly |
+
+## Update: 13 charged (ABC, 29 November 2026)
+
+A [second class summary](https://drive.google.com/file/d/1x4DCnwPrzm6-dzstLfvsdaf0Xk15YXHR/view) reports a 13th person charged: seven 17-year-olds in the Childrens Court (closed, with a publication ban) and six adults in open Magistrates Courts. Two of the seven 17-year-olds were granted bail in the first week.
+
 
 ## Use it for
 
