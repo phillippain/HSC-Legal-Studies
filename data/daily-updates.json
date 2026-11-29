@@ -1,6 +1,795 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-30",
  "days": [
+  {
+   "date": "2026-11-30",
+   "since": "2026-11-27",
+   "new": 34,
+   "updated": 5,
+   "groups": [
+    {
+     "key": "crime",
+     "label": "Crime",
+     "part": "HSC Core Part I",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "nsw-police-toll-camera-phone-access-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "NSW police gain toll camera images and wider phone-unlock powers (NSW Government, 21 July 2026)",
+       "summary": "NSW police can now use unredacted toll camera images in serious crime and missing person investigations, and the penalty for refusing a digital evidence access order rises from 5 to 7 years' jail. It is a current example of balancing law enforcement powers against privacy in the Crime topic.",
+       "note": "",
+       "added": "2026-11-27",
+       "core_labels": [
+        "Police powers",
+        "Investigating crime"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-nsw-police-toll-camera-phone-access-2026",
+       "document_url": "https://drive.google.com/file/d/1g9F_HCincyn_zG5EwGz7MWyJ7R3ht1B5/view",
+       "document11_url": null,
+       "source": "https://www.nsw.gov.au/ministerial-releases/new-laws-to-give-nsw-police-access-to-critical-evidence-for-major-investigations"
+      },
+      {
+       "id": "govendir-cold-case-verdict-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Husband guilty of 1998 Dover Heights murder after 28 years (SMH, 29 November 2026)",
+       "summary": "A jury took one day to find Aaron Govendir guilty of murdering his wife at Dover Heights in 1998, rejecting his account of a home invasion after 28 years. It shows how circumstantial evidence can resolve a cold case and gives a current example of domestic homicide, with sentencing still to come.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Burden and standard of proof",
+        "The role of juries, including verdicts"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-govendir-cold-case-verdict-2026",
+       "document_url": "https://drive.google.com/file/d/1FJAsHIeOTNbEcmffhIyCi9CVDxxUSmbJ/view",
+       "document11_url": null,
+       "source": "https://www.smh.com.au/national/nsw/sydney-murderer-provided-critical-alibi-for-friend-also-accused-of-killing-wife-20261129-p61hk8.html"
+      },
+      {
+       "id": "ls-v-r-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "LS v R [2026] NSWCCA 204 — a majority verdict, an unreasonable-verdict ground and an intoxication direction",
+       "summary": "A jury acquitted LS on three counts but convicted by majority on one count of sexual intercourse without consent; the Court of Criminal Appeal held the jury's advantage settled the verdict and that one intoxication direction, though wrong, was immaterial. It is useful for majority verdicts, the unreasonable verdict ground and the appeal process.",
+       "note": "Content note: this item involves sexual offences. The summary describes the legal decision only.",
+       "added": "2026-11-30",
+       "core_labels": [
+        "The role of juries, including verdicts",
+        "Appeals"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-ls-v-r-2026",
+       "document_url": "https://drive.google.com/file/d/12pUEdtMZGqi6wbVqy1aI7mgGLaTTTFjm/view",
+       "document11_url": "https://drive.google.com/file/d/1WBEF6d5_bDCPR7ZGHmXYiZpzeb89IGxG/view",
+       "source": ""
+      },
+      {
+       "id": "r-v-govendir-nos1-2-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v Govendir (Nos 1 and 2) [2026] NSWSC 1251 — cable tie testing and tendency-type evidence admitted in a 1998 murder trial",
+       "summary": "In the 1998 cold-case murder trial of Aaron Govendir, the court admitted a 2024 cable tie test with 3D imaging and evidence of a single earlier punch around 1986. Use it for how pre-trial admissibility rulings shape what a jury hears, alongside the verdict on the media card.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Use of evidence, including witnesses"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-govendir-nos1-2-2026",
+       "document_url": "https://drive.google.com/file/d/1O7a0lmBSvAHwPrSBooLV5--h7AApbNZZ/view",
+       "document11_url": "https://drive.google.com/file/d/1UZpviieMBga-CWSeED2p2aZ-eYEkTKfv/view",
+       "source": ""
+      },
+      {
+       "id": "r-v-young-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v Young [2026] NSWDC 432 — sentencing a former teacher for historical child sexual offences",
+       "summary": "A former teacher and swimming coach pleaded guilty to six child sexual offences from the early 1990s and received an aggregate sentence of 6 years 6 months with a non-parole period of 4 years, with no credit for delay. It illustrates sentencing considerations for historical offences, and should be handled with care.",
+       "note": "Content note: this item involves sexual offences. The summary describes the legal decision only.",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "Statutory and judicial guidelines"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-young-2026",
+       "document_url": "https://drive.google.com/file/d/1m1ZXgPlAffwSbBGgbF6x9pSvJFXiZTsj/view",
+       "document11_url": "https://drive.google.com/file/d/1CU6xR8mdjS3sS4S3ZM81RsxKxHX3S-ab/view",
+       "source": ""
+      },
+      {
+       "id": "operation-rail-guard-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Rail Guard: 97 searched, 20 charged in Sydney rail blitz (NSW Police, 28 November 2026)",
+       "summary": "A three-day NSW Police rail blitz led to 97 searches, 53 move-on directions, 7 knives seized and 20 people charged with 28 offences. It shows police powers in action and prompts discussion of how the effectiveness and safeguards of those powers are reported.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Police powers"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-operation-rail-guard-2026",
+       "document_url": "https://drive.google.com/file/d/1YIuB2O3JzqgcJu6Eac4KbLfvZOpaZT-q/view",
+       "document11_url": null,
+       "source": "https://ebizprd.police.nsw.gov.au/media/129969.html"
+      },
+      {
+       "id": "state-of-nsw-v-mccarthy-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "State of NSW v McCarthy [2026] NSWSC 1511 — a five-year extended supervision order",
+       "summary": "A serious sex offender already under a 2009 order accepted the test and conditions but disputed the length, and the Supreme Court imposed a five-year extended supervision order because of high risk and repeated breaches. Use it for preventive orders, which are civil and not a sentence, and for balancing community protection against individual liberty.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Post-sentencing considerations"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-state-of-nsw-v-mccarthy-2026",
+       "document_url": "https://drive.google.com/file/d/1YIO11H_RMpRHSqVa36V0fcRSM7xbVtri/view",
+       "document11_url": "https://drive.google.com/file/d/1x25C6K3h6dT-gFgZfH351BwD-vgDlRBX/view",
+       "source": ""
+      },
+      {
+       "id": "good-character-at-sentencing-act-2026",
+       "status": "updated",
+       "type": "legislation",
+       "type_label": "Legislation",
+       "title": "Crimes (Sentencing Procedure) Amendment (Good Character at Sentencing) Act 2026 (NSW)",
+       "summary": "The card now links a class summary of commentary tracing the reform, from two 2026 bills to the Act passed on 4 June and assented to on 23 June 2026, with a ministerial review two years after commencement. It now offers a clearer timeline of how NSW removed good character as a mitigating factor at sentencing.",
+       "note": "",
+       "added": "2026-10-19",
+       "core_labels": [
+        "Factors affecting a sentencing decision"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-good-character-at-sentencing-act-2026",
+       "document_url": null,
+       "document11_url": null,
+       "source": "https://www.parliament.nsw.gov.au/bill/files/18856/First%20Print.pdf"
+      },
+      {
+       "id": "abc-2026-patterson-appeal",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Erin Patterson's conviction appeal and the DPP's sentence appeal (ABC, 20 August 2026)",
+       "summary": "The card now reports that Erin Patterson has applied for High Court special leave, largely repeating arguments the Court of Appeal rejected on 30 October 2026, which also removed her 33-year non-parole period and left life without parole. It now carries the appeal outcome and the next stage, so it can be used for the appeal process and the hierarchy of courts.",
+       "note": "",
+       "added": "2026-10-20",
+       "core_labels": [
+        "The role of juries, including verdicts"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-abc-2026-patterson-appeal",
+       "document_url": null,
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-08-20/erin-patterson-appeal-mushroom-murder-court/107059860"
+      },
+      {
+       "id": "schoolies-bashing-bail-remand-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Teens remanded over alleged schoolies bashing: bail on trial (ABC, 25 November 2026)",
+       "summary": "The card now links a second class summary reporting a 13th person charged, seven 17-year-olds in the closed Childrens Court and six adults in open Magistrates Courts, with two of the 17-year-olds granted bail in the first week. It now shows how the same alleged offence is handled differently for children and adults.",
+       "note": "",
+       "added": "2026-11-27",
+       "core_labels": [
+        "Children's Court",
+        "Bail or remand"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-schoolies-bashing-bail-remand-2026",
+       "document_url": "https://drive.google.com/file/d/1M-TUofOWcEP3V9L5lw6O8hqrNt1xN8qM/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-11-25/qld-schoolies-grievous-bodily-harm-bashing-court/107424536"
+      }
+     ]
+    },
+    {
+     "key": "humanrights",
+     "label": "Human Rights",
+     "part": "HSC Core Part II",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "armed-drones-autonomous-weapons-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Armed drone surge exposes gaps in laws of war on autonomous weapons (ABC, 27 November 2026)",
+       "summary": "Drone attacks in conflicts rose 4,000% from 2020 to 2024, with civilians killed in Sudan and Ukraine, yet no treaty bans armed drones although 163 states voted to negotiate on autonomous weapons. It is a current case for the limits of international law and the push for new instruments.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-11-27",
+       "core_labels": [
+        "The role of the United Nations",
+        "The role of intergovernmental organisat…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-armed-drones-autonomous-weapons-2026",
+       "document_url": "https://drive.google.com/file/d/19ClCvs6GRPa32I7qhioo27Qlw1eUGkpX/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-11-27/global-drone-warfare-surge-fpv-quadcopters-ai-sudan-ukraine-gaza/107203470"
+      },
+      {
+       "id": "refugee-2108387-2026-arta-2874",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2108387 (Refugee) [2026] ARTA 2874 — twelve years' delay and inconsistent accounts, decided on the papers",
+       "summary": "A Filipino man who said the New People's Army wanted to silence him lost before the Tribunal, which found inconsistent accounts and a 12-year delay and affirmed the refusal on the papers. Use it for credibility findings and for how delay weighs in refugee decisions.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "Contact with legal processes"
+       ],
+       "also": [
+        "experiences"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-refugee-2108387-2026-arta-2874",
+       "document_url": "https://drive.google.com/file/d/1R1P9xT4MzQMAdaZr30TR1rP2L3TdZCT8/view",
+       "document11_url": "https://drive.google.com/file/d/1V8wXMR47qpashNCsXAOraeZBK9xszzk7/view",
+       "source": ""
+      },
+      {
+       "id": "refugee-2506144-2026-arta-2876",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2506144 (Refugee) [2026] ARTA 2876 — family violence accepted, but no basis to fear return to India",
+       "summary": "A mother and her two sons feared her ex-husband's family in India, and the Tribunal accepted past family violence but found no basis to fear harm on return, affirming the refusal. It shows the difference between past harm and a well-founded fear of future harm, and should be handled with care.",
+       "note": "Content note: this item involves family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-11-30",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "Contact with legal processes"
+       ],
+       "also": [
+        "experiences"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-refugee-2506144-2026-arta-2876",
+       "document_url": "https://drive.google.com/file/d/10_DQMEHG2hbXaZ8IplC0P6xaKArPdNcK/view",
+       "document11_url": "https://drive.google.com/file/d/138zXcNTIkjPpu2TQpJRsJAPWGeX9MagK/view",
+       "source": ""
+      },
+      {
+       "id": "refugee-2537995-2026-arta-2873",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2537995 (Refugee) [2026] ARTA 2873 — complementary protection from a death sentence risk",
+       "summary": "A Malaysian man named as an accused in a capital drug case had no refugee ground, but the Tribunal found a real risk of a death sentence and set aside the refusal under complementary protection. Use it to show how protection can exist beyond the Refugee Convention.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "Formal statements of human rights"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-refugee-2537995-2026-arta-2873",
+       "document_url": "https://drive.google.com/file/d/1AA5rUX-zti0MjnA-qpiYgeUiXdg6rFde/view",
+       "document11_url": "https://drive.google.com/file/d/1Gfr4WpwfqnY9844HScF0b4yaBs7LL00-/view",
+       "source": ""
+      },
+      {
+       "id": "victorian-election-treaty-future-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Coalition win raises questions over Victoria's Treaty future (ABC, 29 November 2026)",
+       "summary": "Victoria's statewide Treaty with First Peoples rests on an ordinary Act, and the incoming Coalition has pledged to repeal it within 100 days, depending on upper house numbers. It raises the question of whether statutory self-determination can survive a change of government, which is useful for Indigenous rights and the limits of legislation.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "The role of statute law"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-victorian-election-treaty-future-2026",
+       "document_url": "https://drive.google.com/file/d/1sWBvIZbDrJu5U9LaV-TjpyZxeI9hAaxA/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-11-29/victorian-election-count-continues-coalition-historic-victory/107439982"
+      }
+     ]
+    },
+    {
+     "key": "family",
+     "label": "Family",
+     "part": "HSC Option 3",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "economic-abuse-after-separation-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Revenge debt: economic abuse after separation and the law (SMH, 30 November 2026)",
+       "summary": "A woman's ex-partner ran up half a million dollars of debt after separation, and the article shows the 2025 family law reforms now name economic abuse while specialist support remains scarce. It is useful for how law responds to a form of family violence that is often invisible, and should be handled with care.",
+       "note": "Content note: this item involves family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Dealing with domestic violence",
+        "Legal consequences of separation"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-economic-abuse-after-separation-2026",
+       "document_url": "https://drive.google.com/file/d/1A3o_yNM4Lp_dnXafmHHC4ZDCMf6veCcD/view",
+       "document11_url": null,
+       "source": ""
+      },
+      {
+       "id": "unnamed-dfv-lamarre-condon-patterson-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Two convictions, one question: which violence do we call domestic? (The Conversation, 27 November 2026)",
+       "summary": "Two recent convictions involved a former partner and relatives, both within NSW's legal definition of domestic relationships, yet both were reported as murders rather than family violence. Use this opinion piece to discuss how definitions and reporting shape recognition of domestic and family violence.",
+       "note": "Content note: this item involves a death or killing and family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Dealing with domestic violence"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-unnamed-dfv-lamarre-condon-patterson-2026",
+       "document_url": "https://drive.google.com/file/d/1E5lyZniOk7QVa0rwGn5zB4m3lURyk2Ga/view",
+       "document11_url": null,
+       "source": "https://theconversation.com/from-beau-lamarre-condon-to-erin-patterson-the-domestic-and-family-violence-we-dont-name-297619"
+      },
+      {
+       "id": "tasmania-family-violence-definition-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "An alleged killing of a parent exposes Tasmania's narrow family violence law (The Conversation, 3 September 2026)",
+       "summary": "The card now links a class summary reporting that Tasmania's Family Violence Reforms Bill, tabled on 25 November 2026, adds a standalone coercive control offence, modernises economic and emotional abuse offences, extends prosecution time limits and creates a $500 offender levy. It now shows both the gap in the narrow definition and the government's legislative response, though the tabled Bill text was not checked.",
+       "note": "Content note: this item involves a death or killing and family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-10-26",
+       "core_labels": [
+        "Dealing with domestic violence"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-tasmania-family-violence-definition-2026",
+       "document_url": "https://drive.google.com/file/d/117387yArNv1aS7VgaYdBTCpjkAGgXbpz/view",
+       "document11_url": null,
+       "source": "https://lens.monash.edu/a-tasmanian-man-allegedly-murdered-his-mother-but-its-not-legally-considered-family-violence-why/"
+      },
+      {
+       "id": "sam-wood-strangulation-bail-refused-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Sam Wood refused bail again on strangulation and assault charges (ABC, 31 October 2026)",
+       "summary": "The card now reports that the Queensland Court of Appeal found the primary judge erred by not explaining why strict conditions were inadequate, but still refused bail because evidence of possible witness interference meant no conditions could be trusted. It now shows an appeal court testing the reasoning on a show cause offence, though it is Queensland law and the charges are unproven.",
+       "note": "",
+       "added": "2026-11-02",
+       "core_labels": [
+        "Dealing with domestic violence",
+        "Bail or remand"
+       ],
+       "also": [
+        "Crime"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-sam-wood-strangulation-bail-refused-2026",
+       "document_url": "https://drive.google.com/file/d/1zfnLJ0TVdlU-8nmX0X4Es_JaSSSS9HZy/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-10-31/qld-sam-wood-denied-bail-what-happens-next/107328044"
+      }
+     ]
+    },
+    {
+     "key": "shelter",
+     "label": "Shelter",
+     "part": "HSC Option 5",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "developers-perfect-storm-housing-supply-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Analysts warn of a 'perfect storm' stalling new housing supply (SMH, 30 November 2026)",
+       "summary": "Falling prices, high costs, a 4.85% cash rate and tight finance mean approved homes may not be built, with only 308,000 of the Accord's 1.2 million homes completed. Use it for how government policy, planning law and economic conditions interact in the housing supply debate.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Affordability"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-developers-perfect-storm-housing-supply-2026",
+       "document_url": "https://drive.google.com/file/d/1wNW1hKgmmQo9CUbs81rSkzcJhs5FhpWs/view",
+       "document11_url": null,
+       "source": ""
+      },
+      {
+       "id": "aged-care-helf-fees-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Extra fees in aged care: who protects residents from HELF? (The Conversation, 19 November 2026)",
+       "summary": "Aged care residents can be charged higher everyday living fees for extras such as a $42-a-day dining package, and while separate agreements and a 28-day cooling-off period protect them, there is no price limit. It is useful for consumer protection and the regulator's role in a rights-based area of Shelter.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Securing other types of shelter"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-aged-care-helf-fees-2026",
+       "document_url": "https://drive.google.com/file/d/13i3shFEdOZAbOCX5hiXFyWWQpd1uxtcg/view",
+       "document11_url": null,
+       "source": "https://theconversation.com/from-cooked-breakfast-to-their-own-tv-aged-care-residents-need-to-watch-for-extra-fees-295445"
+      },
+      {
+       "id": "renters-mental-health-study-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Renters' odds of mental disorder 45% higher, national study finds (The Conversation, 30 November 2026)",
+       "summary": "A national study of 15,893 Australians found renters' odds of a mental disorder were 45% higher than homeowners', and 93% higher for renters in housing stress. It supports discussion of housing law as health policy, including NSW's lease reforms, though the study shows association rather than cause.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Affordability",
+        "Leasing"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-renters-mental-health-study-2026",
+       "document_url": "https://drive.google.com/file/d/1J_uQji4xqw3bCqgWej0CgTUS8H_qzzYJ/view",
+       "document11_url": null,
+       "source": "https://theconversation.com/renters-odds-of-having-a-mental-disorder-are-45-higher-than-homeowners-new-study-296159"
+      }
+     ]
+    },
+    {
+     "key": "disputes",
+     "label": "Disputes under the law",
+     "part": "Year 11 (Preliminary) Focus area 2",
+     "course": "preliminary",
+     "items": [
+      {
+       "id": "migration-2416519-2026-arta-2872",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2416519 (Migration) [2026] ARTA 2872 — a medical treatment visa and no genuine temporary stay",
+       "summary": "A Malaysian woman who had been in Australia since 2017 sought a medical treatment visa, but past breaches, years of effort to stay and no treatment evidence meant she had no genuine temporary intention. Use it for how decision-makers test the genuine temporary stay criterion.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-migration-2416519-2026-arta-2872",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1iQvb1Iyif6TS9hkBu5wAdROItTMPaMYf/view",
+       "source": ""
+      },
+      {
+       "id": "refugee-2503680-2026-arta-2875",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2503680 (Refugee) [2026] ARTA 2875 — gang debt claims too thin, decided on the papers",
+       "summary": "A Vietnamese woman said gangs targeted her over her husband's debt, but on the papers the burden under s 5AAA fell on her and the evidence was too thin, so the refusal was affirmed. It shows how the onus of proof operates in tribunal review.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Contact with legal processes"
+       ],
+       "also": [
+        "experiences"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-refugee-2503680-2026-arta-2875",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1lbCcmSzmNIR1ECKI50Pn_pq4zotqPn3e/view",
+       "source": ""
+      },
+      {
+       "id": "aa-molilupe-migration-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "AA Molilupe (Migration) [2026] ARTA 2883 — a missed interview and a refused bridging visa",
+       "summary": "A man who missed his Bridging E visa interview said he received no notice, but no interview had happened and no exception applied, so the refusal was affirmed. It is a short example of procedural requirements in migration decisions.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Addressing disputes through government…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-aa-molilupe-migration-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1gNigZuJRsGhRL0e61Pv20MwipMmXkNAO/view",
+       "source": ""
+      },
+      {
+       "id": "djf18-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "DJF18 v Minister [2026] FCA 1803 — credibility findings not irrational",
+       "summary": "A Malaysian protection visa applicant argued the Tribunal's treatment of deed poll documents and a medical certificate was illogical, but the Federal Court found it was not and dismissed the appeal. Use it to show that judicial review tests legality and not the merits of credibility findings.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The role, jurisdiction and hierarchy of…"
+       ],
+       "also": [
+        "investigating"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-djf18-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1YOaFfYRS-lXDY_oje0RAKuYpHmys6saL/view",
+       "source": ""
+      },
+      {
+       "id": "frn24-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "FRN24 v Minister [2026] FedCFamC2G 2348 — dismissed for non-appearance after leaving Australia",
+       "summary": "A protection visa applicant who had left Australia did not appear at a directions hearing despite a warning, and the application was dismissed with $4,300 costs without considering the merits. It shows the consequences of non-appearance in court processes.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Addressing disputes through government…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-frn24-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1U7BDatYeF3f1hz3EiBFPWUMft-TUnavH/view",
+       "source": ""
+      },
+      {
+       "id": "fetelika-v-assistant-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Fetelika v Assistant Minister [2026] FCAFC 153 — personal cancellation despite low risk of reoffending",
+       "summary": "The Minister personally cancelled a New Zealand-born man's visa, overriding a Tribunal decision that had restored it, reasoning that the risk of reoffending was low but the possible harm unacceptable, and the Full Federal Court found that rational. Use it for ministerial discretion and the limits of judicial review.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-fetelika-v-assistant-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1hxIqE9qghHgl4c2iqBz2fHeZm0e2cbNi/view",
+       "source": ""
+      },
+      {
+       "id": "gjo24-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "GJO24 v Minister [2026] FedCFamC2G 2349 — dismissed for non-appearance",
+       "summary": "A protection visa applicant who had left Australia did not appear despite a notice and warning, and the application was dismissed with $1,821.21 costs without considering the merits. It pairs with FRN24 as an example of procedural consequences.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Addressing disputes through government…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-gjo24-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1_KWe02sXN9gsjnesm8tpyrkThFkKjAdc/view",
+       "source": ""
+      },
+      {
+       "id": "gade-migration-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Gade (Migration) [2026] ARTA 2877 — eight cancelled courses and no genuine student",
+       "summary": "A student who cancelled eight courses, had minimal ties to India and no career link failed the genuine temporary stay criterion, and the refusal was affirmed. Use it as an example of how the criterion is applied, noting date inconsistencies in the file.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Addressing disputes through government…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-gade-migration-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1tTmc8gF6K4ja6viQQSkGpSWyKifBH823/view",
+       "source": ""
+      },
+      {
+       "id": "hung-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Hung v Minister [2026] FCAFC 152 — an offence with no conviction recorded may still count (s 501M)",
+       "summary": "A man whose visa was cancelled on character grounds dropped his grounds and sought to argue that an offence with no conviction recorded could not be used, but the Full Federal Court held s 501M allows it and refused leave. It illustrates statutory interpretation in character cancellations.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Statute law and the steps in the legisl…"
+       ],
+       "also": [
+        "investigating"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-hung-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1luOxbW4zj8AS---LDm1keONfkhiHYCqd/view",
+       "source": ""
+      },
+      {
+       "id": "metwalli-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Metwalli v Minister [2026] FCA 1808 — 85 pages of messages ignored: a partner visa refusal quashed",
+       "summary": "The Tribunal said there was no evidence a wife returned her husband's feelings despite 85 pages of affectionate messages, and the Federal Court quashed the partner visa refusal because it had not genuinely considered his case. Use it for jurisdictional error and the standard of reasoning expected of decision-makers.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-metwalli-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/13G6g5m9MHVdXBLr1F531UowDtd7whNjZ/view",
+       "source": ""
+      },
+      {
+       "id": "mohammed-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Mohammed v Minister [2026] FedCFamC2G 2338 — no evidence of financial capacity for a student visa",
+       "summary": "A student visa was refused for no evidence of financial capacity because the online system required it and a property deed was not a prescribed form, and the application was dismissed with $9,097.93 costs. It shows how rigid procedural requirements can defeat an application.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Addressing disputes through government…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-mohammed-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1PavRwy4dmGWjIglBFg8kRqVpqpNysHr1/view",
+       "source": ""
+      },
+      {
+       "id": "qlzd-and-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "QLZD and Minister [2026] ARTA 2890 — community protection decisive on remittal",
+       "summary": "After a Federal Court remittal, the Tribunal reweighed QLZD's family, ties and health against a high risk of violent reoffending and found community protection decisive. Use it to show how competing considerations are balanced in a mandatory cancellation case.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-qlzd-and-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1IPynp-gU2MmPdRCPdoz7f7TUUcFwzR70/view",
+       "source": ""
+      },
+      {
+       "id": "r-v-rokomaqisa-nswsc-448-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v Rokomaqisa [2026] NSWSC 448 — a murder retrial adjourned when no counsel would accept the brief",
+       "summary": "After a hung jury in a murder retrial, defence counsel returned the brief and Legal Aid funded new counsel late, and over Crown opposition the retrial was adjourned to July 2026. It illustrates the right to legal representation and fair trial, and the role of legal aid.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Procedures in NSW criminal courts, incl…",
+        "Principles of justice"
+       ],
+       "also": [
+        "investigating"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-rokomaqisa-nswsc-448-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1jWedy2S44o0hQNMhYlWhBnfXYe9t2ccj/view",
+       "source": ""
+      },
+      {
+       "id": "rao-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Rao v Minister [2026] FCA 1837 — a deregistered employer and unparticularised grounds",
+       "summary": "A regional employer-nominated visa failed when the nomination was refused and the employer was deregistered, and the appeal was dismissed with costs because the grounds were unparticularised. Use it to show why appeal grounds must be properly set out.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The role, jurisdiction and hierarchy of…"
+       ],
+       "also": [
+        "investigating"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-rao-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1omO4onZWXOcdz7bxvc8yCIvZASluNl2_/view",
+       "source": ""
+      },
+      {
+       "id": "sidhu-and-asic-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Sidhu and ASIC [2026] ARTA 2892 — an SMSF auditor's disqualification affirmed on remittal",
+       "summary": "ASIC disqualified an SMSF auditor for poor audits and independence breaches, and on remittal the Tribunal found his proposed conditions too heavy for ASIC to supervise and affirmed the disqualification. It shows regulators' powers and the role of merits review, noting a minor date inconsistency in the file.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-sidhu-and-asic-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1dxPdvgePWrAgG7eVgfF2PX9bpxRvUKq9/view",
+       "source": ""
+      },
+      {
+       "id": "singh-migration-2879-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Singh (Migration) [2026] ARTA 2879 — not in the family unit of a Temporary Graduate visa holder",
+       "summary": "An 18-year-old included in his mother's Temporary Graduate application could not be in her family unit because both parents held Subclass 482 visas, and the refusal was affirmed after a second adjournment was refused. It illustrates how eligibility criteria are applied strictly.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Addressing disputes through government…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-singh-migration-2879-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/18R55iMqR7h-BDrYjwqPlCunh1krzuHQZ/view",
+       "source": ""
+      },
+      {
+       "id": "singh-v-minister-2346-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Singh v Minister [2026] FedCFamC2G 2346 — nine months unenrolled and a cancelled student visa",
+       "summary": "A student unenrolled for about nine months breached condition 8202, and the Federal Circuit and Family Court dismissed his challenge because the Tribunal had considered his circumstances fairly. Use it for visa conditions and the limits of judicial review.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "Addressing disputes through government…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-singh-v-minister-2346-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1V9NCSX92awmJrXDxmAQisW2W289w-nHZ/view",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-11-27",
    "since": "2026-11-26",
