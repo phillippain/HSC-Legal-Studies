@@ -25899,9 +25899,9 @@
    "primary": true
   },
   {
-   "path": "Crime/Media/Crime - ABC Patterson Appeal High Court Bid Evidence Summary.pdf",
-   "name": "Crime - ABC Patterson Appeal High Court Bid Evidence Summary",
-   "file": "Crime - ABC Patterson Appeal High Court Bid Evidence Summary.pdf",
+   "path": "Crime/Media/Crime - ABC Patterson Appeal (2026) High Court Bid Evidence Summary.pdf",
+   "name": "Crime - ABC Patterson Appeal (2026) High Court Bid Evidence Summary",
+   "file": "Crime - ABC Patterson Appeal (2026) High Court Bid Evidence Summary.pdf",
    "ext": "pdf",
    "bytes": 205583,
    "mtime": 1795987689,
@@ -25910,7 +25910,7 @@
    "tags": [
     "crime.4.5"
    ],
-   "dupe": "crimeabcpattersonappealhighcourtbidevidencesummary",
+   "dupe": "crimeabcpattersonappeal2026highcourtbidevidencesummary",
    "copyOf": null,
    "primary": true
   },
