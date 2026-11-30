@@ -1,6 +1,487 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "days": [
+  {
+   "date": "2026-12-01",
+   "since": "2026-11-30",
+   "new": 17,
+   "updated": 5,
+   "groups": [
+    {
+     "key": "crime",
+     "label": "Crime",
+     "part": "HSC Core Part I",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "act-firearms-public-safety-bill-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "ACT moves to cap guns at five per licence after Bondi (ABC, 30 November 2026)",
+       "summary": "An ACT bill would cap firearms at five per licensee (ten with approval) and make possessing a 3D-gun blueprint an offence carrying up to five years' jail, with most changes starting on a day the Minister fixes or automatically on 1 January 2028. Use it for situational crime prevention and for how a Human Rights Act jurisdiction balances rights, noting it is a bill and not yet law.",
+       "note": "",
+       "added": "2026-12-01",
+       "core_labels": [
+        "Crime prevention: situational and social"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-act-firearms-public-safety-bill-2026",
+       "document_url": "https://drive.google.com/file/d/1Korr18uENyUu48sNtTC3F-_m0Qlx-oRF/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-11-30/act-government-to-debate-proposed-crack-down-on-gun-laws/107441628"
+      },
+      {
+       "id": "spiteri-ahern-application-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Application by Louise Spiteri-Ahern [2026] NSWSC 1504 — a murder conviction referred back to the CCA",
+       "summary": "Louise Spiteri-Ahern's 2017 murder conviction depended on her co-accused's guilt, and because he was later acquitted at a retrial the Supreme Court found a doubt and referred the case to the Court of Criminal Appeal. Use it for post-conviction review beyond ordinary appeals, remembering that a referral is not a finding of innocence.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-01",
+       "core_labels": [
+        "Appeals",
+        "Post-sentencing considerations"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-spiteri-ahern-application-2026",
+       "document_url": "https://drive.google.com/file/d/12UKRT0y3xJJmwcCJdq7_KweR8vVlXoQF/view",
+       "document11_url": "https://drive.google.com/file/d/10XZyyiIs2boSmjIYmr1eQnCcpNRg3vL1/view",
+       "source": ""
+      },
+      {
+       "id": "tj-denniss-death-in-custody-inquest-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Coroner finds TJ Denniss death in custody was preventable (Guardian Australia, 27 November 2026)",
+       "summary": "The State Coroner found the death in custody of an Aboriginal man was preventable, with officers distracted by television and a 'crisis in empathy', and made 24 recommendations that are not binding. It is useful for conditions and safety in prison and for the limits of coronial recommendations, and it includes a content note on self-harm.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-01",
+       "core_labels": [
+        "Post-sentencing considerations",
+        "Detention and interrogation, rights of…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-tj-denniss-death-in-custody-inquest-2026",
+       "document_url": "https://drive.google.com/file/d/1nitHMwpabtuPCeX2BjgKzCsczZje3B4v/view",
+       "document11_url": null,
+       "source": ""
+      },
+      {
+       "id": "r-v-amon-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v Amon [2026] NSWSC 1558 — sentencing a former MP for offences against a 13-year-old",
+       "summary": "A former MP convicted at a retrial of two offences against a 13-year-old was sentenced to 2 years with a non-parole period of 1 year 3 months, with deterrence weighed against good character and loss of career. Use it for judicial discretion against a 16-year maximum and a 7-year standard non-parole period, and handle it with care.",
+       "note": "",
+       "added": "2026-12-01",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "Statutory and judicial guidelines"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-amon-2026",
+       "document_url": "https://drive.google.com/file/d/1MqZSJbciCZOZJtB1kbJzIM4SIM1jwnxA/view",
+       "document11_url": "https://drive.google.com/file/d/1r-q2oNaKsnK2RPXjWfa4bdEEiIc4wGBN/view",
+       "source": ""
+      },
+      {
+       "id": "r-v-tavui-no7-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v Tavui (No 7) [2026] NSWSC 1489 — mid-trial directions on constructive murder and joint criminal enterprise",
+       "summary": "In a murder trial, the judge refused to let the Crown run a new agreement theory it had not opened and refused a self-defence direction for constructive murder, but directed the jury on abandonment. Use it for joint criminal enterprise and the role of jury directions, noting it is a mid-trial ruling with no verdict.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-01",
+       "core_labels": [
+        "The role of juries, including verdicts",
+        "Parties to a crime"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-tavui-no7-2026",
+       "document_url": "https://drive.google.com/file/d/105x8O-rZ2RWdO0i2dNpgigSMUvP-WXt_/view",
+       "document11_url": "https://drive.google.com/file/d/1o-ZOIOSq6mQ7dZskRPuy1-cjoW_LgprS/view",
+       "source": ""
+      },
+      {
+       "id": "qld-breach-bail-go-to-jail-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Queensland passes 'breach bail, go to jail' laws despite warnings (ABC, 30 October 2026)",
+       "summary": "The card now reports that Queensland's 'breach bail, go to jail' laws commenced on 30 November 2026, requiring bail to be refused for serious offending on bail unless there is a high degree of confidence the person will not reoffend, with a 12-month mandatory minimum served wholly in custody. It now shows the laws in force after Parliament overrode the Human Rights Act, which is useful for bail, mandatory minimums and rights.",
+       "note": "",
+       "added": "2026-11-03",
+       "core_labels": [
+        "Bail or remand",
+        "Statutory and judicial guidelines",
+        "Penalties for children"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-qld-breach-bail-go-to-jail-2026",
+       "document_url": "https://drive.google.com/file/d/1s29XL9goCd1rIQHhXUto9nDq0rlHSpy-/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-10-30/qld-breach-bail-go-to-jail-pass-despite-concerns/107324160"
+      }
+     ]
+    },
+    {
+     "key": "humanrights",
+     "label": "Human Rights",
+     "part": "HSC Core Part II",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "refugee-2430542-2026-arta-2903",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2430542 (Refugee) [2026] ARTA 2903 — family violence, a particular social group and a fair process",
+       "summary": "An unrepresented woman from China fleeing family violence was refused for not answering a written request, but when heard with an interpreter she was found credible and a refugee, and the decision was set aside. Use it for gender-based persecution and fair process as a measure of justice, and handle it with care.",
+       "note": "Content note: this item involves family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-12-01",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "Contact with legal processes"
+       ],
+       "also": [
+        "Experiences with the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-refugee-2430542-2026-arta-2903",
+       "document_url": "https://drive.google.com/file/d/1WbY4xdlLpC38FEMUy2MzLvshao_SSiXC/view",
+       "document11_url": "https://drive.google.com/file/d/1AIOfoVUej_Q7xPXYYtMZ76VKL27fPLnM/view",
+       "source": ""
+      },
+      {
+       "id": "refugee-2447671-2026-arta-2900",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2447671 (Refugee) [2026] ARTA 2900 — no detail, no evidence, decided on the papers",
+       "summary": "A Chinese man who claimed harm for political posts gave no detail or evidence and asked for no hearing, so after a warning the Tribunal found no real chance of harm and affirmed the refusal. It shows the practical limits of review on the papers for asylum seekers.",
+       "note": "",
+       "added": "2026-12-01",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "Contact with legal processes"
+       ],
+       "also": [
+        "Experiences with the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-refugee-2447671-2026-arta-2900",
+       "document_url": "https://drive.google.com/file/d/1ztUVtef5hk4_f2TGtYQTeBSwCUWjwcIl/view",
+       "document11_url": "https://drive.google.com/file/d/1ePnO7LFIi3Qm9iVKizy-MPgBURPMti7u/view",
+       "source": ""
+      },
+      {
+       "id": "refugee-2562744-2026-arta-2897",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2562744 (Refugee) [2026] ARTA 2897 — older single widows in India as a particular social group",
+       "summary": "An older widow from Delhi threatened by her late husband's family was found to belong to a particular social group, older single widows in India, with a real chance of harm and no safe place to relocate in Nepal. Use it for gender-based persecution and how particular social groups are defined.",
+       "note": "",
+       "added": "2026-12-01",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "Contact with legal processes"
+       ],
+       "also": [
+        "Experiences with the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-refugee-2562744-2026-arta-2897",
+       "document_url": "https://drive.google.com/file/d/1PQK9A4ERzJoL_bHM-lbD0SUYbI69R3N4/view",
+       "document11_url": "https://drive.google.com/file/d/1jY43wIYDluBaiJ8VDcfETzwErUaXJy_5/view",
+       "source": ""
+      },
+      {
+       "id": "mcvn-v-minister-no2-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "MCVN v Minister (No 2) [2026] FCA 1829 — a refugee facing removal to Nauru and a denial of procedural fairness",
+       "summary": "A refugee refused a protection visa as a danger to the community applied over two years late, and the Federal Court extended time and quashed the decision because the Tribunal had denied procedural fairness. Use it for non-refoulement and for courts enforcing fair process, noting the risk of removal to Nauru.",
+       "note": "",
+       "added": "2026-12-01",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "The role of courts and tribunals"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-mcvn-v-minister-no2-2026",
+       "document_url": "https://drive.google.com/file/d/1peOc7HhsFhrq8mICycHoFj6EwuJrIHLZ/view",
+       "document11_url": "https://drive.google.com/file/d/1lscI7DOJwMtYKWZRZ5vrbYTGGM9yTPVx/view",
+       "source": ""
+      },
+      {
+       "id": "victorian-election-treaty-future-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Coalition win raises questions over Victoria's Treaty future (ABC, 29 November 2026)",
+       "summary": "The card now reports that the incoming Victorian government will repeal the Statewide Treaty and abolish Gellung Warl despite calls to reconsider, with upper house results possibly taking until mid-December. It now shows the Coalition's commitment hardening, which is useful for the fragility of statutory self-determination.",
+       "note": "",
+       "added": "2026-11-30",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "The role of statute law"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-victorian-election-treaty-future-2026",
+       "document_url": "https://drive.google.com/file/d/1sWBvIZbDrJu5U9LaV-TjpyZxeI9hAaxA/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-11-29/victorian-election-count-continues-coalition-historic-victory/107439982"
+      }
+     ]
+    },
+    {
+     "key": "family",
+     "label": "Family",
+     "part": "HSC Option 3",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "clawfer-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Clawfer [2026] FedCFamC1A 215 — leave to appeal under a harmful proceedings order",
+       "summary": "A father under a harmful proceedings order needed leave to appeal final parenting orders that gave him no time or communication with his two children, and leave was granted because one ground was arguable. Use it for how harmful proceedings orders protect families from repeated litigation.",
+       "note": "",
+       "added": "2026-12-01",
+       "core_labels": [
+        "The roles of courts and dispute resolut…",
+        "Legal consequences of separation"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-clawfer-2026",
+       "document_url": "https://drive.google.com/file/d/1Q6-HY13Td3OAPJiSIaXUHN9BAS26B_8Z/view",
+       "document11_url": null,
+       "source": ""
+      },
+      {
+       "id": "sam-wood-strangulation-bail-refused-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Sam Wood refused bail again on strangulation and assault charges (ABC, 31 October 2026)",
+       "summary": "The card now reports that the Queensland Court of Appeal found the primary judge erred by not explaining why strict conditions were inadequate but still refused bail because of possible witness interference, and a further summary focuses on victim protection and show cause offences. It now offers the appeal outcome and a second angle on risk, noting this is Queensland law and the charges are unproven.",
+       "note": "",
+       "added": "2026-11-02",
+       "core_labels": [
+        "Dealing with domestic violence",
+        "Bail or remand"
+       ],
+       "also": [
+        "Crime"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-sam-wood-strangulation-bail-refused-2026",
+       "document_url": "https://drive.google.com/file/d/1zfnLJ0TVdlU-8nmX0X4Es_JaSSSS9HZy/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-10-31/qld-sam-wood-denied-bail-what-happens-next/107328044"
+      },
+      {
+       "id": "nt-child-protection-consultation-paper-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "NT floats further child protection changes after July overhaul (ABC, 25 November 2026)",
+       "summary": "The card now reports that the NT minister said the original three-day consultation deadline was 'in error' and extended it to 18 December, and that the national First Nations out-of-home care rate rose from 47.3 to 52.2 per 1,000. It now shows both the consultation process and the wider data behind the proposed changes.",
+       "note": "",
+       "added": "2026-11-27",
+       "core_labels": [
+        "Care and protection of children"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-nt-child-protection-consultation-paper-2026",
+       "document_url": "https://drive.google.com/file/d/1OIOugKxluq2qalqNle_MHw5zMITurAW5/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-11-25/indigenous-advocates-concerned-about-child-protection-overhaul/107424898"
+      }
+     ]
+    },
+    {
+     "key": "shelter",
+     "label": "Shelter",
+     "part": "HSC Option 5",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "landmark-missing-off-the-plan-deposits-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Off-the-plan buyers in limbo as $24m in trust deposits goes astray (ABC, 26 November 2026)",
+       "summary": "The card now links a second class summary putting the number of affected buyers at almost 300 and setting out what buyers expected from statutory trust rules against what allegedly happened. It now gives a clearer picture of the gap in purchaser protection, though the allegations are untested.",
+       "note": "",
+       "added": "2026-11-27",
+       "core_labels": [
+        "Purchasing"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-landmark-missing-off-the-plan-deposits-2026",
+       "document_url": "https://drive.google.com/file/d/1a-M1KbtyyylQiCXwHSNiyF8Xo_NwpeSr/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-11-26/landmark-dee-why-blacktown-projects-missing-unit-deposits-sydney/107431556"
+      }
+     ]
+    },
+    {
+     "key": "disputes",
+     "label": "Disputes under the law",
+     "part": "Year 11 (Preliminary) Focus area 2",
+     "course": "preliminary",
+     "items": [
+      {
+       "id": "refugee-2409780-2026-arta-2902",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2409780 (Refugee) [2026] ARTA 2902 — protection as a member of a refugee's family unit",
+       "summary": "An elderly Indian man with dementia was held to be in the same family unit as his disabled refugee son because both depend on a third son, so the refusal was set aside without assessing his own fear. Use it for family unity in protection law.",
+       "note": "",
+       "added": "2026-12-01",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Contact with legal processes"
+       ],
+       "also": [
+        "Experiences with the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-refugee-2409780-2026-arta-2902",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1p90YZvPNEoiHwEKscdrpBP-QcDH0Pxch/view",
+       "source": ""
+      },
+      {
+       "id": "byers-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Byers (Citizenship) [2026] ARTA 2905 — not of good character for citizenship by conferral",
+       "summary": "Born in Australia in 1966, Byers renounced his citizenship in 1985, and about 47 convictions including recent offending meant the Tribunal found he was not of good character, affirming the refusal of citizenship by conferral. Use it for the good character requirement and merits review of citizenship decisions.",
+       "note": "",
+       "added": "2026-12-01",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-byers-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1EpZiA4P6qsFl9jn5sYgAQRzJEs_awE5V/view",
+       "source": ""
+      },
+      {
+       "id": "fine-china-v-qi-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Fine China v Qi [2026] FCA 1827 — an alibi defeats a claim that trust deeds were signed",
+       "summary": "Fine China alleged Mr Qi signed trust deeds and then moved $19.7m out of a company, but the Federal Court accepted his alibi, found the only witness unreliable and dismissed the claims. Use it for the civil standard of proof in a commercial dispute.",
+       "note": "",
+       "added": "2026-12-01",
+       "core_labels": [
+        "The burden and standard of proof in civ…",
+        "Procedures in NSW tribunals and civil c…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-fine-china-v-qi-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1k_vVxL_ALEvLdpiEbeiQol_DxtXm9Wxk/view",
+       "source": ""
+      },
+      {
+       "id": "lfo25-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "LFO25 v Minister [2026] FCA 1822 — no reason for a missed hearing: leave to appeal refused",
+       "summary": "LFO25 missed a Tribunal directions hearing and gave no reason, so his review was dismissed and not reinstated, and the Federal Court refused leave to appeal with costs. It shows the importance of attending hearings and the limits of appeal.",
+       "note": "",
+       "added": "2026-12-01",
+       "core_labels": [
+        "Addressing disputes through government…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-lfo25-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1iWrWaXtS7lxQTV6-_DBI10IFnCERw84u/view",
+       "source": ""
+      },
+      {
+       "id": "matthews-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Matthews v Minister [2026] FCA 1841 — \"unknown\" risk treated as unacceptable: three errors",
+       "summary": "A New Zealander who had lived in Australia since age three lost his visa after the Tribunal treated his risk as unknown and therefore unacceptable, and the Federal Court quashed the decision for three errors. Use it for judicial review correcting error in character cancellation.",
+       "note": "",
+       "added": "2026-12-01",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-matthews-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1aksxb4d0kYSUJCh0kTGx_2KclKZ1AH8T/view",
+       "source": ""
+      },
+      {
+       "id": "safework-nsw-v-leaver-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "SafeWork NSW v Leaver [2026] NSWIC 74 — a tree-trimming injury and a $25,000 fine",
+       "summary": "A branch cut from 30 metres seriously injured a ground worker, with no risk assessment, exclusion zone or spotter, and the Industrial Court fined the tree trimmer $25,000 after considering his limited means. Use it for fines as punishment and criminal law in the workplace.",
+       "note": "",
+       "added": "2026-12-01",
+       "core_labels": [
+        "Types and aims of punishments",
+        "The purpose and characteristics of crim…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-safework-nsw-v-leaver-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1EByhiNrKX3h2S49_B9P6vb5CSWHQgvji/view",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "experiences",
+     "label": "Experiences with the law",
+     "part": "Year 11 (Preliminary) Focus area 4",
+     "course": "preliminary",
+     "items": [
+      {
+       "id": "prohibited-employer-register-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Restaurant owner banned from hiring migrants after wage theft case (ABC, 24 November 2026)",
+       "summary": "An Adelaide restaurant owner who underpaid 36 workers $407,546 was banned for three years from employing new temporary visa holders and named on the Prohibited Employer Register, with civil penalties of $395,000 ordered. Use it for the protection of migrant workers and for judging whether the 2024 laws are effective.",
+       "note": "",
+       "added": "2026-12-01",
+       "core_labels": [
+        "Protection under domestic and internati…",
+        "Indicators of success in achieving just…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-prohibited-employer-register-2026",
+       "document_url": "https://drive.google.com/file/d/1kNgpBUDkzb8pVGLOGDro17cMUlJt0xby/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-11-24/sa-business-owner-banned-from-employing-migrants/107422342"
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "since": "2026-11-27",
