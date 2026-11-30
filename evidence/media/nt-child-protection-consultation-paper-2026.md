@@ -15,7 +15,7 @@ source: https://www.abc.net.au/news/2026-11-25/indigenous-advocates-concerned-ab
 related: wa-aboriginal-child-protection-port-hedland-2026, croc-1989
 added: 2026-11-27
 added_at: 2026-11-27 07:10
-updated_at: 2026-11-27 07:10
+updated_at: 2026-12-01 07:59
 ---
 
 More than 800 NT children are in out-of-home care; fewer than 18% of Indigenous children are placed with Indigenous carers. The July 2026 changes made the Child Placement Principle apply only 'as far as practicable'. DCF says the paper's options are not final policy.
@@ -27,6 +27,11 @@ More than 800 NT children are in out-of-home care; fewer than 18% of Indigenous 
 | Courts can order contact and kinship assessments | Courts limited to directing services |
 | Families can propose carers | Only DCF proposes carers |
 | — | Adoption pathway; workers seek DVOs |
+
+## Update: deadline extended (ABC, 27 November 2026)
+
+A [second class summary](https://drive.google.com/file/d/17tyLHLJVJp4xIHBMJli_5Cdp3ZHBAsZP/view) reports the minister said the original three-day consultation deadline was 'in error'; it was extended to 18 December. The national First Nations out-of-home care rate rose from 47.3 to 52.2 per 1,000.
+
 
 ## Use it for
 

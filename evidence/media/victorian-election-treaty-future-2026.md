@@ -15,7 +15,7 @@ source: https://www.abc.net.au/news/2026-11-29/victorian-election-count-continue
 related: nz-election-treaty-of-waitangi-maori-rights-2026
 added: 2026-11-30
 added_at: 2026-11-30 09:06
-updated_at: 2026-11-30 09:06
+updated_at: 2026-12-01 07:59
 ---
 
 The Coalition won a landslide. It had pledged to act within 100 days; polling showed 40% support, 32% opposition and 28% undecided on Treaty. Upper house numbers will decide whether repeal passes.
@@ -26,6 +26,11 @@ The Coalition won a landslide. It had pledged to act within 100 days; polling sh
 |---|---|
 | Repealable by a new Parliament | Requires referendum or special majority |
 | Victoria's Treaty model | Not used |
+
+## Update: Coalition holds to repeal (National Indigenous Times, 30 November 2026)
+
+A [class summary](https://drive.google.com/file/d/1gFBh1cocKpY1__5FtbtLJ-zJYr9zW2NS/view) reports the incoming government will repeal the Statewide Treaty and abolish Gellung Warl despite calls (including from Amnesty International) to reconsider. The PBO costed savings at $247.8m; the 2025 Act had passed the Legislative Council 21–16, and upper house results may take until mid-December.
+
 
 ## Use it for
 

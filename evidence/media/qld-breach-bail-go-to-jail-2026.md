@@ -14,7 +14,7 @@ document: Crime/Media/Crime - Qld Breach Bail Go to Jail Laws Evidence Summary.p
 source: https://www.abc.net.au/news/2026-10-30/qld-breach-bail-go-to-jail-pass-despite-concerns/107324160
 related: bail-act-2013, qld-prison-human-rights-exemption-2026, charters-of-rights-act-vic-qld, one-punch-laws-mandatory-sentencing, sam-wood-strangulation-bail-refused-2026, youth-crime-younger-offenders-2026
 added: 2026-11-03
-updated_at: 2026-11-03 08:40
+updated_at: 2026-12-01 07:59
 ---
 
 Introduced on 27 August and passed in late October 2026, the Bill commences on **30 November 2026**. The government
@@ -33,6 +33,11 @@ concedes parts are incompatible with human rights and has made **override declar
 
 Historically **95.5%** of breach-of-bail offenders pleaded guilty. Compare NSW's s 22C "high degree of confidence"
 youth bail test.
+
+## Update: the laws commence (ABC, 30 November 2026)
+
+A [class summary](https://drive.google.com/file/d/1hQoD-QuOn-0290xui2egRqkLxjcnL7KE/view) reports the laws started on 30 November 2026 amid a rally outside a Gold Coast court. Bail must now be refused for serious offending on bail unless there is a high degree of confidence the person will not reoffend, with a 12-month mandatory minimum served wholly in custody; Parliament overrode the Human Rights Act to pass them. More than 250 submissions were made.
+
 
 ## Use it for
 
