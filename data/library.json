@@ -3969,6 +3969,22 @@
    "primary": true
   },
   {
+   "path": "Family/Evidence Summaries/Family - Hawkesbury Refuge Expansion Core and Cluster Evidence Summary.pdf",
+   "name": "Family - Hawkesbury Refuge Expansion Core and Cluster Evidence Summary",
+   "file": "Family - Hawkesbury Refuge Expansion Core and Cluster Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 206076,
+   "mtime": 1796246108,
+   "bucket": "evidence",
+   "kind": "document",
+   "tags": [
+    "fam.2.4"
+   ],
+   "dupe": "familyhawkesburyrefugeexpansioncoreandclusterevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Family/Evidence Summaries/Family - Informal Sperm Donation Turkey Baster Evidence Summary.pdf",
    "name": "Family - Informal Sperm Donation Turkey Baster Evidence Summary",
    "file": "Family - Informal Sperm Donation Turkey Baster Evidence Summary.pdf",
@@ -4014,6 +4030,22 @@
     "fam.2.5"
    ],
    "dupe": "familykatherinecourthousefenceanddvsafetyevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Family/Evidence Summaries/Family - Lajamanu Partner Manslaughter Sentence Evidence Summary.pdf",
+   "name": "Family - Lajamanu Partner Manslaughter Sentence Evidence Summary",
+   "file": "Family - Lajamanu Partner Manslaughter Sentence Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 206769,
+   "mtime": 1796246108,
+   "bucket": "evidence",
+   "kind": "document",
+   "tags": [
+    "fam.2.4"
+   ],
+   "dupe": "familylajamanupartnermanslaughtersentenceevidencesummary",
    "copyOf": null,
    "primary": true
   },
@@ -4312,6 +4344,23 @@
     "fam.1.5"
    ],
    "dupe": "familypubertyblockersnationalguidelinesandstatebansevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Family/Evidence Summaries/Family - Qld Infant Murder Verdict Reckless Indifference Evidence Summary.pdf",
+   "name": "Family - Qld Infant Murder Verdict Reckless Indifference Evidence Summary",
+   "file": "Family - Qld Infant Murder Verdict Reckless Indifference Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 208623,
+   "mtime": 1796246120,
+   "bucket": "evidence",
+   "kind": "document",
+   "tags": [
+    "fam.3.4",
+    "crime.1.2"
+   ],
+   "dupe": "familyqldinfantmurderverdictrecklessindifferenceevidencesummary",
    "copyOf": null,
    "primary": true
   },
@@ -17319,6 +17368,23 @@
    "primary": true
   },
   {
+   "path": "Human Rights/HR - ACT Hate Crime and Vilification Bill Evidence Summary.pdf",
+   "name": "HR - ACT Hate Crime and Vilification Bill Evidence Summary",
+   "file": "HR - ACT Hate Crime and Vilification Bill Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 209724,
+   "mtime": 1796246106,
+   "bucket": "evidence",
+   "kind": "legislation",
+   "tags": [
+    "hr.2.9",
+    "hr.2.14"
+   ],
+   "dupe": "hracthatecrimeandvilificationbillevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Human Rights/HR - ACT Ngambri Indigenous Protocol Review Order Evidence Summary.pdf",
    "name": "HR - ACT Ngambri Indigenous Protocol Review Order Evidence Summary",
    "file": "HR - ACT Ngambri Indigenous Protocol Review Order Evidence Summary.pdf",
@@ -17398,6 +17464,23 @@
     "humanrights"
    ],
    "dupe": "hraustraliasudanhumanrightssanctionsevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Human Rights/HR - Bunnings Facial Recognition Rollout Evidence Summary.pdf",
+   "name": "HR - Bunnings Facial Recognition Rollout Evidence Summary",
+   "file": "HR - Bunnings Facial Recognition Rollout Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 211222,
+   "mtime": 1796246117,
+   "bucket": "evidence",
+   "kind": "document",
+   "tags": [
+    "hr.2.9",
+    "hr.1.3"
+   ],
+   "dupe": "hrbunningsfacialrecognitionrolloutevidencesummary",
    "copyOf": null,
    "primary": true
   },
@@ -22301,6 +22384,22 @@
    "primary": true
   },
   {
+   "path": "Shelter/Evidence Sheets/Shelter - Building Rules and Housing Cost Evidence Summary.pdf",
+   "name": "Shelter - Building Rules and Housing Cost Evidence Summary",
+   "file": "Shelter - Building Rules and Housing Cost Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 208687,
+   "mtime": 1796246107,
+   "bucket": "evidence",
+   "kind": "document",
+   "tags": [
+    "shel.3.1"
+   ],
+   "dupe": "shelterbuildingrulesandhousingcostevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Shelter/Evidence Sheets/Shelter - CGT Housing Tax Reforms and the Spender Alternative Evidence Summary.pdf",
    "name": "Shelter - CGT Housing Tax Reforms and the Spender Alternative Evidence Summary",
    "file": "Shelter - CGT Housing Tax Reforms and the Spender Alternative Evidence Summary.pdf",
@@ -22380,6 +22479,23 @@
     "shel.2.6"
    ],
    "dupe": "shelterfairtradingpriorities202627rentalenforcementevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Shelter/Evidence Sheets/Shelter - Hobart Council Reverses Short-Stay Ban Evidence Summary.pdf",
+   "name": "Shelter - Hobart Council Reverses Short-Stay Ban Evidence Summary",
+   "file": "Shelter - Hobart Council Reverses Short-Stay Ban Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 207920,
+   "mtime": 1796246120,
+   "bucket": "evidence",
+   "kind": "document",
+   "tags": [
+    "shel.3.1",
+    "shel.2.8"
+   ],
+   "dupe": "shelterhobartcouncilreversesshortstaybanevidencesummary",
    "copyOf": null,
    "primary": true
   },
@@ -22634,6 +22750,23 @@
     "shel.2.8"
    ],
    "dupe": "sheltermosmanaffordablehousingbonusapprovalevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Shelter/Evidence Sheets/Shelter - NSW First Home Buyers Housing Deal Evidence Summary.pdf",
+   "name": "Shelter - NSW First Home Buyers Housing Deal Evidence Summary",
+   "file": "Shelter - NSW First Home Buyers Housing Deal Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 206506,
+   "mtime": 1796246107,
+   "bucket": "evidence",
+   "kind": "document",
+   "tags": [
+    "shel.2.1",
+    "shel.3.1"
+   ],
+   "dupe": "shelternswfirsthomebuyershousingdealevidencesummary",
    "copyOf": null,
    "primary": true
   },
@@ -23040,6 +23173,23 @@
     "shel.3.4"
    ],
    "dupe": "sheltersenatesocialhousinginquiryevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Shelter/Evidence Sheets/Shelter - Sheriff Officer Stabbed During Liverpool Eviction Evidence Summary.pdf",
+   "name": "Shelter - Sheriff Officer Stabbed During Liverpool Eviction Evidence Summary",
+   "file": "Shelter - Sheriff Officer Stabbed During Liverpool Eviction Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 208093,
+   "mtime": 1796246119,
+   "bucket": "evidence",
+   "kind": "document",
+   "tags": [
+    "shel.2.3",
+    "shel.2.6"
+   ],
+   "dupe": "sheltersheriffofficerstabbedduringliverpoolevictionevidencesummary",
    "copyOf": null,
    "primary": true
   },
@@ -26771,6 +26921,40 @@
    "primary": true
   },
   {
+   "path": "Crime/Media/Crime - Dezi Freeman Alleged Helpers Charged Evidence Summary.pdf",
+   "name": "Crime - Dezi Freeman Alleged Helpers Charged Evidence Summary",
+   "file": "Crime - Dezi Freeman Alleged Helpers Charged Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 207114,
+   "mtime": 1796246113,
+   "bucket": "evidence",
+   "kind": "media",
+   "tags": [
+    "crime.1.7",
+    "crime.2.4"
+   ],
+   "dupe": "crimedezifreemanallegedhelperschargedevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Crime/Media/Crime - Edmunds High Court Self-Defence Appeal Evidence Summary.pdf",
+   "name": "Crime - Edmunds High Court Self-Defence Appeal Evidence Summary",
+   "file": "Crime - Edmunds High Court Self-Defence Appeal Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 206682,
+   "mtime": 1796246102,
+   "bucket": "evidence",
+   "kind": "media",
+   "tags": [
+    "crime.3.8",
+    "crime.4.5"
+   ],
+   "dupe": "crimeedmundshighcourtselfdefenceappealevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Crime/Media/Crime - Exercise App Stalking Evidence Summary.pdf",
    "name": "Crime - Exercise App Stalking Evidence Summary",
    "file": "Crime - Exercise App Stalking Evidence Summary.pdf",
@@ -26838,6 +27022,23 @@
     "chg.1.3"
    ],
    "dupe": "crimefrontieraisafetyregulatorandcriminallawreformevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Crime/Media/Crime - GP Sentenced for Sexually Assaulting Patients Evidence Summary.pdf",
+   "name": "Crime - GP Sentenced for Sexually Assaulting Patients Evidence Summary",
+   "file": "Crime - GP Sentenced for Sexually Assaulting Patients Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 204554,
+   "mtime": 1796246103,
+   "bucket": "evidence",
+   "kind": "media",
+   "tags": [
+    "crime.4.3",
+    "crime.4.4"
+   ],
+   "dupe": "crimegpsentencedforsexuallyassaultingpatientsevidencesummary",
    "copyOf": null,
    "primary": true
   },
@@ -27538,6 +27739,23 @@
    "primary": true
   },
   {
+   "path": "Crime/Media/Crime - Noosa Manslaughter Diminished Responsibility Evidence Summary.pdf",
+   "name": "Crime - Noosa Manslaughter Diminished Responsibility Evidence Summary",
+   "file": "Crime - Noosa Manslaughter Diminished Responsibility Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 206997,
+   "mtime": 1796246115,
+   "bucket": "evidence",
+   "kind": "media",
+   "tags": [
+    "crime.3.8",
+    "crime.4.3"
+   ],
+   "dupe": "crimenoosamanslaughterdiminishedresponsibilityevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Crime/Media/Crime - OConnell High Court Murder Conviction Restored Evidence Summary.pdf",
    "name": "Crime - OConnell High Court Murder Conviction Restored Evidence Summary",
    "file": "Crime - OConnell High Court Murder Conviction Restored Evidence Summary.pdf",
@@ -27658,6 +27876,23 @@
    "primary": true
   },
   {
+   "path": "Crime/Media/Crime - Organised Crime Cost Estimate 2024-25 Evidence Summary.pdf",
+   "name": "Crime - Organised Crime Cost Estimate 2024-25 Evidence Summary",
+   "file": "Crime - Organised Crime Cost Estimate 2024-25 Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 207905,
+   "mtime": 1796246114,
+   "bucket": "evidence",
+   "kind": "media",
+   "tags": [
+    "crime.1.5",
+    "crime.6.1"
+   ],
+   "dupe": "crimeorganisedcrimecostestimate202425evidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Crime/Media/Crime - Police AI Report Writing Trial Evidence Summary.pdf",
    "name": "Crime - Police AI Report Writing Trial Evidence Summary",
    "file": "Crime - Police AI Report Writing Trial Evidence Summary.pdf",
@@ -27672,6 +27907,23 @@
     "crime.3.7"
    ],
    "dupe": "crimepoliceaireportwritingtrialevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Crime/Media/Crime - Police Forensic Software Russia Links Evidence Summary.pdf",
+   "name": "Crime - Police Forensic Software Russia Links Evidence Summary",
+   "file": "Crime - Police Forensic Software Russia Links Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 207165,
+   "mtime": 1796246105,
+   "bucket": "evidence",
+   "kind": "media",
+   "tags": [
+    "crime.2.3",
+    "crime.2.1"
+   ],
+   "dupe": "crimepoliceforensicsoftwarerussialinksevidencesummary",
    "copyOf": null,
    "primary": true
   },
@@ -27811,6 +28063,23 @@
    "primary": true
   },
   {
+   "path": "Crime/Media/Crime - Roche Fugitive Escape Plot Sentencing Evidence Summary.pdf",
+   "name": "Crime - Roche Fugitive Escape Plot Sentencing Evidence Summary",
+   "file": "Crime - Roche Fugitive Escape Plot Sentencing Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 204953,
+   "mtime": 1796246114,
+   "bucket": "evidence",
+   "kind": "media",
+   "tags": [
+    "crime.4.3",
+    "crime.4.6"
+   ],
+   "dupe": "crimerochefugitiveescapeplotsentencingevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Crime/Media/Crime - Russell Manslaughter Sentencing Hearing Evidence Summary.pdf",
    "name": "Crime - Russell Manslaughter Sentencing Hearing Evidence Summary",
    "file": "Crime - Russell Manslaughter Sentencing Hearing Evidence Summary.pdf",
@@ -27925,6 +28194,22 @@
     "crime.6.1"
    ],
    "dupe": "crimesudaniccsuspectstransferevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Crime/Media/Crime - TJ Denniss Inquest Findings ABC Riverina Evidence Summary.pdf",
+   "name": "Crime - TJ Denniss Inquest Findings ABC Riverina Evidence Summary",
+   "file": "Crime - TJ Denniss Inquest Findings ABC Riverina Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 206038,
+   "mtime": 1796246104,
+   "bucket": "evidence",
+   "kind": "media",
+   "tags": [
+    "crime.4.8"
+   ],
+   "dupe": "crimetjdennissinquestfindingsabcriverinaevidencesummary",
    "copyOf": null,
    "primary": true
   },
