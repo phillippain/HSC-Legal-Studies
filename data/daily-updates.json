@@ -1,6 +1,438 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "days": [
+  {
+   "date": "2026-12-04",
+   "since": "2026-12-03",
+   "new": 19,
+   "updated": 0,
+   "groups": [
+    {
+     "key": "crime",
+     "label": "Crime",
+     "part": "HSC Core Part I",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "bennett-v-r-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Bennett v R [2026] NSWCCA 209 — a slip about gaol, a direction to disregard, and no discharge of the jury",
+       "summary": "A witness blurted out during a sexual touching trial that the accused was in gaol, and the Court of Criminal Appeal held the judge's immediate direction to disregard it worked, so the jury did not need to be discharged and the conviction appeal failed. Use it for trial fairness and how directions cure prejudice; the offences involved a vulnerable person, so handle it with care.",
+       "note": "Content note: this item involves sexual offences. The summary describes the legal decision only.",
+       "added": "2026-12-04",
+       "core_labels": [
+        "The role of juries, including verdicts",
+        "Use of evidence, including witnesses",
+        "The role of legal personnel and the jur…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-bennett-v-r-2026",
+       "document_url": "https://drive.google.com/file/d/1WnDF__Ig_1IF3_3P8zpYOME-oqANrgp7/view",
+       "document11_url": "https://drive.google.com/file/d/1Y6EZnzrSprFJ8djk0OT54lCZmQ060lbs/view",
+       "source": ""
+      },
+      {
+       "id": "khalid-v-r-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Khalid v R [2026] NSWCCA 207 — bail refused for serious charges allegedly committed on parole",
+       "summary": "Charged with serious offences allegedly committed on parole, Humzah Khalid did not show cause why his detention was not justified, so bail was refused despite his medical needs. Use it for the show cause bail test and the presumption of innocence; the charges are allegations only.",
+       "note": "",
+       "added": "2026-12-04",
+       "core_labels": [
+        "Burden and standard of proof",
+        "Procedures in NSW criminal courts, incl…",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-khalid-v-r-2026",
+       "document_url": "https://drive.google.com/file/d/1bswT8qZKO4ELQmWLyQx4lU0anpdQUZB5/view",
+       "document11_url": "https://drive.google.com/file/d/1r4J4xuWlfEMHiNP65bssfhbpUTYq3oGe/view",
+       "source": ""
+      },
+      {
+       "id": "safework-nsw-v-f-and-f-smart-homes-pty-ltd-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "SafeWork NSW v F & F Smart Homes Pty Ltd [2026] NSWIC 76 — sentencing a small builder after two workers climbed a faulty scaffold",
+       "summary": "A small builder pleaded guilty after two roofers climbed incomplete scaffolding about 6.2 metres up without harnesses, and was fined $40,000 and $35,000 after a reduced plea discount, totality and capacity to pay were considered. Use it for sentencing corporate offenders in work health and safety.",
+       "note": "",
+       "added": "2026-12-04",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "Types and aims of punishments",
+        "The burden and standard of proof in cri…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-safework-nsw-v-f-and-f-smart-homes-pty-ltd-2026",
+       "document_url": "https://drive.google.com/file/d/1RlCGxMiRBFqvkOTSxRSbknaCwo4nY67R/view",
+       "document11_url": "https://drive.google.com/file/d/1JACFYRu-5_gF4QlbLyNotLQ4JM44Szgk/view",
+       "source": ""
+      },
+      {
+       "id": "state-of-new-south-wales-v-doherty-preliminary-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "State of New South Wales v Doherty (Preliminary) [2026] NSWSC 1584 — interim detention while a high risk offender application is decided",
+       "summary": "At a preliminary hearing the court ordered two expert examinations and 28 days of interim detention while it decides a post-sentence detention application, with no final finding made. Use it for preventive detention and interim protection; it is a civil process and not a sentence.",
+       "note": "",
+       "added": "2026-12-04",
+       "core_labels": [
+        "Post-sentencing considerations"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-state-of-new-south-wales-v-doherty-preliminary-2026",
+       "document_url": "https://drive.google.com/file/d/1pB-lMdGfYoSl-d39FwyhvDYlXR-5JoME/view",
+       "document11_url": null,
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "humanrights",
+     "label": "Human Rights",
+     "part": "HSC Core Part II",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "2301060-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2301060 (Refugee) [2026] ARTA 2938 — house church Christians from China found to face a real chance of persecution",
+       "summary": "A married couple from Fuzhou feared arrest for belonging to a banned house church, and the Tribunal found a real chance of persecution with no state protection and remitted both refusals. Use it for religious persecution and the role of merits review, noting remittal is not a visa grant.",
+       "note": "",
+       "added": "2026-12-04",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "The need for protection under the law",
+        "Protection under domestic and internati…"
+       ],
+       "also": [
+        "experiences"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2301060-refugee-2026",
+       "document_url": "https://drive.google.com/file/d/1lfyL5GCNG4-LhvPlQUD_Bcu9CKnATlbM/view",
+       "document11_url": "https://drive.google.com/file/d/1Yejoplm97akP1nQ47G7DXpmoJcrFmjLV/view",
+       "source": ""
+      },
+      {
+       "id": "2414874-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2414874 (Refugee) [2026] ARTA 2936 — not a refugee, but owed complementary protection",
+       "summary": "A Hmong woman from Thailand who feared a loan shark and her ex-husband was not found to be a refugee, but the Tribunal held she met complementary protection and remitted the refusal. Use it for the difference between refugee status and complementary protection.",
+       "note": "",
+       "added": "2026-12-04",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "The need for protection under the law",
+        "Contact with legal processes"
+       ],
+       "also": [
+        "experiences"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2414874-refugee-2026",
+       "document_url": "https://drive.google.com/file/d/1HBHQWTq8uwgUWWYvhfM6Orn-koXuKS1N/view",
+       "document11_url": "https://drive.google.com/file/d/1InCBeiuFHdhb-ec6eK6vBCSau2oKsm8c/view",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "family",
+     "label": "Family",
+     "part": "HSC Option 3",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "accorsi-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Accorsi [2026] FedCFamC1F 733 — parental responsibility for an aunt after a mother's death",
+       "summary": "After a girl's mother died and her father was unknown, the court gave her aunt parental responsibility and finalised the matter the same day in the Critical Incident List. Use it for how the court responds quickly to protect a child's care arrangements.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-04",
+       "core_labels": [
+        "Legal rights and obligations of parents…",
+        "The roles of courts and dispute resolut…",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-accorsi-2026",
+       "document_url": "https://drive.google.com/file/d/1X6UX8YXuQ7yns4srwBK9FbfH-Wte4t96/view",
+       "document11_url": "https://drive.google.com/file/d/1EpMfEgIJBwhB070e4PEUYO3miL65M2cq/view",
+       "source": ""
+      },
+      {
+       "id": "jhfs-and-child-support-registrar-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "JHFS and Child Support Registrar (Child support second review) [2026] ARTA 2932 — counting nights to set percentage of care",
+       "summary": "A father disputed a shift in his son's care, and the Tribunal counted actual nights over 12 months, finding 75 with him and 290 with the mother, and affirmed the 20/80 percentage of care. Use it for how child support is assessed from care and the role of merits review.",
+       "note": "",
+       "added": "2026-12-04",
+       "core_labels": [
+        "Legal consequences of separation",
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-jhfs-and-child-support-registrar-2026",
+       "document_url": "https://drive.google.com/file/d/1ygNxBRR74GmscxmG2lMtV-iGu9DjKXHq/view",
+       "document11_url": "https://drive.google.com/file/d/11LFFWAO3aaxoBL2IkJ8V6k0kppCfJA1R/view",
+       "source": ""
+      },
+      {
+       "id": "maikel-and-onerva-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Maikel & Onerva [2026] FedCFamC1F 726 — ending a stalled parenting case after a year of default",
+       "summary": "After a mother missed orders and hearings for 12 months, the court found her in default, finalised the case and gave the father sole parental responsibility with the child living with him. Use it for the consequences of failing to comply with court processes.",
+       "note": "",
+       "added": "2026-12-04",
+       "core_labels": [
+        "Legal consequences of separation",
+        "The roles of courts and dispute resolut…",
+        "Procedures in NSW tribunals and civil c…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-maikel-and-onerva-2026",
+       "document_url": "https://drive.google.com/file/d/12ZIuQiOl2MHS3YdsSsebXBGAs7RFrguI/view",
+       "document11_url": "https://drive.google.com/file/d/1xFrUmVcU3DJv11UASD7Yicxa6k5Kfb8u/view",
+       "source": ""
+      },
+      {
+       "id": "semmler-and-levron-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Semmler & Levron [2026] FedCFamC1F 703 — interim orders to pause time with a parent",
+       "summary": "At an interim hearing the court had two children live with their father with no time with their mother for three months while she did therapy, and gave the father sole decision-making, with the final hearing listed for March 2027. Use it for interim orders and reliance on expert advice.",
+       "note": "",
+       "added": "2026-12-04",
+       "core_labels": [
+        "Legal consequences of separation",
+        "The roles of courts and dispute resolut…",
+        "The purpose and characteristics of civi…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-semmler-and-levron-2026",
+       "document_url": "https://drive.google.com/file/d/1Ed2p6VaTRn3g7rmABxsu_Vy8hevsdKzA/view",
+       "document11_url": "https://drive.google.com/file/d/1RspSYpnwU0Q2TeDtTiXK8nYbtf2UdNhQ/view",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "disputes",
+     "label": "Disputes under the law",
+     "part": "Year 11 (Preliminary) Focus area 2",
+     "course": "preliminary",
+     "items": [
+      {
+       "id": "cuddihy-and-repatriation-commission-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Cuddihy and Repatriation Commission (Veterans' entitlements) [2026] ARTA 2930 — no Gold Card without qualifying service",
+       "summary": "A former National Serviceman who served only in Australia sought a Gold Card, and the Tribunal accepted his harm but affirmed the refusal because he lacked qualifying service under the Act. Use it for how statutory criteria limit entitlements; it involves war trauma, so keep it non-graphic.",
+       "note": "",
+       "added": "2026-12-04",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Reasons individuals and groups have dis…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-cuddihy-and-repatriation-commission-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1JvkI0lFhwrieamtjViteW2qKWGfkjbGp/view",
+       "source": ""
+      },
+      {
+       "id": "de-been-v-president-of-the-australian-human-rights-commission-no-2-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "De Been v President of the Australian Human Rights Commission (No 2) [2026] FCA 1861 — a discrimination complaint ended before inquiry",
+       "summary": "A disability discrimination complaint was ended without inquiry because the same dispute had gone to AFCA, and the Federal Court dismissed all three grounds of judicial review without deciding whether discrimination occurred. Use it for the limits of complaint processes and judicial review.",
+       "note": "",
+       "added": "2026-12-04",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-de-been-v-president-of-the-australian-human-rights-commission-no-2-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1HHkfeSZuB2gX8Up-5CGcgABDFuVQeQo2/view",
+       "source": ""
+      },
+      {
+       "id": "edi21-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "EDI21 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2382 — an illogical credibility finding quashed",
+       "summary": "A Sri Lankan man's claim to have been boat crew was rejected as embellished, but the court held that finding illogical and unreasonable, quashed it and sent the case back to the Tribunal. Use it for jurisdictional error in credibility findings; he has not yet been found a refugee.",
+       "note": "",
+       "added": "2026-12-04",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-edi21-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1rXY5DeEWMKavzoN1HnXSWnuUrFisEe-6/view",
+       "source": ""
+      },
+      {
+       "id": "eje24-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "EJE24 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2379 — an unread change-of-address email and a quashed review decision",
+       "summary": "An Iranian asylum seeker emailed his new address to the Department but nobody read it, so the review proceeded without his details, and the court found jurisdictional error, extended time and quashed the decision. Use it for procedural fairness and notice.",
+       "note": "",
+       "added": "2026-12-04",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…",
+        "Principles of procedural fairness"
+       ],
+       "also": [
+        "investigating"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-eje24-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1nUQZuvd_a4SofGJY-LxHZNZD-sZ6iZdI/view",
+       "source": ""
+      },
+      {
+       "id": "knjy-and-secretary-department-of-social-services-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "KNJY and Secretary, Department of Social Services (Social security second review) [2026] ARTA 2928 — a disability pension claim ends by consent",
+       "summary": "KNJY accepted she was working 15 hours a week when she claimed the disability support pension, so she did not qualify, and the Tribunal dismissed her application by consent. Use it for how eligibility criteria operate in social security review.",
+       "note": "",
+       "added": "2026-12-04",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-knjy-and-secretary-department-of-social-services-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1GlNafKSBmI2QU-XSgTE9cUEH86Jt8J90/view",
+       "source": ""
+      },
+      {
+       "id": "marson-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Marson v Minister for Immigration and Citizenship [2026] FCA 1871 — judicial review of a refused visa revocation",
+       "summary": "A British man's partner visa was cancelled after a prison sentence, and the Federal Court dismissed his judicial review because the Tribunal had not erred in finding the offending violent and serious. Use it for the limits of judicial review; the background involves family violence, so keep it non-graphic.",
+       "note": "Content note: this item involves family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-12-04",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-marson-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1tulxLPCnmHY-twuQsCHwf0yllPLyZjBo/view",
+       "source": ""
+      },
+      {
+       "id": "shubham-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Shubham v Minister for Immigration and Citizenship [2026] FedCFamC2G 2342 — a fraud claim that went to the merits, not the law",
+       "summary": "A student visa was refused over a bogus residency card sent with an earlier application, and the court found no unfairness or jurisdictional error, saying his fraud argument went to the merits. Use it for the line between merits and legality.",
+       "note": "",
+       "added": "2026-12-04",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Principles of procedural fairness"
+       ],
+       "also": [
+        "investigating"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-shubham-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/16QSgVTZkHaLnSMrZy-EtxxY24WGfDeKJ/view",
+       "source": ""
+      },
+      {
+       "id": "tetevano-v-assistant-minister-for-immigration-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Tetevano v Assistant Minister for Immigration [2026] FCAFC 156 — when illogical reasoning invalidates a ministerial decision",
+       "summary": "The Minister overrode a Tribunal decision restoring a long-term resident's visa, and the Full Federal Court dismissed his appeal because he had to prove the Minister was not in fact satisfied, not just point to a flawed step. Use it for ministerial discretion and when illogical reasoning invalidates a decision.",
+       "note": "",
+       "added": "2026-12-04",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-tetevano-v-assistant-minister-for-immigration-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1N32Xg_cnzIdgUYriHKZ36MuQKaZTBECB/view",
+       "source": ""
+      },
+      {
+       "id": "zaoui-v-zaoui-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Zaoui v Zaoui [2026] NSWSC 1576 — privilege over a psychologist's notes and estate-planning files",
+       "summary": "In an estate dispute most of a widow's psychologist notes were released, but settlement and lawyer material was withheld and a deceased's estate-planning files were held not to be privileged. Use it for legal professional privilege and evidence in succession disputes.",
+       "note": "",
+       "added": "2026-12-04",
+       "core_labels": [
+        "Procedures in NSW tribunals and civil c…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-zaoui-v-zaoui-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1a5l9rzgWjCbkWYa3EzkZLvEXS58nSpe3/view",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "since": "2026-12-01",
