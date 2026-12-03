@@ -1,258 +1,420 @@
 {
- "generated": "2026-11-05T21:02:26.365Z",
- "count": 42,
+ "generated": "2026-12-02T23:17:26.271Z",
+ "count": 69,
  "files": {
-  "Year 11 - Economic Disadvantage and Renters Access to Justice Evidence Summary.pdf": {
-   "id": "11oRxsbMbCW1ksFlw5r3qzSiTvbtEc9zN",
+  "Year 11 - Agius and Agius 2026 - Case Summary.pdf": {
+   "id": "1Rn2N8ShZhgdxLNR8Sjq021YdK_IMqDAE",
    "mime": "application/pdf",
-   "bytes": 210075,
-   "added": "2026-11-05T20:47:08.887Z"
+   "bytes": 300746,
+   "added": "2026-12-02T23:17:13.303Z"
   },
-  "Year 11 - Pilbara Child Protection and Aboriginal Children Evidence Summary.pdf": {
-   "id": "1pHGPKe2j_nz6_4-OuAqVmWId4wdq3DdM",
+  "Year 11 - Marsh and Croft 2026 - Case Summary.pdf": {
+   "id": "1RbofZZnebwcoR6IcgpatscoqgIubIFrV",
    "mime": "application/pdf",
-   "bytes": 211410,
-   "added": "2026-11-05T20:47:08.188Z"
+   "bytes": 276922,
+   "added": "2026-12-02T23:17:11.880Z"
   },
-  "Year 11 - NT Young People Domestic Violence Access to Justice Evidence Summary.pdf": {
-   "id": "1tTosdNCMk1QXrI7gym39n_BOXzu-xtPz",
+  "Year 11 - Zenta and Zenta 2026 - Case Summary.pdf": {
+   "id": "18SCpWMKkfsgtaJ922fNAwwsM0-sCid8r",
    "mime": "application/pdf",
-   "bytes": 210543,
-   "added": "2026-11-05T20:47:07.090Z"
+   "bytes": 277675,
+   "added": "2026-12-02T23:17:11.187Z"
   },
-  "Year 11 - UN Rapporteur Refused Youth Detention Access Evidence Summary.pdf": {
-   "id": "1N6raFwz8V3_DLG2ri43sXGDt0-DotV20",
+  "Year 11 - Whalley and Sloane No 2 2026 - Case Summary.pdf": {
+   "id": "1eMnpu125nyeoDa6ZDHmJQRquhcHB0ScJ",
    "mime": "application/pdf",
-   "bytes": 208886,
-   "added": "2026-11-05T20:47:06.440Z"
+   "bytes": 283694,
+   "added": "2026-12-02T23:17:10.495Z"
   },
-  "Year 11 - Great Powers and the Global Legal System Evidence Summary.pdf": {
-   "id": "1swyMm3RzbLjPiXjrhEuH7znMvPw7MybL",
+  "Year 11 - Virk v Minister 2026 - Case Summary.pdf": {
+   "id": "1lZ-E5QB4nardHWD3na8DCVWsVDo8fO31",
    "mime": "application/pdf",
-   "bytes": 212552,
-   "added": "2026-11-05T20:47:05.855Z"
+   "bytes": 279528,
+   "added": "2026-12-02T23:17:09.707Z"
   },
-  "Year 11 - Reddit High Court Social Media Ban Challenge Evidence Summary.pdf": {
-   "id": "147NQXJ6ymATLw-OiphSAl1uT5z0sXRLZ",
+  "Year 11 - So and Minister 2026 - Case Summary.pdf": {
+   "id": "1ZH-yUsNnIr1AnNOawE0p00S9-OEwvPbN",
    "mime": "application/pdf",
-   "bytes": 211143,
-   "added": "2026-11-05T20:47:05.117Z"
+   "bytes": 293080,
+   "added": "2026-12-02T23:17:09.070Z"
   },
-  "Year 11 - Zakaria Stay Bid and the Rule of Law Evidence Summary.pdf": {
-   "id": "1phZfPPF4nriX0GC-HVmTMQ3G3kb4bfUG",
+  "Year 11 - Sinclair and Sinclair 2026 - Case Summary.pdf": {
+   "id": "1tFFIGODNhgOAAMXG9p5DUkmyWCf7HrVn",
    "mime": "application/pdf",
-   "bytes": 206581,
-   "added": "2026-11-05T20:47:04.037Z"
+   "bytes": 279281,
+   "added": "2026-12-02T23:17:08.364Z"
   },
-  "Year 11 - OConnell High Court Murder Appeal Evidence Summary.pdf": {
-   "id": "1EWwpAuN5dAYLRDQsvr7Xo2vixnvRhhgO",
+  "Year 11 - Silimoli and Minister 2026 - Case Summary.pdf": {
+   "id": "1k4vlB6riCPG4gDtFCxI3crD9TX1gFnJG",
    "mime": "application/pdf",
-   "bytes": 206292,
-   "added": "2026-11-05T20:47:03.584Z"
+   "bytes": 280736,
+   "added": "2026-12-02T23:17:07.587Z"
   },
-  "family_interim-orders-criminal-charges_Dwayne-and-Evonne-2026_case-summary.pdf": {
-   "id": "14NiMaWWEFHfV9Et2085myFczJNFpMdKK",
+  "Year 11 - Sambu v Minister 2026 - Case Summary.pdf": {
+   "id": "1kMkTHbFkHOnyPugiNlnCMTPLCP2MrIko",
    "mime": "application/pdf",
-   "bytes": 300983,
-   "added": "2026-11-05T20:23:41.000Z"
+   "bytes": 280104,
+   "added": "2026-12-02T23:17:06.833Z"
   },
-  "Crime_Part4_extended-supervision-high-risk-offenders_State-of-NSW-v-Leuthwaite-2026_case-summary.pdf": {
-   "id": "157wGggCVYuwzIN9AvgIcfrdYtHDnpbLI",
+  "Year 11 - SafeWork NSW v Select Civil 2026 - Case Summary.pdf": {
+   "id": "1Tb2fpvMf2QXaWF88W_ftOvoMsAcKyxI-",
    "mime": "application/pdf",
-   "bytes": 291491,
-   "added": "2026-11-05T20:23:41.000Z"
+   "bytes": 289173,
+   "added": "2026-12-02T23:17:05.665Z"
   },
-  "11LS_Disputes-under-the-law_Gittings-and-Gittings-2026_case-summary.pdf": {
-   "id": "17OwSdlQpsRXB-z7Dq58KRFBCrTpKeHyc",
+  "Year 11 - RL v R 2026 - Case Summary.pdf": {
+   "id": "1dpO70VA-5yOU_Mq0Mw9uFVVqO2uRp_lJ",
    "mime": "application/pdf",
-   "bytes": 269776,
-   "added": "2026-11-05T20:23:41.000Z"
+   "bytes": 270328,
+   "added": "2026-12-02T23:17:05.360Z"
   },
-  "11LS_Investigating-the-law_Christinsen-and-Nykvist-2026_case-summary.pdf": {
-   "id": "1DB05hinXkBsEI_qf41noA8ELcvCH3Xl4",
+  "Year 11 - R v Liu No 6 2026 - Case Summary.pdf": {
+   "id": "1syQdwba69impBTDzh1V_tY8O6y8GOSyA",
    "mime": "application/pdf",
-   "bytes": 274428,
-   "added": "2026-11-05T20:23:41.000Z"
+   "bytes": 273433,
+   "added": "2026-12-02T23:17:04.244Z"
   },
-  "11LS_Investigating-the-law_Singh-v-District-Court-of-NSW-2026_case-summary.pdf": {
-   "id": "1EfhmYgUY9rcS3we0aU_0RtmoTiX6Pjk5",
+  "Year 11 - Pako and Minister 2026 - Case Summary.pdf": {
+   "id": "1UAIL1ha5soyv-ssIeCSZ6Z695u88pnHt",
    "mime": "application/pdf",
-   "bytes": 278763,
-   "added": "2026-11-05T20:23:41.000Z"
+   "bytes": 276296,
+   "added": "2026-12-02T23:17:03.155Z"
   },
-  "11LS_Changing-the-law_Antakirinja-Matu-Yankunytjatjara-Aboriginal-Corporation-RNTBC-v-State-of-South-Australia-2026_case-summary.pdf": {
-   "id": "1F8S80fWAN8ezzpfvk3v7NRYqh_F7tMyE",
+  "Year 11 - Muhammad v Minister 2026 - Case Summary.pdf": {
+   "id": "1b53xROGhcV-LC3fN3YJ2KY7knioK9G8v",
    "mime": "application/pdf",
-   "bytes": 291126,
-   "added": "2026-11-05T20:23:41.000Z"
+   "bytes": 275856,
+   "added": "2026-12-02T23:17:03.033Z"
   },
-  "family_coercive-control-2024-amendments_Petersson-and-Alfero-2026_case-summary.pdf": {
-   "id": "1HQ6HDVto1ONMAvp9H6xIY5093McPzViM",
+  "Year 11 - Mazoyer Migration ARTA 2908 2026 - Case Summary.pdf": {
+   "id": "1r-T_z2YVZuDZZPUeMQXu_RDTgpAwfpU3",
    "mime": "application/pdf",
-   "bytes": 303898,
-   "added": "2026-11-05T20:23:41.000Z"
+   "bytes": 273164,
+   "added": "2026-12-02T23:17:02.015Z"
   },
-  "family_parenting-protection-risk_Robustelli-and-Dustin-No-3-2026_case-summary.pdf": {
-   "id": "1IW7PopTIO7swyj-zHvz1yzZuskYGVnh5",
+  "Year 11 - MacKinnon Migration ARTA 2909 2026 - Case Summary.pdf": {
+   "id": "1bMqANQGEi0eHuOWaTUOhEzPCLFM6rZyA",
    "mime": "application/pdf",
-   "bytes": 306250,
-   "added": "2026-11-05T20:23:41.000Z"
+   "bytes": 275304,
+   "added": "2026-12-02T23:17:00.712Z"
   },
-  "Crime_Part3_costs-certificate-interpreter-fairness_Singh-v-District-Court-2026_case-summary.pdf": {
-   "id": "1M2wAJQXX6mh7YIxcl_Mxoq8ToDqf0sRp",
+  "Year 11 - Kaur v Minister 2026 - Case Summary.pdf": {
+   "id": "1qQ3GRBuJ4ypQUYReTPcPrlTajaAxLIhJ",
    "mime": "application/pdf",
-   "bytes": 305927,
-   "added": "2026-11-05T20:23:41.000Z"
+   "bytes": 276282,
+   "added": "2026-12-02T23:17:00.282Z"
   },
-  "11LS_Changing-the-law_Petersson-and-Alfero-2026_case-summary.pdf": {
-   "id": "1Nef5RS-7sg0JkwN5WWGXrjt-lh4fubhK",
+  "Year 11 - Kalantzis v Building Commission NSW 2026 - Case Summary.pdf": {
+   "id": "1eIJNjnFaMP0vmb_kgeWG0WPdd4AoKSrJ",
    "mime": "application/pdf",
-   "bytes": 274953,
-   "added": "2026-11-05T20:23:41.000Z"
+   "bytes": 275441,
+   "added": "2026-12-02T23:16:59.181Z"
   },
-  "11LS_Disputes-under-the-law_State-of-NSW-v-Leuthwaite-preliminary-2026_case-summary.pdf": {
-   "id": "1PTJyqT5qhFqyZvQbSTiXFjoyQVyCsQca",
+  "Year 11 - KQD26 v Minister 2026 - Case Summary.pdf": {
+   "id": "1URq81sXBYoXL-HgH2V2wcL0mXxd70S69",
    "mime": "application/pdf",
-   "bytes": 274557,
-   "added": "2026-11-05T20:23:41.000Z"
+   "bytes": 278039,
+   "added": "2026-12-02T23:16:57.968Z"
   },
-  "11LS_Disputes-under-the-law_Dwayne-and-Evonne-2026_case-summary.pdf": {
-   "id": "1UxoyAzAk_5x5ajE-q_dLlq6NNNopeZj9",
+  "Year 11 - Jahan v Minister 2026 - Case Summary.pdf": {
+   "id": "14pLM5YKQAxbmUZNXezF5p8r-BDOhdEWJ",
    "mime": "application/pdf",
-   "bytes": 268765,
-   "added": "2026-11-05T20:23:41.000Z"
+   "bytes": 278405,
+   "added": "2026-12-02T23:16:27.752Z"
   },
-  "family_reopening-final-orders_Gulshan-and-Gulshan-No-3-2026_case-summary.pdf": {
-   "id": "1YJFr6dsFDLiusCdUnKQ6_-0MlEWT7gtn",
+  "Year 11 - Jacques and Florant No 2 2026 - Case Summary.pdf": {
+   "id": "1RnFDggLqWG9CCzZRUsNH0MdeYN41PxaR",
    "mime": "application/pdf",
-   "bytes": 304367,
-   "added": "2026-11-05T20:23:41.000Z"
+   "bytes": 283767,
+   "added": "2026-12-02T23:16:26.970Z"
   },
-  "11LS_Disputes-under-the-law_Danby-and-Sorner-2026_case-summary.pdf": {
-   "id": "1gBt-qagpu5mnfSOL17NT8DXqUIZbPVvZ",
+  "Year 11 - Jabeen v Minister 2026 - Case Summary.pdf": {
+   "id": "1okS5bKl_pSBxPsqT1zTBK992knF0bbKJ",
    "mime": "application/pdf",
-   "bytes": 273860,
-   "added": "2026-11-05T20:23:41.000Z"
+   "bytes": 276068,
+   "added": "2026-12-02T23:16:25.969Z"
   },
-  "11LS_Disputes-under-the-law_Gulshan-and-Gulshan-No-3-2026_case-summary.pdf": {
-   "id": "1nrFN1JmlqBThP7ekpqvJJ8QEVXW_To5d",
+  "Year 11 - Hita Migration ARTA 2911 2026 - Case Summary.pdf": {
+   "id": "1uVcf9wswmMa48Vsp9zoVUuubDZ9e0TVO",
    "mime": "application/pdf",
-   "bytes": 269288,
-   "added": "2026-11-05T20:23:41.000Z"
+   "bytes": 275110,
+   "added": "2026-12-02T23:16:24.919Z"
   },
-  "family_single-expert-drug-testing_Gittings-and-Gittings-2026_case-summary.pdf": {
-   "id": "1o-IL8xXUClI0LeT903yS_aM4ZysiabZq",
+  "Year 11 - HVCC v Minister 2026 - Case Summary.pdf": {
+   "id": "1ztv9liZ8rAhOBA1vwcr0gg_-mtvbYunr",
    "mime": "application/pdf",
-   "bytes": 305924,
-   "added": "2026-11-05T20:23:41.000Z"
+   "bytes": 279387,
+   "added": "2026-12-02T23:16:24.519Z"
   },
-  "11LS_Experiences-with-the-law_Robustelli-and-Dustin-No-3-2026_case-summary.pdf": {
-   "id": "1oCV0TtUsM7Lm6OfJet6hhC1SjwE6d4IK",
+  "Year 11 - HJQ26 v Minister 2026 - Case Summary.pdf": {
+   "id": "1Kdtsd3D-_vx1VLPGdXvXC2yqkAPRVJo1",
    "mime": "application/pdf",
-   "bytes": 275622,
-   "added": "2026-11-05T20:23:41.000Z"
+   "bytes": 278866,
+   "added": "2026-12-02T23:16:23.819Z"
   },
-  "family_interim-orders-after-parent-death_Danby-and-Sorner-2026_case-summary.pdf": {
-   "id": "1pB9p8dA21OaBnMQJJpVeBC0NDP7H1KL0",
+  "Year 11 - GFB26 v Minister 2026 - Case Summary.pdf": {
+   "id": "1l0dOIT4rjNSvfOlnzWjklGyj1bLOvPIX",
    "mime": "application/pdf",
-   "bytes": 308131,
-   "added": "2026-11-05T20:23:41.000Z"
+   "bytes": 281977,
+   "added": "2026-12-02T23:16:22.719Z"
   },
-  "family_child-taken-overseas-jurisdiction_Christinsen-and-Nykvist-2026_case-summary.pdf": {
-   "id": "1vgZ1KcIj4WfVWvkbBp1Y0E4Qmrb4sAxV",
+  "Year 11 - GBU v The King 2026 - Case Summary.pdf": {
+   "id": "1-zFi0kBorpw3qIt26rXwCKHRpHpGYMpO",
    "mime": "application/pdf",
-   "bytes": 304742,
-   "added": "2026-11-05T20:23:41.000Z"
+   "bytes": 270006,
+   "added": "2026-12-02T23:16:22.413Z"
   },
-  "Family - Calvary Catholic Hospital Service Cuts Evidence Summary.pdf": {
-   "id": "1Kx0E8-s5eTqtQfRc0LWSZJvIp6E47zzf",
+  "Year 11 - Francis and Francis No 2 2026 - Case Summary.pdf": {
+   "id": "1769JPcfg2-hhE3Q6vikAUxHcUewIvD0x",
    "mime": "application/pdf",
-   "bytes": 209078,
-   "added": "2026-11-05T20:15:32.784Z"
+   "bytes": 281498,
+   "added": "2026-12-02T23:16:21.565Z"
   },
-  "HR - Digital Detox in Schools Screen and AI Limits Evidence Summary.pdf": {
-   "id": "1GDktiK2hHoeEmcSNiE9q0xbgI4dMz-Xg",
+  "Year 11 - Fletcher Migration ARTA 2906 2026 - Case Summary.pdf": {
+   "id": "1ktKcaMzfY4s5FONmhglat9MUl6hPMlhN",
    "mime": "application/pdf",
-   "bytes": 210898,
-   "added": "2026-11-05T20:15:31.880Z"
+   "bytes": 275178,
+   "added": "2026-12-02T23:16:20.284Z"
   },
-  "HR - Great Powers Sovereignty and Human Rights Enforcement Evidence Summary.pdf": {
-   "id": "1-lCczClyEughohcvHUGCnvVnA-mJPmCb",
+  "Year 11 - Edmunds v The King 2026 - Case Summary.pdf": {
+   "id": "1ENknPdj-SerYbwKtjv8P-JN_ONRDix4V",
    "mime": "application/pdf",
-   "bytes": 211705,
-   "added": "2026-11-05T20:15:30.798Z"
+   "bytes": 264532,
+   "added": "2026-12-02T23:16:19.879Z"
   },
-  "HR - Reddit High Court Challenge to Social Media Ban Evidence Summary.pdf": {
-   "id": "1qeHfVx5a72K7k5UbLhkhHQTvQ2QoVlay",
+  "Year 11 - Dosha and Curnow 2026 - Case Summary.pdf": {
+   "id": "1mI0NDqE5DLgILKFradRqFugEeY7gOfeZ",
    "mime": "application/pdf",
-   "bytes": 211527,
-   "added": "2026-11-05T20:15:29.719Z"
+   "bytes": 278169,
+   "added": "2026-12-02T23:16:19.037Z"
   },
-  "Family - Pilbara Child Protection Crisis Evidence Summary.pdf": {
-   "id": "128qsUIWJgKategAxKwKJURGwts7qmSZ5",
+  "Year 11 - Dongalen v Minister 2026 - Case Summary.pdf": {
+   "id": "1q-BFNssann3bh05KxbDaaa6kh6_FAivl",
    "mime": "application/pdf",
-   "bytes": 209733,
-   "added": "2026-11-05T20:15:26.226Z"
+   "bytes": 275984,
+   "added": "2026-12-02T23:16:17.845Z"
   },
-  "Family - NT Youth Domestic Violence Support Gap Evidence Summary.pdf": {
-   "id": "12YXz2RhFvBNLqzWxHMv7RBD1YP16AlzP",
+  "Year 11 - DGW19 v Minister 2026 - Case Summary.pdf": {
+   "id": "16wvyz7j8osu4eG6WFIZMWZnG51cD_m69",
    "mime": "application/pdf",
-   "bytes": 209877,
-   "added": "2026-11-05T20:15:25.375Z"
+   "bytes": 283925,
+   "added": "2026-12-02T23:16:17.732Z"
   },
-  "Family - Mehajer Domestic Violence Charges and Bail Refusal Evidence Summary.pdf": {
-   "id": "13GyCLX6v95HWv-A2NClc5lc4EkzWWdzp",
+  "Year 11 - Clegg and Minister 2026 - Case Summary.pdf": {
+   "id": "1Vd9vHZOJ5ZqjEfrBDW9OKei0mfwdWy0E",
    "mime": "application/pdf",
-   "bytes": 207865,
-   "added": "2026-11-05T20:15:24.329Z"
+   "bytes": 271235,
+   "added": "2026-12-02T23:16:16.195Z"
   },
-  "Shelter - CHIA Short-Stay Levy Social Housing Proposal Evidence Summary.pdf": {
-   "id": "1i2mNEDDMmXMWnnARzoDRdb440sl05Jhv",
+  "Year 11 - Cassar and Gilsson 2026 - Case Summary.pdf": {
+   "id": "1J2EOvWd2HwuBrPEVKt7s5twXnYnJRFAB",
    "mime": "application/pdf",
-   "bytes": 207646,
-   "added": "2026-11-05T20:15:23.826Z"
+   "bytes": 278091,
+   "added": "2026-12-02T23:16:15.422Z"
   },
-  "Shelter - Anglicare Essential Workers Rental Snapshot Evidence Summary.pdf": {
-   "id": "1_qT6v_zsYUrDI-K0GZU34hZkksliB39W",
+  "Year 11 - CAL24 and CAQ24 v Minister 2026 - Case Summary.pdf": {
+   "id": "1rQskpil6weBxH2386F9_y4rjzvsVQgV1",
    "mime": "application/pdf",
-   "bytes": 206211,
-   "added": "2026-11-05T20:15:23.312Z"
+   "bytes": 276809,
+   "added": "2026-12-02T23:16:15.036Z"
   },
-  "HR - NZ Election Treaty of Waitangi and Maori Rights Evidence Summary.pdf": {
-   "id": "1325_FQju8bqPftQ2dw8Ge3Wxv1Lj0gZO",
+  "Year 11 - Blanco v Minister 2026 - Case Summary.pdf": {
+   "id": "1NgmqEaYK2jBmE-Z3LoLaAbl9YI3Umadr",
    "mime": "application/pdf",
-   "bytes": 211266,
-   "added": "2026-11-05T20:15:22.432Z"
+   "bytes": 273178,
+   "added": "2026-12-02T23:16:13.581Z"
   },
-  "HR - Australia Sudan Human Rights Sanctions Evidence Summary.pdf": {
-   "id": "1wKNhbH8uvn-yChfPDIn3C0SA64_pOX6b",
+  "Year 11 - Bishop and Renkin 2026 - Case Summary.pdf": {
+   "id": "10MQD9w8iZDVwtb__fTs9-RHCRdnSHABR",
    "mime": "application/pdf",
-   "bytes": 207457,
-   "added": "2026-11-05T20:15:20.749Z"
+   "bytes": 283975,
+   "added": "2026-12-02T23:16:12.999Z"
   },
-  "HR - UN Rapporteur Refused Youth Detention Access Evidence Summary.pdf": {
-   "id": "15Nx8QzB00NhzqulJA3MMzLic_ogzVeBW",
+  "Year 11 - BTQ24 v Minister 2026 - Case Summary.pdf": {
+   "id": "183vriR_qIq630F3eZ5CbvXU7p9ksWdM-",
    "mime": "application/pdf",
-   "bytes": 209770,
-   "added": "2026-11-05T20:15:20.081Z"
+   "bytes": 276315,
+   "added": "2026-12-02T23:16:12.489Z"
   },
-  "Crime - Operation Integrity Fusion Commonwealth Fraud Evidence Summary.pdf": {
-   "id": "1uXoSF7G243IFqIPSQcW1f9CpV5PKbalS",
+  "Year 11 - BJZK and Minister 2026 - Case Summary.pdf": {
+   "id": "1y8_X9tintzt9r7WOWpOCvM7B76GzRmuB",
    "mime": "application/pdf",
-   "bytes": 207924,
-   "added": "2026-11-05T20:15:19.478Z"
+   "bytes": 275273,
+   "added": "2026-12-02T23:16:11.262Z"
   },
-  "Crime - Zakaria Permanent Stay and AFP Removal from Turkiye Evidence Summary.pdf": {
-   "id": "1fC0VvsJBW9L7JJZF006rsjvHdyiFFO2s",
+  "Year 11 - Ashbury and Merrick 2026 - Case Summary.pdf": {
+   "id": "1-gW8ItIb9U4z_A7OopM5YmS4RMPPfakM",
    "mime": "application/pdf",
-   "bytes": 204310,
-   "added": "2026-11-05T20:15:18.327Z"
+   "bytes": 274133,
+   "added": "2026-12-02T23:16:10.323Z"
   },
-  "Crime - OConnell High Court Murder Conviction Restored Evidence Summary.pdf": {
-   "id": "1OkidPyXo0CReGDbE5YaHFL-CG6JyTqr0",
+  "Year 11 - Alzeyadi and Minister 2026 - Case Summary.pdf": {
+   "id": "1wZJLdy6WaVvgEcqjbEL9s7Et8wedlZDJ",
    "mime": "application/pdf",
-   "bytes": 204731,
-   "added": "2026-11-05T20:15:17.215Z"
+   "bytes": 275871,
+   "added": "2026-12-02T23:16:10.048Z"
+  },
+  "Year 11 - AWU17 v Minister 2026 - Case Summary.pdf": {
+   "id": "1X0uokfQUFIYM_85dz3y4JPbaBh9NlGaf",
+   "mime": "application/pdf",
+   "bytes": 275990,
+   "added": "2026-12-02T23:16:09.038Z"
+  },
+  "Year 11 - 2636378 Migration ARTA 2026 - Case Summary.pdf": {
+   "id": "1hHtQ1Jl139NFigAibCVzhPqwoLzbCEFO",
+   "mime": "application/pdf",
+   "bytes": 272215,
+   "added": "2026-12-02T23:16:07.889Z"
+  },
+  "Year 11 - 2509707 Refugee 2026 - Case Summary.pdf": {
+   "id": "1E6j3APnKpurUD0URt4ZvArg2XMh1njR0",
+   "mime": "application/pdf",
+   "bytes": 282378,
+   "added": "2026-12-02T23:15:22.457Z"
+  },
+  "Year 11 - 2214467 Refugee 2026 - Case Summary.pdf": {
+   "id": "1PW2zp04DivlVWbKU7M_6jna5RgOWjNlF",
+   "mime": "application/pdf",
+   "bytes": 266087,
+   "added": "2026-12-02T23:15:21.871Z"
+  },
+  "Year 11 - Tweed Byron LALC v Attorney General NSW 2026 - Case Summary.pdf": {
+   "id": "1t7zjZDO2XDoANO_fUUCWmevfM_htGNEr",
+   "mime": "application/pdf",
+   "bytes": 298578,
+   "added": "2026-12-02T23:15:20.744Z"
+  },
+  "Year 11 - Torres Strait Regional Seas Claim No 3 2026 - Case Summary.pdf": {
+   "id": "1AwVqr6STdTyiQ0dz1OLOZOjxiSSvjkUf",
+   "mime": "application/pdf",
+   "bytes": 276209,
+   "added": "2026-12-02T23:15:19.864Z"
+  },
+  "human-rights_refugees-sexual-orientation-serious-harm-threshold_2214467-Refugee-2026_case-summary.pdf": {
+   "id": "1z1-pM8nHBJGaxbrcnucYdUPTM-csBHgI",
+   "mime": "application/pdf",
+   "bytes": 289439,
+   "added": "2026-12-02T23:15:19.593Z"
+  },
+  "human-rights_refugees-religious-freedom-christian-persecution_2509707-Refugee-2026_case-summary.pdf": {
+   "id": "1BLVVHVMJtUsbjFWcPl9I8YZOOPBY02zK",
+   "mime": "application/pdf",
+   "bytes": 315194,
+   "added": "2026-12-02T23:15:18.528Z"
+  },
+  "human-rights_non-refoulement-unenacted-treaty-obligations_So-and-Minister-2026_case-summary.pdf": {
+   "id": "1dxT2gGc0cxvDogfYTV_GPFrkssA-oImM",
+   "mime": "application/pdf",
+   "bytes": 328015,
+   "added": "2026-12-02T23:15:17.514Z"
+  },
+  "human-rights_indigenous-peoples-native-title-extinguishment-ilua-surrender_Tweed-Byron-LALC-v-Attorney-General-NSW-2026_case-summary.pdf": {
+   "id": "1_jzaO5XVDq9oVif0Rs2_vGkAlPqjZxYM",
+   "mime": "application/pdf",
+   "bytes": 327191,
+   "added": "2026-12-02T23:15:16.691Z"
+  },
+  "family_property-settlement-add-backs-and-superannuation_Whalley-and-Sloane-No-2-2026_case-summary.pdf": {
+   "id": "1JgnSJRDgxz0LerHJ8wfxnGnk5FNH1ki2",
+   "mime": "application/pdf",
+   "bytes": 309170,
+   "added": "2026-12-02T23:15:15.269Z"
+  },
+  "family_parenting-joint-decisions-and-aboriginal-childs-culture_Ashbury-and-Merrick-2026_case-summary.pdf": {
+   "id": "1TH69t8vU3O59r0nFdjp8wMEVsbBoHBeJ",
+   "mime": "application/pdf",
+   "bytes": 302443,
+   "added": "2026-12-02T23:15:14.398Z"
+  },
+  "family_parenting-family-violence-sole-responsibility-staged-time_Dosha-and-Curnow-2026_case-summary.pdf": {
+   "id": "16Bl_g69cjlC4f4qWjopHMzWM3LtzCO4o",
+   "mime": "application/pdf",
+   "bytes": 305783,
+   "added": "2026-12-02T23:15:13.554Z"
+  },
+  "family_parenting-family-violence-and-unacceptable-risk_Sinclair-and-Sinclair-2026_case-summary.pdf": {
+   "id": "189Oa9GRf9Ewfzg9x2lN_kHatfkjHK06n",
+   "mime": "application/pdf",
+   "bytes": 302011,
+   "added": "2026-12-02T23:15:12.455Z"
+  },
+  "family_parenting-and-relocation_Zenta-and-Zenta-2026_case-summary.pdf": {
+   "id": "1RcIOjiXQamQSCBFB-GHERYIiR1cqvwwj",
+   "mime": "application/pdf",
+   "bytes": 305899,
+   "added": "2026-12-02T23:15:11.782Z"
+  },
+  "family_interim-parenting-of-an-infant-and-review_Marsh-and-Croft-2026_case-summary.pdf": {
+   "id": "1s70-zPce8HD8iL2wDq95wr8EEtIVXDnx",
+   "mime": "application/pdf",
+   "bytes": 306738,
+   "added": "2026-12-02T23:15:11.000Z"
+  },
+  "family_interim-parenting-harman-release-harmful-proceedings-order_Jacques-and-Florant-No-2-2026_case-summary.pdf": {
+   "id": "19ecBeSbbo61Hq8Rzecdo8F9DMxckvsXd",
+   "mime": "application/pdf",
+   "bytes": 310074,
+   "added": "2026-12-02T23:15:09.930Z"
+  },
+  "family_interim-parenting-change-of-residence-child-with-disability_Cassar-and-Gilsson-2026_case-summary.pdf": {
+   "id": "1mPt9Sp0Arz89YtF4xqRf41GvND62RWlc",
+   "mime": "application/pdf",
+   "bytes": 304806,
+   "added": "2026-12-02T23:15:08.349Z"
+  },
+  "family_de-facto-property-and-parenting_Francis-and-Francis-No-2-2026_case-summary.pdf": {
+   "id": "1FrRTtHzoLXLDy7fdFcD4fYw2KL8bPFXs",
+   "mime": "application/pdf",
+   "bytes": 321429,
+   "added": "2026-12-02T23:15:07.906Z"
+  },
+  "family_child-support-enforcement_Bishop-and-Renkin-2026_case-summary.pdf": {
+   "id": "183WplvSuBep0BoXJWCCMBy1EruhLiEP1",
+   "mime": "application/pdf",
+   "bytes": 309847,
+   "added": "2026-12-02T23:15:06.597Z"
+  },
+  "Crime_Part4_sentencing-corporate-offender-deterrence-adverse-publicity-order_SafeWork-NSW-v-Select-Civil-2026_case-summary.pdf": {
+   "id": "1PKyw6nLyEpLn2Hdc-oSB2AFS8f_CT73G",
+   "mime": "application/pdf",
+   "bytes": 319761,
+   "added": "2026-12-02T23:15:05.273Z"
+  },
+  "Crime_Part4_sentence-appeal-aggravating-mitigating-factors-general-deterrence_Kalantzis-v-Building-Commission-NSW-2026_case-summary.pdf": {
+   "id": "1c9m6KLDuP9DNCNwuhOuINM0qfDMDpAzm",
+   "mime": "application/pdf",
+   "bytes": 310789,
+   "added": "2026-12-02T23:15:04.922Z"
+  },
+  "Crime_Part4_post-sentence-supervision-interim-order-high-risk-offender_Costellia-Kamm-Preliminary-2026_case-summary.pdf": {
+   "id": "1cV5kHlEj7KUHtG8GJpag2r39VyNZq5T8",
+   "mime": "application/pdf",
+   "bytes": 307900,
+   "added": "2026-12-02T23:15:03.799Z"
+  },
+  "Crime_Part4_drug-induced-psychosis-and-general-deterrence_GBU-v-The-King-2026_case-summary.pdf": {
+   "id": "1H_5reGj8EYQaqF62Kq70pcqHJsKD4ADy",
+   "mime": "application/pdf",
+   "bytes": 299538,
+   "added": "2026-12-02T23:15:02.620Z"
+  },
+  "Crime_Part3_self-defence-direction-judge-and-jury-roles_Edmunds-v-The-King-2026_case-summary.pdf": {
+   "id": "1Q5SJSckV_LJcexIO9mCQMq-z5b1NQlpb",
+   "mime": "application/pdf",
+   "bytes": 298342,
+   "added": "2026-12-02T23:15:02.199Z"
+  },
+  "Crime_Part3_pre-trial-ruling-accomplice-witness-evidence_R-v-Liu-No-6-2026_case-summary.pdf": {
+   "id": "1VQlbUx7XoW8nGT86dKp-7Ry08H1mlha2",
+   "mime": "application/pdf",
+   "bytes": 304056,
+   "added": "2026-12-02T23:15:01.092Z"
+  },
+  "Crime_Part3_appeal-against-conviction-counsel-forensic-decisions-character-evidence_RL-v-R-2026_case-summary.pdf": {
+   "id": "1flnzOiTsDlfWzmIejK-C-0vDjOtFop4r",
+   "mime": "application/pdf",
+   "bytes": 305044,
+   "added": "2026-12-02T23:14:59.762Z"
   }
  }
 }
