@@ -1,6 +1,1379 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "days": [
+  {
+   "date": "2026-12-03",
+   "since": "2026-12-01",
+   "new": 65,
+   "updated": 1,
+   "groups": [
+    {
+     "key": "crime",
+     "label": "Crime",
+     "part": "HSC Core Part I",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "roche-fugitive-escape-plot-sentence-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Driver of fugitive's escape jailed for perverting justice (ABC, 1 December 2026)",
+       "summary": "An Irish national who drove a fugitive 4,680 km in an escape plot received a part-suspended sentence for attempting to pervert the course of justice, which carries up to 15 years. Use it for how courts weigh deterrence against an early plea, ill health and rehabilitation, and for part-suspended imprisonment.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "Types of penalties"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-roche-fugitive-escape-plot-sentence-2026",
+       "document_url": "https://drive.google.com/file/d/12n_5Cm2XEjp7nKgmm00-xW3z_IN0ge7S/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-01/nt-stephen-roche-sentencing-over-role-in-smuggling-of-fugitive/107444524"
+      },
+      {
+       "id": "edmunds-v-the-king-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Edmunds v The King [2026] HCA 47 — self-defence directions, and who decides what: judge or jury",
+       "summary": "The High Court held the Court of Appeal had misread Victoria's self-defence provisions but dismissed the appeal because no evidence suggested the principal believed he had to act to defend himself. Use it for the division of roles between judge and jury and for how evidential and legal onus work, noting the law applied is Victorian.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Defences to criminal charges",
+        "The role of juries, including verdicts",
+        "Burden and standard of proof"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-edmunds-v-the-king-2026",
+       "document_url": "https://drive.google.com/file/d/1Q5SJSckV_LJcexIO9mCQMq-z5b1NQlpb/view",
+       "document11_url": "https://drive.google.com/file/d/1ENknPdj-SerYbwKtjv8P-JN_ONRDix4V/view",
+       "source": ""
+      },
+      {
+       "id": "dezi-freeman-alleged-helpers-charged-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Eight charged with helping police killer Dezi Freeman evade capture (ABC, 1 December 2026)",
+       "summary": "Eight people were arrested for allegedly helping Dezi Freeman, who killed two police officers, evade capture for 216 days, facing charges of assisting an offender and attempting to pervert the course of justice. Use it for accessory liability where the principal was never tried; all charges are unproven.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Parties to a crime",
+        "Arrest and charge, summons, warrants"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-dezi-freeman-alleged-helpers-charged-2026",
+       "document_url": "https://drive.google.com/file/d/14Q--MFrYh9eMPaDzXaLAKn3oaj165YU_/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-01/dezi-freeman-police-arrests-alleged-sympathisers-court-hearing/107447686"
+      },
+      {
+       "id": "gbu-v-the-king-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "GBU v The King [2026] HCA 48 — drug-induced psychosis and the weight of general deterrence",
+       "summary": "By 3-2, the High Court dismissed an appeal against a 12-year sentence for manslaughter, holding that drug-induced psychosis can reduce culpability and the weight of deterrence but that judges keep a discretion. It is useful for sentencing principles and the partial defence of diminished responsibility.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-03",
+       "core_labels": [
+        "The purposes of punishment",
+        "Factors affecting a sentencing decision",
+        "Defences to criminal charges"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-gbu-v-the-king-2026",
+       "document_url": "https://drive.google.com/file/d/1H_5reGj8EYQaqF62Kq70pcqHJsKD4ADy/view",
+       "document11_url": "https://drive.google.com/file/d/1-zFi0kBorpw3qIt26rXwCKHRpHpGYMpO/view",
+       "source": ""
+      },
+      {
+       "id": "gp-sentenced-sexually-assaulting-patients-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "GP jailed 14 months for sexually assaulting two patients (ABC, 2 December 2026)",
+       "summary": "A Leeton GP who sexually assaulted two patients during examinations was sentenced to 14 months with a non-parole period of 7, against a 20-year maximum, with prison imposed for deterrence and abuse of trust. Use it for sentencing factors and professional accountability, and handle it with care.",
+       "note": "Content note: this item involves sexual offences. The summary describes the legal decision only.",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "The role of the victim in sentencing"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-gp-sentenced-sexually-assaulting-patients-2026",
+       "document_url": "https://drive.google.com/file/d/1KtHudJvCAxvE7y3qo4Y8BhWbtdY7_IWr/view",
+       "document11_url": null,
+       "source": ""
+      },
+      {
+       "id": "edmunds-high-court-self-defence-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "High Court upholds Edmunds murder conviction over self-defence (ABC, 2 December 2026)",
+       "summary": "The High Court unanimously upheld Biannca Edmunds' murder conviction as an accessory but rejected the Court of Appeal's 'original aggressor' rule, correcting the reasoning while the result stands. This media report pairs with the judgment card for teaching how appeals correct law without always changing outcomes.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Defences to criminal charges",
+        "Appeals"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-edmunds-high-court-self-defence-2026",
+       "document_url": "https://drive.google.com/file/d/1Urx19-c88kTXb0qXDRlbEHCBOVWU-ggo/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-02/victorian-woman-loses-high-court-challenge-murder/107450174"
+      },
+      {
+       "id": "kalantzis-v-building-commission-nsw-department-of-customer-service-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Kalantzis v Building Commission NSW, Department of Customer Service [2026] NSWLEC 158 — appeal against a $50,000 fine for ignoring a building order",
+       "summary": "A company director who ignored a fire-safety and waterproofing rectification order for about 897 days lost his severity appeal, and the Land and Environment Court kept the $50,000 fine and stressed general deterrence. Use it for regulatory offences and sentencing, noting it is not a typical crime case.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "The purposes of punishment",
+        "Appeals"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-kalantzis-v-building-commission-nsw-department-of-customer-service-2026",
+       "document_url": "https://drive.google.com/file/d/1c9m6KLDuP9DNCNwuhOuINM0qfDMDpAzm/view",
+       "document11_url": "https://drive.google.com/file/d/1eIJNjnFaMP0vmb_kgeWG0WPdd4AoKSrJ/view",
+       "source": ""
+      },
+      {
+       "id": "noosa-manslaughter-diminished-responsibility-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Noosa killing of 87-year-old reduced from murder to manslaughter (ABC, 1 December 2026)",
+       "summary": "Because mental illness substantially impaired the accused's capacity, a murder charge became manslaughter, with a reported sentencing range of 9 to 11 years. Use it for the partial defence of diminished responsibility, noting the sentence had not yet been imposed.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Defences to criminal charges",
+        "Factors affecting a sentencing decision"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-noosa-manslaughter-diminished-responsibility-2026",
+       "document_url": "https://drive.google.com/file/d/1lOmGX5fJArlxdMc-Tz-rsk0qKLxXxYU6/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-01/noosa-assault-downgraded-to-manslaughter/107447136"
+      },
+      {
+       "id": "organised-crime-cost-estimate-2024-25",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Organised crime cost Australia up to $94.9b in 2024–25 (ABC, 1 December 2026)",
+       "summary": "The Australian Institute of Criminology estimates organised crime cost up to $94.9b in 2024-25, up from $82.3b, linking drugs, fraud and firearms to transnational networks. Use it for why governments use association offences, proceeds of crime laws and international cooperation, noting the figures are wide estimates.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Categories of crime",
+        "Categories of international crime"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-organised-crime-cost-estimate-2024-25",
+       "document_url": "https://drive.google.com/file/d/19ihWTNl82cahZV4Cjl1ab9Lzru3NONxN/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-01/organised-crime-costs-close-to-100-billion-a-year/107448634"
+      },
+      {
+       "id": "police-forensic-software-russia-links-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Police data extraction tool allegedly built in Russia (ABC, 2 December 2026)",
+       "summary": "Five Australian police forces used phone-extraction software that US prosecutors allege was secretly controlled from Russia, with the AFP restricting it after security advice and telling staff to stop in September. Use it for the limits of warrant safeguards over investigative technology, noting these are agency statements and not an audit.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Investigating crime",
+        "Police powers"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-police-forensic-software-russia-links-2026",
+       "document_url": "https://drive.google.com/file/d/1Xh-HX4f85k6lrIgxvOKKS5vfK8j8jRka/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-02/oxygen-forensics-software-used-by-australian-police-russia-links/107430300"
+      },
+      {
+       "id": "r-v-liu-no-6-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v Liu (No 6) [2026] NSWSC 1196 — telling the jury an accomplice witness pleaded guilty",
+       "summary": "Before a money laundering trial, the judge ruled the Crown may tell the jury its accomplice witness was charged, pleaded guilty and received a sentence discount, with a direction to protect the accused. Use it for how pre-trial rulings manage the fairness of evidence, remembering the allegations are untested.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Use of evidence, including witnesses",
+        "The adversary system"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-liu-no-6-2026",
+       "document_url": "https://drive.google.com/file/d/1VQlbUx7XoW8nGT86dKp-7Ry08H1mlha2/view",
+       "document11_url": "https://drive.google.com/file/d/1syQdwba69impBTDzh1V_tY8O6y8GOSyA/view",
+       "source": ""
+      },
+      {
+       "id": "rl-v-r-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "RL v R [2026] NSWCCA 208 — an appeal over counsel's decision not to call character witnesses",
+       "summary": "The Court of Criminal Appeal dismissed a conviction appeal, holding that not calling more character witnesses was a reasonable tactical choice by counsel and so no miscarriage of justice occurred. Use it for the grounds of appeal and the limits of challenging counsel's decisions; the underlying offences involved children, so handle it with care.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Legal representation, including legal a…",
+        "The adversary system",
+        "Appeals"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-rl-v-r-2026",
+       "document_url": "https://drive.google.com/file/d/1flnzOiTsDlfWzmIejK-C-0vDjOtFop4r/view",
+       "document11_url": "https://drive.google.com/file/d/1dpO70VA-5yOU_Mq0Mw9uFVVqO2uRp_lJ/view",
+       "source": ""
+      },
+      {
+       "id": "safework-nsw-v-select-civil-pty-limited-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "SafeWork NSW v Select Civil Pty Limited [2026] NSWIC 75 — sentencing a company after a workplace death",
+       "summary": "A company that pleaded guilty after a worker was fatally injured at a landfill site was fined $375,000 after a 25% plea discount and ordered to publish an adverse publicity notice. Use it for sentencing corporate offenders and deterrence in workplace safety.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-03",
+       "core_labels": [
+        "The purposes of punishment",
+        "Factors affecting a sentencing decision",
+        "Types of penalties"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-safework-nsw-v-select-civil-pty-limited-2026",
+       "document_url": "https://drive.google.com/file/d/1PKyw6nLyEpLn2Hdc-oSB2AFS8f_CT73G/view",
+       "document11_url": "https://drive.google.com/file/d/1Tb2fpvMf2QXaWF88W_ftOvoMsAcKyxI-/view",
+       "source": ""
+      },
+      {
+       "id": "state-of-new-south-wales-v-costellia-kamm-preliminary-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "State of New South Wales v Costellia-Kamm (Preliminary) [2026] NSWSC 1563 — interim supervision of a high risk offender",
+       "summary": "The Supreme Court ordered two expert examinations and a 28-day interim supervision order from 19 January 2027 while it decides whether to make a third extended supervision order. Use it for preventive civil orders and interim protection, noting the final hearing is in 2027; the underlying offences involved children.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Post-sentencing considerations"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-state-of-new-south-wales-v-costellia-kamm-preliminary-2026",
+       "document_url": "https://drive.google.com/file/d/1cV5kHlEj7KUHtG8GJpag2r39VyNZq5T8/view",
+       "document11_url": null,
+       "source": ""
+      },
+      {
+       "id": "tj-denniss-death-in-custody-inquest-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Coroner finds TJ Denniss death in custody was preventable (Guardian Australia, 27 November 2026)",
+       "summary": "The card now links a second class summary from ABC Riverina naming him as Tian Jarrah Denniss, a sentenced Wiradjuri prisoner, and putting the unanswered intercom self-harm warning at about 14 minutes. It now gives a fuller account of the inquest findings and his family's hopes, with a content note on self-harm.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-01",
+       "core_labels": [
+        "Post-sentencing considerations",
+        "Detention and interrogation, rights of…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-tj-denniss-death-in-custody-inquest-2026",
+       "document_url": "https://drive.google.com/file/d/1nitHMwpabtuPCeX2BjgKzCsczZje3B4v/view",
+       "document11_url": null,
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "humanrights",
+     "label": "Human Rights",
+     "part": "HSC Core Part II",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "2214467-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2214467 (Refugee) [2026] ARTA 2904 — gay Filipino man, harm not serious enough for protection",
+       "summary": "The Tribunal accepted that a gay Filipino man was credible but held that future verbal abuse would not amount to serious harm, so the protection visa refusal was affirmed. Use it for how the threshold of serious harm limits refugee protection.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "Addressing disputes through government…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2214467-refugee-2026",
+       "document_url": "https://drive.google.com/file/d/1z1-pM8nHBJGaxbrcnucYdUPTM-csBHgI/view",
+       "document11_url": "https://drive.google.com/file/d/1PW2zp04DivlVWbKU7M_6jna5RgOWjNlF/view",
+       "source": ""
+      },
+      {
+       "id": "2509707-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2509707 (Refugee) [2026] ARTA 2918 — a Christian from China and a protection visa",
+       "summary": "A delegate doubted a Christian woman from China and refused her a protection visa, but the Tribunal accepted her faith was genuine, found a real chance of harm and remitted with a direction that she is a refugee. Use it for religious persecution and the role of merits review.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "Addressing disputes through government…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2509707-refugee-2026",
+       "document_url": "https://drive.google.com/file/d/1BLVVHVMJtUsbjFWcPl9I8YZOOPBY02zK/view",
+       "document11_url": "https://drive.google.com/file/d/1E6j3APnKpurUD0URt4ZvArg2XMh1njR0/view",
+       "source": ""
+      },
+      {
+       "id": "act-hate-crime-vilification-bill-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "ACT bill would jail serious vilification and ban the Nazi salute (ABC, 1 December 2026)",
+       "summary": "The ACT, the only jurisdiction with no prison term for serious vilification, proposes up to 3 years' jail and a ban on the Nazi salute, implementing seven recommendations of a 2026 review. Use it for balancing equality and safety against free expression, noting it is a bill and not yet law.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "The role of statute law",
+        "A Charter of Rights"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-act-hate-crime-vilification-bill-2026",
+       "document_url": "https://drive.google.com/file/d/18qOSlTk3im0ijJA05KlHfIUkbmVbSi0P/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-01/act-government-says-hate-laws-wont-impede-freedom-of-speech/107445748"
+      },
+      {
+       "id": "bunnings-facial-recognition-rollout-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Bunnings to scan shoppers' faces after partial tribunal win (ABC/AAP, 1 December 2026)",
+       "summary": "The Privacy Commissioner found Bunnings' face scanning unlawful, but the Tribunal held a consent exception applied, so the national rollout proceeds without any facial-recognition-specific law. Use it for privacy rights, the limits of existing law and the case for reform.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "The role of statute law",
+        "Formal statements of human rights"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-bunnings-facial-recognition-rollout-2026",
+       "document_url": "https://drive.google.com/file/d/1LiUs_EhMfOYnLznHST0hzXT7gCSgtCm6/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-01/bunnings-to-scan-customers-with-facial-recognition-technology/107447818"
+      },
+      {
+       "id": "so-and-minister-for-immigration-and-citizenship-migration-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "So and Minister for Immigration and Citizenship (Migration) [2026] ARTA 2910 — visa cancellation and unenacted non-refoulement duties",
+       "summary": "A Hong Kong national's visa was mandatorily cancelled after a heroin supply sentence, and on rehearing the Tribunal held community protection outweighed family ties and that unenacted non-refoulement duties were not mandatory considerations. Use it for the gap between international obligations and domestic law.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "The incorporation of human rights into…",
+        "The role of courts and tribunals",
+        "Addressing disputes through government…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-so-and-minister-for-immigration-and-citizenship-migration-2026",
+       "document_url": "https://drive.google.com/file/d/1dxT2gGc0cxvDogfYTV_GPFrkssA-oImM/view",
+       "document11_url": "https://drive.google.com/file/d/1ZH-yUsNnIr1AnNOawE0p00S9-OEwvPbN/view",
+       "source": ""
+      },
+      {
+       "id": "tweed-byron-local-aboriginal-land-council-v-attorney-general-of-new-south-wales-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Tweed Byron Local Aboriginal Land Council v Attorney General of New South Wales [2026] FCA 1864 — native title extinguished on three Byron Bay sites",
+       "summary": "A Land Council sought a declaration that native title does not exist over three Byron Bay sites, and the Federal Court found it was extinguished by a 2008 agreement surrender on two and a 1920s police station on the third. Use it for how native title is recognised and extinguished, noting it was unopposed and decided without a hearing.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "Overview of native title",
+        "Overview of land rights"
+       ],
+       "also": [
+        "Changing the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-tweed-byron-local-aboriginal-land-council-v-attorney-general-of-new-south-wales-2026",
+       "document_url": "https://drive.google.com/file/d/1_jzaO5XVDq9oVif0Rs2_vGkAlPqjZxYM/view",
+       "document11_url": "https://drive.google.com/file/d/1t7zjZDO2XDoANO_fUUCWmevfM_htGNEr/view",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "family",
+     "label": "Family",
+     "part": "HSC Option 3",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "ashbury-and-merrick-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Ashbury & Merrick [2026] FedCFamC2F 1368 — shared decisions and an Aboriginal child's culture",
+       "summary": "For a six-year-old who loves both parents, the court ordered joint decision-making, more time with his father and an injunction against using any other surname, with attention to the child's Aboriginal culture. Use it for how best interests and cultural connection shape parenting orders.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Legal consequences of separation",
+        "The changing nature of parental respons…",
+        "Types and aims of remedies"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-ashbury-and-merrick-2026",
+       "document_url": "https://drive.google.com/file/d/1TH69t8vU3O59r0nFdjp8wMEVsbBoHBeJ/view",
+       "document11_url": "https://drive.google.com/file/d/1-gW8ItIb9U4z_A7OopM5YmS4RMPPfakM/view",
+       "source": ""
+      },
+      {
+       "id": "bishop-and-renkin-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Bishop & Renkin [2026] FedCFamC2F 1312 — enforcing child support from an understated income",
+       "summary": "A father who understated his income owed $17,440 in child support, and the court set payments of $50 weekly and suggested the mother seek an ex gratia payment. Use it for enforcement of child support and the practical limits of remedies.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Legal rights and obligations of parents…",
+        "Types and aims of remedies",
+        "Principles of justice"
+       ],
+       "also": [
+        "Disputes under the law",
+        "Investigating the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-bishop-and-renkin-2026",
+       "document_url": "https://drive.google.com/file/d/183WplvSuBep0BoXJWCCMBy1EruhLiEP1/view",
+       "document11_url": "https://drive.google.com/file/d/10MQD9w8iZDVwtb__fTs9-RHCRdnSHABR/view",
+       "source": ""
+      },
+      {
+       "id": "cassar-and-gilsson-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Cassar & Gilsson [2026] FedCFamC2F 1425 — interim parenting dispute over moving a teenager with disability",
+       "summary": "After a father failed three times to return a 13-year-old with autism and ADHD, the court refused an interim change of residence as against the child's best interests. Use it for how courts treat compliance with orders and a child's needs at the interim stage.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Legal consequences of separation",
+        "The roles of courts and dispute resolut…",
+        "The need for protection under the law"
+       ],
+       "also": [
+        "experiences"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-cassar-and-gilsson-2026",
+       "document_url": "https://drive.google.com/file/d/1mPt9Sp0Arz89YtF4xqRf41GvND62RWlc/view",
+       "document11_url": "https://drive.google.com/file/d/1J2EOvWd2HwuBrPEVKt7s5twXnYnJRFAB/view",
+       "source": ""
+      },
+      {
+       "id": "dosha-and-curnow-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Dosha & Curnow [2026] FedCFamC2F 1337 — sole decision-making and staged time after family violence findings",
+       "summary": "After a trial, the court found family violence and ongoing risk from past drug use, gave the mother sole decision-making for a six-year-old girl and built up the father's time in stages. Use it for how family violence findings shape parenting orders; the judgment covers serious matters, so handle it with care.",
+       "note": "Content note: this item involves family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Legal consequences of separation",
+        "Dealing with domestic violence",
+        "Types and aims of remedies"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-dosha-and-curnow-2026",
+       "document_url": "https://drive.google.com/file/d/16Bl_g69cjlC4f4qWjopHMzWM3LtzCO4o/view",
+       "document11_url": "https://drive.google.com/file/d/1mI0NDqE5DLgILKFradRqFugEeY7gOfeZ/view",
+       "source": ""
+      },
+      {
+       "id": "francis-and-francis-no-2-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Francis & Francis (No 2) [2026] FedCFamC2F 1213 — marriage versus de facto, parenting and a 45/55 property split",
+       "summary": "A married couple disputed parenting and property, and the court found no de facto relationship before the marriage, set staged parenting arrangements and divided the assets 45/55. Use it for the length of a relationship and how contributions shape property division.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Legal consequences of separation",
+        "Legal consequences of separation",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-francis-and-francis-no-2-2026",
+       "document_url": "https://drive.google.com/file/d/1FrRTtHzoLXLDy7fdFcD4fYw2KL8bPFXs/view",
+       "document11_url": "https://drive.google.com/file/d/1769JPcfg2-hhE3Q6vikAUxHcUewIvD0x/view",
+       "source": ""
+      },
+      {
+       "id": "jacques-and-florant-no-2-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Jacques & Florant (No 2) [2026] FedCFamC2F 1264 — supervised time, Harman release and a harmful proceedings order",
+       "summary": "Given a risk of exposure to violence or aggression, the court kept a six-year-old with his mother, continued supervised time, released the Harman undertaking and made a harmful proceedings order. Use it for protective orders against repeated litigation and the balance of safety and contact.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Legal consequences of separation",
+        "Dealing with domestic violence",
+        "Types and aims of remedies"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-jacques-and-florant-no-2-2026",
+       "document_url": "https://drive.google.com/file/d/19ecBeSbbo61Hq8Rzecdo8F9DMxckvsXd/view",
+       "document11_url": "https://drive.google.com/file/d/1RnFDggLqWG9CCzZRUsNH0MdeYN41PxaR/view",
+       "source": ""
+      },
+      {
+       "id": "marsh-and-croft-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Marsh & Croft [2026] FedCFamC2F 1447 — review of interim orders for an infant",
+       "summary": "A father asked for review of interim orders returning his infant daughter to her mother, but on untested evidence the concerns did not justify uprooting a settled infant. Use it for interim parenting decisions and the weight of untested allegations.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Legal consequences of separation",
+        "The need for protection under the law",
+        "Protection under domestic and internati…"
+       ],
+       "also": [
+        "experiences"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-marsh-and-croft-2026",
+       "document_url": "https://drive.google.com/file/d/1s70-zPce8HD8iL2wDq95wr8EEtIVXDnx/view",
+       "document11_url": "https://drive.google.com/file/d/1RbofZZnebwcoR6IcgpatscoqgIubIFrV/view",
+       "source": ""
+      },
+      {
+       "id": "qld-infant-murder-reckless-indifference-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Parents guilty of murdering infant son; mother convicted by omission (ABC, 1 December 2026)",
+       "summary": "A father who inflicted fatal injuries and a mother who failed to protect or seek help for their seven-month-old son were both convicted of murder, showing Queensland's 2019 reckless indifference reform in action. Use it for criminal liability by omission and the law's response to child protection failures; the case is distressing and should be handled with care.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Care and protection of children",
+        "The elements of crime: actus reus, mens…"
+       ],
+       "also": [
+        "Crime"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-qld-infant-murder-reckless-indifference-2026",
+       "document_url": "https://drive.google.com/file/d/18KgdinWF_VSWBNG2Ei1C4T4-9a5h2GNl/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-01/qld-bosch-kondacs-murder-trial-verdict/107449068"
+      },
+      {
+       "id": "lajamanu-partner-manslaughter-sentence-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Partner with six assault convictions jailed for Lajamanu killing (ABC, 2 December 2026)",
+       "summary": "A man with at least six prior assaults on a woman protected by a domestic violence order killed her five days after police attended without arresting him, and he was sentenced to 8 years 6 months for manslaughter. Use it for the effectiveness of protection orders and policing, and handle it with care.",
+       "note": "Content note: this item involves a death or killing and family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Dealing with domestic violence"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-lajamanu-partner-manslaughter-sentence-2026",
+       "document_url": "https://drive.google.com/file/d/1ubA7hsd1Q2L2ZnwcV5SHf2KH_xAkRGTr/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-02/bohas-white-jailed-for-partner-manslaughter-lajamanu-dv/107396544"
+      },
+      {
+       "id": "sinclair-and-sinclair-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Sinclair & Sinclair [2026] FedCFamC2F 1289 — unacceptable risk despite an acquittal",
+       "summary": "The father was acquitted of assault and abuse allegations were not proven, yet the judge found an unacceptable risk and ordered no time with the child. Use it for the difference between a criminal acquittal and a risk finding in family law.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Legal consequences of separation",
+        "Dealing with domestic violence",
+        "The burden and standard of proof in civ…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-sinclair-and-sinclair-2026",
+       "document_url": "https://drive.google.com/file/d/189Oa9GRf9Ewfzg9x2lN_kHatfkjHK06n/view",
+       "document11_url": "https://drive.google.com/file/d/1tFFIGODNhgOAAMXG9p5DUkmyWCf7HrVn/view",
+       "source": ""
+      },
+      {
+       "id": "whalley-and-sloane-no-2-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Whalley & Sloane (No 2) [2026] FedCFamC2F 1166 — wasted money, a bigger share instead of an add back",
+       "summary": "About $260,000 was dissipated on gambling and pubs, but the judge refused an add back and gave the wife 57.28% of the property instead. Use it for how wasted funds are treated in property division under the law before the June 2025 amendments.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Legal consequences of separation",
+        "Types and aims of remedies",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-whalley-and-sloane-no-2-2026",
+       "document_url": "https://drive.google.com/file/d/1JgnSJRDgxz0LerHJ8wfxnGnk5FNH1ki2/view",
+       "document11_url": "https://drive.google.com/file/d/1eMnpu125nyeoDa6ZDHmJQRquhcHB0ScJ/view",
+       "source": ""
+      },
+      {
+       "id": "hawkesbury-refuge-expansion-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Work begins to expand Hawkesbury refuge from four to six units (NSW Government, 1 December 2026)",
+       "summary": "A $4m expansion will take a Hawkesbury domestic violence refuge from four to six units as part of a $426.6 million refuge program. Use it as a non-legal response to family violence, weighed against continuing unmet demand.",
+       "note": "Content note: this item involves family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Dealing with domestic violence"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-hawkesbury-refuge-expansion-2026",
+       "document_url": "https://drive.google.com/file/d/1j2M3YdZ1aK3QyjwMGmnWags7p4rDnnFo/view",
+       "document11_url": null,
+       "source": "https://www.nsw.gov.au/ministerial-releases/work-begins-on-hawkesbury-refuge-expansion"
+      },
+      {
+       "id": "zenta-and-zenta-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Zenta & Zenta [2026] FedCFamC2F 775 — a mother's move 95 km away with two boys",
+       "summary": "Both parents were capable, and the court decided the two boys' best interests favoured moving about 95 km with their mother, with extra time for their father. Use it for how relocation disputes are decided on best interests.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Legal consequences of separation",
+        "Procedures in NSW tribunals and civil c…",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-zenta-and-zenta-2026",
+       "document_url": "https://drive.google.com/file/d/1RcIOjiXQamQSCBFB-GHERYIiR1cqvwwj/view",
+       "document11_url": "https://drive.google.com/file/d/18SCpWMKkfsgtaJ922fNAwwsM0-sCid8r/view",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "shelter",
+     "label": "Shelter",
+     "part": "HSC Option 5",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "building-rules-housing-cost-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Builders say eight sets of rules add $2.2b a year to costs (ABC, 3 December 2026)",
+       "summary": "An industry report says eight different sets of building rules add more than $2.2b a year to costs and block factory-built housing, while consumer advocates warn harmonising could lower standards. Use it for regulation, housing supply and consumer protection, noting the report was industry-commissioned.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Affordability"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-building-rules-housing-cost-2026",
+       "document_url": "https://drive.google.com/file/d/1XAvWAzNg6eZoGWKK6EAK3Nt9kzXzYgCB/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-03/industry-blasts-utterly-insane-rules-adding-to-housing-cost/107449146"
+      },
+      {
+       "id": "hobart-short-stay-ban-reversed-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Hobart council votes 5–4 to drop ban on new whole-home short stays (ABC, 2 December 2026)",
+       "summary": "Hobart council voted 5-4 to drop its planned ban on new whole-home short stays, in its third attempt, while NSW uses a state planning day cap and Victoria a levy. Use it for local planning law as a tool for rental supply and how easily it can be undone.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Affordability",
+        "The role of government organisations"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-hobart-short-stay-ban-reversed-2026",
+       "document_url": "https://drive.google.com/file/d/19EVjlK_yIesGn1EQmNprRy6IfSZgDraL/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-02/hobart-council-reversal-of-short-stay-restrictions-draws-ire/107443028"
+      },
+      {
+       "id": "nsw-first-home-buyers-housing-deal-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "NSW and Canberra reserve 32,000 new homes for first home buyers (NSW Government, 2 December 2026)",
+       "summary": "A $3.6b Commonwealth and NSW deal reserves more than 32,000 new homes for first home buyers, with interest-free loans of up to $20,000. Use it for cooperative federalism and for housing treated as policy and not a legal right, noting the delivery timeline is uncertain.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Purchasing",
+        "Affordability"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-nsw-first-home-buyers-housing-deal-2026",
+       "document_url": "https://drive.google.com/file/d/1WKDHRjQwpxDWkqAhAbDh6kH8_HE-LcJf/view",
+       "document11_url": null,
+       "source": "https://www.nsw.gov.au/ministerial-releases/32000-homes-for-first-home-buyers"
+      },
+      {
+       "id": "sheriff-officer-stabbed-liverpool-eviction-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Sheriff's officer allegedly stabbed enforcing Sydney eviction warrant (ABC, 1 December 2026)",
+       "summary": "A sheriff's officer was allegedly stabbed while enforcing an eviction warrant at Liverpool, the final stage after an NCAT possession order, and a man has been charged. Use it for how eviction is lawfully enforced and its risks; the charge is unproven.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Protection for tenants, landlords, boar…",
+        "The roles of courts and tribunals"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-sheriff-officer-stabbed-liverpool-eviction-2026",
+       "document_url": "https://drive.google.com/file/d/1235oSB5K1p7CBKibG-RrrWIqPVxkuXVA/view",
+       "document11_url": null,
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "investigating",
+     "label": "Investigating the law",
+     "part": "Year 11 (Preliminary) Focus area 1",
+     "course": "preliminary",
+     "items": [
+      {
+       "id": "agius-and-agius-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Agius & Agius [2026] FedCFamC2F 1325 — bankruptcy, superannuation and enforcing property orders",
+       "summary": "A husband's bankruptcy did not end the case because dismissal was refused as it was arguable the 2022 tax debt orders survive, though his superannuation stayed out of reach. Use it for enforcing property orders after bankruptcy.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "The doctrine of precedent and its appli…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-agius-and-agius-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1Rn2N8ShZhgdxLNR8Sjq021YdK_IMqDAE/view",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "disputes",
+     "label": "Disputes under the law",
+     "part": "Year 11 (Preliminary) Focus area 2",
+     "course": "preliminary",
+     "items": [
+      {
+       "id": "2636378-migration-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2636378 (Migration) [2026] ARTA 2919 — a partner visa sent back after a court found the process unfair",
+       "summary": "After a court remitted the case for denying procedural fairness, the Tribunal found a genuine, continuing spousal relationship, set aside the 2017 partner visa refusal and sent it back to be finished. Use it for procedural fairness and merits review.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Reasons individuals and groups have dis…",
+        "Principles of procedural fairness"
+       ],
+       "also": [
+        "Investigating the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2636378-migration-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1hHtQ1Jl139NFigAibCVzhPqwoLzbCEFO/view",
+       "source": ""
+      },
+      {
+       "id": "awu17-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "AWU17 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2365 — template grounds and a protection visa review",
+       "summary": "A Malaysian woman challenged the refusal of her protection visa but made no submissions on her template grounds, so no jurisdictional error was found and she paid costs of $3,700. Use it for the limits of judicial review.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-awu17-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1X0uokfQUFIYM_85dz3y4JPbaBh9NlGaf/view",
+       "source": ""
+      },
+      {
+       "id": "alzeyadi-and-minister-for-immigration-and-citizenship-migration-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Alzeyadi and Minister for Immigration and Citizenship (Migration) [2026] ARTA 2924 — visa cancellation revoked for the sake of his children",
+       "summary": "After a sentence of six years nine months his visa was cancelled, but the Tribunal found a low risk of reoffending, weighed the interests of his three citizen children and revoked the cancellation. Use it for how competing considerations are balanced in character cancellations.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "The purpose and characteristics of admi…",
+        "Addressing disputes through government…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-alzeyadi-and-minister-for-immigration-and-citizenship-migration-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1wZJLdy6WaVvgEcqjbEL9s7Et8wedlZDJ/view",
+       "source": ""
+      },
+      {
+       "id": "bjzk-and-minister-for-immigration-and-citizenship-migration-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "BJZK and Minister for Immigration and Citizenship (Migration) [2026] ARTA 2922 — community safety outweighs 35 years in Australia",
+       "summary": "A New Zealand citizen of 35 years in Australia had his visa cancelled on character grounds, and the Tribunal found an unacceptable risk and little rehabilitation, so community protection won. Use it for the weight given to community protection against long residence.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Reasons individuals and groups have dis…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-bjzk-and-minister-for-immigration-and-citizenship-migration-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1y8_X9tintzt9r7WOWpOCvM7B76GzRmuB/view",
+       "source": ""
+      },
+      {
+       "id": "btq24-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "BTQ24 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2340 — over three years late and a blamed migration agent",
+       "summary": "A Malaysian woman applied over three years late and blamed her migration agent, and the court refused to extend time with costs of $4,189.38 because the delay was unexplained and no grounds were arguable. Use it for time limits in judicial review.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-btq24-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/183vriR_qIq630F3eZ5CbvXU7p9ksWdM-/view",
+       "source": ""
+      },
+      {
+       "id": "blanco-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Blanco v Minister for Immigration and Citizenship [2026] FedCFamC2G 2352 — late, but a procedural fairness point was arguable",
+       "summary": "A student visa applicant filed 17 days late with a weak excuse, but because it was reasonably arguable the Tribunal had not complied with s 359A, time was extended. Use it for how procedural fairness points can justify extending time; she has not yet won.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…",
+        "Principles of procedural fairness"
+       ],
+       "also": [
+        "Investigating the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-blanco-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1NgmqEaYK2jBmE-Z3LoLaAbl9YI3Umadr/view",
+       "source": ""
+      },
+      {
+       "id": "cal24-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "CAL24 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2372 — one day late, no good reason",
+       "summary": "A Malaysian couple filed judicial review applications one day late, and with no adequate explanation and no arguable error, time was refused with costs of $4,000 and $3,900. Use it for the strictness of time limits.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-cal24-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1rQskpil6weBxH2386F9_y4rjzvsVQgV1/view",
+       "source": ""
+      },
+      {
+       "id": "clegg-and-minister-for-immigration-citizenship-and-multicultural-affairs-migration-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Clegg (Migration) [2026] ARTA 2920 — a refused revocation of a mandatory visa cancellation",
+       "summary": "A New Zealand citizen who grew up in Australia lost his visa after a 24-month sentence for violent offending, and the Tribunal held community protection outweighed his children and ties, affirming the refusal to revoke. Use it for mandatory cancellation and the balancing exercise.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-clegg-and-minister-for-immigration-citizenship-and-multicultural-affairs-migration-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1Vd9vHZOJ5ZqjEfrBDW9OKei0mfwdWy0E/view",
+       "source": ""
+      },
+      {
+       "id": "dgw19-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "DGW19 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2351 — 234 days late and an interpreting complaint",
+       "summary": "A Malaysian woman applied 234 days late, and the court refused an extension with costs of $4,553.02 because ignorance was no excuse and her interpreting complaint had no evidence. Use it for the consequences of delay.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-dgw19-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/16wvyz7j8osu4eG6WFIZMWZnG51cD_m69/view",
+       "source": ""
+      },
+      {
+       "id": "dongalen-v-minister-for-immigration-and-multicultural-affairs-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Dongalen v Minister for Immigration and Multicultural Affairs [2026] FCA 1834 — hearing notices sent to an agent she had dropped",
+       "summary": "The Tribunal sent a hearing invitation only to an agent the applicant had withdrawn, so she missed her hearing, and the Federal Court found jurisdictional error and quashed the decision. Use it for procedural fairness and the importance of proper notice.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Principles of procedural fairness"
+       ],
+       "also": [
+        "Investigating the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-dongalen-v-minister-for-immigration-and-multicultural-affairs-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1q-BFNssann3bh05KxbDaaa6kh6_FAivl/view",
+       "source": ""
+      },
+      {
+       "id": "fletcher-and-minister-for-immigration-and-citizenship-migration-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Fletcher (Migration) [2026] ARTA 2906 — a mandatory visa cancellation revoked for a long-term resident",
+       "summary": "A British citizen in Australia since age 10 lost his visa after a 22-month sentence for aggravated burglary, but his sons, lifelong ties and hardship outweighed the risks and the cancellation was revoked. Use it as a contrast with decisions where community protection prevailed.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-fletcher-and-minister-for-immigration-and-citizenship-migration-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1ktKcaMzfY4s5FONmhglat9MUl6hPMlhN/view",
+       "source": ""
+      },
+      {
+       "id": "gfb26-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "GFB26 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2360 — eight days late to challenge a protection visa refusal",
+       "summary": "A family filed eight days late to challenge a protection visa refusal, and the court refused an extension because the delay was unexplained and none of four grounds was reasonably arguable. Use it for time limits and the arguability test.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-gfb26-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1l0dOIT4rjNSvfOlnzWjklGyj1bLOvPIX/view",
+       "source": ""
+      },
+      {
+       "id": "hjq26-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "HJQ26 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2332 — was a Tribunal member biased after dismissing then reinstating a review?",
+       "summary": "A man in immigration detention claimed the Tribunal was biased because a member dismissed, reinstated and then decided his review, but the court found no apprehended bias or jurisdictional error. Use it for the test of apprehended bias.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…",
+        "Principles of procedural fairness"
+       ],
+       "also": [
+        "Investigating the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-hjq26-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1Kdtsd3D-_vx1VLPGdXvXC2yqkAPRVJo1/view",
+       "source": ""
+      },
+      {
+       "id": "hvcc-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "HVCC v Minister for Immigration and Citizenship [2026] FCA 1860 — a mother's life expectancy wrongly called \"unknown\"",
+       "summary": "The Tribunal refused to revoke a mandatory visa cancellation after calling his terminally ill mother's life expectancy unknown, and the Federal Court found a material error, quashed the decision and sent it back. Use it for jurisdictional error; he has not won his visa back.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-hvcc-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1ztv9liZ8rAhOBA1vwcr0gg_-mtvbYunr/view",
+       "source": ""
+      },
+      {
+       "id": "hita-and-minister-for-immigration-and-citizenship-migration-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Hita (Migration) [2026] ARTA 2911 — Direction 123 governs the whole review and cancellation stays",
+       "summary": "A New Zealand citizen here since age 10 lost his visa after family violence convictions, and the Tribunal held Direction 123 governed the whole review and community protection outweighed his ties and children. Use it for how ministerial directions shape decisions; it involves family violence, so handle it with care.",
+       "note": "Content note: this item involves family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-hita-and-minister-for-immigration-and-citizenship-migration-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1uVcf9wswmMa48Vsp9zoVUuubDZ9e0TVO/view",
+       "source": ""
+      },
+      {
+       "id": "jabeen-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Jabeen v Minister for Immigration and Citizenship [2026] FedCFamC2G 2347 — judicial review of a student visa refusal",
+       "summary": "A married couple challenged a refusal of their student visas on eleven grounds, but none showed jurisdictional error and the application was dismissed. Use it for the limits of judicial review in visa decisions.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-jabeen-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1okS5bKl_pSBxPsqT1zTBK992knF0bbKJ/view",
+       "source": ""
+      },
+      {
+       "id": "jahan-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Jahan v Minister for Immigration and Citizenship [2026] FedCFamC2G 2364 — refusal quashed because the delegate ignored a bank letter",
+       "summary": "A delegate refused a student visa without engaging with a recent bank balance confirmation, which was a jurisdictional error, so the refusal was quashed and sent back. Use it as a rare applicant win and for what decision-makers must consider.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-jahan-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/14pLM5YKQAxbmUZNXezF5p8r-BDOhdEWJ/view",
+       "source": ""
+      },
+      {
+       "id": "kqd26-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "KQD26 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2370 — five months late and no good reason",
+       "summary": "A man in immigration detention filed five months after the 35-day limit, and detention, poverty and ignorance of procedure did not excuse it, so time was not extended. Use it for the strictness of time limits.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-kqd26-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1URq81sXBYoXL-HgH2V2wcL0mXxd70S69/view",
+       "source": ""
+      },
+      {
+       "id": "kaur-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Kaur v Minister for Immigration and Citizenship [2026] FedCFamC2G 2371 — sixteen grounds against a refused student visa",
+       "summary": "A student visa applicant ran sixteen grounds against a Tribunal decision, but the court found no jurisdictional error and a fair hearing, refused an adjournment and dismissed the case. Use it for the scope of judicial review.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-kaur-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1qQ3GRBuJ4ypQUYReTPcPrlTajaAxLIhJ/view",
+       "source": ""
+      },
+      {
+       "id": "mackinnon-and-minister-for-immigration-and-citizenship-migration-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "MacKinnon (Migration) [2026] ARTA 2909 — family ties and hardship outweigh a violent offence",
+       "summary": "A 54-year-old New Zealand citizen in Australia since 1989 lost his visa after a violent offence, but family ties, his nephews and hardship in New Zealand outweighed the risk and the cancellation was revoked. Use it to compare how similar factors are weighed in different outcomes.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-mackinnon-and-minister-for-immigration-and-citizenship-migration-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1bMqANQGEi0eHuOWaTUOhEzPCLFM6rZyA/view",
+       "source": ""
+      },
+      {
+       "id": "mazoyer-and-minister-for-immigration-and-citizenship-migration-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Mazoyer (Migration) [2026] ARTA 2908 — a very low risk of reoffending and a young son",
+       "summary": "A 25-year-old US and French citizen, here since age eight, lost his visa after drug convictions and a 5.5-year sentence, but a very low risk of reoffending and his son led to revocation. Use it for the weight of risk and family in character cancellations.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…",
+        "Reasons individuals and groups have dis…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-mazoyer-and-minister-for-immigration-and-citizenship-migration-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1r-T_z2YVZuDZZPUeMQXu_RDTgpAwfpU3/view",
+       "source": ""
+      },
+      {
+       "id": "muhammad-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Muhammad v Minister for Immigration and Citizenship [2026] FedCFamC2G 2381 — refused permission to revive a dropped challenge",
+       "summary": "Three applicants dropped their review of a partner visa refusal in 2021, then sought to revive it in 2025, and reinstatement was refused on delay, unpaid costs and weak grounds. Use it for finality and abuse of process in litigation.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-muhammad-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1b53xROGhcV-LC3fN3YJ2KY7knioK9G8v/view",
+       "source": ""
+      },
+      {
+       "id": "pako-and-minister-for-immigration-and-citizenship-migration-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Pako (Migration) [2026] ARTA 2907 — a very low risk of reoffending and strong family ties",
+       "summary": "A 23-year-old New Zealand citizen in Australia since age four lost his visa after a 15-month sentence for a violent assault, but a very low risk and strong family ties led to revocation. Use it alongside the other cancellation decisions to see how outcomes differ.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Reasons individuals and groups have dis…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-pako-and-minister-for-immigration-and-citizenship-migration-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1UAIL1ha5soyv-ssIeCSZ6Z695u88pnHt/view",
+       "source": ""
+      },
+      {
+       "id": "sambu-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Sambu v Minister for Immigration and Citizenship [2026] FedCFamC2G 2377 — a student visa refused because he was not a genuine temporary entrant",
+       "summary": "A Kenyan student's second visa was refused as he was not a genuine temporary entrant, and the court held the weighing was for the Tribunal and no jurisdictional error was shown. Use it for the line between merits and legality.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-sambu-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1kMkTHbFkHOnyPugiNlnCMTPLCP2MrIko/view",
+       "source": ""
+      },
+      {
+       "id": "silimoli-and-minister-for-immigration-and-citizenship-migration-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Silimoli (Migration) [2026] ARTA 2913 — repeated family violence outweighs his children and ties",
+       "summary": "A New Zealand citizen lost his visa after a 13-month sentence for domestic violence offences and an AVO breach, and the Tribunal held repeated violence and a moderate risk outweighed his children, affirming the decision. Use it for how family violence is treated in character cancellations; handle it with care.",
+       "note": "Content note: this item involves family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-silimoli-and-minister-for-immigration-and-citizenship-migration-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1k4vlB6riCPG4gDtFCxI3crD9TX1gFnJG/view",
+       "source": ""
+      },
+      {
+       "id": "virk-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Virk v Minister for Immigration and Citizenship [2026] FedCFamC2G 2380 — a tribunal appeal lodged three days late",
+       "summary": "A visa applicant applied to the Tribunal three days late and blamed his former agent, and the court found at most bad advice and not fraud, so the Tribunal had no power to extend the time limit. Use it for strict statutory time limits.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-virk-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1lZ-E5QB4nardHWD3na8DCVWsVDo8fO31/view",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "changing",
+     "label": "Changing the law",
+     "part": "Year 11 (Preliminary) Focus area 3",
+     "course": "preliminary",
+     "items": [
+      {
+       "id": "david-on-behalf-of-the-torres-strait-regional-seas-claim-v-state-of-queensland-no-3-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "David on behalf of the Torres Strait Regional Seas Claim v State of Queensland (No 3) [2026] FCA 1846 — a sea claim split refused for now, mediation ordered",
+       "summary": "A sea claim group asked the Federal Court to separate an uncontested part of its claim to settle faster, and the Chief Justice adjourned that as premature but referred the claim to mediation. Use it for how native title claims are managed and resolved through mediation, noting the claim is not decided.",
+       "note": "",
+       "added": "2026-12-03",
+       "core_labels": [
+        "Overview of native title"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-david-on-behalf-of-the-torres-strait-regional-seas-claim-v-state-of-queensland-no-3-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1AwVqr6STdTyiQ0dz1OLOZOjxiSSvjkUf/view",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "since": "2026-11-30",
