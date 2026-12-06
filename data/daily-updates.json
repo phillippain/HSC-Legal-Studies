@@ -1,6 +1,403 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "days": [
+  {
+   "date": "2026-12-07",
+   "since": "2026-12-04",
+   "new": 15,
+   "updated": 2,
+   "groups": [
+    {
+     "key": "crime",
+     "label": "Crime",
+     "part": "HSC Core Part I",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "epa-v-lee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Environment Protection Authority v Lee [2026] NSWLEC 165 — fines and a clean-up order for asbestos waste offences",
+       "summary": "Mitchell Lee pleaded guilty to four asbestos-waste offences, and the Land and Environment Court found them intentional and financially motivated, fining him $195,000 in total, half to the EPA, and ordering a clean-up of one site. Use it for sentencing environmental offenders and the role of deterrence in regulatory crime.",
+       "note": "",
+       "added": "2026-12-05",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "Types of penalties",
+        "Types and aims of punishments"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-epa-v-lee-2026",
+       "document_url": "https://drive.google.com/file/d/1bUP2NrjIatqwg8I9IsP25WFFn4Qv1vjk/view",
+       "document11_url": "https://drive.google.com/file/d/1vlLIHyAwN5WtTP0cODaBubNupXNUzN4l/view",
+       "source": ""
+      },
+      {
+       "id": "r-v-amyouni-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v Amyouni [2026] NSWDC 438 — sentencing a first offender who ran a cocaine supply phone",
+       "summary": "A first offender aged 47 who ran a cocaine supply phone serving hundreds of customers received 3 years 3 months with a 20-month non-parole period after a 25% plea discount, with parity considered against two co-offenders. Use it for sentencing factors such as plea, prior record and parity.",
+       "note": "",
+       "added": "2026-12-05",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "Statutory and judicial guidelines",
+        "Types and aims of punishments"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-amyouni-2026",
+       "document_url": "https://drive.google.com/file/d/1kHRib5U_6aWMOBudW0eVqxz4ny7fsWT_/view",
+       "document11_url": "https://drive.google.com/file/d/1NBxcvAcs0ECObBRRw5urXE_NfYf5obp-/view",
+       "source": ""
+      },
+      {
+       "id": "r-v-mb-r-v-ab-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v MB; R v AB [2026] NSWDC 437 — aggregate sentences for offences committed partly as children",
+       "summary": "For child sexual offences partly committed when the brothers were under 18, the judge gave more weight to rehabilitation, and totality and parity shaped aggregate sentences of 18 years and 12 years. Use it for how age at the time of offending affects sentencing; the offences are sensitive, so handle the case with care.",
+       "note": "Content note: this item involves sexual offences. The summary describes the legal decision only.",
+       "added": "2026-12-05",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "Penalties for children",
+        "Types and aims of punishments"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-mb-r-v-ab-2026",
+       "document_url": "https://drive.google.com/file/d/1r1WOY1c3uM_h9PKAHrLX2jfa9LBu-yyd/view",
+       "document11_url": "https://drive.google.com/file/d/1LEOuzIbs0mcpNAAkdhBxI2gSQUeTAdos/view",
+       "source": ""
+      },
+      {
+       "id": "r-v-waetford-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v Waetford [2026] NSWDC 441 — sentencing a baggage handler for conspiring to import cocaine",
+       "summary": "A Sydney Airport baggage handler found guilty of conspiring to import more than a commercial quantity of cocaine received 14 years with a 9-year non-parole period, with general deterrence and abuse of trust outweighing his good record. Use it for Commonwealth drug offences and sentencing factors.",
+       "note": "",
+       "added": "2026-12-05",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "The purposes of punishment",
+        "Types and aims of punishments"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-waetford-2026",
+       "document_url": "https://drive.google.com/file/d/1TGlb9Pw1I-iQtSH4RROJDXq2uhecGL8a/view",
+       "document11_url": "https://drive.google.com/file/d/1RA1Qsy6FpXIvqSM5ZeMRGatZNf1Uq5Kn/view",
+       "source": ""
+      },
+      {
+       "id": "r-v-watkins-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v Watkins [2026] NSWDC 439 — sentencing a 19-year-old after a jury verdict, youth and special circumstances",
+       "summary": "A 19-year-old convicted by a jury of a sexual offence against a fellow student was sentenced to 3 years' imprisonment with an 18-month non-parole period, with youth reducing culpability. Use it for how age and rehabilitation are weighed against seriousness; it is a sexual offence case, so handle it with care.",
+       "note": "Content note: this item involves sexual offences. The summary describes the legal decision only.",
+       "added": "2026-12-05",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "The purposes of punishment",
+        "Types and aims of punishments"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-watkins-2026",
+       "document_url": "https://drive.google.com/file/d/1C7w0TOWa4mg-JqBCbzR3g5tJBPXnuYCr/view",
+       "document11_url": "https://drive.google.com/file/d/1OEeVcOatLqKoFPHvUCnyF_BwYonsf7_N/view",
+       "source": ""
+      },
+      {
+       "id": "saunders-v-r-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Saunders v R [2026] NSWCCA 206 — tendency evidence, a wrong jury direction on knowledge, and materiality",
+       "summary": "The Court of Criminal Appeal allowed tendency evidence and accepted the jury was misdirected on knowledge of non-consent for some counts, but held the error immaterial because belief in consent was never in issue. Use it for tendency evidence, jury directions and when an error causes no miscarriage of justice; it involves sexual offences, so handle it with care.",
+       "note": "Content note: this item involves sexual offences. The summary describes the legal decision only.",
+       "added": "2026-12-05",
+       "core_labels": [
+        "The role of juries, including verdicts",
+        "Use of evidence, including witnesses",
+        "The role of legal personnel and the jur…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-saunders-v-r-2026",
+       "document_url": "https://drive.google.com/file/d/1smqqDce8EKe4_yyuf_GQOF0WHH17lNkH/view",
+       "document11_url": "https://drive.google.com/file/d/1H6DVZpqPrnbwRLMK7vCzsWe6XlsO7hFe/view",
+       "source": ""
+      },
+      {
+       "id": "kumanjayi-white-inquest-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Kumanjayi White inquest: no charges, but the coroner must still look (ABC, 4 December 2026)",
+       "summary": "A 24-year-old Warlpiri man with disabilities died after police restraint and no one was charged, but the mandatory inquest provides a further check on police investigating police. Use it for deaths in custody and the role of coronial inquests, noting these are evidence heard and not findings.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-07",
+       "core_labels": [
+        "Police powers",
+        "Detention and interrogation, rights of…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-kumanjayi-white-inquest-2026",
+       "document_url": "https://drive.google.com/file/d/1OQv1ro5dfY-DINNA4j1haMb9qXachYGt/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-04/kumanjayi-white-inquest-alice-springs-nt-systemic-issues/107452356"
+      },
+      {
+       "id": "qld-disabled-teen-detention-pointless-cruel-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Magistrate finds jailing a disabled teen 'pointless and cruel' (ABC, 4 December 2026)",
+       "summary": "A magistrate found that detaining a teenager with intellectual disability and FASD would be 'pointless and cruel' because deterrence cannot work on him, after Queensland removed detention as a last resort. Use it for sentencing children and the tension between community protection and rehabilitation.",
+       "note": "",
+       "added": "2026-12-07",
+       "core_labels": [
+        "Penalties for children",
+        "The purposes of punishment"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-qld-disabled-teen-detention-pointless-cruel-2026",
+       "document_url": "https://drive.google.com/file/d/1qvxPkkTI9MfJID66g5gUDd1tF5sEehNC/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-04/qld-teen-offender-ordered-to-be-released-from-prison/107453598"
+      },
+      {
+       "id": "zakaria-permanent-stay-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Zakaria seeks permanent stay over alleged unlawful deportation — the Crown concession and suppressed AFP evidence (2026)",
+       "summary": "The card now reports the NSW DPP dropped the two murder charges after Masood Zakaria pleaded guilty to being an accessory after the fact to both murders, so the permanent stay application over his deportation was never ruled on. It now shows the case ending in a negotiated plea, useful for plea negotiations and abuse of process arguments.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-10-19",
+       "core_labels": [
+        "Court jurisdiction",
+        "Police powers",
+        "Burden and standard of proof"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-zakaria-permanent-stay-2026",
+       "document_url": "https://drive.google.com/file/d/1fC0VvsJBW9L7JJZF006rsjvHdyiFFO2s/view",
+       "document11_url": "https://drive.google.com/file/d/1phZfPPF4nriX0GC-HVmTMQ3G3kb4bfUG/view",
+       "source": "https://www.abc.net.au/news/2026-11-05/masood-zakaria-permanent-stay-application-afp/107350620"
+      }
+     ]
+    },
+    {
+     "key": "humanrights",
+     "label": "Human Rights",
+     "part": "HSC Core Part II",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "vinnies-national-human-rights-act-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Vinnies renews push for a national Human Rights Act (CathNews, 4 December 2026)",
+       "summary": "Vinnies, a Catholic charity, has renewed its call for a national Human Rights Act, noting Australia is the only advanced democracy without one and that a 2024 parliamentary committee recommendation remains unanswered. Use it for the debate on rights protection in Australia, noting religious groups are often among the Act's strongest critics.",
+       "note": "",
+       "added": "2026-12-07",
+       "core_labels": [
+        "A Charter of Rights",
+        "The role of non-government organisation…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-vinnies-national-human-rights-act-2026",
+       "document_url": "https://drive.google.com/file/d/1PJPhRmPjnScCGY9JYGY5Be3T5WTanvTR/view",
+       "document11_url": null,
+       "source": "https://cathnews.com/2026/12/04/vinnies-renews-call-for-national-human-rights-act/"
+      },
+      {
+       "id": "hate-speech-laws-zero-charges-paterson-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Zero charges against hate preachers sparks fight over the legal bar (ABC, 4 December 2026)",
+       "summary": "No hate preacher has been charged under the 2026 federal laws because police say sermons sit just below the threshold of advocating or threatening violence, and Senator Paterson has dared Labor to test the laws. Use it for how the law balances free expression against protection from hate, noting the claims are political.",
+       "note": "",
+       "added": "2026-12-07",
+       "core_labels": [
+        "The role of statute law",
+        "Categories of crime"
+       ],
+       "also": [
+        "Crime"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-hate-speech-laws-zero-charges-paterson-2026",
+       "document_url": "https://drive.google.com/file/d/1-4vgAAYjuM6FKategI0daDkDEi9F7a82/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-04/paterson-hate-speech-law-challenge-afp-zero-charges/107462924"
+      }
+     ]
+    },
+    {
+     "key": "family",
+     "label": "Family",
+     "part": "HSC Option 3",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "act-family-violence-safety-notices-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "ACT police gain 14-day family violence safety notice power (ABC, 4 December 2026)",
+       "summary": "ACT police can now issue enforceable 14-day family violence safety notices without a magistrate, with breaches carrying up to two years' jail, and the same bill ends good-character discounts for all child sexual offences. Use it for legal responses to family violence and for comparison with the NSW good character reform.",
+       "note": "Content note: this item involves sexual offences and family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-12-07",
+       "core_labels": [
+        "Dealing with domestic violence"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-act-family-violence-safety-notices-2026",
+       "document_url": "https://drive.google.com/file/d/1dBmYYtpVCP2vTjfcdBMuUuuGqygz5sXm/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-04/act-outlaws-good-character-paedophile-references/107460744"
+      }
+     ]
+    },
+    {
+     "key": "shelter",
+     "label": "Shelter",
+     "part": "HSC Option 5",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "nsw-social-housing-waiting-list-record-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "NSW social housing waiting list hits a record 73,121 households (ABC, 5 December 2026)",
+       "summary": "A record 73,121 households are waiting for NSW social housing, while only 1,757 homes were delivered in 2025-26 against a promise of 8,400. Use it for the gap between policy commitments and delivery in housing access.",
+       "note": "",
+       "added": "2026-12-07",
+       "core_labels": [
+        "Social housing"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-nsw-social-housing-waiting-list-record-2026",
+       "document_url": "https://drive.google.com/file/d/16HaR3SIGpQraMKwbmBJFN35GsKHcucjo/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-05/social-housing-waiting-list-record-nsw/107443872"
+      },
+      {
+       "id": "landmark-missing-off-the-plan-deposits-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Off-the-plan buyers in limbo as $24m in trust deposits goes astray (ABC, 26 November 2026)",
+       "summary": "The card now links a third class summary reporting that Landmark is closer to tracing more than $19m of the allegedly missing deposits through court orders, with about 285 buyers affected. It now shows court orders at work in recovering funds, though no findings of wrongdoing have been made and nobody has been charged.",
+       "note": "",
+       "added": "2026-11-27",
+       "core_labels": [
+        "Purchasing"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-landmark-missing-off-the-plan-deposits-2026",
+       "document_url": "https://drive.google.com/file/d/1a-M1KbtyyylQiCXwHSNiyF8Xo_NwpeSr/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-11-26/landmark-dee-why-blacktown-projects-missing-unit-deposits-sydney/107431556"
+      }
+     ]
+    },
+    {
+     "key": "disputes",
+     "label": "Disputes under the law",
+     "part": "Year 11 (Preliminary) Focus area 2",
+     "course": "preliminary",
+     "items": [
+      {
+       "id": "joel-v-estate-of-el-khouri-no-5-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Joel v The Estate of the late Said El Khouri (No 5) [2026] NSWSC 1588 — proving a cash loan against a deceased estate",
+       "summary": "Daniel Joel proved a $550,000 cash loan from 2008 against a deceased builder's estate, and because the document was a valid deed interest ran longer, giving judgment of $1,502,328.20 plus costs. Use it for proof of civil debts and how evidence is weighed against an estate.",
+       "note": "",
+       "added": "2026-12-05",
+       "core_labels": [
+        "Types of civil law",
+        "The burden and standard of proof in civ…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-joel-v-estate-of-el-khouri-no-5-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/17rasS-hyzqzCe9hrutxAdMOSf88lgNnl/view",
+       "source": ""
+      },
+      {
+       "id": "mr-b-v-apc-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Mr B v APC [2026] NSWCA 262 — a civil appeal on a historical child abuse claim, and when errors do not change the result",
+       "summary": "A self-represented appellant challenged liability in a civil claim over historical child sexual abuse, and the Court of Appeal found two errors but held neither changed the outcome and dismissed the appeal with costs. Use it for the civil standard of proof and appeals; the subject is sensitive, so handle it with care.",
+       "note": "Content note: this item involves sexual offences. The summary describes the legal decision only.",
+       "added": "2026-12-05",
+       "core_labels": [
+        "The burden and standard of proof in civ…",
+        "Procedures in NSW tribunals and civil c…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-mr-b-v-apc-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1mvT9CUIzj5nhuSjjOxTP6YbNEvByXRMA/view",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "experiences",
+     "label": "Experiences with the law",
+     "part": "Year 11 (Preliminary) Focus area 4",
+     "course": "preliminary",
+     "items": [
+      {
+       "id": "art-protection-review-upfront-fee-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Asylum seekers must now pay $1,863.50 upfront for Tribunal review (ART, November 2026)",
+       "summary": "From 1 November 2026 most asylum seekers must pay $1,863.50 upfront for Tribunal review of a refused protection visa unless detained, whereas before the fee was payable only if the review failed. Use it for cost as a barrier to justice and the effectiveness of legal remedies.",
+       "note": "",
+       "added": "2026-12-07",
+       "core_labels": [
+        "Barriers to achieving justice",
+        "Contact with legal processes"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-art-protection-review-upfront-fee-2026",
+       "document_url": "https://drive.google.com/file/d/1Mw-3L0yozDUHVPH-PBsZvKFFgqWI5BQj/view",
+       "document11_url": null,
+       "source": "https://www.art.gov.au/about/news-and-updates/upfront-fees-now-apply-most-reviews-protection-decisions"
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-04",
    "since": "2026-12-03",
