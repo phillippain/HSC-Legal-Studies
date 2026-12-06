@@ -1,0 +1,36 @@
+---
+type: media
+title: NSW social housing waiting list hits a record 73,121 households (ABC, 5 December 2026)
+short: NSW social housing waiting list record
+citation: Evidence summary of ABC News, 5 December 2026; Housing Act 2001 (NSW)
+date: 2026-12-05
+jurisdiction: NSW — Homes NSW
+significance: A record 73,121 households wait for NSW social housing (14,321 priority), while 1,757 homes were delivered in 2025–26 against a promise of 8,400.
+core: shel.3.4
+support: shel.1.3, shel.2.8, shel.3.3
+themes: shel.t.effectiveness
+criteria: responsiveness, resource, accessibility
+document: Shelter/Evidence Sheets/Shelter - Social Housing Waiting List Record NSW Evidence Summary.pdf
+source: https://www.abc.net.au/news/2026-12-05/social-housing-waiting-list-record-nsw/107443872
+related: hunter-social-housing-waitlist-2026, senate-social-housing-inquiry-2026, shelter-social-housing-evidence-sheet
+added: 2026-12-07
+added_at: 2026-12-07 08:06
+updated_at: 2026-12-07 08:06
+---
+
+The 2024–25 Budget promised 8,400 homes (6,200 new, 2,200 replacement); 5,175 had been delivered by the halfway point.
+
+## Promised v delivered
+
+| Promised | Delivered (to 2026) |
+|---|---|
+| 8,400 homes | 5,175 so far; 1,757 in 2025–26 |
+| Reduce waits | Record 73,121 households waiting |
+
+## Use it for
+
+- **shel.3.4** — effectiveness of social housing law and policy.
+
+## Caution
+
+Departmental figures as reported.

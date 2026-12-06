@@ -15,7 +15,7 @@ document11: Preliminary/Year 11 - Zakaria Stay Bid and the Rule of Law Evidence 
 source: https://www.abc.net.au/news/2026-11-05/masood-zakaria-permanent-stay-application-afp/107350620
 related: the-adversary-system-and-court-jurisdiction, police-and-law-enforcement-agencies, detention-and-interrogation-rights, dietrich-v-the-queen-1992, hamzy-v-commissioner-2026, international-crime-evidence-summary-2026, extradition-act-1988
 added: 2026-10-19
-updated_at: 2026-11-06 08:09
+updated_at: 2026-12-07 08:06
 ---
 
 Masood Zakaria, 31, charged over the **20 October 2021** Guildford murders of Salim and Toufik
@@ -138,6 +138,11 @@ trying serious charges.
 
 A stay is **not an acquittal**: the accused keeps the presumption of innocence either way. AAP
 reported a stay could affect other accused people deported to Australia.
+
+## Outcome: murder charges dropped (ABC, 4 December 2026)
+
+A [class summary](https://drive.google.com/file/d/1E1MZGjG1kkYY5U9-jFJptNeep7Q34srK/view) reports that the NSW DPP dropped the two murder charges (Salim and Toufik Hamze) after Masood Zakaria pleaded guilty to being an accessory after the fact to both murders (maximum 25 years). The case ended with a negotiated plea, so there was no ruling on the permanent stay application over the AFP-backed deportation from Türkiye.
+
 
 ## Use it for
 

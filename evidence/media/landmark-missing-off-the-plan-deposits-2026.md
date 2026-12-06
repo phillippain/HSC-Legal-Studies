@@ -15,7 +15,7 @@ source: https://www.abc.net.au/news/2026-11-26/landmark-dee-why-blacktown-projec
 related: guide-to-purchasing-your-home-nsw, bathla-failed-land-settlements-2026
 added: 2026-11-27
 added_at: 2026-11-27 07:10
-updated_at: 2026-12-01 07:59
+updated_at: 2026-12-07 08:06
 ---
 
 Developer Landmark changed law firms and alleges only about $5m of $24m+ in deposits reached its new firm. Buyers in Dee Why (about 140) and Blacktown (145) were told on settlement day their deposits had not arrived. Justice McGrath froze the firm's and solicitor's accounts.
@@ -29,6 +29,11 @@ Developer Landmark changed law firms and alleges only about $5m of $24m+ in depo
 | Disclosure and cooling-off | Do not protect against trust fraud |
 
 A [second class summary (ABC, 27 November)](https://drive.google.com/file/d/1qH548g59mYe5J9zjZnUF-7KI3RGJIkcA/view) puts the number of affected buyers at almost 300 and sets out what buyers expected from statutory trust rules against what allegedly happened.
+
+
+## Update: tracing the money (ABC, 4 December 2026)
+
+A [third class summary](https://drive.google.com/file/d/1RULgAjk7VDN-lyTLYIIig5KVWi8o1MtH/view) reports Landmark is a step closer to tracing more than $19m of the allegedly missing deposits through court orders. About 285 buyers are affected; no findings of wrongdoing have been made and nobody has been charged.
 
 
 ## Use it for

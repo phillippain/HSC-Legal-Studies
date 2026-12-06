@@ -3577,6 +3577,22 @@
    "primary": true
   },
   {
+   "path": "Family/Evidence Summaries/Family - ACT Family Violence Safety Notices and Good Character Reform Evidence Summary.pdf",
+   "name": "Family - ACT Family Violence Safety Notices and Good Character Reform Evidence Summary",
+   "file": "Family - ACT Family Violence Safety Notices and Good Character Reform Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 207907,
+   "mtime": 1796587622,
+   "bucket": "evidence",
+   "kind": "legislation",
+   "tags": [
+    "fam.2.4"
+   ],
+   "dupe": "familyactfamilyviolencesafetynoticesandgoodcharacterreformevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Family/Evidence Summaries/Family - ACT Police Family Violence Text Trial Evidence Summary.pdf",
    "name": "Family - ACT Police Family Violence Text Trial Evidence Summary",
    "file": "Family - ACT Police Family Violence Text Trial Evidence Summary.pdf",
@@ -19452,6 +19468,23 @@
    "primary": true
   },
   {
+   "path": "Human Rights/HR - Hate Speech Laws Zero Charges and the Paterson Challenge Evidence Summary.pdf",
+   "name": "HR - Hate Speech Laws Zero Charges and the Paterson Challenge Evidence Summary",
+   "file": "HR - Hate Speech Laws Zero Charges and the Paterson Challenge Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 209744,
+   "mtime": 1796587623,
+   "bucket": "evidence",
+   "kind": "document",
+   "tags": [
+    "hr.2.9",
+    "crime.1.5"
+   ],
+   "dupe": "hrhatespeechlawszerochargesandthepatersonchallengeevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Human Rights/HR - High Court Abattoir Footage - Press Freedom Second Summary Evidence Summary.pdf",
    "name": "HR - High Court Abattoir Footage - Press Freedom Second Summary Evidence Summary",
    "file": "HR - High Court Abattoir Footage - Press Freedom Second Summary Evidence Summary.pdf",
@@ -20108,6 +20141,23 @@
     "hr.3.1"
    ],
    "dupe": "hrvictorianelectionandtreatyrepealpledgenitevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Human Rights/HR - Vinnies Call for a National Human Rights Act Evidence Summary.pdf",
+   "name": "HR - Vinnies Call for a National Human Rights Act Evidence Summary",
+   "file": "HR - Vinnies Call for a National Human Rights Act Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 210770,
+   "mtime": 1796587624,
+   "bucket": "evidence",
+   "kind": "legislation",
+   "tags": [
+    "hr.2.14",
+    "hr.2.12"
+   ],
+   "dupe": "hrvinniescallforanationalhumanrightsactevidencesummary",
    "copyOf": null,
    "primary": true
   },
@@ -21417,6 +21467,23 @@
     "chg.6"
    ],
    "dupe": "kmartcameraglasseslawreformlagpreliminaryevidencesummary7oct26",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Preliminary/Year 11 - ART Protection Review Upfront Fee Evidence Summary.pdf",
+   "name": "Year 11 - ART Protection Review Upfront Fee Evidence Summary",
+   "file": "Year 11 - ART Protection Review Upfront Fee Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 205260,
+   "mtime": 1796587625,
+   "bucket": "evidence",
+   "kind": "document",
+   "tags": [
+    "exp.6.2",
+    "exp.5.3"
+   ],
+   "dupe": "year11artprotectionreviewupfrontfeeevidencesummary",
    "copyOf": null,
    "primary": true
   },
@@ -24408,6 +24475,22 @@
    "primary": true
   },
   {
+   "path": "Shelter/Evidence Sheets/Shelter - Landmark Missing Deposits Court Tracing Evidence Summary.pdf",
+   "name": "Shelter - Landmark Missing Deposits Court Tracing Evidence Summary",
+   "file": "Shelter - Landmark Missing Deposits Court Tracing Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 205694,
+   "mtime": 1796587624,
+   "bucket": "evidence",
+   "kind": "document",
+   "tags": [
+    "shel.2.1"
+   ],
+   "dupe": "shelterlandmarkmissingdepositscourttracingevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Shelter/Evidence Sheets/Shelter - Landmark Missing Off-the-Plan Deposits Evidence Summary.pdf",
    "name": "Shelter - Landmark Missing Off-the-Plan Deposits Evidence Summary",
    "file": "Shelter - Landmark Missing Off-the-Plan Deposits Evidence Summary.pdf",
@@ -24997,6 +25080,22 @@
     "shel.1.4"
    ],
    "dupe": "sheltershorttermrentalstownhallprotestevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Shelter/Evidence Sheets/Shelter - Social Housing Waiting List Record NSW Evidence Summary.pdf",
+   "name": "Shelter - Social Housing Waiting List Record NSW Evidence Summary",
+   "file": "Shelter - Social Housing Waiting List Record NSW Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 208510,
+   "mtime": 1796587624,
+   "bucket": "evidence",
+   "kind": "document",
+   "tags": [
+    "shel.3.4"
+   ],
+   "dupe": "sheltersocialhousingwaitinglistrecordnswevidencesummary",
    "copyOf": null,
    "primary": true
   },
@@ -27218,6 +27317,23 @@
    "primary": true
   },
   {
+   "path": "Crime/Criminal Trial Process/Zakaria permanent stay - charges dropped after plea (Evidence summary 7Dec26).pdf",
+   "name": "Zakaria permanent stay - charges dropped after plea (Evidence summary 7Dec26)",
+   "file": "Zakaria permanent stay - charges dropped after plea (Evidence summary 7Dec26).pdf",
+   "ext": "pdf",
+   "bytes": 204951,
+   "mtime": 1796587621,
+   "bucket": "evidence",
+   "kind": "document",
+   "tags": [
+    "crime.6.2",
+    "crime.3.4"
+   ],
+   "dupe": "zakariapermanentstaychargesdroppedafterpleaevidencesummary7dec26",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Crime/Criminal Trial Process/Zakaria permanent stay - rule of law and AFP removal (Evidence summary 6Nov26).pdf",
    "name": "Zakaria permanent stay - rule of law and AFP removal (Evidence summary 6Nov26)",
    "file": "Zakaria permanent stay - rule of law and AFP removal (Evidence summary 6Nov26).pdf",
@@ -28959,6 +29075,23 @@
    "primary": true
   },
   {
+   "path": "Crime/Media/Crime - Kumanjayi White Death in Custody Inquest Evidence Summary.pdf",
+   "name": "Crime - Kumanjayi White Death in Custody Inquest Evidence Summary",
+   "file": "Crime - Kumanjayi White Death in Custody Inquest Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 207884,
+   "mtime": 1796587620,
+   "bucket": "evidence",
+   "kind": "media",
+   "tags": [
+    "crime.2.1",
+    "crime.2.6"
+   ],
+   "dupe": "crimekumanjayiwhitedeathincustodyinquestevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Crime/Media/Crime - Lamarre-Condon Double Murder Trial Self-Defence Evidence Summary.pdf",
    "name": "Crime - Lamarre-Condon Double Murder Trial Self-Defence Evidence Summary",
    "file": "Crime - Lamarre-Condon Double Murder Trial Self-Defence Evidence Summary.pdf",
@@ -29749,6 +29882,23 @@
     "crime.5.4"
    ],
    "dupe": "crimeqldbreachbailgotojaillawsevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Crime/Media/Crime - Qld Disabled Teen Detention Pointless and Cruel Evidence Summary.pdf",
+   "name": "Crime - Qld Disabled Teen Detention Pointless and Cruel Evidence Summary",
+   "file": "Crime - Qld Disabled Teen Detention Pointless and Cruel Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 209113,
+   "mtime": 1796587620,
+   "bucket": "evidence",
+   "kind": "media",
+   "tags": [
+    "crime.5.4",
+    "crime.4.2"
+   ],
+   "dupe": "crimeqlddisabledteendetentionpointlessandcruelevidencesummary",
    "copyOf": null,
    "primary": true
   },
