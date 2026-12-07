@@ -1,6 +1,602 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "days": [
+  {
+   "date": "2026-12-08",
+   "since": "2026-12-07",
+   "new": 26,
+   "updated": 2,
+   "groups": [
+    {
+     "key": "crime",
+     "label": "Crime",
+     "part": "HSC Core Part I",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "perth-13-year-old-drive-by-guilty-plea-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Boy, 13, pleads guilty over Perth drive-by and attempted shooting (ABC, 7 December 2026)",
+       "summary": "A 13-year-old pleaded guilty to a drive-by and attempted shooting in Perth, with the case raising doli incapax, a closed court, a ban on naming him and detention as a last resort. Use it for the treatment of children in the criminal justice system and the debate on the age of criminal responsibility; sentencing is pending.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Age of criminal responsibility",
+        "Children's Court"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-perth-13-year-old-drive-by-guilty-plea-2026",
+       "document_url": "https://drive.google.com/file/d/1Ikiigxwr-yJnk9PLBpSgz0I1ODZXaiDG/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-07/gosnells-drive-by-shooting-boy-pleads-guilty/107471546"
+      },
+      {
+       "id": "record-deaths-in-custody-2025-26",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Deaths in custody hit record 147 as Indigenous deaths reach 39 (ABC, 7 December 2026)",
+       "summary": "There were 147 deaths in police and prison custody in 2025-26, the most since monitoring began, including a record 39 Indigenous deaths, 35 years after the Royal Commission. Use it for the effectiveness of reforms and the disproportionate impact on Aboriginal and Torres Strait Islander people.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Post-sentencing considerations",
+        "Detention and interrogation, rights of…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-record-deaths-in-custody-2025-26",
+       "document_url": "https://drive.google.com/file/d/1FXHW5S2Xfmwva75ASq1edK1mQU6fQ0xt/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-07/australia-highest-number-of-deaths-in-custody-on-record/107469606"
+      },
+      {
+       "id": "girrawheen-home-invasion-nzyq-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Guilty verdict in Perth home invasion tied to NZYQ release debate (ABC, 7 December 2026)",
+       "summary": "A man was found guilty over a violent Perth home invasion, and a co-accused had been released from immigration detention after the High Court's NZYQ decision. Use it for the tension between community safety and liberty after indefinite detention ended; sentencing is pending.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Post-sentencing considerations",
+        "The role of juries, including verdicts"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-girrawheen-home-invasion-nzyq-2026",
+       "document_url": "https://drive.google.com/file/d/1brX-C1drUZWQTTCyZqQYDn43g6_AE5tr/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-07/joel-leslie-painter-guilty-over-girrawheen-home-invasion/107471618"
+      },
+      {
+       "id": "mohareb-v-nine-entertainment-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Mohareb v Nine Entertainment Co Holdings Ltd [2026] NSWDC 443 — a secret phone recording kept out under s 138",
+       "summary": "A plaintiff secretly recorded a call with a prosecutor, and the District Court found the recording unlawful and, weighing the s 138 factors, refused to admit the transcript from his affidavit. Use it for improperly obtained evidence, noting this is a civil evidence ruling and not a criminal trial.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Use of evidence, including witnesses",
+        "Procedures in NSW tribunals and civil c…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-mohareb-v-nine-entertainment-2026",
+       "document_url": "https://drive.google.com/file/d/1UlJ_k4Cx1ngQMi9QneKGiRGqh8IC6s8b/view",
+       "document11_url": "https://drive.google.com/file/d/141FY1l9jcXNEjm7msRqORXOI_tcDaU5K/view",
+       "source": ""
+      },
+      {
+       "id": "moore-park-rapist-34-year-sentence-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Moore Park rapist jailed 34 years, three decades after the attacks (ABC, 7 December 2026)",
+       "summary": "Cold-case DNA brought Glenn Gary Cameron to justice 31 years after his last attack, and he was sentenced to 34 years for 13 offences, with brutality balanced against remorse, rehabilitation, age and a 25% plea discount. Use it for forensic evidence and sentencing; it involves sexual offences, so handle it with care.",
+       "note": "Content note: this item involves sexual offences. The summary describes the legal decision only.",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "Statutory and judicial guidelines"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-moore-park-rapist-34-year-sentence-2026",
+       "document_url": "https://drive.google.com/file/d/1D6DAmPN-hY_i-PgjUPw7jM9DJ8zT2010/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-07/glenn-gary-cameron-known-as-moore-park-rapist-jailed-34-years/107470878"
+      },
+      {
+       "id": "qld-adult-crime-adult-time-two-years-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Murder and GBH charges rise two years into Qld's adult penalties (ABC, 7 December 2026)",
+       "summary": "Two years after Queensland gave children adult maximum penalties, child murder charges rose from 12 to 17 and grievous bodily harm charges from 117 to 163, while property crime fell. Use it for judging whether harsher youth laws are effective, noting the causes are contested.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Penalties for children"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-qld-adult-crime-adult-time-two-years-2026",
+       "document_url": "https://drive.google.com/file/d/1HrFkAlBVR5ntIpi79OOWW0KxTmuwV9n4/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-07/queensland-premier-defends-adult-crime-adult-time/107469850"
+      }
+     ]
+    },
+    {
+     "key": "humanrights",
+     "label": "Human Rights",
+     "part": "HSC Core Part II",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "2109196-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2109196 (Refugee) [2026] ARTA 2989 — a family at risk from the wife's father and brother is found to be refugees",
+       "summary": "A Malaysian couple and their Australian-born son were found to be refugees because of a real chance of harm from the wife's family, with no effective protection and no reasonable way to avoid it. Use it for particular social groups and state protection in refugee law.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "Addressing disputes through government…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2109196-refugee-2026",
+       "document_url": "https://drive.google.com/file/d/11xZjDn7SXKUzF5OlcVtn4QmsPVWO3RRb/view",
+       "document11_url": "https://drive.google.com/file/d/1O6B8g_vToSSnMpjrWBIsCG2YTFedu0HA/view",
+       "source": ""
+      },
+      {
+       "id": "2119170-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2119170 (Refugee) [2026] ARTA 2991 — protection claims rejected for lack of detail",
+       "summary": "A Malaysian woman's claims of harm from her family and religious officials over her sexuality were rejected as bare assertions without detail or evidence, so the refusal was affirmed. Use it for the importance of evidence and credibility in protection claims.",
+       "note": "Content note: this item involves sexual offences. The summary describes the legal decision only.",
+       "added": "2026-12-08",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "Addressing disputes through government…",
+        "Contact with legal processes"
+       ],
+       "also": [
+        "Disputes under the law",
+        "Experiences with the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2119170-refugee-2026",
+       "document_url": "https://drive.google.com/file/d/11Afnu8boE7QKPJLZrwfEZtmE7C0zML9_/view",
+       "document11_url": "https://drive.google.com/file/d/1SOby29tV35H5fOhy9M5pnEbFOTfbC9Dn/view",
+       "source": ""
+      },
+      {
+       "id": "first-nations-racism-hate-inquiry-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "National inquiry into anti-First Nations racism and hate to report (ABC, 8 December 2026)",
+       "summary": "A national inquiry is testing whether the law protects First Nations people from racist hate, with far-right attacks escalating but rarely treated as hate crimes despite new hate group laws. Use it for the effectiveness of legal responses to racism, noting the report is still pending.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "The role of statute law"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-first-nations-racism-hate-inquiry-2026",
+       "document_url": "https://drive.google.com/file/d/1eXQTUiBjwL-m5UK3L1w1YHUUGVTS3mdi/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-08/national-inquiry-racism-violence-targeting-first-nations-report/107460072"
+      },
+      {
+       "id": "qld-human-rights-act-overrides-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Queensland switches off its Human Rights Act for bail and prisons (Proctor, 7 December 2026)",
+       "summary": "In one week Queensland's Parliament overrode its Human Rights Act for bail laws and watch houses and switched off key duties in prisons, with override declarations lasting five years unless renewed. Use it for how strong a statutory charter is when Parliament has the last word.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "A Charter of Rights",
+        "The role of statute law"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-qld-human-rights-act-overrides-2026",
+       "document_url": "https://drive.google.com/file/d/13GDzFdwKKKY2e35U7hOvlf7asGK-OrML/view",
+       "document11_url": null,
+       "source": "https://www.qlsproctor.com.au/2026/12/busy-month-for-human-rights-developments/"
+      }
+     ]
+    },
+    {
+     "key": "family",
+     "label": "Family",
+     "part": "HSC Option 3",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "young-dv-offender-programs-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Boys as young as 12 in programs for violence against women (ABC, 7 December 2026)",
+       "summary": "Boys as young as 12 are in programs for using violence against women, and 24.7% of boys aged 13 to 17 hold hostile attitudes, reflecting a shift from responding to domestic violence towards preventing it. Use it for prevention and early intervention in family law and policy, noting the survey figures come from one source.",
+       "note": "Content note: this item involves family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Dealing with domestic violence"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-young-dv-offender-programs-2026",
+       "document_url": "https://drive.google.com/file/d/1_gPSrp4vgfNgcFmDSHxzcgl3i2UHgqcB/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-07/qld-domestic-violence-programs-young-offenders/107452820"
+      },
+      {
+       "id": "sam-wood-strangulation-bail-refused-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Sam Wood refused bail again on strangulation and assault charges (ABC, 31 October 2026)",
+       "summary": "The card now reports that after a Magistrates Court mention Sam Wood remains in custody until at least 11 January 2027, having been refused bail three times, and places the case beside Queensland's strangulation law reform and the QLRC's 18 recommendations. It now links the bail outcome to law reform, noting the charges are unproven and he intends to contest them.",
+       "note": "",
+       "added": "2026-11-02",
+       "core_labels": [
+        "Dealing with domestic violence",
+        "Bail or remand"
+       ],
+       "also": [
+        "Crime"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-sam-wood-strangulation-bail-refused-2026",
+       "document_url": "https://drive.google.com/file/d/1zfnLJ0TVdlU-8nmX0X4Es_JaSSSS9HZy/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-10-31/qld-sam-wood-denied-bail-what-happens-next/107328044"
+      }
+     ]
+    },
+    {
+     "key": "shelter",
+     "label": "Shelter",
+     "part": "HSC Option 5",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "nsw-social-housing-waiting-list-record-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "NSW social housing waiting list hits a record 73,121 households (ABC, 5 December 2026)",
+       "summary": "The card now links a second class summary of the ABC report adding the trend, with the register growing from 57,558 applicants in June 2022 to a record 73,121 households in October 2026. It now shows the long-run pressure on social housing access as well as the 2025-26 delivery shortfall.",
+       "note": "",
+       "added": "2026-12-07",
+       "core_labels": [
+        "Social housing"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-nsw-social-housing-waiting-list-record-2026",
+       "document_url": "https://drive.google.com/file/d/16HaR3SIGpQraMKwbmBJFN35GsKHcucjo/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-05/social-housing-waiting-list-record-nsw/107443872"
+      }
+     ]
+    },
+    {
+     "key": "disputes",
+     "label": "Disputes under the law",
+     "part": "Year 11 (Preliminary) Focus area 2",
+     "course": "preliminary",
+     "items": [
+      {
+       "id": "2413128-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2413128 (Refugee) [2026] ARTA 2985 — twelve years without violence defeats a family-threat claim",
+       "summary": "A Pakistani mother and her children feared her brothers after she married outside her family's wishes, and the Tribunal accepted the anger but found no real chance of serious harm after twelve years without violence, affirming the refusals. Use it for the real chance test and the gap between hostility and persecution.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Protection under domestic and internati…",
+        "Contact with legal processes"
+       ],
+       "also": [
+        "Experiences with the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2413128-refugee-2026",
+       "document_url": "https://drive.google.com/file/d/1N7ENt1aiZlAR7tRgtJjtxZw1nah_KzqN/view",
+       "document11_url": "https://drive.google.com/file/d/15nYd9qFqQMMDkWVIuVVAK5RDgg4bY4bK/view",
+       "source": ""
+      },
+      {
+       "id": "2432947-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2432947 (Refugee) [2026] ARTA 2983 — political opinion claim decided on the papers",
+       "summary": "A Chinese man claimed he was detained for online criticism of the government, but decided on the papers his claims were too thin and unsupported, and the refusal was affirmed. Use it for how credibility shapes political opinion claims.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Addressing disputes through government…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2432947-refugee-2026",
+       "document_url": "https://drive.google.com/file/d/1vZo38fP9lCMZHR4kVn5r93H_iPUFzrPd/view",
+       "document11_url": "https://drive.google.com/file/d/1JR0LtrlKfCgM575KZOa8xv4IDD9O610-/view",
+       "source": ""
+      },
+      {
+       "id": "2614608-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2614608 (Refugee) [2026] ARTA 2986 — land dispute and stigma do not amount to serious harm",
+       "summary": "A Kenyan man's account of a land dispute and a house fire was partly accepted, but shifting and vague evidence and mere stigma did not amount to serious harm, so the refusal was affirmed. Use it for the threshold of serious harm in protection claims.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Addressing disputes through government…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2614608-refugee-2026",
+       "document_url": "https://drive.google.com/file/d/1qo4bpknVoqIoOKD0lY-J8LVTYreAjVGF/view",
+       "document11_url": "https://drive.google.com/file/d/1Wx8Dkz63hl-AGQpOESKazaGA_cKxcIvJ/view",
+       "source": ""
+      },
+      {
+       "id": "ah-san-v-assistant-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Ah-San v Assistant Minister for Immigration [2026] FCA 1874 — can a Minister override a tribunal and rely on staff summaries?",
+       "summary": "A New Zealand citizen's visa was cancelled again by the Minister after the Tribunal restored it, and the Federal Court held that relying on departmental summaries was not jurisdictional error and dismissed the application. Use it for ministerial power under s 501BA and the limits of judicial review.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-ah-san-v-assistant-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1Uf05LQCCab6FgAUcVNXVXCTnnFu9WHkF/view",
+       "source": ""
+      },
+      {
+       "id": "bog20-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "BOG20 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2419 — tribunal research the applicant never saw",
+       "summary": "The Tribunal relied on its own post-hearing research without putting it to the applicant, and the court found jurisdictional error, quashed the decision and remitted it. Use it for procedural fairness; the court did not decide the protection claim.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-bog20-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1fqD4QlOmn17lFQyuMvkehAjasoczyFFS/view",
+       "source": ""
+      },
+      {
+       "id": "afp-v-hwcj-glb-no-6-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Commissioner of the AFP v HWCJ GLB Pty Ltd (No 6) [2026] NSWSC 1609 — a fraud victim and forfeited funds",
+       "summary": "A victim of a large investment fraud sought to exclude his interest from forfeited bank funds, but he could show only a possibility of tracing, so the claim failed apart from US$31.49. Use it for civil forfeiture under proceeds of crime law and its effect on victims.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "The burden and standard of proof in civ…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-afp-v-hwcj-glb-no-6-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1bVt89Dz0LT7qmyTXmvaWZWOTeB4VYDTs/view",
+       "source": ""
+      },
+      {
+       "id": "culleton-v-western-australia-no-2-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Culleton v State of Western Australia (No 2) [2026] FCA 1889 — no 'matter', so no jurisdiction",
+       "summary": "Rodney Culleton sought a declaration that Western Australia's COVID border laws were invalid, but the directions had expired and he showed no interest beyond the public's, so there was no matter and no jurisdiction. Use it for standing and the limits of the courts' jurisdiction.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The division of powers between federal,…",
+        "The role, jurisdiction and hierarchy of…"
+       ],
+       "also": [
+        "investigating"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-culleton-v-western-australia-no-2-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1lrnMGLAaw8jOigWXAvZ0ZN8wD4p6AQVo/view",
+       "source": ""
+      },
+      {
+       "id": "deg26-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "DEG26 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2405 — three days late and no extension",
+       "summary": "An applicant filed three days late to review a Registrar's dismissal, and although the delay was short the grounds lacked merit and finality mattered, so no extension was given. Use it for time limits in judicial review.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-deg26-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1l57A7oxosPIyEGVBxe5A-B5WMiqMj8Rh/view",
+       "source": ""
+      },
+      {
+       "id": "eqt26-v-minister-no-2-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "EQT26 v Minister for Immigration and Citizenship (No 2) [2026] FedCFamC2G 2403 — a missed Tribunal hearing and summary judgment",
+       "summary": "An Indian family missed their Tribunal hearing and never sought reinstatement, and the court held all four review grounds had no reasonable prospects and dismissed the review. Use it for the consequences of non-appearance and summary judgment.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-eqt26-v-minister-no-2-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/12rNlaxgSgnUnnlekkD2DY9S_0JM2GUTu/view",
+       "source": ""
+      },
+      {
+       "id": "hau-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Hau v Minister for Immigration and Multicultural Affairs [2026] FedCFamC2G 2399 — a medical visa refused and no adjournment",
+       "summary": "The Tribunal affirmed refusal of a Medical Treatment (Visitor) visa, and the court refused an adjournment, found no jurisdictional error and dismissed the application. Use it for the limits of judicial review and the discretion to adjourn.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-hau-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1d9p-enDfx_vGVgq2K2Z_FKbJKEF0_eM5/view",
+       "source": ""
+      },
+      {
+       "id": "jabir-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Jabir and Minister for Immigration and Citizenship (Citizenship) [2026] ARTA 2947 — not likely to live in Australia",
+       "summary": "A surgeon living in Sri Lanka sought citizenship by conferral, but his return depended on a speculative job offer, so he was not likely to reside in Australia and the refusal was affirmed. Use it for the residence requirement in citizenship decisions.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Addressing disputes through government…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-jabir-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/17nRWZMrcaR3oBgX5AcUPJhVeHtryEM0n/view",
+       "source": ""
+      },
+      {
+       "id": "mohamed-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Mohamed v Minister for Immigration and Citizenship [2026] FCA 1869 — was a telephone hearing in COVID fair?",
+       "summary": "A man whose partner and bridging visas were cancelled argued his 2020 Tribunal telephone hearing was unfair, but the Federal Court held it reasonable in pandemic conditions and dismissed the appeal. Use it for procedural fairness; the background involves family violence charges, so keep it non-graphic.",
+       "note": "Content note: this item involves family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-mohamed-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1j-ky8-qr8dP_pzNvLHZxKbZXPL4ek4e_/view",
+       "source": ""
+      },
+      {
+       "id": "seyam-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Seyam v Minister for Immigration and Citizenship [2026] FedCFamC2G 2384 — a medical visa decision that missed the claim",
+       "summary": "A delegate treated the Gaza conflict only as a reason to stay and misunderstood that it strengthened a woman's reasons to return for rehabilitation after a bomb injury, so the court found jurisdictional error and quashed the decision. Use it for error in assessing claims; she has not been granted a visa.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-seyam-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/11e3mSvKaMNMaJp-IPP9Bwlb7A__vPPx9/view",
+       "source": ""
+      },
+      {
+       "id": "tqpq-child-support-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "TQPQ and Child Support Registrar (Child support second review) [2026] ARTA 2987 — two years late, extension refused",
+       "summary": "A father applied about two years late to review a child support objection decision, and early hardship explained part of the delay but a further nine months did not, so the refusal of an extension was affirmed. Use it for time limits in merits review.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Addressing disputes through government…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-tqpq-child-support-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/17mv0OntH6pkmP6_dbQ7ZUSAUTj2JLbmg/view",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "experiences",
+     "label": "Experiences with the law",
+     "part": "Year 11 (Preliminary) Focus area 4",
+     "course": "preliminary",
+     "items": [
+      {
+       "id": "nauru-chinese-asylum-seekers-forced-return-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Chinese asylum seekers on Nauru fear forced return to China (AFP, 7 December 2026)",
+       "summary": "Chinese asylum seekers transferred to Nauru fear forced return to China, with Nauru, close to Beijing and not a party to the ICCPR, deciding their claims. Use it for whether non-refoulement is protected offshore, noting these are unverified claims from a wire report.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Protection under domestic and internati…",
+        "Barriers to achieving justice"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-nauru-chinese-asylum-seekers-forced-return-2026",
+       "document_url": "https://drive.google.com/file/d/1BweCQIx7nedJoSLNjgQ8eVx4z32hBQyM/view",
+       "document11_url": null,
+       "source": "https://www.yahoo.com/news/us/articles/chinese-asylum-seekers-fear-forced-014447944.html"
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "since": "2026-12-04",
