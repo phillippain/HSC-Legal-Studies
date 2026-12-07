@@ -1,90 +1,210 @@
 {
- "generated": "2026-12-04T21:52:25.548Z",
- "count": 14,
+ "generated": "2026-12-07T21:32:25.688Z",
+ "count": 34,
  "files": {
-  "Year 11 - Joel v Estate of El Khouri 2026 - Case Summary.pdf": {
-   "id": "17rasS-hyzqzCe9hrutxAdMOSf88lgNnl",
+  "Year 11 - TQPQ v Child Support Registrar 2026 - Case Summary.pdf": {
+   "id": "17mv0OntH6pkmP6_dbQ7ZUSAUTj2JLbmg",
    "mime": "application/pdf",
-   "bytes": 278891,
-   "added": "2026-12-04T21:50:22.024Z"
+   "bytes": 279311,
+   "added": "2026-12-07T21:29:59.789Z"
   },
-  "Year 11 - Mr B v APC 2026 - Case Summary.pdf": {
-   "id": "1mvT9CUIzj5nhuSjjOxTP6YbNEvByXRMA",
+  "Year 11 - AFP v HWCJ GLB (No 6) 2026 - Case Summary.pdf": {
+   "id": "1bVt89Dz0LT7qmyTXmvaWZWOTeB4VYDTs",
    "mime": "application/pdf",
-   "bytes": 278699,
-   "added": "2026-12-04T21:50:21.535Z"
+   "bytes": 275757,
+   "added": "2026-12-07T21:29:58.951Z"
   },
-  "Year 11 - Saunders v R 2026 - Case Summary.pdf": {
-   "id": "1H6DVZpqPrnbwRLMK7vCzsWe6XlsO7hFe",
+  "Year 11 - Culleton v WA (No 2) 2026 - Case Summary.pdf": {
+   "id": "1lrnMGLAaw8jOigWXAvZ0ZN8wD4p6AQVo",
    "mime": "application/pdf",
-   "bytes": 267377,
-   "added": "2026-12-04T21:50:20.896Z"
+   "bytes": 276905,
+   "added": "2026-12-07T21:29:58.749Z"
   },
-  "Crime_Part3_jury-directions-tendency-evidence-and-materiality-on-appeal_Saunders-v-R-2026_case-summary.pdf": {
-   "id": "1smqqDce8EKe4_yyuf_GQOF0WHH17lNkH",
+  "Year 11 - Jabir v Minister 2026 - Case Summary.pdf": {
+   "id": "17nRWZMrcaR3oBgX5AcUPJhVeHtryEM0n",
    "mime": "application/pdf",
-   "bytes": 303189,
-   "added": "2026-12-04T21:50:20.886Z"
+   "bytes": 279661,
+   "added": "2026-12-07T21:29:58.741Z"
   },
-  "Year 11 - R v Waetford 2026 - Case Summary.pdf": {
-   "id": "1RA1Qsy6FpXIvqSM5ZeMRGatZNf1Uq5Kn",
+  "Year 11 - Mohamed v Minister 2026 - Case Summary.pdf": {
+   "id": "1j-ky8-qr8dP_pzNvLHZxKbZXPL4ek4e_",
    "mime": "application/pdf",
-   "bytes": 266966,
-   "added": "2026-12-04T21:50:19.089Z"
+   "bytes": 275395,
+   "added": "2026-12-07T21:29:58.098Z"
   },
-  "Crime_Part4_commonwealth-drug-importation-conspiracy-sentencing_R-v-Waetford-2026_case-summary.pdf": {
-   "id": "1TGlb9Pw1I-iQtSH4RROJDXq2uhecGL8a",
+  "Year 11 - Ah-San v Assistant Minister 2026 - Case Summary.pdf": {
+   "id": "1Uf05LQCCab6FgAUcVNXVXCTnnFu9WHkF",
    "mime": "application/pdf",
-   "bytes": 299412,
-   "added": "2026-12-04T21:50:18.618Z"
+   "bytes": 274370,
+   "added": "2026-12-07T21:29:58.094Z"
   },
-  "Year 11 - R v Watkins 2026 - Case Summary.pdf": {
-   "id": "1OEeVcOatLqKoFPHvUCnyF_BwYonsf7_N",
+  "Year 11 - Seyam v Minister 2026 - Case Summary.pdf": {
+   "id": "11e3mSvKaMNMaJp-IPP9Bwlb7A__vPPx9",
    "mime": "application/pdf",
-   "bytes": 265960,
-   "added": "2026-12-04T21:50:18.050Z"
+   "bytes": 272848,
+   "added": "2026-12-07T21:29:58.090Z"
   },
-  "Crime_Part4_sentencing-standard-non-parole-period-and-special-circumstances_R-v-Watkins-2026_case-summary.pdf": {
-   "id": "1C7w0TOWa4mg-JqBCbzR3g5tJBPXnuYCr",
+  "Year 11 - Hau v Minister 2026 - Case Summary.pdf": {
+   "id": "1d9p-enDfx_vGVgq2K2Z_FKbJKEF0_eM5",
    "mime": "application/pdf",
-   "bytes": 294373,
-   "added": "2026-12-04T21:50:17.664Z"
+   "bytes": 279266,
+   "added": "2026-12-07T21:29:57.063Z"
   },
-  "Year 11 - R v MB and AB 2026 - Case Summary.pdf": {
-   "id": "1LEOuzIbs0mcpNAAkdhBxI2gSQUeTAdos",
+  "Year 11 - EQT26 (No 2) v Minister 2026 - Case Summary.pdf": {
+   "id": "12rNlaxgSgnUnnlekkD2DY9S_0JM2GUTu",
    "mime": "application/pdf",
-   "bytes": 276293,
-   "added": "2026-12-04T21:50:16.151Z"
+   "bytes": 284444,
+   "added": "2026-12-07T21:29:57.052Z"
   },
-  "Crime_Part4_aggregate-sentencing-totality-parity-and-offender-age_R-v-MB-and-AB-2026_case-summary.pdf": {
-   "id": "1r1WOY1c3uM_h9PKAHrLX2jfa9LBu-yyd",
+  "Year 11 - DEG26 v Minister 2026 - Case Summary.pdf": {
+   "id": "1l57A7oxosPIyEGVBxe5A-B5WMiqMj8Rh",
    "mime": "application/pdf",
-   "bytes": 305414,
-   "added": "2026-12-04T21:50:15.559Z"
+   "bytes": 285477,
+   "added": "2026-12-07T21:29:57.041Z"
   },
-  "Year 11 - R v Amyouni 2026 - Case Summary.pdf": {
-   "id": "1NBxcvAcs0ECObBRRw5urXE_NfYf5obp-",
+  "Year 11 - BOG20 v Minister 2026 - Case Summary.pdf": {
+   "id": "1fqD4QlOmn17lFQyuMvkehAjasoczyFFS",
    "mime": "application/pdf",
-   "bytes": 293725,
-   "added": "2026-12-04T21:50:14.987Z"
+   "bytes": 252765,
+   "added": "2026-12-07T21:29:55.940Z"
   },
-  "Crime_Part4_drug-supply-sentencing-form-1-plea-discount-special-circumstances_R-v-Amyouni-2026_case-summary.pdf": {
-   "id": "1kHRib5U_6aWMOBudW0eVqxz4ny7fsWT_",
+  "Year 11 - Mohareb v Nine Entertainment 2026 - Case Summary.pdf": {
+   "id": "141FY1l9jcXNEjm7msRqORXOI_tcDaU5K",
    "mime": "application/pdf",
-   "bytes": 321355,
-   "added": "2026-12-04T21:50:14.766Z"
+   "bytes": 271807,
+   "added": "2026-12-07T21:29:55.931Z"
   },
-  "Year 11 - EPA v Lee 2026 - Case Summary.pdf": {
-   "id": "1vlLIHyAwN5WtTP0cODaBubNupXNUzN4l",
+  "Crime_Part3_admissibility-of-improperly-obtained-evidence-s138_Mohareb-v-Nine-Entertainment-2026_case-summary.pdf": {
+   "id": "1UlJ_k4Cx1ngQMi9QneKGiRGqh8IC6s8b",
    "mime": "application/pdf",
-   "bytes": 274692,
-   "added": "2026-12-04T21:50:13.450Z"
+   "bytes": 296681,
+   "added": "2026-12-07T21:29:55.921Z"
   },
-  "Crime_Part4_environmental-offences-sentencing-plea-discount-fines-and-clean-up-orders_EPA-v-Lee-2026_case-summary.pdf": {
-   "id": "1bUP2NrjIatqwg8I9IsP25WFFn4Qv1vjk",
+  "Year 11 - 2614608 (Refugee) 2026 - Case Summary.pdf": {
+   "id": "1Wx8Dkz63hl-AGQpOESKazaGA_cKxcIvJ",
    "mime": "application/pdf",
-   "bytes": 313948,
-   "added": "2026-12-04T21:50:12.780Z"
+   "bytes": 266898,
+   "added": "2026-12-07T21:29:54.986Z"
+  },
+  "human-rights_refugees-protection-claim-credibility-and-serious-harm_2614608-Refugee-2026_case-summary.pdf": {
+   "id": "1qo4bpknVoqIoOKD0lY-J8LVTYreAjVGF",
+   "mime": "application/pdf",
+   "bytes": 288507,
+   "added": "2026-12-07T21:29:54.926Z"
+  },
+  "Year 11 - 2432947 (Refugee) 2026 - Case Summary.pdf": {
+   "id": "1JR0LtrlKfCgM575KZOa8xv4IDD9O610-",
+   "mime": "application/pdf",
+   "bytes": 286753,
+   "added": "2026-12-07T21:29:54.916Z"
+  },
+  "human-rights_refugees-political-opinion-decided-on-papers_2432947-Refugee-2026_case-summary.pdf": {
+   "id": "1vZo38fP9lCMZHR4kVn5r93H_iPUFzrPd",
+   "mime": "application/pdf",
+   "bytes": 310738,
+   "added": "2026-12-07T21:29:53.896Z"
+  },
+  "Year 11 - 2413128 (Refugee) 2026 - Case Summary.pdf": {
+   "id": "15nYd9qFqQMMDkWVIuVVAK5RDgg4bY4bK",
+   "mime": "application/pdf",
+   "bytes": 267243,
+   "added": "2026-12-07T21:29:53.891Z"
+  },
+  "human-rights_refugees-honour-based-threats-affirmed_2413128-Refugee-2026_case-summary.pdf": {
+   "id": "1N7ENt1aiZlAR7tRgtJjtxZw1nah_KzqN",
+   "mime": "application/pdf",
+   "bytes": 283786,
+   "added": "2026-12-07T21:29:53.856Z"
+  },
+  "Year 11 - 2109196 (Refugee) 2026 - Case Summary.pdf": {
+   "id": "1O6B8g_vToSSnMpjrWBIsCG2YTFedu0HA",
+   "mime": "application/pdf",
+   "bytes": 266503,
+   "added": "2026-12-07T21:29:52.799Z"
+  },
+  "human-rights_refugees-family-threat-remitted_2109196-Refugee-2026_case-summary.pdf": {
+   "id": "11xZjDn7SXKUzF5OlcVtn4QmsPVWO3RRb",
+   "mime": "application/pdf",
+   "bytes": 292235,
+   "added": "2026-12-07T21:29:52.789Z"
+  },
+  "Year 11 - 2119170 (Refugee) 2026 - Case Summary.pdf": {
+   "id": "1SOby29tV35H5fOhy9M5pnEbFOTfbC9Dn",
+   "mime": "application/pdf",
+   "bytes": 283019,
+   "added": "2026-12-07T21:29:52.761Z"
+  },
+  "human-rights_refugees-protection-claims-lacking-detail_2119170-Refugee-2026_case-summary.pdf": {
+   "id": "11Afnu8boE7QKPJLZrwfEZtmE7C0zML9_",
+   "mime": "application/pdf",
+   "bytes": 308266,
+   "added": "2026-12-07T21:29:51.687Z"
+  },
+  "Year 11 - Nauru Chinese Asylum Seekers Forced Return Evidence Summary.pdf": {
+   "id": "1BweCQIx7nedJoSLNjgQ8eVx4z32hBQyM",
+   "mime": "application/pdf",
+   "bytes": 210222,
+   "added": "2026-12-07T20:15:03.993Z"
+  },
+  "Family - Young DV Offender Programs Evidence Summary.pdf": {
+   "id": "1_gPSrp4vgfNgcFmDSHxzcgl3i2UHgqcB",
+   "mime": "application/pdf",
+   "bytes": 208586,
+   "added": "2026-12-07T20:15:03.635Z"
+  },
+  "Family - Strangulation Charge and Show Cause Bail Evidence Summary.pdf": {
+   "id": "1V37YR5mDDpxpjI0aC0Ne03IDOoKm0W6i",
+   "mime": "application/pdf",
+   "bytes": 207639,
+   "added": "2026-12-07T20:15:02.438Z"
+  },
+  "Shelter - NSW Social Housing Register Record Evidence Summary.pdf": {
+   "id": "1GSeDTRBsF6Z28ow1DbYpGly31_sjjAn_",
+   "mime": "application/pdf",
+   "bytes": 207345,
+   "added": "2026-12-07T20:15:01.782Z"
+  },
+  "HR - Queensland Human Rights Act Overrides Evidence Summary.pdf": {
+   "id": "13GDzFdwKKKY2e35U7hOvlf7asGK-OrML",
+   "mime": "application/pdf",
+   "bytes": 211489,
+   "added": "2026-12-07T20:15:01.146Z"
+  },
+  "HR - First Nations Racism Hate and Violence Inquiry Evidence Summary.pdf": {
+   "id": "1eXQTUiBjwL-m5UK3L1w1YHUUGVTS3mdi",
+   "mime": "application/pdf",
+   "bytes": 212224,
+   "added": "2026-12-07T20:14:59.954Z"
+  },
+  "Crime - Record Deaths in Custody 2025-26 Evidence Summary.pdf": {
+   "id": "1FXHW5S2Xfmwva75ASq1edK1mQU6fQ0xt",
+   "mime": "application/pdf",
+   "bytes": 207751,
+   "added": "2026-12-07T20:14:58.802Z"
+  },
+  "Crime - Perth 13-Year-Old Drive-By Shooting Guilty Plea Evidence Summary.pdf": {
+   "id": "1Ikiigxwr-yJnk9PLBpSgz0I1ODZXaiDG",
+   "mime": "application/pdf",
+   "bytes": 210424,
+   "added": "2026-12-07T20:14:57.818Z"
+  },
+  "Crime - Qld Adult Crime Adult Time Two Year Figures Evidence Summary.pdf": {
+   "id": "1HrFkAlBVR5ntIpi79OOWW0KxTmuwV9n4",
+   "mime": "application/pdf",
+   "bytes": 209148,
+   "added": "2026-12-07T20:14:57.034Z"
+  },
+  "Crime - Girrawheen Home Invasion and the NZYQ Cohort Evidence Summary.pdf": {
+   "id": "1brX-C1drUZWQTTCyZqQYDn43g6_AE5tr",
+   "mime": "application/pdf",
+   "bytes": 214355,
+   "added": "2026-12-07T20:14:55.850Z"
+  },
+  "Crime - Moore Park Rapist 34 Year Sentence Evidence Summary.pdf": {
+   "id": "1D6DAmPN-hY_i-PgjUPw7jM9DJ8zT2010",
+   "mime": "application/pdf",
+   "bytes": 204610,
+   "added": "2026-12-07T20:14:54.924Z"
   }
  }
 }
