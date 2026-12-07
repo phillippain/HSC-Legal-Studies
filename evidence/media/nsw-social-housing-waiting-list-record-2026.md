@@ -15,7 +15,7 @@ source: https://www.abc.net.au/news/2026-12-05/social-housing-waiting-list-recor
 related: hunter-social-housing-waitlist-2026, senate-social-housing-inquiry-2026, shelter-social-housing-evidence-sheet
 added: 2026-12-07
 added_at: 2026-12-07 08:06
-updated_at: 2026-12-07 08:06
+updated_at: 2026-12-08 09:34
 ---
 
 The 2024–25 Budget promised 8,400 homes (6,200 new, 2,200 replacement); 5,175 had been delivered by the halfway point.
@@ -26,6 +26,9 @@ The 2024–25 Budget promised 8,400 homes (6,200 new, 2,200 replacement); 5,175 
 |---|---|
 | 8,400 homes | 5,175 so far; 1,757 in 2025–26 |
 | Reduce waits | Record 73,121 households waiting |
+## Second summary of the same report
+
+A [second class summary](https://drive.google.com/file/d/1GSeDTRBsF6Z28ow1DbYpGly31_sjjAn_/view) of the ABC report (5 December 2026) adds the trend: the register grew from 57,558 applicants in June 2022 to a record 73,121 households in October 2026 (14,321 of them priority applicants), while 1,757 homes were delivered in 2025–26.
 
 ## Use it for
 

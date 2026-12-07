@@ -14,7 +14,7 @@ document: Family/Evidence Summaries/Family - Sam Wood Strangulation Charges Bail
 source: https://www.abc.net.au/news/2026-10-31/qld-sam-wood-denied-bail-what-happens-next/107328044
 related: crimes-domestic-personal-violence-act-2007, crimes-act-1900-s54d, bail-act-2013, marsden-park-teen-bail-refused-2026
 added: 2026-11-02
-updated_at: 2026-12-01 07:59
+updated_at: 2026-12-08 09:34
 ---
 
 Television personality **Sam Wood** was charged with **assault occasioning bodily harm** and **choking, suffocation or
@@ -43,6 +43,9 @@ A [class summary](https://drive.google.com/file/d/14rQp1Y9aau_HG3Ou4U-GvmJSXJx2I
 
 A [further class summary](https://drive.google.com/file/d/1VEVU4LNTMC8fSP_kQgI4gntzemb654jd/view) of the same ABC report focuses on victim protection: domestic strangulation is a show-cause offence, and a recorded call about the complainant changing her statement was treated as a witness-interference risk.
 
+## Update: court mention, remains in custody (ABC, 7 December 2026)
+
+A [class summary](https://drive.google.com/file/d/1V37YR5mDDpxpjI0aC0Ne03IDOoKm0W6i/view) of the Magistrates Court mention reports Mr Wood will stay in custody until at least the next date (11 January 2027), having been refused bail three times. He intends to contest the charges. It also places the case beside Queensland's strangulation law reform: the QLRC strangulation report (tabled February 2026) made 18 recommendations.
 
 ## Use it for
 
