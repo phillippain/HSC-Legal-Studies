@@ -14,6 +14,8 @@ document: Cases/Crime/R v Elmasri [2026] NSWDC 452 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Elmasri [2026] NSWDC 452 - Case Summary.pdf
 related: 
 added: 2026-12-10
+added_at: 2026-12-10 09:18
+updated_at: 2026-12-10 09:18
 ---
 
 A jury convicted a 23-year-old of aggravated dangerous driving occasioning grievous bodily harm and of failing to stop and assist after a high-speed crash that left another driver with a permanent brain injury.

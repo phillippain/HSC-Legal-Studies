@@ -14,6 +14,8 @@ document: Cases/Crime/Forbes v R [2026] NSWCCA 213 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Forbes v R [2026] NSWCCA 213 - Case Summary.pdf
 related: 
 added: 2026-12-10
+added_at: 2026-12-10 09:18
+updated_at: 2026-12-10 09:18
 ---
 
 David Forbes was sentenced in the District Court to an aggregate 7 years (non-parole 4 years) for ongoing drug supply and a firearm offence, and appealed on one ground: manifest excess.

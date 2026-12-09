@@ -14,6 +14,8 @@ document: Cases/Crime/R v Bright [2026] NSWDC 449 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Bright [2026] NSWDC 449 - Case Summary.pdf
 related: 
 added: 2026-12-10
+added_at: 2026-12-10 09:18
+updated_at: 2026-12-10 09:18
 ---
 
 A jury found Melissa Bright guilty of aggravated break, enter and commit a serious indictable offence (larceny) while she was on a Community Corrections Order. The judge then decided her sentence.

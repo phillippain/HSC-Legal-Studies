@@ -7239,6 +7239,20 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - Cotterill v R [2026] NSWCCA 212 - Case Summary.pdf",
+   "name": "Year 11 - Cotterill v R [2026] NSWCCA 212 - Case Summary",
+   "file": "Year 11 - Cotterill v R [2026] NSWCCA 212 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 266295,
+   "mtime": 1796851478,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11cotterillvr2026nswcca212casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - Cribbins & Dey [2026] FedCFamC2F 604 - Case Summary.pdf",
    "name": "Year 11 - Cribbins & Dey [2026] FedCFamC2F 604 - Case Summary",
    "file": "Year 11 - Cribbins & Dey [2026] FedCFamC2F 604 - Case Summary.pdf",
@@ -7940,6 +7954,20 @@
     "fam.1.4"
    ],
    "dupe": "year11flipsonceelen2026fedcfamc1f621casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Forbes v R [2026] NSWCCA 213 - Case Summary.pdf",
+   "name": "Year 11 - Forbes v R [2026] NSWCCA 213 - Case Summary",
+   "file": "Year 11 - Forbes v R [2026] NSWCCA 213 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 268480,
+   "mtime": 1796851479,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11forbesvr2026nswcca213casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -9485,6 +9513,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - Marlowe & Marlowe [2026] FedCFamC2F 1656 - Case Summary.pdf",
+   "name": "Year 11 - Marlowe & Marlowe [2026] FedCFamC2F 1656 - Case Summary",
+   "file": "Year 11 - Marlowe & Marlowe [2026] FedCFamC2F 1656 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 281083,
+   "mtime": 1796851483,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "year11marlowemarlowe2026fedcfamc2f1656casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - Marsh & Croft [2026] FedCFamC2F 1447 - Case Summary.pdf",
    "name": "Year 11 - Marsh & Croft [2026] FedCFamC2F 1447 - Case Summary",
    "file": "Year 11 - Marsh & Croft [2026] FedCFamC2F 1447 - Case Summary.pdf",
@@ -9864,6 +9908,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - Munshi & Susilo [2026] FedCFamC2F 1458 - Case Summary.pdf",
+   "name": "Year 11 - Munshi & Susilo [2026] FedCFamC2F 1458 - Case Summary",
+   "file": "Year 11 - Munshi & Susilo [2026] FedCFamC2F 1458 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 280297,
+   "mtime": 1796851483,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "year11munshisusilo2026fedcfamc2f1458casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - Musaev and Musaev [2026] FedCFamC1F 641 - Case Summary.pdf",
    "name": "Year 11 - Musaev and Musaev [2026] FedCFamC1F 641 - Case Summary",
    "file": "Year 11 - Musaev and Musaev [2026] FedCFamC1F 641 - Case Summary.pdf",
@@ -10203,6 +10263,20 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - Pratap v R [2026] NSWCCA 211 - Case Summary.pdf",
+   "name": "Year 11 - Pratap v R [2026] NSWCCA 211 - Case Summary",
+   "file": "Year 11 - Pratap v R [2026] NSWCCA 211 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 267435,
+   "mtime": 1796851480,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11pratapvr2026nswcca211casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - Pratley and Pratley (No 10) [2026] FedCFamC1F 643 - Case Summary.pdf",
    "name": "Year 11 - Pratley and Pratley (No 10) [2026] FedCFamC1F 643 - Case Summary",
    "file": "Year 11 - Pratley and Pratley (No 10) [2026] FedCFamC1F 643 - Case Summary.pdf",
@@ -10403,6 +10477,20 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - R v Bright [2026] NSWDC 449 - Case Summary.pdf",
+   "name": "Year 11 - R v Bright [2026] NSWDC 449 - Case Summary",
+   "file": "Year 11 - R v Bright [2026] NSWDC 449 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 270541,
+   "mtime": 1796851480,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11rvbright2026nswdc449casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - R v CL [2026] NSWSC 101 - Case Summary.pdf",
    "name": "Year 11 - R v CL [2026] NSWSC 101 - Case Summary",
    "file": "Year 11 - R v CL [2026] NSWSC 101 - Case Summary.pdf",
@@ -10452,6 +10540,20 @@
     "dis.1.8"
    ],
    "dupe": "year11rvdl2026nswdc406casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - R v Elmasri [2026] NSWDC 452 - Case Summary.pdf",
+   "name": "Year 11 - R v Elmasri [2026] NSWDC 452 - Case Summary",
+   "file": "Year 11 - R v Elmasri [2026] NSWDC 452 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 283766,
+   "mtime": 1796851481,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11rvelmasri2026nswdc452casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -10633,6 +10735,20 @@
    "kind": "case",
    "tags": [],
    "dupe": "year11rvliuno62026nswsc1196casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - R v Lyons [2026] NSWLC 3 - Case Summary.pdf",
+   "name": "Year 11 - R v Lyons [2026] NSWLC 3 - Case Summary",
+   "file": "Year 11 - R v Lyons [2026] NSWLC 3 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 271948,
+   "mtime": 1796851482,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11rvlyons2026nswlc3casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -12042,6 +12158,22 @@
     "crime.4.5"
    ],
    "dupe": "year11tranvr2026nswcca202casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Traverso & Traverso (No 3) [2026] FedCFamC2F 1642 - Case Summary.pdf",
+   "name": "Year 11 - Traverso & Traverso (No 3) [2026] FedCFamC2F 1642 - Case Summary",
+   "file": "Year 11 - Traverso & Traverso (No 3) [2026] FedCFamC2F 1642 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 277958,
+   "mtime": 1796851484,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "year11traversotraversono32026fedcfamc2f1642casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -14045,6 +14177,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Family/Marlowe & Marlowe [2026] FedCFamC2F 1656 - Case Summary.pdf",
+   "name": "Marlowe & Marlowe [2026] FedCFamC2F 1656 - Case Summary",
+   "file": "Marlowe & Marlowe [2026] FedCFamC2F 1656 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 301464,
+   "mtime": 1796851482,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "marlowemarlowe2026fedcfamc2f1656casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Family/Marsh & Croft [2026] FedCFamC2F 1447 - Case Summary.pdf",
    "name": "Marsh & Croft [2026] FedCFamC2F 1447 - Case Summary",
    "file": "Marsh & Croft [2026] FedCFamC2F 1447 - Case Summary.pdf",
@@ -14190,6 +14338,22 @@
     "family"
    ],
    "dupe": "mishrapiatos2026fedcfamc1a171casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Family/Munshi & Susilo [2026] FedCFamC2F 1458 - Case Summary.pdf",
+   "name": "Munshi & Susilo [2026] FedCFamC2F 1458 - Case Summary",
+   "file": "Munshi & Susilo [2026] FedCFamC2F 1458 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 305157,
+   "mtime": 1796851483,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "munshisusilo2026fedcfamc2f1458casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -14882,6 +15046,22 @@
     "fam.1.5"
    ],
    "dupe": "threechildsupportreviewscomparisonsheet",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Family/Traverso & Traverso (No 3) [2026] FedCFamC2F 1642 - Case Summary.pdf",
+   "name": "Traverso & Traverso (No 3) [2026] FedCFamC2F 1642 - Case Summary",
+   "file": "Traverso & Traverso (No 3) [2026] FedCFamC2F 1642 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 297763,
+   "mtime": 1796851484,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "traversotraversono32026fedcfamc2f1642casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -17171,6 +17351,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Crime/Cotterill v R [2026] NSWCCA 212 - Case Summary.pdf",
+   "name": "Cotterill v R [2026] NSWCCA 212 - Case Summary",
+   "file": "Cotterill v R [2026] NSWCCA 212 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 296636,
+   "mtime": 1796851477,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "cotterillvr2026nswcca212casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Crime/Craig Collins (a pseudonym) v R [2026] NSWCCA 203 - Evidence Summary.pdf",
    "name": "Craig Collins (a pseudonym) v R [2026] NSWCCA 203 - Evidence Summary",
    "file": "Craig Collins (a pseudonym) v R [2026] NSWCCA 203 - Evidence Summary.pdf",
@@ -17337,6 +17533,22 @@
     "crime.4.5"
    ],
    "dupe": "flowervrmafitivr2024nswcca76casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Crime/Forbes v R [2026] NSWCCA 213 - Case Summary.pdf",
+   "name": "Forbes v R [2026] NSWCCA 213 - Case Summary",
+   "file": "Forbes v R [2026] NSWCCA 213 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 299063,
+   "mtime": 1796851479,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "forbesvr2026nswcca213casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -17928,6 +18140,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Crime/Pratap v R [2026] NSWCCA 211 - Case Summary.pdf",
+   "name": "Pratap v R [2026] NSWCCA 211 - Case Summary",
+   "file": "Pratap v R [2026] NSWCCA 211 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 296634,
+   "mtime": 1796851479,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "pratapvr2026nswcca211casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Crime/Prosecutor v Karadzic (ICTY, IT-95-5-18-T) 2016 - Case Summary.pdf",
    "name": "Prosecutor v Karadzic (ICTY, IT-95-5-18-T) 2016 - Case Summary",
    "file": "Prosecutor v Karadzic (ICTY, IT-95-5-18-T) 2016 - Case Summary.pdf",
@@ -18129,6 +18357,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Crime/R v Bright [2026] NSWDC 449 - Case Summary.pdf",
+   "name": "R v Bright [2026] NSWDC 449 - Case Summary",
+   "file": "R v Bright [2026] NSWDC 449 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 299842,
+   "mtime": 1796851480,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "rvbright2026nswdc449casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Crime/R v CL [2026] NSWSC 101 - Case Summary.pdf",
    "name": "R v CL [2026] NSWSC 101 - Case Summary",
    "file": "R v CL [2026] NSWSC 101 - Case Summary.pdf",
@@ -18197,6 +18441,22 @@
     "crime.3.9"
    ],
    "dupe": "rvdawson2022nswsc1131casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Crime/R v Elmasri [2026] NSWDC 452 - Case Summary.pdf",
+   "name": "R v Elmasri [2026] NSWDC 452 - Case Summary",
+   "file": "R v Elmasri [2026] NSWDC 452 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 312999,
+   "mtime": 1796851481,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "rvelmasri2026nswdc452casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -18446,6 +18706,22 @@
     "crime.4.2"
    ],
    "dupe": "rvloveridge2014nswcca120casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Crime/R v Lyons [2026] NSWLC 3 - Case Summary.pdf",
+   "name": "R v Lyons [2026] NSWLC 3 - Case Summary",
+   "file": "R v Lyons [2026] NSWLC 3 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 298774,
+   "mtime": 1796851482,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "rvlyons2026nswlc3casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -20629,6 +20905,22 @@
    "primary": true
   },
   {
+   "path": "Human Rights/HR - Racism Inquiry First Nations Final Report Evidence Summary.pdf",
+   "name": "HR - Racism Inquiry First Nations Final Report Evidence Summary",
+   "file": "HR - Racism Inquiry First Nations Final Report Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 214018,
+   "mtime": 1796851377,
+   "bucket": "evidence",
+   "kind": "report",
+   "tags": [
+    "humanrights"
+   ],
+   "dupe": "hrracisminquiryfirstnationsfinalreportevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Human Rights/HR - Reddit v under-16s ban (High Court) - AFR Evidence Summary.pdf",
    "name": "HR - Reddit v under-16s ban (High Court) - AFR Evidence Summary",
    "file": "HR - Reddit v under-16s ban (High Court) - AFR Evidence Summary.pdf",
@@ -20760,6 +21052,22 @@
     "hr.2.9"
    ],
    "dupe": "hrsocialmediabanandonlineharmstochildrenevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Human Rights/HR - Social Media Minimum Age AIC Online Harm Study Evidence Summary.pdf",
+   "name": "HR - Social Media Minimum Age AIC Online Harm Study Evidence Summary",
+   "file": "HR - Social Media Minimum Age AIC Online Harm Study Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 209832,
+   "mtime": 1796851378,
+   "bucket": "evidence",
+   "kind": "document",
+   "tags": [
+    "humanrights"
+   ],
+   "dupe": "hrsocialmediaminimumageaiconlineharmstudyevidencesummary",
    "copyOf": null,
    "primary": true
   },
@@ -22559,6 +22867,20 @@
     "inv.6.2"
    ],
    "dupe": "year11investigatingthelawsasinquirygloballegalsystemevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Preliminary/Year 11 - Migrant Cafe Worker Underpayment Evidence Summary.pdf",
+   "name": "Year 11 - Migrant Cafe Worker Underpayment Evidence Summary",
+   "file": "Year 11 - Migrant Cafe Worker Underpayment Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 209250,
+   "mtime": 1796851381,
+   "bucket": "evidence",
+   "kind": "document",
+   "tags": [],
+   "dupe": "year11migrantcafeworkerunderpaymentevidencesummary",
    "copyOf": null,
    "primary": true
   },
@@ -25471,6 +25793,22 @@
    "primary": true
   },
   {
+   "path": "Shelter/Evidence Sheets/Shelter - Inner West Fairer Future Housing Plan Scaled Back Evidence Summary.pdf",
+   "name": "Shelter - Inner West Fairer Future Housing Plan Scaled Back Evidence Summary",
+   "file": "Shelter - Inner West Fairer Future Housing Plan Scaled Back Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 210566,
+   "mtime": 1796851379,
+   "bucket": "evidence",
+   "kind": "document",
+   "tags": [
+    "shelter"
+   ],
+   "dupe": "shelterinnerwestfairerfuturehousingplanscaledbackevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Shelter/Evidence Sheets/Shelter - Landmark Missing Deposits Buyers Hope to Settle Evidence Summary.pdf",
    "name": "Shelter - Landmark Missing Deposits Buyers Hope to Settle Evidence Summary",
    "file": "Shelter - Landmark Missing Deposits Buyers Hope to Settle Evidence Summary.pdf",
@@ -25686,6 +26024,23 @@
     "chg.2.2"
    ],
    "dupe": "shelternswshortstaylevyproposalevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Shelter/Evidence Sheets/Shelter - NSW Social Housing Register Record Evidence Summary.pdf",
+   "name": "Shelter - NSW Social Housing Register Record Evidence Summary",
+   "file": "Shelter - NSW Social Housing Register Record Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 209932,
+   "mtime": 1796851380,
+   "bucket": "evidence",
+   "kind": "document",
+   "tags": [
+    "shelter",
+    "shel.3.4"
+   ],
+   "dupe": "shelternswsocialhousingregisterrecordevidencesummary",
    "copyOf": null,
    "primary": true
   },
@@ -29906,6 +30261,22 @@
    "primary": true
   },
   {
+   "path": "Crime/Media/Crime - Ex-Police Officer Jailed ICO Interstate Gap Evidence Summary.pdf",
+   "name": "Crime - Ex-Police Officer Jailed ICO Interstate Gap Evidence Summary",
+   "file": "Crime - Ex-Police Officer Jailed ICO Interstate Gap Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 208225,
+   "mtime": 1796851376,
+   "bucket": "evidence",
+   "kind": "media",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "crimeexpoliceofficerjailedicointerstategapevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Crime/Media/Crime - Exercise App Stalking Evidence Summary.pdf",
    "name": "Crime - Exercise App Stalking Evidence Summary",
    "file": "Crime - Exercise App Stalking Evidence Summary.pdf",
@@ -30094,6 +30465,22 @@
     "crime.3.9"
    ],
    "dupe": "crimegroomingtacticsandvictimmythsevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Crime/Media/Crime - ICAC State of Corruption and Election Betting Warning Evidence Summary.pdf",
+   "name": "Crime - ICAC State of Corruption and Election Betting Warning Evidence Summary",
+   "file": "Crime - ICAC State of Corruption and Election Betting Warning Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 209937,
+   "mtime": 1796851377,
+   "bucket": "evidence",
+   "kind": "media",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "crimeicacstateofcorruptionandelectionbettingwarningevidencesummary",
    "copyOf": null,
    "primary": true
   },
@@ -31246,6 +31633,22 @@
     "crime.5.3"
    ],
    "dupe": "crimeschooliesbashingremandthirteenchargedevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Crime/Media/Crime - Shen Yixin Foreign Interference Charges Evidence Summary.pdf",
+   "name": "Crime - Shen Yixin Foreign Interference Charges Evidence Summary",
+   "file": "Crime - Shen Yixin Foreign Interference Charges Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 207759,
+   "mtime": 1796851375,
+   "bucket": "evidence",
+   "kind": "media",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "crimeshenyixinforeigninterferencechargesevidencesummary",
    "copyOf": null,
    "primary": true
   },

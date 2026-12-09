@@ -14,6 +14,8 @@ document: Cases/Crime/Pratap v R [2026] NSWCCA 211 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Pratap v R [2026] NSWCCA 211 - Case Summary.pdf
 related: 
 added: 2026-12-10
+added_at: 2026-12-10 09:18
+updated_at: 2026-12-10 09:18
 ---
 
 Janesh Pratap was sentenced to 2 years 9 months for two offences of recklessly dealing with proceeds of crime, after fraudulent tax refunds reached his bank account.

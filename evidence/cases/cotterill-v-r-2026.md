@@ -14,6 +14,8 @@ document: Cases/Crime/Cotterill v R [2026] NSWCCA 212 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Cotterill v R [2026] NSWCCA 212 - Case Summary.pdf
 related: 
 added: 2026-12-10
+added_at: 2026-12-10 09:18
+updated_at: 2026-12-10 09:18
 ---
 
 Luke Cotterill, serving a long sentence for earlier offences, was sentenced to 5 years 9 months for a violent offence against another prisoner in 2017.

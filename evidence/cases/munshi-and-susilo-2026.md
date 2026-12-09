@@ -14,6 +14,8 @@ document: Cases/Family/Munshi & Susilo [2026] FedCFamC2F 1458 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Munshi & Susilo [2026] FedCFamC2F 1458 - Case Summary.pdf
 related: 
 added: 2026-12-10
+added_at: 2026-12-10 09:18
+updated_at: 2026-12-10 09:18
 ---
 
 A father sought care of his teenage son but did not file evidence. The case turned on a fair hearing and on the child's safety.

@@ -14,6 +14,8 @@ document: Cases/Family/Traverso & Traverso (No 3) [2026] FedCFamC2F 1642 - Case 
 document11: Cases/Year 11/Year 11 - Traverso & Traverso (No 3) [2026] FedCFamC2F 1642 - Case Summary.pdf
 related: 
 added: 2026-12-10
+added_at: 2026-12-10 09:18
+updated_at: 2026-12-10 09:18
 ---
 
 A father had court-ordered time with four children. He charged the mother with five contraventions of the orders over Christmas 2024 and a weekend in 2025.

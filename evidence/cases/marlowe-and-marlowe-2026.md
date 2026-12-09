@@ -14,6 +14,8 @@ document: Cases/Family/Marlowe & Marlowe [2026] FedCFamC2F 1656 - Case Summary.p
 document11: Cases/Year 11/Year 11 - Marlowe & Marlowe [2026] FedCFamC2F 1656 - Case Summary.pdf
 related: 
 added: 2026-12-10
+added_at: 2026-12-10 09:18
+updated_at: 2026-12-10 09:18
 ---
 
 Two unvaccinated Aboriginal children, aged 13 and 11, were the subject of a parenting dispute. The mother sought catch-up vaccination; the father opposed it on cultural, bodily-autonomy and health grounds.
