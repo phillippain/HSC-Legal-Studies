@@ -1,6 +1,888 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "days": [
+  {
+   "date": "2026-12-10",
+   "since": "2026-12-08",
+   "new": 40,
+   "updated": 1,
+   "groups": [
+    {
+     "key": "crime",
+     "label": "Crime",
+     "part": "HSC Core Part I",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "ridgers-parole-tasmania-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Child killer paroled at first chance: how Tasmanian parole works (ABC, 8 December 2026)",
+       "summary": "Daniel Ridgers, jailed for six years for the manslaughter of an infant, was paroled on 8 December 2026 when his three-year non-parole period ended, with monitoring and exclusion zones until 2029. Use it for how parole works and how victims' expectations are tested against rehabilitation; it is told largely from one side and involves a child's death, so handle it with care.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Post-sentencing considerations",
+        "The role of the victim in sentencing"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-ridgers-parole-tasmania-2026",
+       "document_url": "https://drive.google.com/file/d/15BGP8AD-P8GFpFkcOgbXI3yfJUMnA8eE/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-08/daniel-ridgers-release-prison-parole-dropping-shaking-baby-death/107472964"
+      },
+      {
+       "id": "nsw-mental-health-crisis-teams-000-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Mental health teams, not police, to answer some 000 crisis calls in NSW (ABC, 8 December 2026)",
+       "summary": "NSW named eight high-need areas where paramedic and nurse teams, not police, will answer many Triple Zero mental health calls, funded with more than $270 million over 10 years, after deaths and a police review found police the wrong default responder. Use it for police powers and alternatives to a criminal justice response; no start date has been given.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Police powers",
+        "Crime prevention: situational and social"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-nsw-mental-health-crisis-teams-000-2026",
+       "document_url": "https://drive.google.com/file/d/1uHcqC0FNbOSKLNWLBn2rZXvdwgBUE9bD/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-08/nsw-pilot-mental-health-workers-triple-zero-crisis-calls/107470682"
+      },
+      {
+       "id": "r-v-niulala-r-v-mahrousseh-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v Niulala; R v Mahrousseh [2026] NSWDC 446 — two sentences for a home invasion, shaped by disability and a deprived childhood",
+       "summary": "Two 19-year-olds who joined a violent home invasion were sentenced to 4 years and an aggregate 4 years 8 months, with different plea discounts and special circumstances, and with disability and a deprived childhood shaping the outcomes. Use it for sentencing factors and parity between co-offenders.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "The purposes of punishment",
+        "Types and aims of punishments"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-niulala-r-v-mahrousseh-2026",
+       "document_url": "https://drive.google.com/file/d/1d1vBoOk0Gy5ELfCd-9FdXXkIUUNxUWDM/view",
+       "document11_url": "https://drive.google.com/file/d/15hsg36b6E-OtWhB2gat8CoaK-aYVffgO/view",
+       "source": ""
+      },
+      {
+       "id": "safework-nsw-v-tss-sensitive-freight-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "SafeWork NSW v TSS Sensitive Freight Pty Ltd [2026] NSWIC 77 — a $645,000 fine after a workplace death",
+       "summary": "A logistics company that pleaded guilty to a Category 2 work health and safety offence after a worker died was fined $645,000 after a 25% discount from $860,000, with the new repeal of good character applied. Use it for corporate sentencing and the effect of recent sentencing reform.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "The purposes of punishment",
+        "Types and aims of punishments"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-safework-nsw-v-tss-sensitive-freight-2026",
+       "document_url": "https://drive.google.com/file/d/1lz1Xl7Cn2esNPwvliHRAAJK5nOD-hfJv/view",
+       "document11_url": "https://drive.google.com/file/d/1xBfC6b3BAuN2zYnnoSQd8cqkI-zTCc7X/view",
+       "source": ""
+      },
+      {
+       "id": "sydney-foreign-interference-arrest-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Sydney man charged over alleged dossiers for China's spy agency (ABC, 8 December 2026)",
+       "summary": "After an ASIO referral, the AFP charged a Sydney man with foreign interference and supporting a foreign intelligence agency, allegedly over dossiers on Hong Kong activists, with maximum penalties of 20 and 15 years. Use it for national security offences and investigation powers; the allegations are untested and he is presumed innocent.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Arrest and charge, summons, warrants",
+        "Categories of international crime"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-sydney-foreign-interference-arrest-2026",
+       "document_url": "https://drive.google.com/file/d/1uZ0lWtAsXdrOp7ul6TsvVnyxLGCdg-0x/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-08/afp-charges-suspected-chinese-spy-in-sydney/107473820"
+      },
+      {
+       "id": "cotterill-v-r-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Cotterill v R [2026] NSWCCA 212 — non-parole period cut for an in-prison offence",
+       "summary": "A man already serving 22 years was sentenced for a violent offence against another prisoner, and the Court of Criminal Appeal kept the head sentence but cut the non-parole period so he had more time on parole. Use it for sentencing for offences committed in custody and the structure of a sentence.",
+       "note": "",
+       "added": "2026-12-10",
+       "core_labels": [
+        "The purposes of punishment",
+        "Types and aims of punishments",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-cotterill-v-r-2026",
+       "document_url": null,
+       "document11_url": null,
+       "source": ""
+      },
+      {
+       "id": "forbes-v-r-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Forbes v R [2026] NSWCCA 213 — a stern aggregate sentence for drug supply and a firearm is not manifestly excessive",
+       "summary": "The Court of Criminal Appeal granted leave but dismissed an appeal against a 7-year aggregate sentence for drug supply and a firearm offence, finding it stern but not manifestly excessive. Use it for the ground of manifest excess and how appeal courts review sentences.",
+       "note": "",
+       "added": "2026-12-10",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "The purposes of punishment",
+        "Types and aims of punishments"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-forbes-v-r-2026",
+       "document_url": null,
+       "document11_url": null,
+       "source": ""
+      },
+      {
+       "id": "pratap-v-r-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Pratap v R [2026] NSWCCA 211 — resentencing after a factual error, and why parity did not give him an ICO",
+       "summary": "The sentencing judge wrongly believed Pratap was on an intensive correction order when he reoffended, so the sentence was cut to 2 years 3 months, but a co-offender's ICO did not mean he received one. Use it for factual error on sentence appeals and the limits of parity.",
+       "note": "",
+       "added": "2026-12-10",
+       "core_labels": [
+        "Appeals",
+        "Types and aims of punishments",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-pratap-v-r-2026",
+       "document_url": null,
+       "document11_url": null,
+       "source": ""
+      },
+      {
+       "id": "r-v-bright-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v Bright [2026] NSWDC 449 — a prison term served in the community after a deprived background and rehabilitation",
+       "summary": "For a low-range aggravated break and enter, a deprived upbringing and strong rehabilitation led the judge to impose two years' imprisonment served as an intensive correction order. Use it for alternatives to full-time custody and rehabilitation as a purpose of punishment.",
+       "note": "",
+       "added": "2026-12-10",
+       "core_labels": [
+        "The purposes of punishment",
+        "Types and aims of punishments",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-bright-2026",
+       "document_url": null,
+       "document11_url": null,
+       "source": ""
+      },
+      {
+       "id": "r-v-elmasri-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v Elmasri [2026] NSWDC 452 — dangerous driving guideline applied to a young offender",
+       "summary": "Applying the new Court of Criminal Appeal guideline, the judge set a 10-year aggregate sentence with a 6-year non-parole period for aggravated dangerous driving causing grievous bodily harm and failing to stop and assist. Use it for how guideline judgments shape sentencing for a young adult offender.",
+       "note": "",
+       "added": "2026-12-10",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "Types and aims of punishments",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-elmasri-2026",
+       "document_url": null,
+       "document11_url": null,
+       "source": ""
+      },
+      {
+       "id": "r-v-lyons-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v Lyons [2026] NSWLC 3 — aggregate sentence where disadvantage and disability lowered moral culpability",
+       "summary": "The Chief Magistrate accepted that autism, PTSD and childhood deprivation reduced moral culpability yet imposed an aggregate sentence of 2 years 8 months with a 1 year 10 month non-parole period for offences including a dangerous police pursuit. Use it for how disability and disadvantage affect sentencing without removing the need for deterrence.",
+       "note": "",
+       "added": "2026-12-10",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "Types and aims of punishments",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-lyons-2026",
+       "document_url": null,
+       "document11_url": null,
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "humanrights",
+     "label": "Human Rights",
+     "part": "HSC Core Part II",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "2203342-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2203342 (Refugee) [2026] ARTA 3000 — extortion by a small criminal group, refusal affirmed",
+       "summary": "A Brazilian man's extortion by a small criminal group was accepted, but the Tribunal found no real chance of harm on return because he could relocate about 1000 km away, and affirmed the refusal. Use it for internal relocation in refugee law.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "Addressing disputes through government…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2203342-refugee-2026",
+       "document_url": "https://drive.google.com/file/d/1FSbVYfHoPudHA-6dxgxkaq3vIDsOuoxF/view",
+       "document11_url": "https://drive.google.com/file/d/11G5vuJlg4MoL3H5FYMemdYgejFY6Kzrn/view",
+       "source": ""
+      },
+      {
+       "id": "2209697-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2209697 (Refugee) [2026] ARTA 2998 — sexuality and complementary protection, remitted",
+       "summary": "A woman raised in Malaysia who had never lived in the Philippines was not found to be a refugee, but faced a real risk of significant harm with no reasonable relocation, so complementary protection applied and the refusal was set aside. Use it for the difference between refugee and complementary protection and for claims based on sexuality.",
+       "note": "Content note: this item involves sexual offences. The summary describes the legal decision only.",
+       "added": "2026-12-09",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "Addressing disputes through government…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2209697-refugee-2026",
+       "document_url": "https://drive.google.com/file/d/1LnhqYUSQgu72K1etyY23uGzdhQJWqbTb/view",
+       "document11_url": "https://drive.google.com/file/d/14jI2LTfqEwCqDAIS4P0h6hgqchoel-BR/view",
+       "source": ""
+      },
+      {
+       "id": "2209738-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2209738 (Refugee) [2026] ARTA 3001 — child, corporal punishment and complementary protection",
+       "summary": "A child from Thailand was not a refugee because no Convention reason applied, but a real risk of corporal punishment in institutional care was significant harm, so the refusal was set aside and remitted. Use it for complementary protection and children's rights.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "Addressing disputes through government…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2209738-refugee-2026",
+       "document_url": "https://drive.google.com/file/d/1ZYqo0H9iWz-I_thSKQd_nipOwTIuROgS/view",
+       "document11_url": "https://drive.google.com/file/d/1Y9aNhkbhBPmvmIz5rKJL9piqZhYUA1l1/view",
+       "source": ""
+      },
+      {
+       "id": "2216688-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2216688 (Refugee) [2026] ARTA 3002 — religious persecution, banned Buddhist group in China",
+       "summary": "Two followers of a Buddhist group banned in China were found credible and at real risk of arrest and detention for their religion, so the refusals were set aside with a direction that they meet the refugee definition. Use it for religious persecution and the Tribunal's power to direct a result.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "Addressing disputes through government…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2216688-refugee-2026",
+       "document_url": "https://drive.google.com/file/d/189u83In2Bmsy5_cfsv2Cr9XvnAIURFnP/view",
+       "document11_url": "https://drive.google.com/file/d/1crHzwjVp01-RdFna3Jyvm6H1XwbmpNwD/view",
+       "source": ""
+      },
+      {
+       "id": "2449943-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2449943 (Refugee) [2026] ARTA 3005 — claims tested and rejected, political and religious fears",
+       "summary": "A Chinese man who feared arrest over several matters and later his Christian faith had his claims tested and rejected, with no real chance of serious harm found and the refusal affirmed. Use it for how shifting claims are tested.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "Addressing disputes through government…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2449943-refugee-2026",
+       "document_url": "https://drive.google.com/file/d/1-nfft1jpISbeL5oaLix2u-3KX2axeW6n/view",
+       "document11_url": "https://drive.google.com/file/d/1nWjpQwk-5tuFjDg7t5zhdLBgCg3r9WtM/view",
+       "source": ""
+      },
+      {
+       "id": "free-speech-referendum-minns-response-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Minns warns a free speech referendum could undo post-Bondi laws (ABC, 8 December 2026)",
+       "summary": "One Nation proposes a free speech referendum, and NSW Premier Minns warned an entrenched right could undo post-Bondi hate and vilification laws, noting Australia has only an implied freedom of political communication. Use it for rights protection, referendums and balancing free expression against hate laws.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "The role of the Constitution",
+        "A Charter of Rights"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-free-speech-referendum-minns-response-2026",
+       "document_url": "https://drive.google.com/file/d/1fzMNrol8bkfWJFQIf_Lv9nsfafIbQD2i/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-08/federal-politics-live-blog-andrew-charlton-cgt/107472796"
+      },
+      {
+       "id": "social-media-ban-teens-still-scrolling-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "One year into the social media ban, most teens are still scrolling (The Conversation, 8 December 2026)",
+       "summary": "A year after the under-16 social media restrictions took effect, a study of 136 teens found 91% reported no change in use and only 44% were asked to verify their age. Use it for the effectiveness of law in changing behaviour, noting it is a small, mostly NSW sample.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "The role of statute law"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-social-media-ban-teens-still-scrolling-2026",
+       "document_url": "https://drive.google.com/file/d/1SIOBy9nqCJRgfxFvNgl0uc4L64wi0VId/view",
+       "document11_url": null,
+       "source": "https://theconversation.com/one-year-into-australias-social-media-ban-a-new-study-suggests-most-teens-are-still-scrolling-296931"
+      },
+      {
+       "id": "social-media-ban-online-harms-decline-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Online harms to children fall a year into the under-16 social media ban (ABC, 8 December 2026)",
+       "summary": "Australian Institute of Criminology parent-survey data found online bullying of children fell from 16.2% to 11.7% after the ban, though parent reports cannot prove cause and 81.5% of under-16s still used social media. Use it with the companion study to judge the ban's effectiveness; a High Court challenge is pending.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "The role of statute law"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-social-media-ban-online-harms-decline-2026",
+       "document_url": "https://drive.google.com/file/d/1tbovR5RTA2CCRY-94WMjp5q0qgHiCWF4/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-08/social-media-ban-linked-to-lower-online-harms/107477334"
+      },
+      {
+       "id": "post-partum-psychosis-help-seeking-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Women with post-partum psychosis are too often dismissed when they seek help (The Conversation, 9 December 2026)",
+       "summary": "A Flinders University study of 15 women found a median of seven health contacts before post-partum psychosis was diagnosed, showing the gap between the right to health and access in practice. Use it for health rights and access to services, noting the small qualitative sample and that law is not mentioned expressly.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "Formal statements of human rights"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-post-partum-psychosis-help-seeking-2026",
+       "document_url": "https://drive.google.com/file/d/1ZtSVBmRjyIDrvUDwaPG5eifg2v4XuRUh/view",
+       "document11_url": null,
+       "source": "https://theconversation.com/women-with-post-partum-psychosis-are-too-often-dismissed-when-they-seek-help-296916"
+      },
+      {
+       "id": "first-nations-racism-hate-inquiry-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "National inquiry into anti-First Nations racism and hate to report (ABC, 8 December 2026)",
+       "summary": "The card now reports the inquiry's final report, in which the Joint Standing Committee made 34 recommendations, including a funded national truth-telling process and treating anti-Indigenous extremism as a national security issue, while Senator Thorpe's dissent added 27 more. It now shows the inquiry's outcome, though recommendations are not binding law and the update relies on news reports of the report.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "The role of statute law"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-first-nations-racism-hate-inquiry-2026",
+       "document_url": "https://drive.google.com/file/d/1eXQTUiBjwL-m5UK3L1w1YHUUGVTS3mdi/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-08/national-inquiry-racism-violence-targeting-first-nations-report/107460072"
+      }
+     ]
+    },
+    {
+     "key": "family",
+     "label": "Family",
+     "part": "HSC Option 3",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "overseas-birth-certificate-parentage-change-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Overseas birth certificates lose the parentage presumption from 9 December (SB Family Lawyers, 9 November 2026)",
+       "summary": "From 9 December 2026 overseas birth registers no longer trigger Family Law Act parentage presumptions, except in maintenance cases, which affects children born through overseas surrogacy. Use it for how a regulation change alters legal parentage, noting proceedings filed up to 8 December keep the old rule.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Surrogacy and birth technologies",
+        "Legal rights and obligations of parents…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-overseas-birth-certificate-parentage-change-2026",
+       "document_url": "https://drive.google.com/file/d/1ul08c7IH4v_-ZOwkYqAtTLm_KKPv7ImE/view",
+       "document11_url": null,
+       "source": "https://sbfamilylawyers.com.au/overseas-birth-certificates-legal-parentage/"
+      },
+      {
+       "id": "family-violence-emerging-lawyers-program-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Regional family violence victims turned away as community lawyers run short (ABC, 8 December 2026)",
+       "summary": "Women's Legal Service Victoria's Emerging Lawyers Program trains community lawyers, but regional victim-survivors are still turned away, with East Gippsland recording 4,637 family incidents per 100,000 people against a state average of 1,504. Use it for access to legal protection, noting it doubles as a funding bid.",
+       "note": "Content note: this item involves family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Dealing with domestic violence",
+        "The role of non-government organisations"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-family-violence-emerging-lawyers-program-2026",
+       "document_url": "https://drive.google.com/file/d/1W1XN6-lFxN63Omf0ykYiHI559_kZo0r6/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-08/domestic-violence-legal-program-emerging-lawyers-program/107446346"
+      },
+      {
+       "id": "marlowe-and-marlowe-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Marlowe & Marlowe [2026] FedCFamC2F 1656 — a parenting dispute over catch-up vaccination for two Aboriginal children",
+       "summary": "After a final hearing the court preferred the specialist's evidence, found culture was not impaired and ordered catch-up vaccination for two Aboriginal children as in their best interests. Use it for how best interests, culture and expert evidence are weighed in parenting decisions.",
+       "note": "",
+       "added": "2026-12-10",
+       "core_labels": [
+        "Legal consequences of separation",
+        "The changing nature of parental respons…",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-marlowe-and-marlowe-2026",
+       "document_url": null,
+       "document11_url": null,
+       "source": ""
+      },
+      {
+       "id": "munshi-and-susilo-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Munshi & Susilo [2026] FedCFamC2F 1458 — an undefended parenting hearing after serious family violence",
+       "summary": "The judge refused a self-represented father's adjournment, still tested the evidence on best interests and gave the mother sole parental responsibility with the father's time reserved, after serious family violence. Use it for fair process in undefended hearings and the priority of a child's safety.",
+       "note": "Content note: this item involves family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-12-10",
+       "core_labels": [
+        "Legal consequences of separation",
+        "Dealing with domestic violence",
+        "Principles of procedural fairness"
+       ],
+       "also": [
+        "investigating"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-munshi-and-susilo-2026",
+       "document_url": null,
+       "document11_url": null,
+       "source": ""
+      },
+      {
+       "id": "traverso-and-traverso-no-3-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Traverso & Traverso (No 3) [2026] FedCFamC2F 1642 — contravention of parenting orders and reasonable excuse",
+       "summary": "A father charged five contraventions of parenting orders and all were proved, but four were excused as reasonable excuse, with make-up time ordered and sanctions deferred. Use it for how courts treat breaches of parenting orders, noting the decision is only partly final.",
+       "note": "",
+       "added": "2026-12-10",
+       "core_labels": [
+        "Legal consequences of separation",
+        "The roles of courts and dispute resolut…",
+        "The burden and standard of proof in civ…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-traverso-and-traverso-no-3-2026",
+       "document_url": null,
+       "document11_url": null,
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "shelter",
+     "label": "Shelter",
+     "part": "HSC Option 5",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "brisbane-2032-olympics-housing-displacement-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Approvals surge near Brisbane 2032 sites as homelessness rises 36% (ABC, 8 December 2026)",
+       "summary": "An AHURI report warns the Brisbane 2032 Games may already be pushing low-income renters out, with homelessness service clients up 36% and boarding house beds lost. Use it for how major events affect housing access, noting the report says the Games may be a catalyst and not a proven cause.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Homelessness",
+        "Affordability"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-brisbane-2032-olympics-housing-displacement-2026",
+       "document_url": "https://drive.google.com/file/d/1_rRm0x1HoO1LBZQn1DY9MvJhhS_beOs2/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-08/housing-ahead-of-olympics-brisbane-2032/107471750"
+      },
+      {
+       "id": "bank-mortgage-markup-research-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Banks mark up the average mortgage by $8,000 a year, research says (The Conversation, 7 December 2026)",
+       "summary": "Research on home loans from 1998 to 2025 finds variable rates sit about one percentage point above what costs justify, and no law limits a bank's margin. Use it for whether credit law protects purchasers, noting these are the authors' estimates.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Purchasing",
+        "Affordability"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-bank-mortgage-markup-research-2026",
+       "document_url": "https://drive.google.com/file/d/1JYv3ZYNmyPT6ZucXkLAy0FufSpKNnTsz/view",
+       "document11_url": null,
+       "source": "https://theconversation.com/australian-banks-are-marking-up-the-average-mortgage-repayment-by-8-000-a-year-new-research-296291"
+      },
+      {
+       "id": "aged-care-deposit-refunds-after-death-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Getting an aged care deposit back after a resident dies (The Conversation, 1 December 2026)",
+       "summary": "Refunding a refundable accommodation deposit after a resident dies is a legal duty with a 14-day deadline and interest, but retention, probate delays and undocumented family contributions can stall what families receive. Use it for consumer rights in aged care accommodation.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Securing other types of shelter",
+        "Types of shelter"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-aged-care-deposit-refunds-after-death-2026",
+       "document_url": "https://drive.google.com/file/d/1r93rUzFHOBMMz84j6coz5XxvqkLBMLdd/view",
+       "document11_url": null,
+       "source": "https://theconversation.com/when-a-family-member-dies-in-aged-care-how-do-you-get-money-back-on-the-deposit-295448"
+      },
+      {
+       "id": "rental-stress-cgt-changes-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Renters squeezed as Labor defends capital gains tax overhaul (ABC, 8 December 2026)",
+       "summary": "NSW limits rent rises and bans no-grounds evictions and the Commonwealth has cut investor tax concessions, yet rents rose 49.4% in five years and the median rent takes about a third of household income. Use it for judging whether law reform improves access to affordable shelter.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Affordability",
+        "Leasing"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-rental-stress-cgt-changes-2026",
+       "document_url": "https://drive.google.com/file/d/1etzw725HPHLPBqpSOPE_3EoZnxw88kFe/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-08/2026-australia-housing-market-wrap-mortgage-rental-pain/107442332"
+      },
+      {
+       "id": "residential-aged-care-costs-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Residential aged care can cost $100,000 a year under new fee rules (The Conversation, 27 November 2026)",
+       "summary": "The Aged Care Act 2024 shifts more costs onto new residents who can afford them while government still funds low-means residents, with basic fees and contributions reaching up to $73,193 a year. Use it for whether government provides shelter or regulates a user-pays market, noting these are maximums.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Obligation to provide shelter",
+        "Securing other types of shelter"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-residential-aged-care-costs-2026",
+       "document_url": "https://drive.google.com/file/d/1dLaS5lCvLNqwyyp7arM4PuigIfc6LK9w/view",
+       "document11_url": null,
+       "source": "https://theconversation.com/residential-aged-care-can-cost-100-000-a-year-heres-why-and-how-to-try-before-you-buy-295250"
+      },
+      {
+       "id": "support-at-home-senate-inquiry-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Support at Home one year on: long waits for in-home aged care (The Conversation, 25 November 2026)",
+       "summary": "The Aged Care Act 2024 promises care when needed, yet about 107,000 people were waiting for an in-home care place in mid-2026, with an average wait of 306 days. Use it for the gap between stated rights and access to ageing in place.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Obligation to provide shelter",
+        "The role of government organisations"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-support-at-home-senate-inquiry-2026",
+       "document_url": "https://drive.google.com/file/d/1_Ug3CnrP_A5qafw1Y15FLM6Lu7KUmlM7/view",
+       "document11_url": null,
+       "source": "https://theconversation.com/is-australias-new-aged-care-at-home-program-actually-delivering-better-care-296917"
+      }
+     ]
+    },
+    {
+     "key": "disputes",
+     "label": "Disputes under the law",
+     "part": "Year 11 (Preliminary) Focus area 2",
+     "course": "preliminary",
+     "items": [
+      {
+       "id": "2504123-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2504123 (Refugee) [2026] ARTA 2999 — a stateless child joins his mother's protection visa claim",
+       "summary": "A stateless child born in Australia made no claims of his own, but because his mother held a protection visa he met the family unit test, and the Tribunal set aside the refusal and remitted it. Use it for family unity in protection law.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2504123-refugee-2026",
+       "document_url": "https://drive.google.com/file/d/1lmAr1U6BlQc_xUCHZJEVPkgXzHTpV4R4/view",
+       "document11_url": "https://drive.google.com/file/d/1i-BP67t_80g4oVBUCbl8Of83b-GmiPSb/view",
+       "source": ""
+      },
+      {
+       "id": "juv24-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "JUV24 v Minister for Immigration and Citizenship [2026] FCA 1873 — an injunction against removal refused",
+       "summary": "A detained man asked the court to stop his removal while seeking more time to appeal, but with no prima facie case the injunction was refused even though the balance of convenience was even or slightly his. Use it for the tests for an injunction.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Addressing disputes through government…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-juv24-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1eE5v2Y049WGiWDmyC2iNmpI50MosVCBf/view",
+       "source": ""
+      },
+      {
+       "id": "kim-v-wonder-pool-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Kim v Wonder Pool Company Pty Ltd [2026] NSWCATCD 161 — an unapproved pool and a $268,137.15 order",
+       "summary": "A pool and landscaping were built without council approval and ordered demolished, and NCAT found breach of contract and statutory warranties and ordered $268,137.15 jointly against the company and two directors. Use it for consumer protection and tribunal dispute resolution in a building dispute.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Elements of civil law",
+        "Procedures in NSW tribunals and civil c…",
+        "Types and aims of remedies"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-kim-v-wonder-pool-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1XWJmh28OCPdwJhGIM6-jxMJDKFZHpeUo/view",
+       "source": ""
+      },
+      {
+       "id": "korat-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Korat v Minister for Immigration and Citizenship [2026] FCAFC 158 — did the Tribunal weigh rehabilitation?",
+       "summary": "A man whose visa was mandatorily cancelled argued the Tribunal ignored his rehabilitation, but the Full Federal Court held it considered rehabilitation and dismissed his appeal with costs. Use it for the limits of judicial review.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-korat-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1viws-O7D6LGYA71oU2igZPj_cLVFYc3Z/view",
+       "source": ""
+      },
+      {
+       "id": "longa-migration-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Longa and Minister for Immigration and Citizenship (Migration) [2026] ARTA 2994 — community safety outweighs family ties",
+       "summary": "A man who arrived as a refugee child lost his visa after serious offences, and the Tribunal weighed family ties and hardship against community safety and affirmed the refusal to revoke. Use it for balancing competing considerations in character cancellations.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…",
+        "Reasons individuals and groups have dis…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-longa-migration-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1fYYaY3Bw58beyF_3Eza-IoJy7kh92tOB/view",
+       "source": ""
+      },
+      {
+       "id": "patel-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Patel v Minister for Immigration and Citizenship [2026] FCA 1902 — a refused student visa and no legal error",
+       "summary": "A student visa was refused because the applicant was not a genuine temporary entrant, and her five appeal grounds mostly attacked the weight of evidence, so no jurisdictional error was found and the appeal was dismissed. Use it for the line between merits and legality.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…",
+        "Principles of procedural fairness"
+       ],
+       "also": [
+        "investigating"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-patel-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1zV-deaSXOCAdQsihr718VcKCp2iFBg7F/view",
+       "source": ""
+      },
+      {
+       "id": "wihongi-lim-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Wihongi-Lim v Minister for Immigration and Citizenship [2026] FCAFC 160 — a Minister's visa cancellation held rational",
+       "summary": "The Minister overturned a Tribunal decision and cancelled a visa after a violent offence, and the Full Federal Court held his finding of a risk of reoffending rested on evidence and not intuition. Use it for ministerial discretion and rationality review.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Reasons individuals and groups have dis…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-wihongi-lim-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1tor_JveCs45f_0U2geZF7-gWd4Mo9-qy/view",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "experiences",
+     "label": "Experiences with the law",
+     "part": "Year 11 (Preliminary) Focus area 4",
+     "course": "preliminary",
+     "items": [
+      {
+       "id": "offshore-processing-25-years-europe-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Offshore processing at 25: Australia's model and Europe's copy (AFP, 7 December 2026)",
+       "summary": "Australia's Migration Act requires boat arrivals to be taken offshore and the High Court has upheld it, yet UN committees found arbitrary detention and torture, and Europe is now copying the model. Use it for how domestic law and international obligations conflict, noting several figures are unsourced.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Protection under domestic and internati…",
+        "Barriers to achieving justice"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-offshore-processing-25-years-europe-2026",
+       "document_url": "https://drive.google.com/file/d/1v2djQmJurMGMOtFQKIyYQjIRBgWaYp8_/view",
+       "document11_url": null,
+       "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/07/australia039s-offshore-processing-of-asylum-seekers-explained"
+      },
+      {
+       "id": "bulmer-farms-palm-underpayment-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Vegetable grower admits underpaying 28 PALM workers over $640,000 (ABC, 8 December 2026)",
+       "summary": "The Fair Work Ombudsman took Bulmer Farms to court for underpaying 28 Pacific and Timorese PALM workers over four years, with the company admitting 18 breaches and the regulator seeking a penalty of about $500,000. Use it for how regulators enforce migrant workers' rights when workers may fear complaining.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Contact with legal processes",
+        "Protection under domestic and internati…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-bulmer-farms-palm-underpayment-2026",
+       "document_url": "https://drive.google.com/file/d/17qYmim1Hzl57GADrEBC22pnxekdghsy4/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-08/bulmers-admits-to-underpaying-migrant-vegetable-workers/107469056"
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-08",
    "since": "2026-12-07",
