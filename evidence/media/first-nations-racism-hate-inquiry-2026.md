@@ -15,7 +15,7 @@ source: https://www.abc.net.au/news/2026-12-08/national-inquiry-racism-violence-
 related: hate-speech-laws-zero-charges-paterson-2026, hate-crimes-reform-2025-cth-and-nsw
 added: 2026-12-08
 added_at: 2026-12-08 09:34
-updated_at: 2026-12-08 09:34
+updated_at: 2026-12-09 14:33
 ---
 
 The inquiry was prompted by a WA Invasion Day incident. 54% of First Peoples experienced racism in six months (2024); 136 submissions were made. Offences linked to a prohibited hate group carry up to 15 years.
@@ -27,6 +27,10 @@ The inquiry was prompted by a WA Invasion Day incident. 54% of First Peoples exp
 | Prohibited hate group laws (up to 15 years) | Attacks rarely charged as hate crimes |
 | Racial Discrimination Act | Civil, complaint-based |
 
+## Update: final report released (ABC, 8 December 2026)
+
+A [class summary](https://drive.google.com/file/d/1tTF20bDcbgG4KWJiZ3e7XncW26sTnIzT/view) of the report's release: the Joint Standing Committee on Aboriginal and Torres Strait Islander Affairs (chaired by Senator Jana Stewart) made 34 recommendations, including a funded national truth-telling process and treating anti-Indigenous extremism as a national security issue. Senator Lidia Thorpe's dissent added 27 more, including a positive duty to eliminate racial discrimination under the RDA. The inquiry received 700+ submissions; the Minister announced $5m for security at First Nations events. Recommendations are not binding law.
+
 ## Use it for
 
 - **hr.3.1** — First Nations rights.
@@ -34,4 +38,4 @@ The inquiry was prompted by a WA Invasion Day incident. 54% of First Peoples exp
 
 ## Caution
 
-Report pending when written.
+The first summary was written before the report was released; the update relies on news reports of the report (the report itself was not retrieved).
