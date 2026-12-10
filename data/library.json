@@ -8635,6 +8635,20 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - Hamzy v R [2026] NSWCCA 200 - Case Summary.pdf",
+   "name": "Year 11 - Hamzy v R [2026] NSWCCA 200 - Case Summary",
+   "file": "Year 11 - Hamzy v R [2026] NSWCCA 200 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 272014,
+   "mtime": 1796943838,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11hamzyvr2026nswcca200casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - Han and Minister for Immigration and Citizenship (Citizenship) [2026] ARTA 2747 - Case Summary.pdf",
    "name": "Year 11 - Han and Minister for Immigration and Citizenship (Citizenship) [2026] ARTA 2747 - Case Summary",
    "file": "Year 11 - Han and Minister for Immigration and Citizenship (Citizenship) [2026] ARTA 2747 - Case Summary.pdf",
@@ -17907,6 +17921,22 @@
     "crime.4.8"
    ],
    "dupe": "hamzyvcommissionerofcorrectiveservices2026nswca140casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Crime/Hamzy v R [2026] NSWCCA 200 - Case Summary.pdf",
+   "name": "Hamzy v R [2026] NSWCCA 200 - Case Summary",
+   "file": "Hamzy v R [2026] NSWCCA 200 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 305624,
+   "mtime": 1796943837,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "hamzyvr2026nswcca200casesummary",
    "copyOf": null,
    "primary": true
   },
