@@ -1,6 +1,317 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "days": [
+  {
+   "date": "2026-12-11",
+   "since": "2026-12-10",
+   "new": 14,
+   "updated": 0,
+   "groups": [
+    {
+     "key": "crime",
+     "label": "Crime",
+     "part": "HSC Core Part I",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "hamzy-v-r-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Hamzy v R [2026] NSWCCA 200 — leave to appeal 11 years out of time refused",
+       "summary": "A prisoner filed a Notice of Appeal 11 years 3 months late against 2013 drug and detention convictions and sentences, and the Court of Criminal Appeal refused leave because of unexplained delay, prejudice to the Crown and no arguable merit. Use it for time limits on appeals and the finality of convictions; it is a leave decision and not a ruling on the appeal.",
+       "note": "",
+       "added": "2026-12-11",
+       "core_labels": [
+        "Appeals",
+        "Pleas, charge negotiation",
+        "Factors affecting a sentencing decision"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-hamzy-v-r-2026",
+       "document_url": "https://drive.google.com/file/d/1lgS0Nh7g5Hm54Hh0lDUvIgyGCAZ_bZph/view",
+       "document11_url": "https://drive.google.com/file/d/1Gro4T9EDNBSBdDZ2pgm4z4biaIL-KZh2/view",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "family",
+     "label": "Family",
+     "part": "HSC Option 3",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "adoption-of-two-siblings-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Adoption of Two Siblings [2026] NSWSC 1637 — adoption ordered without the birth parents' consent",
+       "summary": "The Supreme Court found restoration unsafe and adoption clearly preferable to foster care or guardianship, dispensed with the birth parents' consent and registered a plan for six family visits a year for two young children. Use it for child protection and how the court balances permanency against the birth family's rights; the case is anonymised and sensitive.",
+       "note": "",
+       "added": "2026-12-11",
+       "core_labels": [
+        "Adoption",
+        "Care and protection of children",
+        "The need for protection under the law"
+       ],
+       "also": [
+        "experiences"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-adoption-of-two-siblings-2026",
+       "document_url": "https://drive.google.com/file/d/1C6cuCodFosiLRfS8oVgjVVJp8U6cmgzG/view",
+       "document11_url": "https://drive.google.com/file/d/1uPAN6c4-EfDLg1UMtMaCm5-jFdIp1kDm/view",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "disputes",
+     "label": "Disputes under the law",
+     "part": "Year 11 (Preliminary) Focus area 2",
+     "course": "preliminary",
+     "items": [
+      {
+       "id": "2303566-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2303566 (Refugee) [2026] ARTA 3066 — not a refugee, but moving was unreasonable",
+       "summary": "A frail Syrian Christian with dementia was not a refugee because the risk was not countrywide, but the Tribunal found he met complementary protection because relocating was unreasonable, and remitted the case. Use it for internal relocation and the difference between refugee and complementary protection.",
+       "note": "",
+       "added": "2026-12-11",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Reasons individuals and groups have dis…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2303566-refugee-2026",
+       "document_url": "https://drive.google.com/file/d/1mjVWGk1uvuSRxlF2Yf0HykObu3c40eAM/view",
+       "document11_url": "https://drive.google.com/file/d/10AejBvKn5Y100jwQh0CSrf4PYIDuSH_L/view",
+       "source": ""
+      },
+      {
+       "id": "2511809-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2511809 (Refugee) [2026] ARTA 3070 — a Jehovah's Witness who cannot be expected to hide his faith",
+       "summary": "After two hearings and a church witness, the Tribunal accepted a Jehovah's Witness from China was genuine, relied on DFAT country information and remitted with a direction that he is a refugee. Use it for religious persecution and the principle that a person cannot be expected to hide their faith.",
+       "note": "",
+       "added": "2026-12-11",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Reasons individuals and groups have dis…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2511809-refugee-2026",
+       "document_url": "https://drive.google.com/file/d/1sh0U3m3Fw-bdfNMp3NOT8Kf8eYJK_UWK/view",
+       "document11_url": "https://drive.google.com/file/d/14c6ttcsoozFh-uIfGAx_gzgIM8MVGCS4/view",
+       "source": ""
+      },
+      {
+       "id": "2517346-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2517346 (Refugee) [2026] ARTA 3067 — decided on the papers with no evidence to back the claims",
+       "summary": "A father and teenage son from China asked for no hearing, and with no letters, photographs, witness or medical evidence the Tribunal did not accept the claimed events and affirmed the refusal. Use it for the importance of evidence in review decided on the papers.",
+       "note": "",
+       "added": "2026-12-11",
+       "core_labels": [
+        "Addressing disputes through government…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2517346-refugee-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1Hj7ZQGyt6FChjHRoAtWxujdDKQ3KC-GF/view",
+       "source": ""
+      },
+      {
+       "id": "2612103-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2612103 (Refugee) [2026] ARTA 3068 — a money lender claim the Tribunal did not believe",
+       "summary": "A man from China claimed threats from a money lender, but with no documents, a shifting account and a 20-month delay in applying, the Tribunal did not believe him and affirmed the refusal. Use it for how credibility is assessed.",
+       "note": "",
+       "added": "2026-12-11",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2612103-refugee-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1tcjpaqKlv0aZtU2-pAh3sFpzCgEaG_c1/view",
+       "source": ""
+      },
+      {
+       "id": "cbq17-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "CBQ17 v Minister for Immigration and Citizenship [2026] FCA 1921 — judicial review tests legality, not compassion",
+       "summary": "An unrepresented protection visa applicant lost his appeal because the Federal Court checks whether the law was followed, cannot substitute its own visa decision, and compassion alone is not a legal ground. Use it for the limits of judicial review.",
+       "note": "",
+       "added": "2026-12-11",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-cbq17-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1sJEwT6oV5mkxcexCrCpVVWnIWS5B920l/view",
+       "source": ""
+      },
+      {
+       "id": "ddo19-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "DDO19 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2430 — a protection visa refusal quashed",
+       "summary": "The Tribunal treated a return trip as showing no genuine fear and did not assess the chance of future harm, so the court found jurisdictional error, quashed the refusal and sent it back. Use it for jurisdictional error; he has no visa and the Tribunal may decide again.",
+       "note": "",
+       "added": "2026-12-11",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-ddo19-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1nqBxdHLPstvADGvfXN796ZoxRgIC6VOo/view",
+       "source": ""
+      },
+      {
+       "id": "ejy20-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "EJY20 v Minister for Immigration and Citizenship [2026] FCA 1925 — ten months' delay and a fair hearing",
+       "summary": "A Tribunal took about ten months to decide, which the court called unacceptable, but delay makes a decision unfair only where credibility findings rest mainly on demeanour, so the appeals were dismissed. Use it for procedural fairness and delay.",
+       "note": "",
+       "added": "2026-12-11",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Principles of procedural fairness",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [
+        "investigating"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-ejy20-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1OUCKLKMt6xtT8LBia3SIGkWLL6fFvc_m/view",
+       "source": ""
+      },
+      {
+       "id": "kts24-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "KTS24 v Minister for Immigration and Citizenship [2026] FCA 1922 — an appeal on a protection visa refusal",
+       "summary": "A self-represented man appealed the dismissal of his judicial review of a protection visa refusal, and the Federal Court found no error, refused new claims and dismissed the appeal. Use it for the scope of appeals in judicial review.",
+       "note": "",
+       "added": "2026-12-11",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…",
+        "Principles of procedural fairness"
+       ],
+       "also": [
+        "investigating"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-kts24-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1XM621D06DVGn6CKIhIzjvaPa-WU-rI7Y/view",
+       "source": ""
+      },
+      {
+       "id": "leeton-aerial-ag-v-hardy-irrigation-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Leeton Aerial Ag Pty Ltd v Hardy Irrigation Pty Ltd [2026] NSWCA 266 — proving cause by inference",
+       "summary": "A cotton farm's crops were damaged after aerial spraying, and the Court of Appeal upheld a $673,518.14 award, finding the damage pattern made the contractors' spray the more probable cause. Use it for proving causation by inference on the balance of probabilities.",
+       "note": "",
+       "added": "2026-12-11",
+       "core_labels": [
+        "Elements of civil law",
+        "The burden and standard of proof in civ…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-leeton-aerial-ag-v-hardy-irrigation-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1OtcsdYOgSkNQ8_vWo7RMIRapNCWrRD04/view",
+       "source": ""
+      },
+      {
+       "id": "nguyen-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Nguyen v Minister for Immigration and Citizenship [2026] HCA 53 — a visa refused on a wrong reading of the rules",
+       "summary": "A business investor's visa was refused because her investments lost value, but the High Court held the rules require the amounts to be invested and held, not kept at value, and quashed the refusal. Use it for statutory interpretation and judicial review in the High Court.",
+       "note": "",
+       "added": "2026-12-11",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Reasons individuals and groups have dis…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-nguyen-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/15J1PkpqU6Jl7ihYuc4kqUAvgj6285ntc/view",
+       "source": ""
+      },
+      {
+       "id": "ye-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Ye v Minister for Immigration and Citizenship [2026] FedCFamC2G 2424 — a partner visa refusal sent back",
+       "summary": "The Tribunal disbelieved that a marriage was genuine, but the court found several credibility reasons illogical or based on misrecorded evidence, quashed the decision and sent it back. Use it for jurisdictional error in credibility findings; the court did not decide the marriage was genuine.",
+       "note": "",
+       "added": "2026-12-11",
+       "core_labels": [
+        "The purpose and characteristics of admi…",
+        "Addressing disputes through government…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-ye-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/12sxNSrLeAkoH-YZuGZ5jda6TULzDb0RN/view",
+       "source": ""
+      },
+      {
+       "id": "yesuf-v-minister-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Yesuf v Minister for Home Affairs [2026] HCA 52 — a refusal using information she was never shown",
+       "summary": "A partner visa was refused using travel records the applicant never saw, and the Minister conceded error so the High Court quashed the refusal, but would not order her children's visas decided first. Use it for procedural fairness and the limits of remedies.",
+       "note": "",
+       "added": "2026-12-11",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…",
+        "Principles of procedural fairness"
+       ],
+       "also": [
+        "investigating"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-yesuf-v-minister-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1KYrxZAbEMLOvW_peeTgDqS4KWqCXzClC/view",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-10",
    "since": "2026-12-08",
