@@ -4,83 +4,9 @@
   {
    "date": "2026-12-14",
    "since": "2026-12-11",
-   "new": 24,
-   "updated": 0,
+   "new": 28,
+   "updated": 7,
    "groups": [
-    {
-     "key": "crime",
-     "label": "Crime",
-     "part": "HSC Core Part I",
-     "course": "hsc",
-     "items": [
-      {
-       "id": "conway-v-r-2026",
-       "status": "new",
-       "type": "case",
-       "type_label": "Case law",
-       "title": "Conway v R [2026] NSWCCA 214 — new mental health evidence refused on a sentence appeal",
-       "summary": "Conway, sentenced to 11 years for manslaughter by gross criminal negligence, sought to appeal on childhood abuse and PTSD evidence, and although time and leave were granted the Court of Criminal Appeal dismissed the appeal because the evidence was not fresh. Use it for the limits of new evidence on sentence appeals; it is a final appellate decision on sentence and not a retrial.",
-       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
-       "added": "2026-12-14",
-       "core_labels": [
-        "Factors affecting a sentencing decision",
-        "Procedures in NSW criminal courts, incl…",
-        "Types and aims of punishments"
-       ],
-       "also": [
-        "Disputes under the law"
-       ],
-       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-conway-v-r-2026",
-       "document_url": "https://drive.google.com/file/d/10fY9tI9mPHEPr-_72LRCUBMCDdrBLWfK/view",
-       "document11_url": "https://drive.google.com/file/d/11aN3cTfZ5R6FuqHPUaepN6FJ2O1QXu1C/view",
-       "source": ""
-      },
-      {
-       "id": "r-v-anssi-paatero-no-2-2026",
-       "status": "new",
-       "type": "case",
-       "type_label": "Case law",
-       "title": "R v Anssi Paatero (No 2) [2026] NSWDC 463 — withdrawing a guilty plea before sentence",
-       "summary": "Paatero pleaded guilty hours after an adverse evidence ruling and then sought to withdraw the plea, and because his legal advice was incomplete and partly wrong the court set the plea aside, with considerable reservation. Use it for the right to a fair trial and when a guilty plea can be withdrawn; it is a procedural ruling and not a finding of guilt, and involves a sexual offence charge.",
-       "note": "Content note: this item involves sexual offences. The summary describes the legal decision only.",
-       "added": "2026-12-14",
-       "core_labels": [
-        "Pleas, charge negotiation",
-        "Procedures in NSW criminal courts, incl…",
-        "Key concepts of justice illustrated thr…"
-       ],
-       "also": [
-        "Disputes under the law"
-       ],
-       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-anssi-paatero-no-2-2026",
-       "document_url": "https://drive.google.com/file/d/12E95Y4CHlBQeuO_7vuIjps0j2qhaH50j/view",
-       "document11_url": "https://drive.google.com/file/d/1XYN2S8gHnZI-5uW2cpSaWtV8qX-RsgfQ/view",
-       "source": ""
-      },
-      {
-       "id": "r-v-brown-2026",
-       "status": "new",
-       "type": "case",
-       "type_label": "Case law",
-       "title": "R v Brown [2026] NSWDC 462 — an aggregate sentence for fraud and larceny against his parents",
-       "summary": "Brown took about $2.5 million from his parents and stole their jewellery, and a 25% plea discount and some concurrency produced an aggregate sentence of 7 years with a 4 year 6 month non-parole period. Use it for sentencing for fraud and financial abuse within a family.",
-       "note": "",
-       "added": "2026-12-14",
-       "core_labels": [
-        "Factors affecting a sentencing decision",
-        "Types and aims of punishments",
-        "Key concepts of justice illustrated thr…"
-       ],
-       "also": [
-        "Disputes under the law"
-       ],
-       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-brown-2026",
-       "document_url": "https://drive.google.com/file/d/1_0hWPDjINee5SucIFJB8pL33Cdk1CCqp/view",
-       "document11_url": "https://drive.google.com/file/d/1Q-AZwo49otX9WxjTKgs-mvc18b_QD3N3/view",
-       "source": ""
-      }
-     ]
-    },
     {
      "key": "investigating",
      "label": "Investigating the law",
@@ -529,6 +455,314 @@
        "document_url": null,
        "document11_url": "https://drive.google.com/file/d/1gL0GqfImuDcu9vI03ZpcmWuuseQA-rQC/view",
        "source": ""
+      },
+      {
+       "id": "villawood-detainee-alleged-assault-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Villawood detainee says safety warnings went unheeded before alleged bashing (ABC, 10 December 2026)",
+       "summary": "A Villawood detainee says he warned staff a week before an alleged five-hour assault, testing whether duty of care, oversight and ICCPR standards protect people in mandatory detention. Use it for the treatment of people in immigration detention; the allegations are untested and the Australian Border Force and its contractor declined to comment.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Protection under domestic and internati…",
+        "Barriers to achieving justice"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-villawood-detainee-alleged-assault-2026",
+       "document_url": "https://drive.google.com/file/d/1sX5a2SaABsOIl3fVFUXmAH7QFFLXVvXB/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-10/villawood-immigration-detainee-emailed-centre-for-help-assault/107481052"
+      },
+      {
+       "id": "nauru-chinese-asylum-seekers-forced-return-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Chinese asylum seekers on Nauru fear forced return to China (AFP, 7 December 2026)",
+       "summary": "The card now links two further summaries, reporting that Nauru's Supreme Court sent at least four Chinese applicants' cases back after rejecting the tribunal's social media reasoning, but that courts can only remit decisions and not grant protection. It now shows how protection depends on Nauru's small tribunal and courts, and the non-refoulement question.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Protection under domestic and internati…",
+        "Barriers to achieving justice"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-nauru-chinese-asylum-seekers-forced-return-2026",
+       "document_url": "https://drive.google.com/file/d/1BweCQIx7nedJoSLNjgQ8eVx4z32hBQyM/view",
+       "document11_url": null,
+       "source": "https://www.yahoo.com/news/us/articles/chinese-asylum-seekers-fear-forced-014447944.html"
+      }
+     ]
+    },
+    {
+     "key": "crime",
+     "label": "Crime",
+     "part": "HSC Core Part I",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "conway-v-r-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Conway v R [2026] NSWCCA 214 — new mental health evidence refused on a sentence appeal",
+       "summary": "Conway, sentenced to 11 years for manslaughter by gross criminal negligence, sought to appeal on childhood abuse and PTSD evidence, and although time and leave were granted the Court of Criminal Appeal dismissed the appeal because the evidence was not fresh. Use it for the limits of new evidence on sentence appeals; it is a final appellate decision on sentence and not a retrial.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "Procedures in NSW criminal courts, incl…",
+        "Types and aims of punishments"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-conway-v-r-2026",
+       "document_url": "https://drive.google.com/file/d/10fY9tI9mPHEPr-_72LRCUBMCDdrBLWfK/view",
+       "document11_url": "https://drive.google.com/file/d/11aN3cTfZ5R6FuqHPUaepN6FJ2O1QXu1C/view",
+       "source": ""
+      },
+      {
+       "id": "r-v-anssi-paatero-no-2-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v Anssi Paatero (No 2) [2026] NSWDC 463 — withdrawing a guilty plea before sentence",
+       "summary": "Paatero pleaded guilty hours after an adverse evidence ruling and then sought to withdraw the plea, and because his legal advice was incomplete and partly wrong the court set the plea aside, with considerable reservation. Use it for the right to a fair trial and when a guilty plea can be withdrawn; it is a procedural ruling and not a finding of guilt, and involves a sexual offence charge.",
+       "note": "Content note: this item involves sexual offences. The summary describes the legal decision only.",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Pleas, charge negotiation",
+        "Procedures in NSW criminal courts, incl…",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-anssi-paatero-no-2-2026",
+       "document_url": "https://drive.google.com/file/d/12E95Y4CHlBQeuO_7vuIjps0j2qhaH50j/view",
+       "document11_url": "https://drive.google.com/file/d/1XYN2S8gHnZI-5uW2cpSaWtV8qX-RsgfQ/view",
+       "source": ""
+      },
+      {
+       "id": "r-v-brown-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v Brown [2026] NSWDC 462 — an aggregate sentence for fraud and larceny against his parents",
+       "summary": "Brown took about $2.5 million from his parents and stole their jewellery, and a 25% plea discount and some concurrency produced an aggregate sentence of 7 years with a 4 year 6 month non-parole period. Use it for sentencing for fraud and financial abuse within a family.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "Types and aims of punishments",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-brown-2026",
+       "document_url": "https://drive.google.com/file/d/1_0hWPDjINee5SucIFJB8pL33Cdk1CCqp/view",
+       "document11_url": "https://drive.google.com/file/d/1Q-AZwo49otX9WxjTKgs-mvc18b_QD3N3/view",
+       "source": ""
+      },
+      {
+       "id": "jack-westren-murder-sentencing-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Teen who murdered Jack Westren faces sentence; intent disputed (ABC, 17 November 2026)",
+       "summary": "The card now reports that the five teens who pleaded guilty to manslaughter, with murder charges withdrawn, had a three-day sentence hearing in the District Court and are due to be sentenced on 22 December 2026. It now explains that the Children (Criminal Proceedings) Act applies alongside ordinary sentencing law and that the victim's vulnerability is an aggravating factor; the offenders are children and cannot be named.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-11-16",
+       "core_labels": [
+        "Penalties for children",
+        "Pleas, charge negotiation"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-jack-westren-murder-sentencing-2026",
+       "document_url": "https://drive.google.com/file/d/1V9Xo39PaDDCKQZk1wNTPGlQmwNo6MLXv/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-11-17/jack-westren-offender-sentencing/107394902"
+      },
+      {
+       "id": "record-deaths-in-custody-2025-26",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Deaths in custody hit record 147 as Indigenous deaths reach 39 (ABC, 7 December 2026)",
+       "summary": "The card now adds a second summary and a summary of the Australian Institute of Criminology report itself, confirming 147 deaths in custody, a record 39 Aboriginal and Torres Strait Islander deaths, and that 11 of the 28 Indigenous people who died in prison were unsentenced. It now links deaths in custody to bail and remand, with the primary source behind the figures.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Post-sentencing considerations",
+        "Detention and interrogation, rights of…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-record-deaths-in-custody-2025-26",
+       "document_url": "https://drive.google.com/file/d/1FXHW5S2Xfmwva75ASq1edK1mQU6fQ0xt/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-07/australia-highest-number-of-deaths-in-custody-on-record/107469606"
+      }
+     ]
+    },
+    {
+     "key": "humanrights",
+     "label": "Human Rights",
+     "part": "HSC Core Part II",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "defamation-anti-slapp-silenced-women-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Robinson pushes anti-SLAPP laws to stop defamation silencing women (ABC, 14 December 2026)",
+       "summary": "Advocates led by lawyer Jennifer Robinson say defamation threats silence survivors of gender-based violence and journalists, and Australia has no anti-SLAPP law covering defamation, with the only statute in the ACT excluding it. Use it for how the media and non-government organisations press for law reform; it is an advocacy-leaning feature.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "The role of statute law",
+        "The role of the media (Australia)"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-defamation-anti-slapp-silenced-women-2026",
+       "document_url": "https://drive.google.com/file/d/12vPhJKSxlI1lyc7XU4LXe9zA2qVzJik2/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-14/jennifer-robinson-silenced-defamation-laws-gendered-violence/107473390"
+      },
+      {
+       "id": "first-nations-racism-hate-inquiry-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "National inquiry into anti-First Nations racism and hate to report (ABC, 8 December 2026)",
+       "summary": "The card now links a summary of the Australian Human Rights Commission's response, which backs the committee's finding that racism against First Peoples is systemic and worsening and supports reform of the Racial Discrimination Act, including a positive duty. It now shows a key non-government body's reaction, though the release omits the Coalition dissent.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "A contemporary issue illustrating the p…",
+        "The role of statute law"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-first-nations-racism-hate-inquiry-2026",
+       "document_url": "https://drive.google.com/file/d/1eXQTUiBjwL-m5UK3L1w1YHUUGVTS3mdi/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-08/national-inquiry-racism-violence-targeting-first-nations-report/107460072"
+      }
+     ]
+    },
+    {
+     "key": "family",
+     "label": "Family",
+     "part": "HSC Option 3",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "family-court-decisions-december-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Five family law rulings test consent, recordings and family violence (LSJ, 11 December 2026)",
+       "summary": "Five recent family law rulings show the courts protecting vulnerable people while holding legal limits, including a marriage declared void because an 83-year-old husband with dementia could not consent and a Full Court decision, Cannon & Moore, narrowing what counts as family violence under s 4AB. Use it for how family law responds to consent, evidence and family violence, noting these are practitioner case notes.",
+       "note": "Content note: this item involves family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-12-14",
+       "core_labels": [
+        "The roles of courts and dispute resolut…",
+        "Dealing with domestic violence"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-family-court-decisions-december-2026",
+       "document_url": "https://drive.google.com/file/d/1qeWweRUea_G_4W-1kfPoDPlARhUslU5Y/view",
+       "document11_url": null,
+       "source": "https://lsj.com.au/articles/family-law-december-2026/"
+      },
+      {
+       "id": "fdr-register-cyber-incident-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Hackers access the family dispute resolution practitioner register (Attorney-General's Department, 11 December 2026)",
+       "summary": "A breach of the register of accredited family dispute resolution practitioners may have exposed some home addresses of about 2,500 practitioners and applicants, with only a small cohort confirmed affected. Use it for privacy and safety risks in a system where family violence is alleged in most parenting cases; the investigation is ongoing.",
+       "note": "Content note: this item involves family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-12-14",
+       "core_labels": [
+        "The roles of courts and dispute resolut…",
+        "Dealing with domestic violence"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-fdr-register-cyber-incident-2026",
+       "document_url": "https://drive.google.com/file/d/141_6xaXQtTsC0IYq1qHCdCecpcp5I4LJ/view",
+       "document11_url": null,
+       "source": "https://www.ag.gov.au/node/7374"
+      },
+      {
+       "id": "police-prosecutor-dv-sentencing-hearing-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Police prosecutor convicted of 11 DV offences faces sentence (ABC, 12 November 2026)",
+       "summary": "The card now reports that the police prosecutor was jailed for 10 years with a non-parole period of 6 years 6 months for 11 domestic violence offences, ten days after NSW abolished good character as a mitigating factor. It now shows the outcome of the sentencing, useful for domestic violence sentencing and the good character reform; the facts are kept non-graphic.",
+       "note": "Content note: this item involves family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-11-16",
+       "core_labels": [
+        "Dealing with domestic violence",
+        "The role of the victim in sentencing"
+       ],
+       "also": [
+        "Crime"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-police-prosecutor-dv-sentencing-hearing-2026",
+       "document_url": "https://drive.google.com/file/d/1zxhP8uO9_v_celC37V5FA1ROtEc72QYl/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-11-12/nsw-police-prosecutor-domestic-violence-assault-mz/107379212"
+      },
+      {
+       "id": "overseas-birth-certificate-parentage-change-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Overseas birth certificates lose the parentage presumption from 9 December (SB Family Lawyers, 9 November 2026)",
+       "summary": "The card now links a companion explainer estimating that about 3,000 children born from 2009 to 2026 relied on the presumption, a lawyer's estimate and not an official count, and noting 416 overseas-surrogacy children applied for citizenship by descent in 2025-26. It now shows the scale of the parentage change.",
+       "note": "",
+       "added": "2026-12-09",
+       "core_labels": [
+        "Surrogacy and birth technologies",
+        "Legal rights and obligations of parents…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-overseas-birth-certificate-parentage-change-2026",
+       "document_url": "https://drive.google.com/file/d/1ul08c7IH4v_-ZOwkYqAtTLm_KKPv7ImE/view",
+       "document11_url": null,
+       "source": "https://sbfamilylawyers.com.au/overseas-birth-certificates-legal-parentage/"
+      }
+     ]
+    },
+    {
+     "key": "shelter",
+     "label": "Shelter",
+     "part": "HSC Option 5",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "nsw-social-housing-waiting-list-record-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "NSW social housing waiting list hits a record 73,121 households (ABC, 5 December 2026)",
+       "summary": "The card now links a third summary noting the register grew by about 17,000 households in just over two years, while only 1,757 homes were delivered in 2025-26. It now gives another view of the pressure on social housing access.",
+       "note": "",
+       "added": "2026-12-07",
+       "core_labels": [
+        "Social housing"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-nsw-social-housing-waiting-list-record-2026",
+       "document_url": "https://drive.google.com/file/d/16HaR3SIGpQraMKwbmBJFN35GsKHcucjo/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-05/social-housing-waiting-list-record-nsw/107443872"
       }
      ]
     }
