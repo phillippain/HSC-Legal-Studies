@@ -15,7 +15,7 @@ source: https://www.abc.net.au/news/2026-12-08/bulmers-admits-to-underpaying-mig
 related: un-rapporteur-slavery-palm-2025
 added: 2026-12-09
 added_at: 2026-12-09 14:33
-updated_at: 2026-12-09 14:33
+updated_at: 2026-12-14 08:56
 ---
 
 The company admitted 18 breaches of the Fair Work Act between December 2019 and December 2023 and says it has repaid about $466,000. The FWO seeks a penalty of about $500,000; judgment is reserved.
@@ -27,6 +27,10 @@ The company admitted 18 breaches of the Fair Work Act between December 2019 and 
 | Award minimum for every hour | Flat weekly $884–$1,105 regardless of hours |
 | Overtime and penalty rates | Not paid; about 40% of the underpayment |
 | Lawful deductions only | Overcharged health insurance |
+
+## Second summary of the same report
+
+A [second class summary](https://drive.google.com/file/d/1HQU0ZHjLs_JVH5DFwQ6MUfanvD-tgfeO/view) of the same ABC report (8 December 2026) covers the same penalty hearing: 18 admitted breaches, more than $640,000 underpaid to 28 workers, and judgment reserved.
 
 ## Use it for
 

@@ -15,7 +15,7 @@ source: https://sbfamilylawyers.com.au/overseas-birth-certificates-legal-parenta
 related: alrc-report-145-surrogacy-2026, international-surrogacy-parentage-declarations
 added: 2026-12-09
 added_at: 2026-12-09 14:33
-updated_at: 2026-12-09 14:33
+updated_at: 2026-12-14 08:56
 ---
 
 The regulation repeals reg 10(3) of the Family Law Regulations 2024; proceedings filed up to 8 December 2026 keep the old rule. About 80% of Australian children born through surrogacy are born overseas. ALRC Report 145 (47 recommendations) proposes a national framework.
@@ -27,6 +27,10 @@ The regulation repeals reg 10(3) of the Family Law Regulations 2024; proceedings
 | Overseas birth certificate could trigger ss 69R–69T presumptions | Ordinary evidence only |
 | Overseas registers prescribed broadly | Prescribed only for international maintenance |
 | Families relied on overseas certificates | May need State orders or parenting orders |
+
+## Related explainer (SB Family Lawyers, 19 November 2026)
+
+A [further class summary](https://drive.google.com/file/d/1uFx0mUKOEK3lZAulHVk3wOjFw7-ZjtDJ/view) of the firm's companion article and webinar notice on the same change estimates that about 3,000 children born from 2009 to 2026 in the countries covered relied on the presumption (a lawyer's estimate, not an official count), and notes 416 overseas-surrogacy children applied for citizenship by descent in 2025–26.
 
 ## Use it for
 

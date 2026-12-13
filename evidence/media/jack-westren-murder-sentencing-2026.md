@@ -15,7 +15,7 @@ source: https://www.abc.net.au/news/2026-11-17/jack-westren-offender-sentencing/
 related: r-v-cl-2026, r-v-cs-2025, children-criminal-proceedings-act-1987
 added: 2026-11-16
 added_at: 2026-11-18 07:19
-updated_at: 2026-11-18 07:19
+updated_at: 2026-12-14 08:56
 ---
 
 Jack Westren, **25**, who lived with an acquired brain injury, was murdered at a train station. All six children were charged with murder; one admitted murder and five admitted **manslaughter**. A psychologist questioned the 16-year-old's claim he cannot remember the attack; sentence is due on **17 December 2026**.
@@ -31,6 +31,10 @@ Jack Westren, **25**, who lived with an acquired brain injury, was murdered at a
 | Supreme Court; judgment reserved to 17 December | Due early December |
 
 The 25-year standard non-parole period for murder does not apply to an offender under 18.
+
+## Update: five teens await sentence (ABC, 10 December 2026)
+
+A [class summary](https://drive.google.com/file/d/1wMJX5PcF2DQpn49ULyhkC8OiP-PhMWAt/view) of an ABC Illawarra briefing reports the five teens who pleaded guilty to manslaughter (murder charges withdrawn) had a three-day sentence hearing in the District Court at the Downing Centre; they are due to be sentenced on 22 December 2026. Because they were children, s 6 of the Children (Criminal Proceedings) Act applies alongside ordinary sentencing law, and the victim's vulnerability is an aggravating factor under s 21A.
 
 ## Use it for
 

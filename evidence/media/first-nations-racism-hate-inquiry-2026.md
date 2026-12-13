@@ -15,7 +15,7 @@ source: https://www.abc.net.au/news/2026-12-08/national-inquiry-racism-violence-
 related: hate-speech-laws-zero-charges-paterson-2026, hate-crimes-reform-2025-cth-and-nsw
 added: 2026-12-08
 added_at: 2026-12-08 09:34
-updated_at: 2026-12-09 14:33
+updated_at: 2026-12-14 08:56
 ---
 
 The inquiry was prompted by a WA Invasion Day incident. 54% of First Peoples experienced racism in six months (2024); 136 submissions were made. Offences linked to a prohibited hate group carry up to 15 years.
@@ -30,6 +30,10 @@ The inquiry was prompted by a WA Invasion Day incident. 54% of First Peoples exp
 ## Update: final report released (ABC, 8 December 2026)
 
 A [class summary](https://drive.google.com/file/d/1tTF20bDcbgG4KWJiZ3e7XncW26sTnIzT/view) of the report's release: the Joint Standing Committee on Aboriginal and Torres Strait Islander Affairs (chaired by Senator Jana Stewart) made 34 recommendations, including a funded national truth-telling process and treating anti-Indigenous extremism as a national security issue. Senator Lidia Thorpe's dissent added 27 more, including a positive duty to eliminate racial discrimination under the RDA. The inquiry received 700+ submissions; the Minister announced $5m for security at First Nations events. Recommendations are not binding law.
+
+## AHRC response to the report (8 December 2026)
+
+A [class summary](https://drive.google.com/file/d/1DfozNZBLbTp7iFTJ4EBv0dlvYPhMQj6k/view) of the Australian Human Rights Commission's media release: the Commission backs the committee's finding that racism against First Peoples is systemic and worsening, and supports reform of the Racial Discrimination Act, including a positive duty. The committee received 734 submissions and held 14 public hearings in 11 locations. The release is supportive and omits the Coalition dissent.
 
 ## Use it for
 

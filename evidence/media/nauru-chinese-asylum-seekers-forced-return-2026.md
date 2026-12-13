@@ -15,7 +15,7 @@ source: https://www.yahoo.com/news/us/articles/chinese-asylum-seekers-fear-force
 related: one-nation-refugee-intake-cut-2026, al-kateb-v-godwin-2004
 added: 2026-12-08
 added_at: 2026-12-08 09:34
-updated_at: 2026-12-08 09:34
+updated_at: 2026-12-14 08:56
 ---
 
 More than 200 unauthorised maritime arrivals were transferred; about 100 returned home voluntarily. Nauru's courts sent two cases back, but only on points of law.
@@ -26,6 +26,14 @@ More than 200 unauthorised maritime arrivals were transferred; about 100 returne
 |---|---|
 | s 198AD: must take arrivals to a processing country | Decides claims and removes people |
 | Funds the arrangement | Has not ratified the ICCPR |
+
+## Second summary: the Nauru court rulings (AFP, 7–8 December 2026)
+
+A [second class summary](https://drive.google.com/file/d/1jLk3iVLqtgGeSk85l2IH2KsGy4kLEOvA/view) of the same AFP report, as republished by Islands Business, focuses on the court rulings: Nauru's Supreme Court sent at least four Chinese applicants' cases back after rejecting the tribunal's 'social media' reasoning (May–November 2026). Courts can only remit decisions, not grant protection, and about 100 people have returned home voluntarily with Australia paying for flights.
+
+## Third summary of the same report
+
+A [third class summary](https://drive.google.com/file/d/13UbfftF13uxDqhZk17PpQDSuC37d3kEb/view) of the AFP report (7 December 2026) frames the story around non-refoulement and effective control: more than 200 boat arrivals have been transferred to Nauru since 2024, and protection depends on Nauru's small tribunal and courts.
 
 ## Use it for
 
