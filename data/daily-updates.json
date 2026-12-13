@@ -1,6 +1,539 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "days": [
+  {
+   "date": "2026-12-14",
+   "since": "2026-12-11",
+   "new": 24,
+   "updated": 0,
+   "groups": [
+    {
+     "key": "crime",
+     "label": "Crime",
+     "part": "HSC Core Part I",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "conway-v-r-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Conway v R [2026] NSWCCA 214 — new mental health evidence refused on a sentence appeal",
+       "summary": "Conway, sentenced to 11 years for manslaughter by gross criminal negligence, sought to appeal on childhood abuse and PTSD evidence, and although time and leave were granted the Court of Criminal Appeal dismissed the appeal because the evidence was not fresh. Use it for the limits of new evidence on sentence appeals; it is a final appellate decision on sentence and not a retrial.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "Procedures in NSW criminal courts, incl…",
+        "Types and aims of punishments"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-conway-v-r-2026",
+       "document_url": "https://drive.google.com/file/d/10fY9tI9mPHEPr-_72LRCUBMCDdrBLWfK/view",
+       "document11_url": "https://drive.google.com/file/d/11aN3cTfZ5R6FuqHPUaepN6FJ2O1QXu1C/view",
+       "source": ""
+      },
+      {
+       "id": "r-v-anssi-paatero-no-2-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v Anssi Paatero (No 2) [2026] NSWDC 463 — withdrawing a guilty plea before sentence",
+       "summary": "Paatero pleaded guilty hours after an adverse evidence ruling and then sought to withdraw the plea, and because his legal advice was incomplete and partly wrong the court set the plea aside, with considerable reservation. Use it for the right to a fair trial and when a guilty plea can be withdrawn; it is a procedural ruling and not a finding of guilt, and involves a sexual offence charge.",
+       "note": "Content note: this item involves sexual offences. The summary describes the legal decision only.",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Pleas, charge negotiation",
+        "Procedures in NSW criminal courts, incl…",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-anssi-paatero-no-2-2026",
+       "document_url": "https://drive.google.com/file/d/12E95Y4CHlBQeuO_7vuIjps0j2qhaH50j/view",
+       "document11_url": "https://drive.google.com/file/d/1XYN2S8gHnZI-5uW2cpSaWtV8qX-RsgfQ/view",
+       "source": ""
+      },
+      {
+       "id": "r-v-brown-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v Brown [2026] NSWDC 462 — an aggregate sentence for fraud and larceny against his parents",
+       "summary": "Brown took about $2.5 million from his parents and stole their jewellery, and a 25% plea discount and some concurrency produced an aggregate sentence of 7 years with a 4 year 6 month non-parole period. Use it for sentencing for fraud and financial abuse within a family.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "Types and aims of punishments",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-brown-2026",
+       "document_url": "https://drive.google.com/file/d/1_0hWPDjINee5SucIFJB8pL33Cdk1CCqp/view",
+       "document11_url": "https://drive.google.com/file/d/1Q-AZwo49otX9WxjTKgs-mvc18b_QD3N3/view",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "investigating",
+     "label": "Investigating the law",
+     "part": "Year 11 (Preliminary) Focus area 1",
+     "course": "preliminary",
+     "items": [
+      {
+       "id": "ytq-v-public-guardian-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "YTQ v Public Guardian [2026] NSWCATAP 410 — procedural fairness in a guardianship appeal",
+       "summary": "A wife appealed guardianship and financial management orders for her husband, and the Appeal Panel found no procedural unfairness in technical faults, a stray remark or the refusals of a lawyer or adjournment. Use it for how tribunals protect decision-making rights and apply procedural fairness; a publication restriction applies.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Principles of procedural fairness",
+        "Procedures in NSW tribunals and civil c…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-ytq-v-public-guardian-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1tufgEBDDL5ZEKHvLZuLFVAlaYHwJKPv5/view",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "disputes",
+     "label": "Disputes under the law",
+     "part": "Year 11 (Preliminary) Focus area 2",
+     "course": "preliminary",
+     "items": [
+      {
+       "id": "2211232-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2211232 (Refugee) [2026] ARTA 3071 — a refugee claim fails, but complementary protection succeeds",
+       "summary": "A Chinese businessman's fear of corrupt officials was not for a Convention reason, but a real risk of arbitrary detention meant he met complementary protection, so the case was remitted. Use it for the difference between refugee status and complementary protection.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Reasons individuals and groups have dis…",
+        "A contemporary issue illustrating the p…"
+       ],
+       "also": [
+        "humanrights"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2211232-refugee-2026",
+       "document_url": "https://drive.google.com/file/d/1UdBByEBHAd756KTTjfTcwqw1jxMRX6W2/view",
+       "document11_url": "https://drive.google.com/file/d/1_uAuhFsEvB-_J-v6LTBBVUYw80bMw0Xy/view",
+       "source": ""
+      },
+      {
+       "id": "2217146-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2217146 (Refugee) [2026] ARTA 3094 — a Jordanian performer's protection claim affirmed as refused",
+       "summary": "A Jordanian performer and online commentator feared his tribe and extremists, but the Tribunal found no real chance of serious harm and affirmed the refusal. Use it for how the real chance test is applied.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2217146-refugee-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/14s0le4Luy5yDURS_LKHiuMdDjalIm3EF/view",
+       "source": ""
+      },
+      {
+       "id": "2314087-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2314087 (Refugee) [2026] ARTA 3092 — a private debt dispute is not persecution",
+       "summary": "An Indian man feared money lenders owed by his father, but the Tribunal found a private debt dispute gave no real chance of serious harm and affirmed the refusal. Use it for why private disputes are not persecution.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2314087-refugee-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1dMo0qQLpTi-HSPaNm4j8NClmTtrBbU9W/view",
+       "source": ""
+      },
+      {
+       "id": "2434631-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2434631 (Refugee) [2026] ARTA 3073 — protection for a gay man from Malaysia, remitted",
+       "summary": "The Tribunal accepted a gay Malaysian man's claims, found a real chance of serious harm across Malaysia and no effective protection, and remitted the case. Use it for persecution based on sexuality and state protection.",
+       "note": "Content note: this item involves sexual offences. The summary describes the legal decision only.",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Reasons individuals and groups have dis…",
+        "A contemporary issue illustrating the p…"
+       ],
+       "also": [
+        "humanrights"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2434631-refugee-2026",
+       "document_url": "https://drive.google.com/file/d/1zJE-HUV7NMvYlthocotR9NR9r9OcO3Ai/view",
+       "document11_url": "https://drive.google.com/file/d/1arp2WJESOB996BvbhNZJlkGkhVDhsOps/view",
+       "source": ""
+      },
+      {
+       "id": "2535570-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2535570 (Refugee) [2026] ARTA 3077 — a Chinese protection claim fails on credibility",
+       "summary": "A Chinese man claimed he was monitored for criticising COVID-19 lockdowns online, but his hearing evidence conflicted with his form and the refusal was affirmed. Use it for credibility in protection claims.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Reasons individuals and groups have dis…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2535570-refugee-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1mPuque3G4COFGLtE--6jK2FhCnRTBi-O/view",
+       "source": ""
+      },
+      {
+       "id": "2537926-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2537926 (Refugee) [2026] ARTA 3096 — a mixed-sect couple fear honour-based violence in Pakistan",
+       "summary": "A Sunni man and his Shia wife feared honour-based violence in Pakistan, and on remittal from the Court the Tribunal found a real chance of serious harm and remitted. Use it for particular social groups and the interaction of review and judicial review; it involves violence, so handle it with care.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Reasons individuals and groups have dis…",
+        "A contemporary issue illustrating the p…"
+       ],
+       "also": [
+        "humanrights"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2537926-refugee-2026",
+       "document_url": "https://drive.google.com/file/d/1cMiMylAlTovaqk1X2GqWXP-gVnf8sSH_/view",
+       "document11_url": "https://drive.google.com/file/d/127DDC_Of2i8JB0pauPmGO6P_vGfVDHvh/view",
+       "source": ""
+      },
+      {
+       "id": "2542860-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2542860 (Refugee) [2026] ARTA 3072 — a Guinean opposition supporter is found to be a refugee",
+       "summary": "A Guinean opposition supporter was found to face a real chance of serious harm across Guinea after the 2021 coup, and ECOWAS rights did not bar him, so the case was remitted. Use it for political opinion claims and rehearing after a court quashes a decision.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Reasons individuals and groups have dis…",
+        "A contemporary issue illustrating the p…"
+       ],
+       "also": [
+        "humanrights"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2542860-refugee-2026",
+       "document_url": "https://drive.google.com/file/d/1zGT-hl_tSGvn0C8-ICyDTmRngELA2AS5/view",
+       "document11_url": "https://drive.google.com/file/d/1cgzP4CEqXlREp61iKpnVbagRmtQhylu7/view",
+       "source": ""
+      },
+      {
+       "id": "2550285-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2550285 (Refugee) [2026] ARTA 3075 — a family land dispute is not persecution",
+       "summary": "A Sikh couple feared death over the wife's father's land dispute, but the dispute was settled by 2007 and had no Convention link, so the refusal was affirmed. Use it for the need for a Convention reason.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Reasons individuals and groups have dis…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2550285-refugee-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1E0cLUIfVBdLbF8EJlZ6msSMQg1EN0qkR/view",
+       "source": ""
+      },
+      {
+       "id": "2557974-refugee-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "2557974 (Refugee) [2026] ARTA 3074 — a protection claim affirmed for lack of detail and evidence",
+       "summary": "A Sikh man from Punjab claimed police targeted him after the 2021 farmers' protests, but the Tribunal found no real chance or real risk of harm and affirmed the refusal. Use it for the importance of detail and evidence.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Reasons individuals and groups have dis…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-2557974-refugee-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1Qb3JXKoEUPZEylXwnJNAqELHAWnlQO0e/view",
+       "source": ""
+      },
+      {
+       "id": "ajang-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Ajang v Minister for Immigration and Citizenship [2026] FCA 1930 — Tribunal overlooked a Parole Order",
+       "summary": "His humanitarian visa was cancelled after an aggravated robbery sentence, but the Tribunal overlooked a Parole Order assessing acceptable risk, a material jurisdictional error, so its decision was quashed. Use it for jurisdictional error and what decision-makers must consider.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-ajang-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1OaPVhSrmf_SIqMaQWsOLzqpjaVmkEyWt/view",
+       "source": ""
+      },
+      {
+       "id": "bwg20-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "BWG20 v Minister for Immigration and Citizenship [2026] FCA 1916 — questions put on a false premise",
+       "summary": "The Tribunal questioned a Pakistani applicant as if he claimed to have been shot, then relied on his answers to doubt him, which was practical injustice, so its decision was quashed. Use it for procedural fairness; it is not a finding that his claims are true.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Principles of procedural fairness",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [
+        "Investigating the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-bwg20-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1g0LRYKjCfeH-lsPAKtSrY_gfKU3z7m6D/view",
+       "source": ""
+      },
+      {
+       "id": "ccw23-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "CCW23 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2431 — extension of time refused after a late Tribunal application",
+       "summary": "A protection visa applicant filed with the Tribunal two days late, and about two years later the court refused an extension to seek review of a Registrar's dismissal because the case had no reasonable prospect. Use it for time limits in judicial review.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-ccw23-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1oX-twMBWDWxxYeot3Oa93UXPtYZZxaRg/view",
+       "source": ""
+      },
+      {
+       "id": "gulab-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Gulab v Minister for Immigration and Citizenship [2026] FedCFamC2G 2433 — skills assessment expired before the invitation",
+       "summary": "A skilled visa was refused because the skills assessment had expired before the invitation, and on de novo review the court affirmed the Registrar's summary dismissal because the criterion is strict and remittal would be futile. Use it for strict statutory criteria.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-gulab-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1qiFzWceaGYOWrItJHKAZ_Um-pM7-ew7B/view",
+       "source": ""
+      },
+      {
+       "id": "hww26-v-minister-for-immigration-and-citizenship-no-2-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "HWW26 v Minister for Immigration and Citizenship (No 2) [2026] FedCFamC2G 2434 — review dismissed after a missed directions hearing",
+       "summary": "A Taiwanese protection visa applicant missed a Tribunal directions hearing and did not seek reinstatement, and on de novo review the court affirmed the Registrar's summary dismissal of her judicial review. Use it for the consequences of non-appearance.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "Principles of procedural fairness"
+       ],
+       "also": [
+        "Investigating the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-hww26-v-minister-for-immigration-and-citizenship-no-2-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1KfKTL1aYurjX2iEjyggwsKNTLGsKJHjF/view",
+       "source": ""
+      },
+      {
+       "id": "kjlv-and-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "KJLV and Minister for Immigration and Citizenship (Migration) [2026] ARTA 3095 — visa cancellation not revoked under Direction 123",
+       "summary": "A man's humanitarian visa was mandatorily cancelled after a prison sentence, and the Tribunal found community protection and expectations very heavy, outweighing his family ties, and affirmed the refusal to revoke under Direction 123. Use it for balancing considerations in character cancellations; the offending involved a child victim, so handle it with care.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-kjlv-and-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1t5tXHA3pb5Chp0GL4g8XcLh5YyH4QXfS/view",
+       "source": ""
+      },
+      {
+       "id": "mad25-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "MAD25 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2440 — a decision on the papers and a protection visa refusal",
+       "summary": "A woman asked the Tribunal to decide her protection visa review on the papers and then ignored its letter, and the court found no jurisdictional error or fraud and dismissed the application with $12,000 costs. Use it for the limits of judicial review.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…",
+        "Principles of procedural fairness"
+       ],
+       "also": [
+        "Investigating the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-mad25-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1g63RdEcqalEgLovbEQ3roABFyzXuR8Il/view",
+       "source": ""
+      },
+      {
+       "id": "maluach-and-minister-for-immigration-and-citizenship-migration-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Maluach and Minister for Immigration and Citizenship (Migration) [2026] ARTA 3087 — mandatory visa cancellation not revoked",
+       "summary": "A man who arrived from South Sudan aged 12 lost his Child visa after repeated violence offences, and applying Direction 123 the Tribunal weighed community protection against his ties and affirmed the refusal to revoke. Use it for how ministerial directions shape outcomes.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…",
+        "Reasons individuals and groups have dis…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-maluach-and-minister-for-immigration-and-citizenship-migration-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1A8w6f0pb3ixsnfWToLNNSKJT8Xg_4VLf/view",
+       "source": ""
+      },
+      {
+       "id": "qfnw-and-minister-for-immigration-and-citizenship-migration-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "QFNW and Minister for Immigration and Citizenship (Migration) [2026] ARTA 3086 — cancellation of a resident return visa affirmed",
+       "summary": "An Iraqi-born man challenged the cancellation of his resident return visa, but he failed the character test on his sentence, was found unreliable, and the Tribunal affirmed the cancellation under Direction 123. Use it for the character test; the offences were against children, so keep to the legal process.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-qfnw-and-minister-for-immigration-and-citizenship-migration-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1X5SgdCSMeL0sIBNeTR19iUZkmOooPeUU/view",
+       "source": ""
+      },
+      {
+       "id": "ranaweera-koralalage-migration-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Ranaweera Koralalage (Migration) [2026] ARTA 3069 — a partner visa refusal set aside and remitted",
+       "summary": "After a court sent his case back, the Tribunal found he was married to his sponsor and in a genuine continuing relationship, and set aside the refusal and remitted the matter. Use it for how remittal and merits review operate in partner visa decisions.",
+       "note": "",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-ranaweera-koralalage-migration-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1r46jkL4u-8JIID-5WH1XOYpvTNY03xHN/view",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "experiences",
+     "label": "Experiences with the law",
+     "part": "Year 11 (Preliminary) Focus area 4",
+     "course": "preliminary",
+     "items": [
+      {
+       "id": "ljmh-v-minister-for-immigration-and-citizenship-no-2-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "LJMH v Minister for Immigration and Citizenship (No 2) [2026] FCA 1945 — a late challenge to a cancelled protection visa",
+       "summary": "A stateless man filed 310 days late to challenge a refusal to revoke his visa cancellation, and the court accepted his reasons for the delay but found no reasonable prospects, so refused the extension with costs. Use it for time limits and merits thresholds in judicial review; the background involves family violence convictions.",
+       "note": "Content note: this item involves family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-12-14",
+       "core_labels": [
+        "Issues arising from contact with the law",
+        "Barriers to achieving justice",
+        "Addressing disputes through government…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-ljmh-v-minister-for-immigration-and-citizenship-no-2-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1gL0GqfImuDcu9vI03ZpcmWuuseQA-rQC/view",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-11",
    "since": "2026-12-10",
