@@ -15,7 +15,7 @@ document11: Preliminary/Year 11 - Experiences with the Law - NT Teen Terror Char
 source: https://www.abc.net.au/news/2026-10-29/nt-teen-terror-charges-extremism-3d-printed-gun-schematics/107322362
 related: afp-youth-radicalisation-data-2026, young-offenders-in-the-cjs, terrorism-police-powers-act-2002, nsw-firearms-reforms-and-gun-buyback-2026
 added: 2026-10-30
-updated_at: 2026-11-18 07:19
+updated_at: 2026-12-15 08:33
 ---
 
 After a Crime Stoppers tip-off about violent extremist material online, the NT Joint Counter Terrorism Team
@@ -70,6 +70,10 @@ was **granted bail** by Judge Greg Macdonald, citing her age, gender, lack of cr
 to interventions in the community. The 14-year-old boy (Judge Thomasin Opie) was refused bail: there were no independent risk
 assessments yet, despite a supportive family. Both decisions applied the same s 15AA exceptional-circumstances test.
 [Class evidence summary](https://drive.google.com/file/d/1S3HLMXgqMHLiUMUZTXe0V2R9eXHALdj_/view).
+
+## Update: Supreme Court refuses bail on review (ABC, 14 December 2026)
+
+A [class summary](https://drive.google.com/file/d/1Qg9PjPB8BU_-tTcKlYu73khHG4PCCz_9/view) reports Justice John Burns of the NT Supreme Court refused the 14-year-old bail on review after the Youth Justice Court refused it in early December. The defence argued the allegations were exaggerated adolescent venting and that he needs psychological support unavailable in custody; the prosecution alleged a systematic plan, manifestos and threats. The judge accepted legitimate reasons for release but held safety overrides them. He returns to court in January 2027.
 
 ## Use it for
 

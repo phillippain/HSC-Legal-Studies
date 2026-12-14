@@ -15,7 +15,7 @@ source: https://www.ag.gov.au/node/7374
 related: fcfcoa-court-based-fdr-fact-sheet
 added: 2026-12-14
 added_at: 2026-12-14 08:56
-updated_at: 2026-12-14 08:56
+updated_at: 2026-12-15 08:33
 ---
 
 The Register lists about 2,500 practitioners and applicants. Six kinds of personal detail may have been accessed, including residential addresses; only a 'small cohort' is confirmed affected. The OAIC and the Australian Signals Directorate were notified.
@@ -27,6 +27,10 @@ The Register lists about 2,500 practitioners and applicants. Six kinds of person
 | Name, gender, date of birth | Proof-of-identity documents (no evidence of access) |
 | Email, phone, residential address | Addresses normally published only with consent |
 | Practitioner list only | No case files or parties' names accessed; client and financial records not collected |
+
+## ABC report of the breach (11 December 2026)
+
+An [ABC-based class summary](https://drive.google.com/file/d/1SedW3nOA2XSTFmQcUd_ysozPTPaFeZW9/view) adds that the breach may have exposed safety pseudonyms as well as home addresses, and that AIFS data (around 2014) found 29% of parents using family law services were never asked about family violence. Organisations usually have 30 days to assess whether a breach is likely to cause serious harm.
 
 ## Use it for
 

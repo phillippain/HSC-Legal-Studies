@@ -15,7 +15,7 @@ source: https://www.abc.net.au/news/2026-12-07/australia-highest-number-of-death
 related: deaths-in-custody-since-1991, rciadic-1991, tj-denniss-death-in-custody-inquest-2026, kumanjayi-white-inquest-2026
 added: 2026-12-08
 added_at: 2026-12-08 09:34
-updated_at: 2026-12-14 08:56
+updated_at: 2026-12-15 08:33
 ---
 
 Deaths rose from 113 (up 30%). NSW prison deaths rose from 26 to 42. Indigenous adults die in prison custody at 4.19 per 100,000 against 0.39 for non-Indigenous adults.
@@ -35,6 +35,10 @@ A [second class summary](https://drive.google.com/file/d/1GIRWWRTUHJGy0bO8NhD0fz
 ## The AIC report itself (8 December 2026)
 
 A [class summary of the AIC statistical report](https://drive.google.com/file/d/1YyGN5rfnxAbecT1QSvm_HOCThSIk3QdH/view) (the primary source) confirms 147 deaths in police and prison custody, up from 113, and a record 39 Aboriginal and Torres Strait Islander deaths (28 in prison, 11 in police custody). 11 of the 28 Indigenous people who died in prison were unsentenced, and NSW prison deaths rose from 26 to 41.
+
+## Second summary of the AIC report
+
+A [further class summary of the AIC report](https://drive.google.com/file/d/1bQYE8Hpapt13-jLGci8ZT1MqYGz9RL01/view) repeats the record totals (147 deaths, 39 First Nations people) and frames them around the right to life and the presumption of innocence, since 11 of the 28 Indigenous people who died in prison were unsentenced.
 
 ## Use it for
 

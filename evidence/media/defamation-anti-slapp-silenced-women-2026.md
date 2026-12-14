@@ -15,7 +15,7 @@ source: https://www.abc.net.au/news/2026-12-14/jennifer-robinson-silenced-defama
 related: 
 added: 2026-12-14
 added_at: 2026-12-14 08:56
-updated_at: 2026-12-14 08:56
+updated_at: 2026-12-15 08:33
 ---
 
 The feature ties to the ABC documentary Silenced and lawyer Jennifer Robinson. Australia's only anti-SLAPP statute (ACT, 2008) excludes defamation. Defamation damages average about four times sexual harassment damages (2024 study as reported). 35 groups are in the Stop SLAPP alliance.
@@ -27,6 +27,10 @@ The feature ties to the ABC documentary Silenced and lawyer Jennifer Robinson. A
 | Plaintiff must prove serious harm (s 10A) | Early application to dismiss silencing suits |
 | Defendant must prove a defence (truth, public interest) | Claimant must show the case is not a SLAPP |
 | High damages and costs risk | Costs shifted to claimant |
+
+## Second summary of the same report
+
+A [second class summary](https://drive.google.com/file/d/1OcZa7_TXUgf672F6mAvLgD3yFwndYL_F/view) of the same ABC feature (14 December 2026) covers the same proposal for anti-SLAPP laws to stop defamation suits silencing survivors and journalists.
 
 ## Use it for
 

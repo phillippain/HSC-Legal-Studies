@@ -15,7 +15,7 @@ source: https://www.yahoo.com/news/us/articles/chinese-asylum-seekers-fear-force
 related: one-nation-refugee-intake-cut-2026, al-kateb-v-godwin-2004
 added: 2026-12-08
 added_at: 2026-12-08 09:34
-updated_at: 2026-12-14 08:56
+updated_at: 2026-12-15 08:33
 ---
 
 More than 200 unauthorised maritime arrivals were transferred; about 100 returned home voluntarily. Nauru's courts sent two cases back, but only on points of law.
@@ -34,6 +34,10 @@ A [second class summary](https://drive.google.com/file/d/1jLk3iVLqtgGeSk85l2IH2K
 ## Third summary of the same report
 
 A [third class summary](https://drive.google.com/file/d/13UbfftF13uxDqhZk17PpQDSuC37d3kEb/view) of the AFP report (7 December 2026) frames the story around non-refoulement and effective control: more than 200 boat arrivals have been transferred to Nauru since 2024, and protection depends on Nauru's small tribunal and courts.
+
+## Second summary of the court rulings (Islands Business, 8 December 2026)
+
+A [further class summary](https://drive.google.com/file/d/1w6HFYgCKrF9hdHL9q0nT3k8eHf-5uJmM/view) of the AFP report as republished by Islands Business shows the courts split: the Supreme Court corrected two tribunal errors about 'political opinion', but the Court of Appeal could not reassess a claim on its merits — review is limited to points of law.
 
 ## Use it for
 

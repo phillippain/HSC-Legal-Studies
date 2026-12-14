@@ -15,7 +15,7 @@ source: https://www.abc.net.au/news/2026-11-25/nt-clp-government-considering-cas
 related: defences-to-criminal-charges, crimes-act-homicide-defences
 added: 2026-11-26
 added_at: 2026-11-26 08:23
-updated_at: 2026-11-27 07:10
+updated_at: 2026-12-15 08:33
 ---
 
 Chief Minister Lia Finocchiaro confirmed the government is looking at an explicit castle law. Professor Tyrone Kirchengast commented on the risks. NT house break-ins fell 24% in the year to May 2026; a Queensland petition for a castle law drew 113,380 signatures. WA and South Australia already have home-invasion defences.
@@ -28,6 +28,10 @@ Chief Minister Lia Finocchiaro confirmed the government is looking at an explici
 | Applies anywhere | Focused on the home |
 
 A [second class summary](https://drive.google.com/file/d/1-fHqop0eZj0UpwdGsxgPJS6cTrgqBf8R/view) adds NT house break-in numbers (1,734 in the 12 months to May 2026) and notes two private member's castle law bills in Queensland (2024 and 2026).
+
+## Explainer: what would change? (ABC, 14 December 2026)
+
+An [explainer class summary](https://drive.google.com/file/d/1NLJ9zS9ZxM4_03d8XrSbh7fVOuIY-Few/view) notes the NT already allows deadly force to defend a person, but not to protect property. The two options named are to remove the 'reasonable' requirement for home intruders, or to allow lethal force to protect property. Public pressure is high: 1,110 OC spray canisters were bought in Katherine by late November, and a Queensland castle law e-petition gathered 113,380 verified signatures — measures of sentiment, not evidence of need.
 
 ## Use it for
 
