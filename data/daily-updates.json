@@ -1,6 +1,665 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "days": [
+  {
+   "date": "2026-12-15",
+   "since": "2026-12-14",
+   "new": 25,
+   "updated": 4,
+   "groups": [
+    {
+     "key": "crime",
+     "label": "Crime",
+     "part": "HSC Core Part I",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "safar-terrorism-bail-granted-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Bail granted to woman charged over alleged Islamic State membership (SMH and ABC, 14 December 2026)",
+       "summary": "Janai Safar was granted bail on Commonwealth terrorism charges after seven months on remand, with security set at $1 million, although the law presumes detention unless exceptional circumstances are shown. Use it for the tension between liberty and community protection in bail; the charges are allegations and the headline label is loaded.",
+       "note": "Content note: this item involves terrorism. The summary describes the legal decision only.",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Bail or remand",
+        "Categories of international crime"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-safar-terrorism-bail-granted-2026",
+       "document_url": "https://drive.google.com/file/d/1XyWMD7KC8r3LtX5cjm8EtiQGdoiaXVVP/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-14/nsw-janai-samarra-safar-islamic-state-bail-granted/107496680"
+      },
+      {
+       "id": "epik-festival-deaths-pill-testing-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Festival deaths expose distrust of pill testing beside police dogs (SMH and ABC, 14 December 2026)",
+       "summary": "Two men died after the EPIK festival, and although NSW now funds permanent pill testing, sniffer dogs stay at the gate, possession is still an offence and under 1% of attendees used the service. Use it for harm minimisation versus enforcement and for judging the effectiveness of drug laws; the charges are allegations.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Crime prevention: situational and social",
+        "Police powers"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-epik-festival-deaths-pill-testing-2026",
+       "document_url": "https://drive.google.com/file/d/1xHfViH84YVkV8zvvkjPaX6oQaK8FG_Tx/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-14/mother-devastated-suspected-drug-overdoses-epik-fesitval/107495716"
+      },
+      {
+       "id": "r-v-hicks-no-2-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v Hicks (No 2) [2026] NSWSC 1624 — re-sentence for murder after a retrial",
+       "summary": "On re-sentence for murder after a retrial, intent to kill was not proved and disadvantage and intellectual disability reduced moral culpability, so the sentence was 21 years with a 14 year 6 month non-parole period. Use it for how subjective factors affect sentencing for murder.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "Statutory and judicial guidelines",
+        "Types and aims of punishments"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-hicks-no-2-2026",
+       "document_url": "https://drive.google.com/file/d/1f47IPFmWvsGI0M4tgU0foKM_k6BF7HyK/view",
+       "document11_url": "https://drive.google.com/file/d/1vUbLMTOiyXEAH4fE-_8SKnfmnsBZ604I/view",
+       "source": ""
+      },
+      {
+       "id": "r-v-ilyas-r-v-maqsoodi-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v Ilyas; R v Maqsoodi [2026] NSWDC 453 — sentencing two brothers for federal money laundering",
+       "summary": "Two brothers pleaded guilty to laundering cash for a crime network, with the supervisor receiving 2 years 4 months and the courier 1 year 8 months, both released on recognisance. Use it for Commonwealth money laundering offences and how role affects sentence.",
+       "note": "",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "Types and aims of punishments",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-ilyas-r-v-maqsoodi-2026",
+       "document_url": "https://drive.google.com/file/d/15NCBeegool_Tphc3FlxsckS_Pb5c1XAT/view",
+       "document11_url": "https://drive.google.com/file/d/1yrL4Udq8PDXcJzkBSBEoNU54AxQr3wj1/view",
+       "source": ""
+      },
+      {
+       "id": "r-v-johnson-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v Johnson [2026] NSWSC 1653 — sentencing for murder with a prior manslaughter and offending on parole",
+       "summary": "For an unplanned murder by a man on parole with a prior manslaughter, an abusive childhood moderately reduced culpability, life was refused and the sentence was 24 years 9 months. Use it for sentencing for murder and how prior record and offending on parole are weighed.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Factors affecting a sentencing decision",
+        "Types and aims of punishments",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-johnson-2026",
+       "document_url": "https://drive.google.com/file/d/1qLDbgiu19objzoK9k3kE1J7v_KxvGQOC/view",
+       "document11_url": "https://drive.google.com/file/d/12EJiEtwgYgv_i7vtVr4Nrx2mCZHhezu7/view",
+       "source": ""
+      },
+      {
+       "id": "r-v-miller-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "R v Miller [2026] NSWSC 1646 — special verdict of not criminally responsible",
+       "summary": "Charged with murder, Miller had schizophrenia and did not know his act was wrong, so the court returned a special verdict of act proven but not criminally responsible without a jury trial. Use it for the mental health impairment defence; it is a special verdict and not a sentence.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Defences to criminal charges",
+        "The role of juries, including verdicts",
+        "Elements of a crime"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-r-v-miller-2026",
+       "document_url": "https://drive.google.com/file/d/1iQZJiRpFdkj0dBBCMVxxdUqBpU0RlkDc/view",
+       "document11_url": "https://drive.google.com/file/d/1qJKkzFEpzBoKtL-ytBXM-sE0tlsZyEGe/view",
+       "source": ""
+      },
+      {
+       "id": "nt-teen-terror-charges-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Darwin teenager charged with terrorism and 3D-gun blueprint offences — and refused bail (ABC, 29 October and 16 November 2026)",
+       "summary": "The card now reports the NT Supreme Court refused the 14-year-old bail on review after the Youth Justice Court refused it in early December, with the defence arguing exaggerated adolescent venting and the prosecution alleging a systematic plan. It now shows federal counter-terrorism law meeting youth justice at the bail stage; the child cannot be named.",
+       "note": "Content note: this item involves terrorism. The summary describes the legal decision only.",
+       "added": "2026-10-30",
+       "core_labels": [
+        "Categories of international crime",
+        "Children's Court",
+        "Bail or remand"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-nt-teen-terror-charges-2026",
+       "document_url": "https://drive.google.com/file/d/15Sg0XCuW-6SE-LL3KzCnGw7JyFBV9PfE/view",
+       "document11_url": "https://drive.google.com/file/d/1GuE3RewH7-HrLDFFcSN5Kmcf1-Df0Yls/view",
+       "source": "https://www.abc.net.au/news/2026-10-29/nt-teen-terror-charges-extremism-3d-printed-gun-schematics/107322362"
+      },
+      {
+       "id": "nt-castle-law-proposal-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "NT government confirms it is considering a 'castle law' (ABC, 25 November 2026)",
+       "summary": "The card now links an explainer noting the NT already allows deadly force to defend a person but not to protect property, and that the options are removing the 'reasonable' requirement for home intruders or allowing lethal force to protect property. It now shows the public pressure behind the proposal, including a Queensland petition with 113,380 verified signatures.",
+       "note": "",
+       "added": "2026-11-26",
+       "core_labels": [
+        "Defences to criminal charges"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-nt-castle-law-proposal-2026",
+       "document_url": "https://drive.google.com/file/d/1MpzqjFunU4ngtCa0PJdXqMpmR5Itzr3j/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-11-25/nt-clp-government-considering-castle-law/107425492"
+      }
+     ]
+    },
+    {
+     "key": "humanrights",
+     "label": "Human Rights",
+     "part": "HSC Core Part II",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "bondi-anniversary-hate-laws-royal-commission-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Bondi one year on: new hate laws and a royal commission (Prime Minister's statement, 14 December 2026)",
+       "summary": "A year after the Bondi antisemitic terror attack, the Prime Minister marked the fast-tracked hate group laws, passed by both Houses in one day, and the royal commission. Use it for balancing security and freedom from hatred against free expression and fair process; it is a commemorative government statement.",
+       "note": "Content note: this item involves terrorism. The summary describes the legal decision only.",
+       "added": "2026-12-15",
+       "core_labels": [
+        "The role of statute law",
+        "A contemporary issue illustrating the p…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-bondi-anniversary-hate-laws-royal-commission-2026",
+       "document_url": "https://drive.google.com/file/d/124TYHFbMpiNVAsFK56fJTHv2ZVPgIWlV/view",
+       "document11_url": null,
+       "source": "https://www.pm.gov.au/media/anniversary-bondi-antisemitism-terror-attack"
+      },
+      {
+       "id": "kennedy-v-state-of-queensland-no-2-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Kennedy v State of Queensland (No 2) [2026] FCA 1946 — a sex discrimination claim dismissed after trial",
+       "summary": "A manager alleged six workplace events were sex discrimination or harassment, and the Federal Court found one did not happen and the rest were not because of sex, and dismissed her claim after trial. Use it for how discrimination claims are proved under the Sex Discrimination Act.",
+       "note": "",
+       "added": "2026-12-15",
+       "core_labels": [
+        "The role of courts and tribunals",
+        "The burden and standard of proof in civ…",
+        "Key concepts of justice illustrated thr…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-kennedy-v-state-of-queensland-no-2-2026",
+       "document_url": "https://drive.google.com/file/d/1GW_RzdkZK5D3PzBgSDtlIdxKb32axueI/view",
+       "document11_url": "https://drive.google.com/file/d/1NQVBL9baI-7vEadHg8d5fP66NLsHdoTX/view",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "family",
+     "label": "Family",
+     "part": "HSC Option 3",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "ivf-surrogate-paid-surrogacy-opinion-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Australia's first IVF surrogate baby calls for paid surrogacy (SMH opinion, 13 December 2026)",
+       "summary": "Australia's first IVF surrogate baby argues for paid surrogacy and against for-profit IVF clinics in response to the ALRC's 47 recommendations, with about 80% of surrogacy arrangements now overseas. Use it for law reform debate on surrogacy and parentage; it is opinion and advocacy.",
+       "note": "",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Surrogacy and birth technologies",
+        "The role of the media"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-ivf-surrogate-paid-surrogacy-opinion-2026",
+       "document_url": "https://drive.google.com/file/d/1okkYXrUgLTcd-cO109PxBnhy90yD0Lem/view",
+       "document11_url": null,
+       "source": "https://www.smh.com.au/"
+      },
+      {
+       "id": "eaddy-and-abram-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Eaddy & Abram [2026] FedCFamC1A 220 — a defect in starting the case did not end a property claim",
+       "summary": "A de facto property case was started for a man without capacity and without a litigation guardian, and the Full Court held this a curable defect, set aside the strike out and let the case proceed. Use it for how procedural defects are treated in family law; the property division was not decided.",
+       "note": "",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Legal consequences of separation",
+        "The roles of courts and dispute resolut…",
+        "Procedures in NSW tribunals and civil c…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-eaddy-and-abram-2026",
+       "document_url": "https://drive.google.com/file/d/1xv7pZl6eVX3y22pHuEE2W7dmBs9vHl7r/view",
+       "document11_url": "https://drive.google.com/file/d/1FkwPAXWKCSi3QyZ1XYtnxkD7_E96jrCN/view",
+       "source": ""
+      },
+      {
+       "id": "hampson-and-alting-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Hampson & Alting [2026] FedCFamC1A 225 — a child support departure order set aside by consent",
+       "summary": "A father appealed a child support departure order of $600 a week per child, and the parties agreed the judge treated $290,000 as base salary when it was $220,110, so the orders were set aside by consent. Use it for how errors of fact are corrected on appeal.",
+       "note": "",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Legal consequences of separation",
+        "The roles of courts and dispute resolut…",
+        "Procedures in NSW tribunals and civil c…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-hampson-and-alting-2026",
+       "document_url": "https://drive.google.com/file/d/1qidAWJ7a2Igfj-srDZ94OKO6eC4qlIal/view",
+       "document11_url": "https://drive.google.com/file/d/1V5nl-f0DXoijz3rBy4wNTWgXqFV7qdYz/view",
+       "source": ""
+      },
+      {
+       "id": "kolesnyk-and-kolesnyk-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Kolesnyk & Kolesnyk [2026] FedCFamC1A 223 — a parenting appeal and a mishandled self-incrimination certificate",
+       "summary": "A father said incompetent lawyers and a mishandled s 128 self-incrimination certificate caused a miscarriage of justice, and the Full Court found a s 128 error but no effect on the parenting outcome and dismissed the appeal. Use it for the test for a miscarriage of justice on appeal.",
+       "note": "",
+       "added": "2026-12-15",
+       "core_labels": [
+        "The roles of courts and dispute resolut…",
+        "Legal consequences of separation",
+        "Procedures in NSW tribunals and civil c…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-kolesnyk-and-kolesnyk-2026",
+       "document_url": "https://drive.google.com/file/d/1pXfiMeqSJntbfjnsbC8uQ9O1mykXKHbl/view",
+       "document11_url": "https://drive.google.com/file/d/1d5CLWYtL2NBrKAj7s5vMuwLQIFqnZKg2/view",
+       "source": ""
+      },
+      {
+       "id": "kuijlaars-and-buachalla-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Kuijlaars & Buachalla [2026] FedCFamC1A 219 — was there a de facto relationship after divorce?",
+       "summary": "A woman appealed a declaration that she and her former husband were not in a de facto relationship after divorce, and all five grounds failed, with costs fixed at $30,000. Use it for how a de facto relationship is established under s 4AA.",
+       "note": "",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Alternative family relationships",
+        "Principles of procedural fairness",
+        "The role, jurisdiction and hierarchy of…"
+       ],
+       "also": [
+        "investigating"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-kuijlaars-and-buachalla-2026",
+       "document_url": "https://drive.google.com/file/d/1hxYBEd4_xu1dZz7hznPaWG8qeAUuKm_Z/view",
+       "document11_url": "https://drive.google.com/file/d/1zMSBhhnhzISjxE5d7v7BXmfkOm6Qwl4U/view",
+       "source": ""
+      },
+      {
+       "id": "ombudsman-dcj-child-protection-recommendations-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Ombudsman tracks DCJ on 27 child protection recommendations (NSW Ombudsman, 11 December 2026)",
+       "summary": "The Department of Communities and Justice accepted all 27 Ombudsman recommendations, but most are still being planned while most children reported at risk of significant harm are never seen by a caseworker. Use it for whether oversight without court enforcement can protect children, noting the progress claims are self-reported.",
+       "note": "",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Care and protection of children",
+        "The roles of courts and dispute resolut…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-ombudsman-dcj-child-protection-recommendations-2026",
+       "document_url": "https://drive.google.com/file/d/1ICjm0VQaxhkXe3e6NhHkDV9xguBgvUNK/view",
+       "document11_url": null,
+       "source": "https://www.ombo.nsw.gov.au/about-us/news-events/media-releases/monitoring-nsw-ombudsman-recommendations-to-improve-child-protection-respon"
+      },
+      {
+       "id": "rothman-and-rothman-no-2-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Rothman & Rothman (No 2) [2026] FedCFamC1A 222 — reasonable excuse for not returning children, sent back for rehearing",
+       "summary": "A mother admitted not returning two children as ordered but claimed reasonable excuse based on family violence, and because the judge did not engage with that case the contravention orders were set aside and remitted. Use it for reasonable excuse and the duty to give reasons.",
+       "note": "Content note: this item involves family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Dealing with domestic violence",
+        "Legal consequences of separation",
+        "The burden and standard of proof in civ…"
+       ],
+       "also": [
+        "Disputes under the law"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-rothman-and-rothman-no-2-2026",
+       "document_url": "https://drive.google.com/file/d/199qewCAYAQwMrqC42BmoSbUbipnZUuCQ/view",
+       "document11_url": "https://drive.google.com/file/d/1cO6fumB0qnPi802L5NkQ5GPslxgEbn6o/view",
+       "source": ""
+      },
+      {
+       "id": "vasilieva-and-department-of-communities-and-justice-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Vasilieva & Department of Communities and Justice [2026] FedCFamC1A 226 — Hague Convention return order and a child's objection",
+       "summary": "A father who took a child from Sweden to Australia appealed an order returning the child under the Hague Convention, and all nine grounds, mostly about the child's objection exception, failed. Use it for international child abduction law; it is a return order and not a custody decision.",
+       "note": "",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Legal rights and obligations of parents…",
+        "Responsibilities of nation-states under…",
+        "Domestic and international protection o…"
+       ],
+       "also": [
+        "investigating"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-vasilieva-and-department-of-communities-and-justice-2026",
+       "document_url": "https://drive.google.com/file/d/1wYBe3z2zx7UCbZlLn27qLrjyc7eI6pWQ/view",
+       "document11_url": "https://drive.google.com/file/d/1nYUE-WhoBm7MZY8ogGR6viaRZe5rcXgx/view",
+       "source": ""
+      },
+      {
+       "id": "wendell-and-luskie-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Wendell & Luskie [2026] FedCFamC1A 227 — interim parenting orders and a refused leave to appeal",
+       "summary": "A self-represented father appealed interim orders suspending his supervised time with two children after an email said he would take them, and leave on one ground was refused and the appeal dismissed. Use it for interim parenting orders and the limits of appeal against them.",
+       "note": "",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Legal consequences of separation",
+        "The roles of courts and dispute resolut…",
+        "Principles of procedural fairness"
+       ],
+       "also": [
+        "investigating"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-wendell-and-luskie-2026",
+       "document_url": "https://drive.google.com/file/d/1IGFotX_SrflKgdz8bq0ombfYp4mjtYf2/view",
+       "document11_url": "https://drive.google.com/file/d/1lpxZtV7GP2zMX8R8DQ3MQK2r3W_hndMq/view",
+       "source": ""
+      },
+      {
+       "id": "fdr-register-cyber-incident-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Hackers access the family dispute resolution practitioner register (Attorney-General's Department, 11 December 2026)",
+       "summary": "The card now adds an ABC-based summary reporting the breach may have exposed safety pseudonyms as well as home addresses, and that about 2014 data found 29% of parents using family law services were never asked about family violence. It now shows the breach's possible safety impact.",
+       "note": "Content note: this item involves family or domestic violence. The summary describes the legal decision only.",
+       "added": "2026-12-14",
+       "core_labels": [
+        "The roles of courts and dispute resolut…",
+        "Dealing with domestic violence"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-fdr-register-cyber-incident-2026",
+       "document_url": "https://drive.google.com/file/d/141_6xaXQtTsC0IYq1qHCdCecpcp5I4LJ/view",
+       "document11_url": null,
+       "source": "https://www.ag.gov.au/node/7374"
+      }
+     ]
+    },
+    {
+     "key": "shelter",
+     "label": "Shelter",
+     "part": "HSC Option 5",
+     "course": "hsc",
+     "items": [
+      {
+       "id": "age-pension-downsizing-rules-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Pensioners confused by how downsizing affects the age pension (ABC, 15 December 2026)",
+       "summary": "A 2022 amendment doubled the assets test exemption for home sale proceeds, exempting them for 24 months, yet pensioners still report confusion and payment cuts. Use it for how law reform helps homeowners and not renters in the housing system, noting the story rests on one pensioner and an unchecked department figure.",
+       "note": "",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Purchasing",
+        "Affordability"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-age-pension-downsizing-rules-2026",
+       "document_url": "https://drive.google.com/file/d/13cbngxHMWCZSIvsOMy_c0L0O7hHmKjb9/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-15/qld-impact-of-downsizing-on-age-pension-payments/107320852"
+      }
+     ]
+    },
+    {
+     "key": "disputes",
+     "label": "Disputes under the law",
+     "part": "Year 11 (Preliminary) Focus area 2",
+     "course": "preliminary",
+     "items": [
+      {
+       "id": "cdh25-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "CDH25 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2418 — a late application and a missed email hearing",
+       "summary": "A man filed 147 days late after missing an emailed Tribunal hearing, and the court refused more time because the delay was unexplained and no jurisdictional error was arguable. Use it for time limits in judicial review.",
+       "note": "",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…",
+        "Principles of procedural fairness"
+       ],
+       "also": [
+        "investigating"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-cdh25-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1r6vDb4jO1WVdbDfwpTDgMJJeXKc9pIy4/view",
+       "source": ""
+      },
+      {
+       "id": "egb21-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "EGB21 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2358 — a protection visa claim and no jurisdictional error",
+       "summary": "The court dismissed a challenge to a 2021 Tribunal decision because the Tribunal need not invent claims and the record showed his interpreter issue was not made out. Use it for the limits of judicial review.",
+       "note": "",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…",
+        "Principles of procedural fairness"
+       ],
+       "also": [
+        "investigating"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-egb21-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/138GIFTdg4k4eXL1P8TTGX3Z9ndhYVqF3/view",
+       "source": ""
+      },
+      {
+       "id": "hpq26-v-minister-for-immigration-and-citizenship-no-2-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "HPQ26 v Minister for Immigration and Citizenship (No 2) [2026] FedCFamC2G 2449 — summary dismissal of a missed Tribunal hearing",
+       "summary": "A judge reheard a Registrar's summary dismissal and found no reasonable prospect of success for a man who missed his Tribunal hearing despite notice and reminders. Use it for the consequences of non-appearance.",
+       "note": "",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…",
+        "Principles of procedural fairness"
+       ],
+       "also": [
+        "investigating"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-hpq26-v-minister-for-immigration-and-citizenship-no-2-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1MK3uv90oJniohLJdsByQp9Yi3JVCcwEu/view",
+       "source": ""
+      },
+      {
+       "id": "jenkins-and-minister-for-immigration-and-citizenship-migration-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Jenkins and Minister for Immigration and Citizenship (Migration) [2026] ARTA 3101 — visa cancellation after a fatal crash and Direction 123",
+       "summary": "A British woman's visa was cancelled after a six-year sentence for a drink and drug driving offence causing a death, and the Tribunal found a low to medium risk but affirmed the refusal to revoke because community protection outweighed her ties and daughters. Use it for Direction 123 balancing; it involves a death, so handle it with care.",
+       "note": "Content note: this item involves a death or killing. The summary describes the legal decision only.",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…",
+        "Reasons individuals and groups have dis…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-jenkins-and-minister-for-immigration-and-citizenship-migration-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1vXIrYzmjxRAgNoimvgbj6iSBuZExOysN/view",
+       "source": ""
+      },
+      {
+       "id": "khong-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Khong v Minister for Immigration and Citizenship [2026] FedCFamC2G 2450 — four years of delay and a lapsed enrolment",
+       "summary": "A student's visa was refused because she was no longer enrolled at the date of decision, and the court held a four-year Tribunal delay did not create jurisdictional error. Use it for how delay and timing affect legality.",
+       "note": "",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…",
+        "Principles of procedural fairness"
+       ],
+       "also": [
+        "investigating"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-khong-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1zYSavQuhPHUbcE9j2HPCiNGZO3et9BPB/view",
+       "source": ""
+      },
+      {
+       "id": "lo-v-minister-for-immigration-and-citizenship-2026",
+       "status": "new",
+       "type": "case",
+       "type_label": "Case law",
+       "title": "Lo v Minister for Immigration and Citizenship [2026] FCAFC 167 — a Tribunal's use of sentencing remarks as victim impact",
+       "summary": "The Full Federal Court held the Tribunal denied procedural fairness by using a judge's general remarks about drug harm as victim impact without telling her, and sent the matter back. Use it for procedural fairness in visa cancellations.",
+       "note": "",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Addressing disputes through government…",
+        "The purpose and characteristics of admi…",
+        "Principles of procedural fairness"
+       ],
+       "also": [
+        "investigating"
+       ],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-lo-v-minister-for-immigration-and-citizenship-2026",
+       "document_url": null,
+       "document11_url": "https://drive.google.com/file/d/1O_3c94_BAblmoiGq1q6x14G16x22lv7D/view",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "key": "experiences",
+     "label": "Experiences with the law",
+     "part": "Year 11 (Preliminary) Focus area 4",
+     "course": "preliminary",
+     "items": [
+      {
+       "id": "palm-deductions-ato-repayment-proposal-2026",
+       "status": "new",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Think tank wants the ATO, not employers, to run PALM worker repayments (ABC, 15 December 2026)",
+       "summary": "The Australia Institute proposes the ATO collect Pacific Australia Labour Mobility workers' cost repayments instead of employers' payroll deductions, with about 7,000 workers estimated to have disengaged. Use it for how visa design can be a barrier to justice and how non-government organisations push for reform.",
+       "note": "",
+       "added": "2026-12-15",
+       "core_labels": [
+        "Barriers to achieving justice",
+        "The role of non-government organisation…"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-palm-deductions-ato-repayment-proposal-2026",
+       "document_url": "https://drive.google.com/file/d/1EQ8cpAP3TRsJrV2jCr8GOo4itwLhiTCT/view",
+       "document11_url": null,
+       "source": "https://www.abc.net.au/news/2026-12-15/australia-institute-proposal-ato-payments-palm-workers/107495834"
+      },
+      {
+       "id": "nauru-chinese-asylum-seekers-forced-return-2026",
+       "status": "updated",
+       "type": "media",
+       "type_label": "Media",
+       "title": "Chinese asylum seekers on Nauru fear forced return to China (AFP, 7 December 2026)",
+       "summary": "The card now links a summary showing the Nauruan courts split: the Supreme Court corrected two tribunal errors about political opinion, but the Court of Appeal could not reassess a claim on its merits because review is limited to points of law. It now shows the limits of court oversight offshore.",
+       "note": "",
+       "added": "2026-12-08",
+       "core_labels": [
+        "Protection under domestic and internati…",
+        "Barriers to achieving justice"
+       ],
+       "also": [],
+       "card_url": "https://phillippain.github.io/HSC-Legal-Studies/evidence.html#ev-nauru-chinese-asylum-seekers-forced-return-2026",
+       "document_url": "https://drive.google.com/file/d/1BweCQIx7nedJoSLNjgQ8eVx4z32hBQyM/view",
+       "document11_url": null,
+       "source": "https://www.yahoo.com/news/us/articles/chinese-asylum-seekers-fear-forced-014447944.html"
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-14",
    "since": "2026-12-11",
