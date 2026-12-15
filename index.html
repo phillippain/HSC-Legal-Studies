@@ -125,9 +125,9 @@ button{font:inherit; color:inherit}
   display:flex; flex-direction:column; overflow:hidden; flex:1 1 auto; min-height:0; box-shadow:var(--sh-1)}
 @media (max-width:980px){ .picker{flex:none} .tree{max-height:46vh} }
 .tabs{display:flex; gap:3px; padding:7px; background:var(--surface-2); border-bottom:1px solid var(--line-soft)}
-.tabs button{flex:1; border:0; background:none; padding:9px 6px; cursor:pointer; border-radius:var(--r-sm);
+.tabs button{flex:1 1 auto; border:0; background:none; padding:9px 4px; cursor:pointer; border-radius:var(--r-sm);
   font-size:.76rem; letter-spacing:.02em; color:var(--ink-3); font-weight:600;
-  display:inline-flex; align-items:center; justify-content:center; gap:6px; transition:.14s}
+  display:inline-flex; align-items:center; justify-content:center; gap:5px; transition:.14s}
 .tabs button:hover{color:var(--ink-2); background:color-mix(in srgb, var(--surface) 70%, transparent)}
 .tabs button[aria-selected="true"]{color:var(--accent); background:var(--surface); box-shadow:var(--sh-1)}
 .tabs .ic{font-size:1.02rem}
@@ -148,6 +148,19 @@ button{font:inherit; color:inherit}
   display:inline-flex; align-items:center; gap:6px; transition:.14s}
 .home:hover{border-color:var(--accent); color:var(--accent)}
 .tree{overflow-y:auto; padding:4px 8px 16px; flex:1; scrollbar-width:thin}
+/* Year tab: one tile per paper, newest first */
+.years{display:grid; grid-template-columns:repeat(3,1fr); gap:7px; padding:2px 2px 6px}
+.yr{border:1.5px solid var(--line); background:var(--surface); border-radius:var(--r); cursor:pointer;
+  padding:10px 6px 9px; display:flex; flex-direction:column; align-items:center; gap:2px;
+  color:var(--ink); font:inherit; transition:.14s}
+.yr:hover{border-color:var(--accent); transform:translateY(-1px); box-shadow:var(--sh-1)}
+.yr[aria-current="true"]{border-color:var(--accent); background:var(--accent-soft)}
+.yr .yn{font-family:var(--mono); font-weight:600; font-size:1.02rem; letter-spacing:.01em}
+.yr .ym{font-size:.68rem; color:var(--ink-3)}
+.yr .ybar{display:block; width:100%; height:3px; margin-top:5px; border-radius:2px; background:var(--line); overflow:hidden}
+.yr .ybar i{display:block; height:100%; background:var(--accent)}
+.tool.off{opacity:.5; cursor:not-allowed}
+.tool.off select{cursor:not-allowed}
 .heading{margin:12px 0 4px; padding:0 8px; font-size:.67rem; letter-spacing:.11em; text-transform:uppercase;
   color:var(--ink-3); font-weight:700}
 
@@ -783,6 +796,8 @@ a.pill{text-decoration:none}
 <symbol id="g-puzzle" viewBox="0 0 512 512"><path fill="currentColor" d="M192 104.8c0-9.2-5.8-17.3-13.2-22.8C167.2 73.3 160 61.3 160 48c0-26.5 28.7-48 64-48s64 21.5 64 48c0 13.3-7.2 25.3-18.8 34c-7.4 5.5-13.2 13.6-13.2 22.8c0 12.8 10.4 23.2 23.2 23.2H336c26.5 0 48 21.5 48 48v56.8c0 12.8 10.4 23.2 23.2 23.2c9.2 0 17.3-5.8 22.8-13.2c8.7-11.6 20.7-18.8 34-18.8c26.5 0 48 28.7 48 64s-21.5 64-48 64c-13.3 0-25.3-7.2-34-18.8c-5.5-7.4-13.6-13.2-22.8-13.2c-12.8 0-23.2 10.4-23.2 23.2V464c0 26.5-21.5 48-48 48H279.2c-12.8 0-23.2-10.4-23.2-23.2c0-9.2 5.8-17.3 13.2-22.8c11.6-8.7 18.8-20.7 18.8-34c0-26.5-28.7-48-64-48s-64 21.5-64 48c0 13.3 7.2 25.3 18.8 34c7.4 5.5 13.2 13.6 13.2 22.8c0 12.8-10.4 23.2-23.2 23.2H48c-26.5 0-48-21.5-48-48V343.2C0 330.4 10.4 320 23.2 320c9.2 0 17.3 5.8 22.8 13.2C54.7 344.8 66.7 352 80 352c26.5 0 48-28.7 48-64s-21.5-64-48-64c-13.3 0-25.3 7.2-34 18.8C40.5 250.2 32.4 256 23.2 256C10.4 256 0 245.6 0 232.8V176c0-26.5 21.5-48 48-48H168.8c12.8 0 23.2-10.4 23.2-23.2z"/></symbol>
 <symbol id="g-group" viewBox="0 0 640 512"><path fill="currentColor" d="M72 88a56 56 0 1 1 112 0A56 56 0 1 1 72 88zM64 245.7C54 256.9 48 271.8 48 288s6 31.1 16 42.3V245.7zm144.4-49.3C178.7 222.7 160 261.2 160 304c0 34.3 12 65.8 32 90.5V416c0 17.7-14.3 32-32 32H96c-17.7 0-32-14.3-32-32V389.2C26.2 371.2 0 332.7 0 288c0-61.9 50.1-112 112-112h32c24 0 46.2 7.5 64.4 20.3zM448 416V394.5c20-24.7 32-56.2 32-90.5c0-42.8-18.7-81.3-48.4-107.7C449.8 183.5 472 176 496 176h32c61.9 0 112 50.1 112 112c0 44.7-26.2 83.2-64 101.2V416c0 17.7-14.3 32-32 32H480c-17.7 0-32-14.3-32-32zm8-328a56 56 0 1 1 112 0A56 56 0 1 1 456 88zM576 245.7v84.7c10-11.3 16-26.1 16-42.3s-6-31.1-16-42.3zM320 32a64 64 0 1 1 0 128 64 64 0 1 1 0-128zM240 304c0 16.2 6 31 16 42.3V261.7c-10 11.3-16 26.1-16 42.3zm144-42.3v84.7c10-11.3 16-26.1 16-42.3s-6-31.1-16-42.3zM448 304c0 44.7-26.2 83.2-64 101.2V448c0 17.7-14.3 32-32 32H288c-17.7 0-32-14.3-32-32V405.2c-37.8-18-64-56.5-64-101.2c0-61.9 50.1-112 112-112h32c61.9 0 112 50.1 112 112z"/></symbol>
 <symbol id="g-shield" viewBox="0 0 512 512"><path fill="currentColor" d="M256 0c4.6 0 9.2 1 13.4 2.9L457.7 82.8c22 9.3 38.4 31 38.3 57.2c-.5 99.2-41.3 280.7-213.6 363.2c-16.7 8-36.1 8-52.8 0C57.3 420.7 16.5 239.2 16 140c-.1-26.2 16.3-47.9 38.3-57.2L242.7 2.9C246.8 1 251.4 0 256 0zm0 66.8V444.8C394 378 431.1 230.1 432 141.4L256 66.8l0 0z"/></symbol>
+<symbol id="g-cal" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M7 2a1 1 0 0 1 1 1v1h8V3a1 1 0 1 1 2 0v1h1a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3h1V3a1 1 0 0 1 1-1ZM4 10v9a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-9H4Zm3 2.5h2.5V15H7v-2.5Zm3.75 0h2.5V15h-2.5v-2.5Zm3.75 0H17V15h-2.5v-2.5ZM7 16h2.5v2.5H7V16Zm3.75 0h2.5v2.5h-2.5V16Z"/></symbol>
+<symbol id="g-dice" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M6 2h12a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V6a4 4 0 0 1 4-4Zm1.5 4a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Zm9 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3ZM12 10.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3ZM7.5 15a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Zm9 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Z"/></symbol>
 </defs></svg>
 
 <header class="masthead">
@@ -872,6 +887,7 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eceeff;outline:none}
         <button role="tab" data-tab="syl" aria-selected="true"><svg class="ic"><use href="#g-book"/></svg>Content</button>
         <button role="tab" data-tab="thm" aria-selected="false"><svg class="ic"><use href="#g-tag"/></svg>Themes</button>
         <button role="tab" data-tab="dir" aria-selected="false"><svg class="ic"><use href="#g-bolt"/></svg>Directive</button>
+        <button role="tab" data-tab="yr" aria-selected="false"><svg class="ic"><use href="#g-cal"/></svg>Year</button>
       </div>
       <div class="searchwrap">
         <div class="sbox">
@@ -897,12 +913,15 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eceeff;outline:none}
         <div class="chipset secs" id="secchips" role="group"
           aria-label="Show or hide each section of the examination paper"></div>
       </div>
-      <label class="tool" for="from"><svg class="ic"><use href="#g-clock"/></svg>From
+      <label class="tool" for="from"><svg class="ic"><use href="#g-cal"/></svg>Years
         <select id="from">
           <option value="0">all years</option>
-          <option value="2016">2016</option>
-          <option value="2019">2019</option>
-          <option value="2021">2021</option>
+          <optgroup label="Recent papers">
+            <option value="since-2021">2021 onwards</option>
+            <option value="since-2019">2019 onwards</option>
+            <option value="since-2016">2016 onwards</option>
+          </optgroup>
+          <optgroup label="One year only" id="from-one"></optgroup>
         </select>
       </label>
       <label class="tool" for="coreonly"><input type="checkbox" id="coreonly">
@@ -928,10 +947,10 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eceeff;outline:none}
   </div>
   <div class="g-body">
     <p class="g-lede">Every question the HSC has set on Crime, Human Rights, Family and Shelter since 2011,
-      sorted the three ways you are likely to want them. Nothing here is a test — click about.</p>
+      sorted the four ways you are likely to want them. Nothing here is a test — click about.</p>
 
     <h3><span class="g-num">1</span>Pick how you want to search</h3>
-    <p>The three tabs at the top of the left-hand column are three different questions you might be asking.</p>
+    <p>The four tabs at the top of the left-hand column are four different questions you might be asking.</p>
     <ul class="g-list">
       <li><b><svg class="ic"><use href="#g-book"/></svg>Content</b> — “what has been asked about bail?”
         Follow the syllabus itself, topic by topic.</li>
@@ -939,6 +958,8 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eceeff;outline:none}
         The themes and challenges every answer is supposed to weave through.</li>
       <li><b><svg class="ic"><use href="#g-bolt"/></svg>Directive</b> — “give me every <i>evaluate</i>
         question.” Grouped by the verb the question sets and by how much it demands.</li>
+      <li><b><svg class="ic"><use href="#g-cal"/></svg>Year</b> — “show me the whole 2023 paper.”
+        One year’s examination from the first multiple choice to the last essay, ready for a timed run.</li>
     </ul>
     <p class="g-tip">Or type into the search box — press <span class="kbd-i">/</span> from anywhere to jump
       there, and <span class="kbd-i">Esc</span> to clear it. Search looks through content points, themes
@@ -977,7 +998,8 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eceeff;outline:none}
     <ul class="g-list">
       <li><b>The four section buttons</b> turn each part of the paper on and off. Revising essays only?
         Turn off Section I and Section II A.</li>
-      <li><b>From</b> limits the years, for when only the recent papers matter.</li>
+      <li><b>Years</b> narrows any list to the recent papers, or to <b>one year</b> on its own —
+        every sentencing question from 2022, say.</li>
       <li><b>Core focus only</b> drops the questions where your point is just supporting evidence, leaving
         the ones genuinely about it.</li>
     </ul>
@@ -1132,6 +1154,7 @@ const family = id => {
 };
 
 DATA.items.forEach((it, i) => { it.i = i; it.id = it.topic + it.y + it.l; });
+const YEARS = [...new Set(DATA.items.map(i => i.y))].sort((a, b) => b - a);
 
 const matches = (it, ids, coreOnly) => {
   const want = new Set();
@@ -1158,9 +1181,15 @@ const save = () => { try { localStorage.setItem('hsc-ls-done', JSON.stringify([.
 
 const state = {
   tab:'syl', query:'', sel:null, level:0, ti:0, si:0,
-  secs:{'I':true,'II-A':true,'II-B':true,'III':true}, from:0, coreOnly:false, heat:false
+  secs:{'I':true,'II-A':true,'II-B':true,'III':true}, from:0, only:0, coreOnly:false, heat:false
 };
 let booted = false;
+/* The Years filter is either a run ("2019 onwards") or one year on its own.
+   A whole paper chosen in the Year tab is already one year, so it ignores it. */
+const yearOK = it => (state.sel && state.sel.kind === 'year') ? true
+  : state.only ? it.y === state.only : it.y >= state.from;
+const pickYear = y => pick('year', y, `${y} HSC examination`,
+  `Whole paper · ${DATA.items.filter(i => i.y === y).length} questions · in the order it was set`);
 
 function pick(kind, key, title, sub, detail) {
   state.sel = {kind, key, title, sub, detail};
@@ -1177,13 +1206,14 @@ function itemsFor(sel) {
   else if (sel.kind === 'dir') out = DATA.items.filter(it => it.dir === sel.key);
   else if (sel.kind === 'band') out = DATA.items.filter(it => it.band === sel.key);
   else if (sel.kind === 'topic') out = DATA.items.filter(it => it.topic === sel.key);
+  else if (sel.kind === 'year') out = DATA.items.filter(it => it.y === sel.key);
   else if (sel.kind === 'text') { const q = sel.key.toLowerCase();
     out = DATA.items.filter(it => searchText(it).includes(q)); }
   else out = [];
   return out.slice().sort((a, b) => a.y - b.y || SECORD.indexOf(a.s) - SECORD.indexOf(b.s)
     || a.q - b.q || a.l.localeCompare(b.l));
 }
-const visible = () => itemsFor(state.sel).filter(it => state.secs[it.s] && it.y >= state.from);
+const visible = () => itemsFor(state.sel).filter(it => state.secs[it.s] && yearOK(it));
 
 /* --------------------------------------------------------------- picker */
 function tagBtn(id, showCode) {
@@ -1253,6 +1283,26 @@ function renderTree() {
         <span class="code">▸</span><span class="lbl">${esc(v.charAt(0).toUpperCase() + v.slice(1))}</span>
         <span class="cnt">${n}</span></button>`;
     });
+    tree.innerHTML = html;
+    return;
+  }
+
+  if (state.tab === 'yr') {
+    html += hint(`Every paper from <b>${YEARS[YEARS.length - 1]}</b> to <b>${YEARS[0]}</b>. Pick a year to see
+      that <b>whole paper</b> in the order it was set — multiple choice, short answers, then the essays.
+      <button class="hint-link" type="button" data-nav="guide">How this works</button>`);
+    html += `<div class="heading"><span>Choose a paper</span></div><div class="years">`;
+    YEARS.forEach(y => {
+      const mine = DATA.items.filter(i => i.y === y);
+      const ticked = mine.filter(i => done.has(i.id)).length;
+      const cur = state.sel && state.sel.kind === 'year' && state.sel.key === y;
+      html += `<button class="yr" aria-current="${cur}" data-act="year" data-key="${y}"
+        aria-label="${y} paper, ${mine.length} questions${ticked ? ', ' + ticked + ' ticked' : ''}">
+        <span class="yn">${y}</span>
+        <span class="ym">${ticked ? `${ticked} of ${mine.length} ticked` : `${mine.length} questions`}</span>
+        ${ticked ? `<span class="ybar"><i style="width:${Math.round(ticked / mine.length * 100)}%"></i></span>` : ''}</button>`;
+    });
+    html += `</div>`;
     tree.innerHTML = html;
     return;
   }
@@ -1393,7 +1443,7 @@ function tagLine(it) {
 
 function renderResults() {
   const sel = state.sel, all = itemsFor(sel);
-  const shown = all.filter(it => state.secs[it.s] && it.y >= state.from);
+  const shown = all.filter(it => state.secs[it.s] && yearOK(it));
   const nDone = all.filter(it => done.has(it.id)).length;
   const years = all.map(it => it.y);
   const last = years.length ? Math.max(...years) : null;
@@ -1402,9 +1452,19 @@ function renderResults() {
   if (!all.length) {
     notes = `<div class="note warn">${icon('g-alert')}<span><b>Never examined.</b> No question in this
       collection has this as a focus. That does not make it unexaminable — it makes it overdue.</span></div>`;
-  } else if (last && last <= 2019) {
+  } else if (last && last <= 2019 && sel.kind !== 'year') {
     notes = `<div class="note warn">${icon('g-alert')}<span>Last examined in <b>${last}</b>. Nothing since.</span></div>`;
   }
+  if (sel && sel.kind === 'year') {
+    notes += `<div class="note info">${icon('g-cal')}<span>The whole <b>${sel.key}</b> paper. In Section III
+      you answer <b>one</b> question from each of your two options, part (a) or part (b).
+      <a href="${nesa(sel.key)}" target="_blank" rel="noopener">Open the paper</a>${mgLink(sel.key)
+        ? ` · <a href="${mgLink(sel.key)}" target="_blank" rel="noopener">Marking guidelines</a>` : ''}</span></div>`;
+  }
+  const fy = document.getElementById('from'), single = !!(sel && sel.kind === 'year');
+  fy.disabled = single;
+  fy.closest('.tool').classList.toggle('off', single);
+  fy.closest('.tool').title = single ? 'You are already looking at one paper — the Years filter is not needed here' : '';
   if (state.coreOnly && sel && sel.kind === 'tags') {
     notes += `<div class="note info">${icon('g-target')}<span>Showing only questions <b>built on</b> this.
       Untick “Core focus only” to include questions where it is supporting evidence.</span></div>`;
@@ -1445,8 +1505,8 @@ function renderResults() {
   if (state.heat) { body.innerHTML = ''; return; }
   if (!shown.length) {
     body.innerHTML = all.length
-      ? `<div class="empty">${icon('g-search')}Nothing matches the filters above. Try turning a section back on.</div>`
-      : `<div class="empty">${icon('g-book')}Choose a content point, theme or directive on the left to see the questions that have examined it.</div>`;
+      ? `<div class="empty">${icon('g-search')}Nothing matches the filters above. Try turning a section back on, or setting Years back to all years.</div>`
+      : `<div class="empty">${icon('g-book')}Choose a content point, theme, directive or year on the left to see the questions that have examined it.</div>`;
     return;
   }
   let html = '';
@@ -1487,10 +1547,12 @@ function renderResults() {
   body.innerHTML = html;
 }
 function render() { renderTree(); renderResults(); }
+// the year tiles carry a ticked count, so they follow the ticks as they change
+function yearTiles() { if (state.tab === 'yr' && !state.query.trim()) renderTree(); }
 
 /* ------------------------------------------------------- welcome panel */
 // Students arriving cold used to meet a dense coverage table first. This says
-// what the site is, the three ways in, and — because it is the thing they are
+// what the site is, the four ways in, and — because it is the thing they are
 // actually revising for — how the paper is put together.
 function welcome() {
   const total = DATA.items.length;
@@ -1505,6 +1567,7 @@ function welcome() {
     ['g-book', 'By content point', 'Pick a topic, then a syllabus section or dot point — every question that has turned on it.'],
     ['g-tag',  'By theme',         'The themes and challenges each topic must weave through, like discretion or law reform.'],
     ['g-bolt', 'By directive',     'Group by the verb the question sets — assess, evaluate, to what extent — and by how much it demands.'],
+    ['g-cal',  'By year',          'Open one whole paper, 2011 to 2025, in the order it was set — or narrow any list to a single year.'],
   ];
   // Three numbered steps, because "where do I start" was the first thing asked.
   const steps = [
@@ -1523,7 +1586,7 @@ function welcome() {
         <span><b>First time here?</b><span>The two-minute guide — searching, moving between levels,
         what the numbers mean, and building a worksheet.</span></span>${icon('g-chev')}</button>
     </div>
-    <h3 class="wsub">${icon('g-route')}Three ways to find a question</h3>
+    <h3 class="wsub">${icon('g-route')}Four ways to find a question</h3>
     <div class="ways">${ways.map(([ic, t, d]) => `<div class="way">
       <span class="wico">${icon(ic)}</span>
       <span><b>${t}</b><span>${d}</span></span></div>`).join('')}</div>
@@ -1686,6 +1749,7 @@ document.addEventListener('click', e => {
         + (t.kind === 'theme' ? ' · theme and challenge' : t.parent ? ' · ' + TAG[t.parent].label : '')); }
     else if (act === 'text') pick('text', key, `Questions mentioning “${key}”`, 'Free text search');
     else if (act === 'dir') pick('dir', key, `Questions using “${key}”`, 'Directive as set');
+    else if (act === 'year') pickYear(+key);
     else if (act === 'band') pick('band', +key, DATA.bands.find(x => x.band == key).label,
       'Demand band · ' + DATA.bands.find(x => x.band == key).expects);
     return;
@@ -1703,7 +1767,7 @@ document.addEventListener('change', e => {
   if (e.target.classList.contains('tick')) {
     const id = e.target.dataset.id;
     e.target.checked ? done.add(id) : done.delete(id);
-    save(); renderResults();
+    save(); renderResults(); yearTiles();
   }
 });
 // "/" jumps to search, Escape leaves it — fast revision without reaching for the mouse
@@ -1717,10 +1781,15 @@ document.addEventListener('keydown', e => {
   }
 });
 document.getElementById('q').addEventListener('input', e => { state.query = e.target.value; renderTree(); });
-document.getElementById('from').addEventListener('change', e => { state.from = +e.target.value; renderResults(); });
+document.getElementById('from').addEventListener('change', e => {
+  const [mode, y] = e.target.value.split('-');
+  state.from = mode === 'since' ? +y : 0;
+  state.only = mode === 'only' ? +y : 0;
+  renderResults();
+});
 document.getElementById('coreonly').addEventListener('change', e => { state.coreOnly = e.target.checked; render(); });
-document.getElementById('tickall').addEventListener('click', () => { visible().forEach(it => done.add(it.id)); save(); renderResults(); });
-document.getElementById('untickall').addEventListener('click', () => { visible().forEach(it => done.delete(it.id)); save(); renderResults(); });
+document.getElementById('tickall').addEventListener('click', () => { visible().forEach(it => done.add(it.id)); save(); renderResults(); yearTiles(); });
+document.getElementById('untickall').addEventListener('click', () => { visible().forEach(it => done.delete(it.id)); save(); renderResults(); yearTiles(); });
 document.getElementById('home').addEventListener('click', () => {
   state.query = ''; document.getElementById('q').value = '';
   state.level = 0; state.heat = true; state.sel = null;
@@ -1750,7 +1819,7 @@ gd.addEventListener('click', e => { if (e.target === gd) closeGuide(); });
 document.getElementById('rand').addEventListener('click', () => {
   // A random pick respects whatever is filtered, so "give me one" from a whole
   // topic is a different exercise from "give me one" from a single dot point.
-  const pool = state.sel ? visible() : DATA.items.filter(it => state.secs[it.s] && it.y >= state.from);
+  const pool = state.sel ? visible() : DATA.items.filter(it => state.secs[it.s] && yearOK(it));
   if (!pool.length) { alert('Nothing to pick from — widen the filters first.'); return; }
   const it = pool[Math.floor(Math.random() * pool.length)];
   state.heat = false;
@@ -1775,6 +1844,8 @@ document.getElementById('sheet').addEventListener('click', () => {
     `<button data-sec="${s}" aria-pressed="${state.secs[s]}"
        title="${esc(SEC[s].name)} — ${esc(SEC[s].desc)}">${icon(SEC[s].ic)}
        <span class="sl"><b>${esc(SEC[s].num)}</b><i>${esc(SEC[s].short)}</i></span></button>`).join('');
+  document.getElementById('from-one').innerHTML = YEARS.map(y =>
+    `<option value="only-${y}">${y} only</option>`).join('');
   let seen = false;
   try { seen = !!localStorage.getItem('hsc-ls-seen-guide'); } catch (e) {}
   if (!seen) document.getElementById('openguide').classList.add('nudge');
@@ -1788,6 +1859,14 @@ document.getElementById('hmwrap').innerHTML = welcome() + heatmap();
 /* Opened from the evidence finder: index.html#tags=crime.4.3,crime.4.5 lands on the
    past questions for those dot points, matched exactly as clicking them would. */
 function openFromHash() {
+  // index.html#year=2023 lands on that whole paper
+  const ym = location.hash.match(/^#year=(\d{4})$/);
+  if (ym && YEARS.includes(+ym[1])) {
+    state.tab = 'yr';
+    document.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-selected', x.dataset.tab === 'yr'));
+    pickYear(+ym[1]);
+    return;
+  }
   const m = location.hash.match(/^#tags=([^&]+)/);
   if (!m) return;
   const ids = m[1].split(',').map(decodeURIComponent).filter(id => TAG[id]);
