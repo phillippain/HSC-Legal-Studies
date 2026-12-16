@@ -7433,6 +7433,20 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - Carey v Transport for NSW [2026] NSWCATOD 162 - Case Summary.pdf",
+   "name": "Year 11 - Carey v Transport for NSW [2026] NSWCATOD 162 - Case Summary",
+   "file": "Year 11 - Carey v Transport for NSW [2026] NSWCATOD 162 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 276570,
+   "mtime": 1797457628,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11careyvtransportfornsw2026nswcatod162casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - Cassar & Gilsson [2026] FedCFamC2F 1425 - Case Summary.pdf",
    "name": "Year 11 - Cassar & Gilsson [2026] FedCFamC2F 1425 - Case Summary",
    "file": "Year 11 - Cassar & Gilsson [2026] FedCFamC2F 1425 - Case Summary.pdf",
@@ -8015,6 +8029,20 @@
    "kind": "case",
    "tags": [],
    "dupe": "year11debeenvpresidentoftheaustralianhumanrightscommissionno22026fca1861casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Director of Public Prosecutions (Cth) v MH [2026] NSWSC 1655 - Case Summary.pdf",
+   "name": "Year 11 - Director of Public Prosecutions (Cth) v MH [2026] NSWSC 1655 - Case Summary",
+   "file": "Year 11 - Director of Public Prosecutions (Cth) v MH [2026] NSWSC 1655 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 281834,
+   "mtime": 1797457628,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11directorofpublicprosecutionscthvmh2026nswsc1655casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -11444,6 +11472,20 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - R v Hachem; R v Misa [2026] NSWDC 475 - Case Summary.pdf",
+   "name": "Year 11 - R v Hachem; R v Misa [2026] NSWDC 475 - Case Summary",
+   "file": "Year 11 - R v Hachem; R v Misa [2026] NSWDC 475 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 286430,
+   "mtime": 1797457628,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11rvhachemrvmisa2026nswdc475casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - R v Haouchar [2026] NSWDC 417 - Case Summary.pdf",
    "name": "Year 11 - R v Haouchar [2026] NSWDC 417 - Case Summary",
    "file": "Year 11 - R v Haouchar [2026] NSWDC 417 - Case Summary.pdf",
@@ -11634,6 +11676,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - R v Liu (Sentence) [2026] NSWSC 1667 - Case Summary.pdf",
+   "name": "Year 11 - R v Liu (Sentence) [2026] NSWSC 1667 - Case Summary",
+   "file": "Year 11 - R v Liu (Sentence) [2026] NSWSC 1667 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 271376,
+   "mtime": 1797457628,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime.4"
+   ],
+   "dupe": "year11rvliusentence2026nswsc1667casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - R v Lyons [2026] NSWLC 3 - Case Summary.pdf",
    "name": "Year 11 - R v Lyons [2026] NSWLC 3 - Case Summary",
    "file": "Year 11 - R v Lyons [2026] NSWLC 3 - Case Summary.pdf",
@@ -11658,6 +11716,20 @@
    "kind": "case",
    "tags": [],
    "dupe": "year11rvmbrvab2026nswdc437casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - R v McLeod [2026] NSWSC 1665 - Case Summary.pdf",
+   "name": "Year 11 - R v McLeod [2026] NSWSC 1665 - Case Summary",
+   "file": "Year 11 - R v McLeod [2026] NSWSC 1665 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 261361,
+   "mtime": 1797457628,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11rvmcleod2026nswsc1665casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -18700,6 +18772,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Crime/Director of Public Prosecutions (Cth) v MH [2026] NSWSC 1655 - Case Summary.pdf",
+   "name": "Director of Public Prosecutions (Cth) v MH [2026] NSWSC 1655 - Case Summary",
+   "file": "Director of Public Prosecutions (Cth) v MH [2026] NSWSC 1655 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 307975,
+   "mtime": 1797457628,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "directorofpublicprosecutionscthvmh2026nswsc1655casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Crime/Dut v R [2026] NSWCCA 184 - Case Summary.pdf",
    "name": "Dut v R [2026] NSWCCA 184 - Case Summary",
    "file": "Dut v R [2026] NSWCCA 184 - Case Summary.pdf",
@@ -19825,6 +19913,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Crime/R v Hachem; R v Misa [2026] NSWDC 475 - Case Summary.pdf",
+   "name": "R v Hachem; R v Misa [2026] NSWDC 475 - Case Summary",
+   "file": "R v Hachem; R v Misa [2026] NSWDC 475 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 321863,
+   "mtime": 1797457628,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "rvhachemrvmisa2026nswdc475casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Crime/R v Haouchar [2026] NSWDC 417 - Case Summary.pdf",
    "name": "R v Haouchar [2026] NSWDC 417 - Case Summary",
    "file": "R v Haouchar [2026] NSWDC 417 - Case Summary.pdf",
@@ -20057,6 +20161,23 @@
    "primary": true
   },
   {
+   "path": "Cases/Crime/R v Liu (Sentence) [2026] NSWSC 1667 - Case Summary.pdf",
+   "name": "R v Liu (Sentence) [2026] NSWSC 1667 - Case Summary",
+   "file": "R v Liu (Sentence) [2026] NSWSC 1667 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 308217,
+   "mtime": 1797457628,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime",
+    "crime.4"
+   ],
+   "dupe": "rvliusentence2026nswsc1667casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Crime/R v Lodhi [2006] NSWSC 691 - Case Summary.pdf",
    "name": "R v Lodhi [2006] NSWSC 691 - Case Summary",
    "file": "R v Lodhi [2006] NSWSC 691 - Case Summary.pdf",
@@ -20117,6 +20238,22 @@
     "crime"
    ],
    "dupe": "rvmbrvab2026nswdc437casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Crime/R v McLeod [2026] NSWSC 1665 - Case Summary.pdf",
+   "name": "R v McLeod [2026] NSWSC 1665 - Case Summary",
+   "file": "R v McLeod [2026] NSWSC 1665 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 295829,
+   "mtime": 1797457628,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "rvmcleod2026nswsc1665casesummary",
    "copyOf": null,
    "primary": true
   },
