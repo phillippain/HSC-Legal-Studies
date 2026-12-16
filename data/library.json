@@ -31816,6 +31816,23 @@
    "primary": true
   },
   {
+   "path": "Crime/Media/Crime - BOCSAR BB 180 Domestic Violence and Bail Profile Evidence Summary.pdf",
+   "name": "Crime - BOCSAR BB 180 Domestic Violence and Bail Profile Evidence Summary",
+   "file": "Crime - BOCSAR BB 180 Domestic Violence and Bail Profile Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 207475,
+   "mtime": 1797464655,
+   "bucket": "evidence",
+   "kind": "media",
+   "tags": [
+    "crime",
+    "fam.2.4"
+   ],
+   "dupe": "crimebocsarbb180domesticviolenceandbailprofileevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Crime/Media/Crime - BOCSAR CJB 281 Youth Frontiers Mentoring Evaluation Evidence Summary.pdf",
    "name": "Crime - BOCSAR CJB 281 Youth Frontiers Mentoring Evaluation Evidence Summary",
    "file": "Crime - BOCSAR CJB 281 Youth Frontiers Mentoring Evaluation Evidence Summary.pdf",
@@ -31865,6 +31882,23 @@
     "crime.2.1"
    ],
    "dupe": "crimebocsarcjb282policediversiongapthirdsummaryevidencesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Crime/Media/Crime - BOCSAR CJB 283 Impacts of Bail Decisions for DV Defendants Evidence Summary.pdf",
+   "name": "Crime - BOCSAR CJB 283 Impacts of Bail Decisions for DV Defendants Evidence Summary",
+   "file": "Crime - BOCSAR CJB 283 Impacts of Bail Decisions for DV Defendants Evidence Summary.pdf",
+   "ext": "pdf",
+   "bytes": 208852,
+   "mtime": 1797464655,
+   "bucket": "evidence",
+   "kind": "media",
+   "tags": [
+    "crime",
+    "crime.2"
+   ],
+   "dupe": "crimebocsarcjb283impactsofbaildecisionsfordvdefendantsevidencesummary",
    "copyOf": null,
    "primary": true
   },
