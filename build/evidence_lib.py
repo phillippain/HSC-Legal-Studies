@@ -39,7 +39,7 @@ REQUIRED = ["type", "title", "significance", "core"]
 LISTS = ["core", "support", "themes", "criteria", "related"]
 KNOWN = set(REQUIRED + LISTS + ["short", "citation", "date", "jurisdiction",
                                 "source", "added", "status", "document", "document11",
-                                "added_at", "updated_at"])
+                                "added_at", "updated_at", "key"])
 
 
 class RecordError(Exception):

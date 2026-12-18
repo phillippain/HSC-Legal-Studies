@@ -225,6 +225,18 @@ def qcount(tags):
     return sum(1 for q in qitems if q & want)
 qlinks = {}          # tag -> questions the finder shows for it
 
+# How connected a piece is: the number of other records that list it under `related`.
+# The page uses it, with the form of evidence, to star the three pieces to start with
+# on a content point. `key: yes` / `key: no` in a record overrules the formula.
+inbound = {}
+for r in recs:
+    for x in set(r["related"]):
+        if x != r["id"]: inbound[x] = inbound.get(x, 0) + 1
+for r in recs:
+    k = (r.get("key") or "").strip().lower()
+    if k not in ("", "yes", "no"):
+        raise SystemExit(f"{r['file']}: key must be `yes` or `no`, not `{r.get('key')}`")
+
 items = []
 for r in recs:
     for t in r["core"]:
@@ -238,6 +250,8 @@ for r in recs:
         "source": r.get("source", ""), "file": r["file"],
         "doc": r.get("document", ""),
         "doc11": r.get("document11", ""),
+        "inb": inbound.get(r["id"], 0),
+        "key": (r.get("key") or "").strip().lower(),
         "addedOn": r.get("added", ""),            # the date it was filed
         "addedAt": r.get("added_at", ""),         # date and time, Sydney — new records only
         "updatedAt": r.get("updated_at", ""),     # date and time, Sydney

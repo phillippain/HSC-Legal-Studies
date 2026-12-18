@@ -44,7 +44,8 @@ added: 2026-09-19
 | `support` | | Syllabus tags it is *useful for* |
 | `themes` | | Theme tags (`crime.t.reform`) — these never go in `core` or `support` |
 | `criteria` | | Any of `resource`, `accessibility`, `enforceability`, `responsiveness`, `rights`, `society`, `ruleoflaw`, `justice` |
-| `source` | | A URL |
+| `source` | | A URL — the page the title and citation open |
+| `key` | | `yes` or `no`. The page marks up to three pieces as **Key evidence** on each content point, chosen by a formula (form of evidence, and how many other records point to it). `key: yes` puts this piece ahead of the others of its form wherever it is tagged; `key: no` keeps it out |
 | `related` | | Other evidence ids, which become "See also" links |
 | `added` | | The date you filed it |
 | `added_at`, `updated_at` | | **Written by the build, not by you.** When the card was added and last changed, in Sydney time (`YYYY-MM-DD HH:MM`). They appear on the card and in the strip under the masthead |

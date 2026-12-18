@@ -327,6 +327,12 @@ a.pill:hover .ic{color:var(--accent)}
 .ev-type .ic{font-size:1.15rem}
 .ev h3{font-size:1.02rem; margin:5px 0 3px; line-height:1.3}
 .ev .cite{font-family:var(--mono); font-size:.74rem; color:var(--ink-3)}
+.ev-star{display:inline-flex; align-items:center; gap:5px; background:#f5b800; color:#1a1300; font-size:.72rem;
+  font-weight:800; letter-spacing:.05em; text-transform:uppercase; border-radius:999px; padding:3px 10px; margin-right:6px}
+.ev-star-card{display:flex; width:fit-content; margin:0 0 8px}
+.starnote{margin:0 0 12px; font-size:.9rem; color:var(--ink-2); display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+.ev:has(.ev-head .ev-star){box-shadow:0 0 0 2px #f5b800}
+@media print{.starnote{display:none}}
 /* The citation is the way to the original: where a record carries the address of
    the page it summarises, the citation itself is the link. A padlock marks a
    publisher that asks for a subscription; the Drive copy is the way round it. */
@@ -1170,6 +1176,40 @@ function matches(it, sel){
 const inherited = (it, sel) =>
   sel.kind === "point" && !it.tags.includes(sel.id) && it.tags.includes(TAG[sel.id].section);
 
+/* Key evidence: the three to start with. A content point can hold a hundred pieces, so the page
+   stars up to three: where it can, one Act, one case and one other form, each the
+   best-connected of its kind (the number of other records that point to it), with
+   the form of evidence as the tie-break. Pieces that are about the point come before
+   pieces that are only also useful for it. `key: yes` in a record puts it ahead of
+   every unpinned piece of its form (and of the rest when places are left over) and
+   `key: no` keeps it out. Search and the form buttons do not change which are starred.
+   A point that lists six pieces or fewer shows no stars at all. */
+const STAR_MIN = 6;      // stars appear only when a point lists more than this many pieces
+const FORMW = {legislation: 5, case: 4, international: 4, report: 3, media: 2, document: 1};
+const starScore = it => (it.key === "yes" ? 100000 : 0) + (it.inb || 0) * 10 + (FORMW[it.type] || 0);
+function starsFor(sel){
+  if (sel.kind !== "point" && sel.kind !== "section") return [];
+  const under = t => t === sel.id || (sel.kind === "section" && t.indexOf(sel.id + ".") === 0);
+  const listed = ITEMS.filter(i => matches(i, sel));
+  if (listed.length <= STAR_MIN) return [];          // a short list needs no signposts
+  const pool = listed.filter(i => i.key !== "no");
+  const core = pool.filter(i => i.core.some(under)), rest = pool.filter(i => !i.core.some(under));
+  const cmp = (a, b) => starScore(b) - starScore(a) || (b.date || "").localeCompare(a.date || "") ||
+                        a.title.localeCompare(b.title);
+  const out = [];
+  const take = (list, pred) => {
+    const c = list.filter(i => pred(i) && !out.includes(i)).sort(cmp)[0];
+    if (c) out.push(c);
+    return !!c;
+  };
+  [i => i.type === "legislation", i => i.type === "case",
+   i => i.type !== "legislation" && i.type !== "case"].forEach(p => {
+    if (out.length < 3 && !out.some(p)) take(core, p);
+  });
+  [core, rest].forEach(l => { while (out.length < 3 && take(l, () => true)); });
+  return out.slice(0, 3).map(i => i.id);
+}
+
 function found(sel){
   const q = state.q.trim().toLowerCase();
   return ITEMS.filter(i => matches(i, sel) && (!q || i.hay.indexOf(q) >= 0));
@@ -1377,6 +1417,8 @@ function card(it){
        (state.ticks.has(it.id) ? "true" : "false") + '" title="Add to the evidence sheet">' +
        '<svg class="ic"><use href="#g-check"/></svg></button>';
   h += '<div class="ev-body">';
+  if ((state.stars || []).includes(it.id))
+    h += '<span class="ev-star ev-star-card" title="One of the most important pieces of evidence for this content point">&#9733; Key evidence</span>';
   h += '<span class="ev-type"><svg class="ic"><use href="#' + ty.icon + '"/></svg>' + esc(ty.label) +
        (inh ? " · tagged to the whole section" : "") + "</span>";
   h += '<span class="ev-topics">' + topicsOf(it).map(k =>
@@ -1526,10 +1568,13 @@ function renderResults(){
   renderTopicBar(all.filter(it => typeOn(it.type)), all);
   renderTypeBar(state.topicFilter && topicFilterable(state.sel)
     ? all.filter(it => topicsOf(it).includes(state.topicFilter)) : all);
+  const stars = starsFor(state.sel);
+  state.stars = stars;
+  const rank = it => { const n = stars.indexOf(it.id); return n < 0 ? 99 : n; };
   const items = (state.topicFilter ? all.filter(it => topicsOf(it).includes(state.topicFilter)) : all)
-    .filter(it => typeOn(it.type)).sort((a, b) =>
+    .filter(it => typeOn(it.type)).sort((a, b) => rank(a) - rank(b) || (
     state.sort === "date" ? (b.date || "").localeCompare(a.date || "") || a.title.localeCompare(b.title)
-                          : a.title.localeCompare(b.title));
+                          : a.title.localeCompare(b.title)));
   const landing = state.sel.kind === "all" && !state.q;
   if (landing){ $("#topicbar").hidden = true; $("#typebar").hidden = true; }
   $("#welcome").hidden = !landing;
@@ -1548,7 +1593,10 @@ function renderResults(){
           : showing.length + " of " + keys.length + " forms showing")
       : "");
   $("#list").innerHTML = items.length
-    ? items.map(card).join("")
+    ? (items.some(it => stars.includes(it.id))
+        ? '<p class="starnote"><span class="ev-star">&#9733; Key evidence</span> The starred cards are the ' +
+          "most important evidence for this content point. Learn these first, then use the rest to go deeper.</p>"
+        : "") + items.map(card).join("")
     : '<div class="panel empty"><svg class="ic"><use href="#g-alert"/></svg>' +
       (showing.length === 0
         ? "<p>Every form of evidence is switched off.</p>" +
