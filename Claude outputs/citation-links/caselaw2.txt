@@ -1,0 +1,107 @@
+2026 NSWDC 428|1a21492baf691de021d8a707|R v Franklin|769
+2026 NSWDC 432|1a21ba07a0e82009e572ba49|R v Young|464
+2026 NSWDC 437|1a23e6b6cf148322b7ae61e0|R v MB; R v AB|623
+2026 NSWDC 438|1a23eb8f3adf2a65a0e91c3b|R v Amyouni|875
+2026 NSWDC 439|1a23f1818eb6840aa66ca34d|R v Watkins|736
+2026 NSWDC 441|1a23fd5299f2e165f2e7a0f5|R v Waetford|834
+2026 NSWDC 443|1a24f0148a892a5c2b89b502|Mohareb v Nine Entertainment Co Holdings Ltd|718
+2026 NSWDC 446|1a2532a81fa3b1b450e2ffb0|R v Niulala; R v Mahrousseh|155
+2026 NSWDC 449|1a257a8e770d73725d464b28|R v Bright|481
+2026 NSWDC 452|1a25a033130ad83ce83f5f0f|R v Elmasri|704
+2026 NSWDC 453|1a258d07f39a865a908a1f50|R v Ilyas; R v Maqsoodi|612
+2026 NSWDC 462|1a24f0f22dfbcf8ae13db33f|R v Brown|703
+2026 NSWDC 463|1a2634fdd0222d776e0c95fd|R v Paatero (No 2)|107
+2026 NSWDC 475|1a27dc7cd20f741a925ecfa6|R v Hachem; R v Misa|434
+2026 NSWIC 63|1a137aee35aa3822b1524223|SafeWork NSW v Toll Transport Pty Ltd (No 2)|320
+2026 NSWIC 68|1a1af0705f0543d166ade6d3|SafeWork NSW v AJ Bristow & Sons Pty Limited (No 3)|874
+2026 NSWIC 74|1a21aa3634de4ac33ce8b8fb|SafeWork NSW v Leaver|700
+2026 NSWIC 75|1a22f0db99e56e49d74d5e0f|SafeWork NSW v Select Civil Pty Limited|265
+2026 NSWIC 76|1a22fd21a2c5689b80b7bfd0|SafeWork NSW v F & F Smart Homes Pty Ltd|15
+2026 NSWIC 77|1a230a649d3eb3d3cde3eb1d|SafeWork NSW v TSS Sensitive Freight Pty Ltd|754
+2026 NSWLC 3|1a25807f5827180d321e438d|R v Lyons|249
+2026 NSWLEC 138|1a198f35604cb7b4dda43e90|Secretary, Department of Climate Change, Energy, the Environ|350
+2026 NSWLEC 146|1a1e19699aeb2deef3a19fc2|Environment Protection Authority v Wollongong Resources Pty |859
+2026 NSWLEC 151|1a1f243ea23afa88cbaf7b7c|New South Wales Aboriginal Land Council (Eleebana) v Ministe|427
+2026 NSWLEC 152|1a1f73ce849cdb1ec48c20f5|Midwest Academy Pty Ltd v Secretary, Department of Climate C|381
+2026 NSWLEC 158|1a22a95cc7bcfb7b5177c33f|Kalantzis v Building Commission NSW, Department of Customer |516
+2026 NSWLEC 165|1a23e2e4745fe6217f997c34|Environment Protection Authority v Lee|472
+2002 NSWSC 194|549fa7483004262463b521ca|DPP v Carr|355
+2002 NSWSC 758|549fa81d3004262463b55e60|R v SLD|53
+2006 NSWSC 691|549fceae3004262463bd87fc|Regina v Lodhi|40
+2009 NSWSC 1003|549ff0593004262463c4f009|R v Thomas Sam; R v Manju Sam (No. 18)|437
+2012 NSWSC 637|54a637ad3004de94513d9a9d|Singh v R|477
+2014 NSWSC 443|54a63da23004de94513dbc6c|R v Mulvihill|953
+2014 NSWSC 770|54a63da83004de94513dbf00|R v Fesus|476
+2016 NSWSC 3|569d7b89e4b05f2c4f04aa1a|Jobema Developments Pty Limited v Zhu & Ors|595
+2018 NSWSC 1609|5bcff46be4b06629b6c62fa3|Adoption of AMB and JJE|813
+2019 NSWSC 192|5c7c8279e4b0196eea404d04|JH v R|123
+2021 NSWSC 493|17944ac6715ce794d19a46c0|R v Hannah Quinn (No 1)|463
+2022 NSWSC 1131|182ce1b4f92b95e18df67cb0|R v Dawson|732
+2023 NSWSC 442|187bffc0b517dabf5da7b58a|Senthilkumaran v Gosan Pty Ltd t/as Century 21 Classic Real |300
+2024 NSWSC 590|18f7fa4bffd263033f3eccba|Rogers v Registrar General of NSW|964
+2025 NSWSC 1133|199929f8d037c787dd8bacb7|Meredith v State of New South Wales (No 5)|414
+2025 NSWSC 1414|19abd19e780f6c1fc4aacd8a|R v KL|407
+2025 NSWSC 1564|19b2ea125c2c14da2ef38a7a|R v CS|301
+2025 NSWSC 243|195b6cc1a17d09eebc380ce8|R v White|624
+2025 NSWSC 276|195d046f199cfd3a73d52c9c|Willis v Abraham (No 2)|651
+2026 NSWSC 101|19c6f17386da491a966b0e55|R v CL|70
+2026 NSWSC 1088|1a08948db0e83a126b166543|R v Billings|744
+2026 NSWSC 1112|1a0a288413b6b5c3487d3482|R v Lamarre-Condon|277
+2026 NSWSC 1196|1a0f44b451c9209034ecfdca|R v Liu (No 6)|792
+2026 NSWSC 1251|1a12d254eb1bd4eb9645d5b2|R v Govendir (No 1)|316
+2026 NSWSC 1288|1a15616f94f4eb24e763385f|Martin v Office of the Director of Public Prosecutions (NSW)|159
+2026 NSWSC 1308|1a1607cffe75d992ff69dee8|McCall v SMRT Log Pty Ltd (Privilege)|42
+2026 NSWSC 1319|1a16598efa0e1b14a4dbc725|Campbell v Winch (No 2)|717
+2026 NSWSC 1341|1a17c13b0abbbe5b2528f058|The Adoption of Dorothea Brooke Bellini and Cecilia Mary Bel|271
+2026 NSWSC 1345|1a180740915bd8a95aa57716|R v Schade|508
+2026 NSWSC 1357|1a189a13b24aacbb61a3e660|R v Lamarre-Condon (No 3)|845
+2026 NSWSC 1364|1a199e53673ee90c6dc77ef3|State of New South Wales v Wheatley (Variation)|98
+2026 NSWSC 1367|1a19e3f9e511e830699682e7|R v Lamarre-Condon (No 4)|700
+2026 NSWSC 1379|1a1a48f60c8a8cdd1969ea7d|Australian Dance Arts Pty Limited v Gincop Nominees 3 Pty Li|312
+2026 NSWSC 1386|1a1a894c7906f647020ce94f|R v Beaumont Lamarre-Condon (No 6)|600
+2026 NSWSC 1388|1a1a942cb2e9ecf677fe580f|State of NSW v Leuthwaite (preliminary)|507
+2026 NSWSC 1391|1a1a9e06ca83db46276a8548|R v Rokomaqisa (No 19)|513
+2026 NSWSC 1394|1a1aa0084e01df23740f9711|R v Rokomaqisa (No 22)|439
+2026 NSWSC 1397|1a1aa0e1819ab5aa581e4592|R v Rokomaqisa (No 25)|546
+2026 NSWSC 1406|1a1adb3544d886fa61b585af|State of New South Wales v Mustapha|66
+2026 NSWSC 1414|1a1bd32a11645fd2cb36f590|R v RK|206
+2026 NSWSC 1427|1a1c40a7a731b08f414b7e53|State of New South Wales v Shields (Preliminary)|118
+2026 NSWSC 1430|1a1cdbc7f4e2069eabe6ee48|R v Lardner (No 10)|402
+2026 NSWSC 1432|1a1c817b8298c96f5bc5cd06|Singh v Tian Hock Development Pty Ltd trading as “Total Home|427
+2026 NSWSC 1436|1a1c915bac7e72fa5e99070b|Ace v Boulas|912
+2026 NSWSC 1440|1a1cdcc61b68388838ed69df|Funding Solved Pty Ltd v Aravanopoulos|483
+2026 NSWSC 1444|1a1d156f29385cd71bc240e0|R v Kirby|522
+2026 NSWSC 1449|1a1d1d6a530180b21629afe2|R v Lamarre-Condon (No 8)|758
+2026 NSWSC 1462|1a1e286f9dd188b0f56317fa|Cabezz Future Growth Holdings Pty Ltd v McShane|146
+2026 NSWSC 1467|1a1e2e947db251a95effda98|R v Bell (No 2)|945
+2026 NSWSC 1471|1a1e6a4a024b59c49bac30b1|State of New South Wales v Warren (Preliminary)|113
+2026 NSWSC 1475|19ede27f946aa750f8311921|Qube Re Services (No 2) Pty Limited v Martinus Rail Pty Ltd |852
+2026 NSWSC 1483|1a1ed9648a42dd6dfda4d6e2|AB v CD (No 2)|785
+2026 NSWSC 1485|1a1ee4f5f87e839b04ad1d75|Gratory Pty Ltd (recs and mgrs apptd) v Pastrello (No 2)|733
+2026 NSWSC 1489|1a1f0f6c62a9b964d7746492|R v Tavui; R v Tavui (No 7)|782
+2026 NSWSC 1501|1a1f5d782a0c77ee07167614|R v Bobak (Sentence)|383
+2026 NSWSC 1504|1a2051b0a5ab6b124f979214|Application by Louise Spiteri-Ahern pursuant to s 78 of the |164
+2026 NSWSC 1505|1a2052aec34e2397f82c8363|R v Zakaria (No 3)|63
+2026 NSWSC 1511|1a2068103d18fd3c5b18bc2e|State of New South Wales v McCarthy|958
+2026 NSWSC 1522|1a20bccdc25b9f64fe97623a|JH v Director of Public Prosecutions (NSW)|631
+2026 NSWSC 1523|1a20be70af9e68de2b1a0200|The Commissioner of the Australian Federal Police v Yuan & O|243
+2026 NSWSC 1558|1a22966ddbdc8ca408e9762e|R v Amon|525
+2026 NSWSC 1563|1a22958f6099e345fdde774d|State of New South Wales v Costellia-Kamm (Preliminary)|805
+2026 NSWSC 1576|1a2339dbac13ed78564b9b4b|Zaoui v Zaoui|80
+2026 NSWSC 1584|1a23909196619caef8b28993|State of New South Wales v Doherty|798
+2026 NSWSC 1588|1a239f5876697ec06e06fbc6|Joel v The Estate of the late Said El Khouri (No 5)|29
+2026 NSWSC 1609|1a24ee6f98f9923f2f143f69|Commissioner of the Australian Federal Police v HWCJ GLB Pty|180
+2026 NSWSC 1624|1a2583f993097998d7ddfa8f|R v Hicks (No 2)|937
+2026 NSWSC 1637|1a25e90250cd56eaaff293a8|Adoption of Freya Helga Astrid Ingrid Anderson and Odin Heim|316
+2026 NSWSC 1646|1a263b2484a2e37a4df2650e|R v Miller|627
+2026 NSWSC 1653|1a271f3e46ce98d0e22edd1f|R v Johnson|901
+2026 NSWSC 1655|1a2727f1055ee11ad9e2579d|Office of the Director of Public Prosecutions t/as Director |331
+2026 NSWSC 1665|1a27681c23c9413ccdda60e4|R v McLeod|627
+2026 NSWSC 1667|1a2768e571fd58b3cfc16e92|R v Liu (Sentence)|322
+2026 NSWSC 448|19de151b608e183127ac6fd1|R v Rokomaqisa|21
+2026 NSWSC 546|19e3d211b2fcd6be4594b239|R v Bell|405
+2026 NSWSC 665|19eb023d81aa6a89e52c095a|R v Rokomaqisa (No 11)|503
+2026 NSWSC 765|19f1773c7a788328c743130e|Sun v Chen; Yu v Chen|320
+2026 NSWSC 813|19f4aab6ec74ea1a79bafe5f|R v Rokomaqisa (No 13)|747
+2026 NSWSC 960|19fedf5026f486b7db023635|R v Rokomaqisa (No 16)|469
+2026 NSWSC 966|19ff3a458a814862d995287a|Application by Matthew Milat pursuant to s 78 of the Crimes |99
