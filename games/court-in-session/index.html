@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Court in session</title>
+<meta name="claude:search" content="A classroom courtroom game for HSC Legal Studies where students sit on the bench and decide bail, plea discounts, aggravating and mitigating factors and sentences across five fictional NSW criminal cases. Each decision gets instant feedback citing the Bail Act 2013 and the Crimes (Sentencing Procedure) Act 1999, a score out of 180, and an HSC-style extended response debrief. Styled like a timber-panelled courtroom in deep green and brass; a judge simulator or sentencing game.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f7f6f2,#121513);--ink:light-dark(#18201b,#ece9e1);--soft:light-dark(#4b554e,#b7bdb5);
+--green:light-dark(#1d4a37,#173d2d);--green2:light-dark(#2b6a4f,#2c6a4f);--wood:light-dark(#5b3a22,#4a2f1b);--wood2:light-dark(#7a4f2f,#6a4428);
+--brass:#c9a02e;--paper:light-dark(#ffffff,#1c211e);--line:light-dark(#dcd8cd,#333a35);
+--ok:light-dark(#1f7a4a,#5fd39a);--okbg:light-dark(#e3f4ea,#16301f);--bad:light-dark(#a4281d,#ff8a7a);--badbg:light-dark(#fbe7e3,#3a1a16);--mid:light-dark(#8a5a00,#f0c460);--midbg:light-dark(#fbf0d6,#33290f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+html.big{font-size:125%}
+body{background:var(--bg);color:var(--ink);font:1.0625rem/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,serif;line-height:1.08;margin:0}
+button{font:inherit;cursor:pointer}
+button:focus-visible,textarea:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
+.btn{min-height:48px;padding:10px 22px;border-radius:10px;border:0;background:var(--brass);color:#1a1405;font-weight:700;font-size:1.05rem}
+.btn:hover{filter:brightness(1.06)}
+.btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+/* header */
+header{background:var(--green);color:#f3efe2}
+header .wrap{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;padding-block:12px}
+.brand{display:flex;gap:10px;align-items:center;font-family:Spectral,serif;font-weight:700;font-size:1.25rem;background:none;border:0;color:inherit;padding:4px 0}
+.brand svg{width:30px;height:30px}
+.hud{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.hud b{font-size:1.2rem;color:var(--brass)}
+.hud button{min-height:44px;background:transparent;border:1.5px solid #f3efe266;color:inherit;border-radius:8px;padding:6px 12px}
+/* hero */
+.hero{background:linear-gradient(180deg,var(--green) 0%,var(--green) 55%,var(--wood) 55%,var(--wood) 100%);color:#f6f2e6}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(28px,5vw,64px)}
+.hero h1{font-size:clamp(2.3rem,5vw,3.4rem)}
+.hero p{font-size:1.15rem;max-width:34em;color:#e9e4d4}
+.hero .lead{margin:14px 0 22px}
+.hero svg{width:100%;height:auto;filter:drop-shadow(0 18px 24px #0005)}
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0;padding:0;list-style:none}
+.cases li{background:var(--paper);color:var(--ink);border-radius:12px;padding:14px 16px;border:1px solid var(--line)}
+.cases li small{display:block;color:var(--soft)}
+.band{padding-block:clamp(26px,4vw,52px)}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.how div{border-top:3px solid var(--green2);padding-top:10px}
+.how h3{font-size:1.25rem;margin-bottom:4px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero{background:var(--green)}}
+/* game */
+.steps{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0;padding:0;list-style:none}
+.steps li{padding:6px 12px;border-radius:999px;background:light-dark(#e7e4da,#262c28);color:var(--soft);font-weight:600;font-size:.92rem}
+.steps li.on{background:var(--green2);color:#fff}
+.steps li.done{background:light-dark(#cfe6d8,#1e3a2b);color:var(--ok)}
+.game{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(16px,3vw,32px);padding-block:20px 48px;align-items:start}
+@media(max-width:900px){.game{grid-template-columns:minmax(0,1fr)}}
+.file{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 2px 0 var(--line)}
+.file .top{background:var(--wood);color:#f6eedd;padding:16px 20px;display:flex;gap:14px;align-items:center}
+.mono{flex:none;width:56px;height:56px;border-radius:50%;background:var(--brass);color:#1a1405;display:grid;place-items:center;font:700 1.3rem Spectral,serif}
+.file .top h2{font-size:1.6rem}
+.file .top small{color:#e5d8bd;font-size:.95rem}
+.file dl{margin:0;padding:14px 20px 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px}
+.file dt{color:var(--soft);font-weight:600}
+.file dd{margin:0}
+.file .facts{padding:12px 20px 20px}
+.file .facts p{margin:.5em 0}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2.5vw,26px)}
+.panel .tag{display:inline-block;font-weight:700;color:var(--green2);margin-bottom:6px}
+:root[data-theme=dark] .panel .tag{color:#7fd0a8}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .panel .tag{color:#7fd0a8}}
+.panel h3{font-size:clamp(1.4rem,2.6vw,1.8rem);margin-bottom:14px}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;min-height:52px;padding:12px 16px;border-radius:10px;border:2px solid var(--line);background:transparent;color:inherit;font-size:1.05rem}
+.opt:hover:not(:disabled){border-color:var(--green2)}
+.opt:disabled{cursor:default}
+.opt.pick{border-color:var(--ink)}
+.opt.best{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt.part{border-color:var(--mid);background:var(--midbg)}
+.opt .pts{float:right;font-weight:700;margin-left:10px}
+.fb{margin-top:16px;border-radius:12px;padding:14px 16px;border-left:6px solid var(--ok);background:var(--okbg)}
+.fb.mid{border-color:var(--mid);background:var(--midbg)}
+.fb.bad{border-color:var(--bad);background:var(--badbg)}
+.fb p{margin:.35em 0}
+.fb .law{font-weight:600}
+.sort{display:grid;gap:12px}
+.row{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.row .t{font-weight:600;margin-bottom:8px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{flex:1 1 120px;min-height:44px;border-radius:8px;border:2px solid var(--line);background:transparent;color:inherit;font-weight:600}
+.seg button[aria-pressed=true]{background:var(--green2);border-color:var(--green2);color:#fff}
+.seg button:disabled{cursor:default}
+.row.right{border-color:var(--ok);background:var(--okbg)}
+.row.miss{border-color:var(--bad);background:var(--badbg)}
+.row .why{margin:8px 0 0}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}
+details.book{margin-top:18px;border:1px dashed var(--line);border-radius:10px;padding:10px 14px}
+details.book summary{cursor:pointer;font-weight:700;min-height:28px}
+details.book ul{margin:8px 0 0;padding-left:1.2em}
+/* end */
+.end .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px);padding-block:clamp(26px,4vw,52px)}
+@media(max-width:860px){.end .wrap{grid-template-columns:minmax(0,1fr)}}
+.verdict{background:var(--green);color:#f3efe2;border-radius:16px;padding:clamp(20px,3vw,32px)}
+.verdict .big{font:700 clamp(3.2rem,8vw,5rem)/1 Spectral,serif;color:var(--brass)}
+.verdict h2{font-size:clamp(1.8rem,3.5vw,2.4rem);margin:10px 0}
+.bars{display:grid;gap:10px;margin-top:18px}
+.bar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3.5em;gap:10px;align-items:center}
+.bar .tr{height:14px;border-radius:7px;background:#ffffff26;overflow:hidden}
+.bar .tr i{display:block;height:100%;background:var(--brass)}
+.qs{display:grid;gap:10px;margin:12px 0}
+.q{text-align:left;padding:14px 16px;border-radius:12px;border:2px solid var(--line);background:var(--paper);color:inherit;min-height:52px}
+.q[aria-pressed=true]{border-color:var(--brass);box-shadow:0 0 0 2px var(--brass) inset}
+textarea{width:100%;min-height:180px;font:1rem/1.5 "Source Sans 3",sans-serif;padding:12px;border-radius:10px;border:2px solid var(--line);background:var(--paper);color:inherit}
+.small{font-size:.92rem;color:var(--soft)}
+.review{margin-top:22px}
+.review h3{font-size:1.3rem;margin-bottom:8px}
+.review li{margin:4px 0}
+footer{border-top:1px solid var(--line)}
+footer details{padding:18px 0}
+footer summary{font-weight:700;cursor:pointer}
+@media(prefers-reduced-motion:no-preference){.fb,.row .why{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <button class="brand" id="home" aria-label="Court in session, back to start"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#c9a02e" stroke-width="2" stroke-linecap="round"><path d="M16 4v23M9 27h14M6 9h20"/><path d="M6 9l-4 9h8zM26 9l-4 9h8z"/></g><circle cx="16" cy="5" r="2" fill="#c9a02e"/></svg>Court in session</button>
+  <div class="hud"><span id="hudcase"></span><span>Score <b id="hudscore">0</b></span><button id="bigtxt" aria-pressed="false">Large text</button></div>
+</div></header>
+<main id="app"></main>
+<footer><div class="wrap"><details><summary>Teacher notes</summary>
+<p>Built for the HSC Legal Studies Crime topic: bail, charge negotiation and pleas, the purposes of sentencing, aggravating and mitigating factors, sentencing options and young offenders. All defendants and events are fictional.</p>
+<p>The law reflects NSW as at December 2026, including the reform in force from 1 December 2026 that removed good character as a mitigating factor (Crimes (Sentencing Procedure) Act 1999 s 21A(5D)). Many textbooks still list good character as mitigating, so this is worth a class discussion.</p>
+<p>Ideas for class: play in pairs and make each pair justify one choice aloud before revealing feedback; on a projector, turn on Large text and let the class vote on each decision. Scores are kept only in this browser and reset when a student starts a new game.</p>
+<p class="small">Feedback simplifies the law for teaching and is not legal advice. Sentencing is discretionary, so several answers earn partial marks where courts could reasonably differ.</p>
+</details></div></footer>
+<script>
+{
+const CASES=[
+{name:"R v Tayla Brennan",mono:"TB",court:"Local Court",who:"22, part-time retail worker, cares for her three-year-old son",charge:"Larceny (Crimes Act 1900 s 117), dealt with summarily",
+facts:["Tayla was stopped leaving a supermarket with $180 of groceries and nappies she hadn't paid for. She admitted it straight away to the store's loss-prevention officer.","The goods were recovered undamaged. Police charged her with larceny. She has no criminal record."],
+stages:[
+{area:"Bail",label:"Bail",q:"At her first court date, police don't oppose release. What bail decision do you make?",
+book:["Bail Act 2013 s 8: the four decisions are release without bail, dispense with bail, grant bail (with or without conditions) or refuse bail.","s 17: bail concerns are that the accused will fail to appear, commit a serious offence, endanger anyone's safety, or interfere with witnesses or evidence.","s 19: bail is refused only for an unacceptable risk that conditions can't sufficiently reduce.","s 20A: conditions must be reasonably necessary to address a bail concern, proportionate, and reasonably practicable."],
+o:[
+{t:"Release her without bail",p:10,f:"Right call. There's no real bail concern under s 17: no record, strong ties to the community, and a minor charge. With no concern to manage, the least restrictive option fits."},
+{t:"Grant bail on condition she lives at her current address",p:6,f:"Light and reasonable, but s 20A allows conditions only to address an identified bail concern. None exists here, so release without bail is the better fit."},
+{t:"Grant bail with daily police reporting and a 7 pm curfew",p:2,f:"Too heavy. Conditions must be proportionate to the offence and reasonably practicable (s 20A). Daily reporting and a curfew are oppressive for a working parent facing a $180 theft charge."},
+{t:"Refuse bail",p:0,f:"Bail can be refused only for an unacceptable risk that conditions can't reduce (s 19). Nothing suggests she'll skip court, reoffend seriously, endanger anyone or interfere with witnesses."}]},
+{area:"Factors",label:"Sentencing factors",type:"sort",q:"Tayla pleads guilty. Sort each fact you've been told about her.",
+book:["Crimes (Sentencing Procedure) Act 1999 s 21A(2) lists aggravating factors and s 21A(3) lists mitigating factors.","From 1 December 2026, good character can no longer be taken into account as a mitigating factor (s 21A(5D))."],
+items:[
+{t:"She has no prior convictions",a:"mit",f:"Mitigating: no record of previous convictions (s 21A(3)(e))."},
+{t:"She pleaded guilty at her first court date",a:"mit",f:"Mitigating: a guilty plea (s 21A(3)(j)). In the Local Court, s 22 applies and an early plea earns a discount at the top of the usual 10–25% range."},
+{t:"All the goods were recovered undamaged",a:"mit",f:"Mitigating: the loss or damage wasn't substantial (s 21A(3)(a))."},
+{t:"A family friend's reference says only that she is \"a person of good character\"",a:"none",f:"Neither. Since 1 December 2026, good character isn't a mitigating factor in NSW (s 21A(5D)). A reference still helps if it speaks to something relevant, such as her job or support network."},
+{t:"She wrote an apology to the store and offered to pay for the goods",a:"mit",f:"Mitigating: remorse counts when the offender accepts responsibility and acknowledges or makes up for the harm (s 21A(3)(h))."}]},
+{area:"Sentencing",label:"Sentence",q:"What sentence do you impose?",
+book:["s 5: a court can't impose imprisonment unless satisfied that no other penalty is appropriate.","s 10: a court can find the offence proved without recording a conviction, then dismiss the charge or make a conditional release order.","s 9: a conditional release order (CRO) lasts up to 2 years and requires good behaviour."],
+o:[
+{t:"Conditional release order with no conviction recorded",p:10,f:"A strong fit. It holds her to account with a good behaviour condition, while sparing her a conviction that could cost her future work."},
+{t:"Dismiss the charge with no conviction (s 10(1)(a))",p:8,f:"Defensible for a minor first offence with full recovery. Many magistrates would still prefer a CRO so there's a period of good behaviour attached."},
+{t:"A fine, with a conviction recorded",p:4,f:"A conviction can follow her into job applications. With an early plea, no record and full recovery, the purposes of sentencing can be met without one."},
+{t:"Community correction order with 100 hours of community service",p:2,f:"More than this offence needs. CCOs suit more serious offending that calls for supervision or community service."},
+{t:"Full-time imprisonment",p:0,f:"Imprisonment is the last resort. A court must be satisfied no other penalty is appropriate (s 5), and that's nowhere near true here."}]}
+]},
+{name:"R v Marcus Delaney",mono:"MD",court:"Local Court",who:"34, labourer",charge:"Assault occasioning actual bodily harm (Crimes Act 1900 s 59(1)), maximum 5 years' imprisonment",
+facts:["Just after midnight outside a pub, Marcus argued with another patron and punched him twice, breaking his nose. The victim's 16-year-old son saw it. CCTV captured everything.","Marcus has two prior convictions for common assault. When this happened, he was on bail for a separate charge."],
+stages:[
+{area:"Bail",label:"Bail test",q:"Before deciding bail, which test do you apply?",
+book:["Bail Act 2013 s 16A: for a show cause offence, bail must be refused unless the accused shows cause why detention isn't justified.","s 16B lists show cause offences. They include serious indictable offences (maximum 5 years or more) allegedly committed while on bail or parole.","Showing cause isn't the end: the unacceptable risk test (ss 17–19) still applies."],
+o:[
+{t:"Show cause first, then the unacceptable risk test",p:10,f:"Correct. ABH carries a 5-year maximum, so it's a serious indictable offence, and he's alleged to have committed it on bail. That makes it a show cause offence (s 16B). If he shows cause, you still assess unacceptable risk."},
+{t:"Only the unacceptable risk test",p:3,f:"That's the usual path, but offending while on bail turns this into a show cause offence under s 16B. The onus shifts to Marcus first."},
+{t:"A presumption in favour of bail",p:0,f:"The Bail Act 2013 removed the old presumptions. It's a risk-based system, with show cause for listed offences."},
+{t:"Bail must be refused automatically",p:0,f:"Nothing here requires automatic refusal. Show cause shifts the onus to the accused; it doesn't decide the outcome."}]},
+{area:"Bail",label:"Bail decision",q:"His lawyer shows cause by pointing to a job and a stable home. You now assess the risk. What do you decide?",
+book:["s 17: the concerns here are committing a serious offence and endangering the community.","s 18 matters include criminal history, any history of violence, compliance with past bail, and the seriousness of the offence.","s 19: refuse bail only if conditions can't sufficiently reduce the risk."],
+o:[
+{t:"Grant bail with a ban on licensed venues, a 9 pm curfew and daily reporting",p:10,f:"Strong answer. The risks are tied to alcohol and nightlife, and s 20A conditions can target exactly that. Under s 19, refusal is only for risks that conditions can't sufficiently reduce."},
+{t:"Refuse bail",p:8,f:"Defensible. He's alleged to have offended while already on bail, which goes to compliance under s 18. But ask whether targeted conditions could manage the risk before refusing, because s 19 requires that."},
+{t:"Grant bail with weekly reporting only",p:3,f:"Too light. Weekly reporting does nothing about the risk of violence when he's drinking."},
+{t:"Release without bail",p:0,f:"Not open on these facts. He has a history of violence and offended on bail, so real bail concerns exist."}]},
+{area:"Pleas",label:"Plea discount",q:"Marcus pleads not guilty, then changes to guilty on the morning of the hearing, after the victim has arrived to give evidence. How much should the plea reduce his sentence?",
+book:["s 22: the court must take into account a guilty plea, its timing and when the intention to plead was shown.","R v Thomson and Houlton (2000): the utilitarian value of a plea generally falls in a 10–25% range, with the top reserved for the earliest pleas."],
+o:[
+{t:"Around 10%",p:10,f:"Right. A late plea sits at the bottom of the 10–25% range, but it still spared the victim and his son from giving evidence."},
+{t:"No discount at all",p:4,f:"Too harsh. A late plea still has some utilitarian value, and s 22 requires the court to take it into account."},
+{t:"Around 25%",p:2,f:"The top of the range is for the earliest pleas. Pleading on the hearing day saved far less time and stress."},
+{t:"50%, to reward his honesty",p:0,f:"No such discount exists. The plea discount rewards its utilitarian value: time saved, and sparing witnesses."}]},
+{area:"Factors",label:"Sentencing factors",type:"sort",q:"Marcus has pleaded guilty. Sort each fact.",
+book:["s 21A(2): aggravating factors include prior convictions (d), offending in the presence of a child (ea) and offending on conditional liberty (j).","s 21A(2): the court must not give additional weight to an aggravating factor that is an element of the offence.","s 21A(5AA): self-induced intoxication isn't a mitigating factor."],
+items:[
+{t:"Two prior convictions for common assault",a:"agg",f:"Aggravating (s 21A(2)(d)). But a record can't push a sentence beyond what the offence itself deserves (Veen v The Queen (No 2), 1988)."},
+{t:"He was on bail for another charge at the time",a:"agg",f:"Aggravating: offending while on conditional liberty (s 21A(2)(j))."},
+{t:"The victim suffered a broken nose",a:"none",f:"Neither, as a separate factor. Bodily harm is an element of ABH, so it can't be counted twice. The court still weighs how serious the injury was within the offence."},
+{t:"The victim's 16-year-old son saw the assault",a:"agg",f:"Aggravating: committed in the presence of a child under 18 (s 21A(2)(ea))."},
+{t:"He'd had eight beers and says he \"wasn't himself\"",a:"none",f:"Neither. Self-induced intoxication can't be taken into account as mitigating (s 21A(5AA))."}]},
+{area:"Sentencing",label:"Sentence",q:"What sentence do you impose?",
+book:["An intensive correction order (ICO) is a sentence of imprisonment served in the community. The court first decides imprisonment is needed, then whether it can be served this way.","s 66: community safety is the paramount consideration when deciding on an ICO."],
+o:[
+{t:"12 months' imprisonment served as an ICO, with alcohol abstinence and a violence program",p:10,f:"Strong answer. It recognises imprisonment is warranted, while s 66 asks whether serving it in the community, with treatment, will better reduce his reoffending and so protect the community."},
+{t:"Full-time imprisonment",p:8,f:"Defensible given his record, the child witness and offending on bail. You'd need to explain why an ICO wouldn't better protect community safety."},
+{t:"Community correction order",p:4,f:"Probably too lenient for a repeat violent offender who offended on bail, though it would allow supervision."},
+{t:"A fine",p:0,f:"Doesn't meet the purposes of punishment, deterrence or protecting the community for repeat violence."}]}
+]},
+{name:"R v Ashton Kirk",mono:"AK",court:"District Court",who:"19, apprentice carpenter",charge:"Charged with recklessly causing grievous bodily harm (Crimes Act 1900 s 35(2)), maximum 10 years",
+facts:["At a house party, Liam threw a drink in Ashton's face. Ashton shoved him hard, and Liam fell down the stairs and spent two nights in hospital with a head injury.","Ashton has no record. Doctors disagree about whether the injury was serious enough to count as grievous bodily harm."],
+stages:[
+{area:"Pleas",label:"Charge negotiation",q:"At the compulsory case conference, the prosecution agrees to drop the GBH charge if Ashton pleads guilty to assault occasioning actual bodily harm (s 59(1), maximum 5 years). As the judge, what's your role in this deal?",
+book:["Charge negotiation happens between the prosecution and defence. The court isn't a party to it.","ODPP guidelines expect the substituted charge to reasonably reflect the criminality and to give the court an adequate basis for sentencing, with the victim consulted.","R v De Simoni (1981): a court can't sentence for a circumstance that would have justified a more serious charge."],
+o:[
+{t:"You're not part of it. You sentence on the agreed facts, which must fairly reflect what happened",p:10,f:"Correct. The deal is between the parties. It brings certainty, saves court time and spares the victim a trial, but critics say it happens out of public view and victims can feel unheard."},
+{t:"You approve or reject the deal before it's finalised",p:2,f:"Judges don't negotiate or sign off on charge deals. They sentence on the charge and agreed facts put before them."},
+{t:"You sentence him as if the GBH had been proven",p:0,f:"That breaches the De Simoni principle: you can't punish him for a more serious offence he wasn't convicted of."},
+{t:"You must refuse the plea because he was charged with GBH",p:0,f:"Courts routinely accept pleas to substituted charges. The prosecution decides what to charge."}]},
+{area:"Pleas",label:"Plea discount",q:"Ashton entered his guilty plea in the Local Court before committal to the District Court. What discount applies?",
+book:["s 25D: for offences dealt with on indictment, the discount is 25% for a plea accepted before committal, 10% for a plea at least 14 days before trial, and 5% otherwise.","s 25A: the scheme doesn't apply to Commonwealth offences or offences committed by people under 18."],
+o:[
+{t:"25%",p:10,f:"Correct. A plea accepted in committal proceedings earns the full 25% (s 25D(2)(a))."},
+{t:"10%",p:2,f:"10% is for a plea entered at least 14 days before the trial date. Ashton pleaded much earlier."},
+{t:"5%",p:0,f:"5% is for late pleas, inside 14 days of trial. His was as early as possible."},
+{t:"No set discount: the scheme doesn't apply to young people",p:0,f:"The scheme excludes offences committed by under-18s. Ashton was 19."}]},
+{area:"Factors",label:"Sentencing factors",type:"sort",q:"Sort each fact for Ashton's sentence on the ABH charge.",
+book:["s 21A(2)(eb): offence committed in the home of the victim or any other person.","s 21A(3): mitigating factors include provocation (c), no record (e), not planned (b) and good prospects of rehabilitation, including because of age (g)."],
+items:[
+{t:"The assault happened in the party host's home",a:"agg",f:"Aggravating: committed in the home of the victim or any other person (s 21A(2)(eb))."},
+{t:"Liam threw a drink in his face moments before",a:"mit",f:"Mitigating: the offender was provoked by the victim (s 21A(3)(c)), though a shove down stairs is out of proportion to a thrown drink."},
+{t:"He has no prior convictions",a:"mit",f:"Mitigating: no record (s 21A(3)(e))."},
+{t:"It was a split-second reaction, not planned",a:"mit",f:"Mitigating: not part of a planned or organised activity (s 21A(3)(b))."},
+{t:"He's 19 and halfway through an apprenticeship",a:"mit",f:"Mitigating: good prospects of rehabilitation, including because of his age (s 21A(3)(g)). Courts give rehabilitation more weight for young offenders."}]},
+{area:"Sentencing",label:"Sentence",q:"After the 25% discount, what sentence do you impose?",
+book:["s 8: a community correction order (CCO) lasts up to 3 years and can include supervision and community service.","s 3A(d): promoting rehabilitation is one of the seven purposes of sentencing."],
+o:[
+{t:"Community correction order with supervision and 150 hours of community service",p:10,f:"A strong fit. It punishes and holds him to account, while keeping his apprenticeship, which is his best path away from offending."},
+{t:"12 months' imprisonment served as an ICO",p:8,f:"Defensible given the victim's hospital stay. A CCO would do much the same with less weight on a young first offender."},
+{t:"Full-time imprisonment",p:3,f:"Hard to justify under s 5 for a young first offender with strong rehabilitation prospects and a 25% discount."},
+{t:"Dismiss the charge without conviction",p:1,f:"Too lenient. The victim was hospitalised, and the purposes of punishment and recognising harm to the victim (s 3A(a), (g)) wouldn't be met."}]}
+]},
+{name:"The young person J.T.",mono:"JT",court:"Children's Court",who:"13, lives with their grandmother",charge:"Larceny: taking a phone and $40 from an unlocked car",
+facts:["J.T. and an older friend were caught taking a phone and $40 from an unlocked car parked in the street. Both items were returned.","J.T. admitted it to police straight away and has never been in trouble before."],
+stages:[
+{area:"Young offenders",label:"Criminal responsibility",q:"J.T. is 13. Before J.T. can be found guilty, what must the prosecution prove, beyond the offence itself?",
+book:["Children (Criminal Proceedings) Act 1987 s 5: a child under 10 can't commit an offence.","Children aged 10 to 13 are presumed doli incapax: incapable of crime unless the prosecution proves otherwise.","RP v The Queen (2016, High Court): the prosecution must prove the child knew the act was seriously wrong, not merely naughty."],
+o:[
+{t:"That J.T. knew the act was seriously wrong, not just naughty",p:10,f:"Correct. The presumption of doli incapax applies from 10 to 13, and the prosecution must rebut it beyond reasonable doubt (RP v The Queen, 2016)."},
+{t:"Nothing extra. At 13, J.T. is treated like an adult",p:0,f:"Children are never treated like adults in this respect. From 10 to 13, the prosecution must rebut doli incapax."},
+{t:"Nothing. Children under 14 can't be charged at all",p:2,f:"Close, but no. In NSW the age of criminal responsibility is 10. From 10 to 13, a child can be found guilty if the presumption is rebutted."},
+{t:"That J.T.'s grandmother knew about it",p:0,f:"A carer's knowledge isn't relevant. The question is the child's own understanding."}]},
+{area:"Young offenders",label:"Diversion",q:"J.T. admits the offence and consents to diversion under the Young Offenders Act 1997. Which option fits best?",
+book:["Young Offenders Act 1997: the options rise from warnings, to cautions, to youth justice conferences.","A caution or conference needs the young person to admit the offence and consent.","The Act favours the least restrictive sanction that's appropriate, and keeps young people out of court where possible."],
+o:[
+{t:"A caution from police",p:10,f:"A strong fit. It's a first offence, the items were returned and J.T. admitted it. A caution is the least restrictive suitable sanction."},
+{t:"A youth justice conference with the car owner",p:8,f:"Also reasonable, especially if the owner wants to take part. A conference brings the victim, family and police together to agree on how J.T. makes amends."},
+{t:"A warning",p:3,f:"Warnings are for minor summary offences. Taking from a car is a step up, so a caution or conference suits better."},
+{t:"Charge J.T. and send the matter to the Children's Court",p:1,f:"Against the spirit of the Act for a first, minor offence with an admission. Court should be the last resort for young people."}]},
+{area:"Young offenders",label:"Publication",q:"A local news site wants to name J.T. in a story about car break-ins. Can it?",
+book:["Children (Criminal Proceedings) Act 1987 s 15A: it's an offence to publish or broadcast the name of a child involved in criminal proceedings, or anything that identifies them."],
+o:[
+{t:"No. Identifying a child involved in criminal proceedings is prohibited",p:10,f:"Correct (s 15A). Protecting a young person's identity supports rehabilitation and avoids lifelong labelling."},
+{t:"Yes, once police have charged J.T.",p:0,f:"No. Being charged is exactly when the protection applies."},
+{t:"Yes, because the offence happened in public",p:0,f:"Where the offence happened doesn't matter. The ban protects the child's identity."},
+{t:"Yes, but only J.T.'s first name",p:2,f:"Anything likely to identify the child is prohibited, and a first name in a local story would do that."}]}
+]},
+{name:"R v Helen Voss",mono:"HV",court:"District Court",who:"51, paid bookkeeper for a community football club for nine years",charge:"Dishonestly obtaining financial advantage by deception (Crimes Act 1900 s 192E), maximum 10 years",
+facts:["Over four years, Helen made 180 transfers totalling $240,000 from club accounts to her own, and altered the books to hide them. The club has cancelled its junior program.","She pleaded guilty at the first opportunity, has repaid $40,000, and has begun treatment for a gambling addiction. She has no record."],
+stages:[
+{area:"Purposes",label:"Purposes of sentencing",q:"Which purposes of sentencing should carry the most weight here?",
+book:["s 3A: punishment (a), deterrence of the offender and others (b), protecting the community (c), rehabilitation (d), accountability (e), denunciation (f), recognising harm to the victim and community (g).","Courts stress general deterrence in fraud involving a breach of trust, because such offending is planned and hard to detect."],
+o:[
+{t:"General deterrence and denunciation",p:10,f:"Correct. Long-running fraud by a trusted employee calls for a sentence that warns others and denounces the conduct (s 3A(b), (f)). Recognising the harm to the club and its juniors (s 3A(g)) matters too."},
+{t:"Punishment and accountability",p:6,f:"Both matter (s 3A(a), (e)), but courts single out general deterrence for breach-of-trust fraud."},
+{t:"Rehabilitation above everything",p:4,f:"Her treatment is relevant, but rehabilitation usually gives way to deterrence in serious breach-of-trust fraud."},
+{t:"Protecting the community from her",p:2,f:"She's unlikely to get another position of trust, so the risk she poses is low. This isn't the main purpose here."}]},
+{area:"Factors",label:"Sentencing factors",type:"sort",q:"Sort each fact.",
+book:["s 21A(2): aggravating factors include abuse of a position of trust (k) and planned or organised criminal activity (n).","s 21A(3)(h): remorse counts when shown by accepting responsibility and making reparation.","s 21A(5D): good character is no longer mitigating (from 1 December 2026)."],
+items:[
+{t:"She abused her trusted position as bookkeeper",a:"agg",f:"Aggravating: abuse of a position of trust or authority (s 21A(2)(k))."},
+{t:"180 transfers over four years, with the books altered to hide them",a:"agg",f:"Aggravating: planned or organised criminal activity (s 21A(2)(n))."},
+{t:"She repaid $40,000 before sentencing",a:"mit",f:"Mitigating: reparation is evidence of remorse (s 21A(3)(h))."},
+{t:"She has a gambling addiction and is now in treatment",a:"none",f:"Neither, on its own. Courts treat addiction as an explanation, not an excuse. Her treatment may still support her prospects of rehabilitation (s 21A(3)(g))."},
+{t:"A former club president's reference says she was \"trusted by everyone\"",a:"none",f:"Neither. Good character is no longer mitigating (s 21A(5D)), and here her reputation is what let her offend."}]},
+{area:"Sentencing",label:"Sentence",q:"What sentence do you impose?",
+book:["s 5: imprisonment only if no other penalty is appropriate.","A full-time sentence of more than 6 months has a non-parole period: the minimum time in custody before parole can be considered."],
+o:[
+{t:"Full-time imprisonment with a non-parole period",p:10,f:"The amount, the four years, the planning and the breach of trust point to full-time custody, reduced for her early plea and repayment."},
+{t:"Imprisonment served as an ICO",p:6,f:"Arguable given her plea, repayment and treatment, but many judges would say it doesn't reflect the need for general deterrence."},
+{t:"Community correction order",p:2,f:"Too lenient for $240,000 taken over four years in breach of trust."},
+{t:"A large fine",p:0,f:"She can't pay it, and a fine wouldn't denounce the offending or deter others."}]}
+]}
+];
+const QUESTIONS=[
+"Evaluate the effectiveness of bail laws in NSW in balancing the rights of the accused with the protection of the community.",
+"To what extent does the sentencing process in NSW achieve justice for offenders, victims and society?",
+"Assess the role of discretion in the criminal justice system, with reference to bail, charge negotiation and sentencing.",
+"Evaluate the effectiveness of the criminal justice system in dealing with young offenders."];
+const LBL={agg:"Aggravating",mit:"Mitigating",none:"Neither"};
+const app=document.getElementById("app");
+const total=CASES.reduce((s,c)=>s+c.stages.length,0)*10;
+let S={scr:"start",ci:0,si:0,ans:{},q:-1,notes:""};
+
+const key=(ci,si)=>ci+"-"+si;
+function ptsFor(ci,si){
+  const st=CASES[ci].stages[si],a=S.ans[key(ci,si)];
+  if(a==null)return null;
+  if(st.type==="sort"){if(!a.done)return null;const ok=st.items.filter((it,i)=>a.v[i]===it.a).length;return Math.round(10*ok/st.items.length)}
+  return st.o[a].p;
+}
+function score(){let s=0;CASES.forEach((c,ci)=>c.stages.forEach((st,si)=>{const p=ptsFor(ci,si);if(p!=null)s+=p}));return s}
+function hud(){
+  document.getElementById("hudscore").textContent=score()+" / "+total;
+  document.getElementById("hudcase").textContent=S.scr==="play"?"Case "+(S.ci+1)+" of "+CASES.length:"";
+}
+function save(){window.claude?.hot?.snapshot?.(()=>S);try{localStorage.setItem("cis-state",JSON.stringify(S))}catch(e){}}
+
+function start(){
+  app.innerHTML=`<section class="hero"><div class="wrap">
+  <div><h1>You're on the bench</h1>
+  <p class="lead">Five fictional NSW criminal cases. You decide bail, weigh pleas, sort aggravating and mitigating factors, and hand down sentences. Every call gets instant feedback grounded in the law.</p>
+  <button class="btn" id="go">${Object.keys(S.ans).length?"Continue":"Take the bench"}</button>
+  ${Object.keys(S.ans).length?' <button class="btn ghost" id="restart">Start again</button>':""}</div>
+  ${courtSVG()}
+  </div></section>
+  <section class="band"><div class="wrap">
+  <h2 style="font-size:1.8rem;margin-bottom:14px">Today's list</h2>
+  <ul class="cases">${CASES.map((c,i)=>`<li><b>${i+1}. ${c.name}</b><small>${c.court} · ${c.stages.map(s=>s.label).join(", ")}</small></li>`).join("")}</ul>
+  </div></section>
+  <section class="band" style="padding-top:0"><div class="wrap how">
+  <div><h3>Read the case file</h3><p>Each case opens with the accused, the charge and the facts. Open the bench book under any question for the law you need.</p></div>
+  <div><h3>Make the call</h3><p>Each decision is worth 10 points. Sentencing is discretionary, so reasonable but weaker answers earn partial marks.</p></div>
+  <div><h3>Write it up</h3><p>Finish with your score by topic area and an HSC-style extended response question to plan from your cases.</p></div>
+  </div></section>`;
+  document.getElementById("go").onclick=()=>{const lc=CASES.length-1,ls=CASES[lc].stages.length-1;S.scr=ptsFor(lc,ls)!=null?"end":"play";go()};
+  const r=document.getElementById("restart");if(r)r.onclick=()=>{S={scr:"play",ci:0,si:0,ans:{},q:-1,notes:""};go()};
+}
+
+function courtSVG(){return `<svg viewBox="0 0 560 380" role="img" aria-label="A courtroom: the magistrate's raised timber bench under a scales emblem, with the dock and bar table in front">
+<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5a34"/><stop offset="1" stop-color="#5b3a22"/></linearGradient>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f7556"/><stop offset="1" stop-color="#1d4a37"/></linearGradient></defs>
+<rect x="20" y="20" width="520" height="250" rx="6" fill="#3d2716"/>
+${[0,1,2,3,4,5,6].map(i=>`<rect x="${34+i*72}" y="34" width="62" height="222" rx="3" fill="url(#w)"/><rect x="${40+i*72}" y="40" width="50" height="210" rx="2" fill="none" stroke="#a87444" stroke-opacity=".5"/>`).join("")}
+<circle cx="280" cy="92" r="44" fill="#1d4a37" stroke="#c9a02e" stroke-width="4"/>
+<g stroke="#c9a02e" stroke-width="3" fill="none" stroke-linecap="round"><path d="M280 62v58M262 120h36M250 76h60"/><path d="M250 76l-12 26h24zM310 76l-12 26h24z"/></g>
+<rect x="120" y="160" width="320" height="26" rx="4" fill="#a8743f"/>
+<rect x="130" y="186" width="300" height="100" fill="url(#w)"/>
+<rect x="150" y="200" width="260" height="70" rx="3" fill="none" stroke="#c48a52" stroke-opacity=".6"/>
+<path d="M255 160c0-22 10-36 25-36s25 14 25 36z" fill="#1b1b1b"/><circle cx="280" cy="112" r="14" fill="#e6c3a0"/><path d="M266 108c4-10 24-10 28 0" fill="#e9e5da"/>
+<rect x="0" y="286" width="560" height="94" fill="url(#g)"/>
+<rect x="40" y="300" width="170" height="16" rx="3" fill="#a8743f"/><rect x="48" y="316" width="154" height="54" fill="#6a4428"/>
+<rect x="360" y="294" width="160" height="14" rx="3" fill="#a8743f"/><rect x="366" y="308" width="148" height="62" fill="#6a4428"/>
+<g fill="#f6f2e6" font-family="Source Sans 3,sans-serif" font-size="15" font-weight="600" text-anchor="middle"><text x="125" y="350">Bar table</text><text x="440" y="346">The dock</text><text x="280" y="244" fill="#f3d892">The bench</text></g>
+</svg>`}
+
+function go(){render();save();window.scrollTo({top:0,behavior:"auto"})}
+
+function play(){
+  const c=CASES[S.ci],st=c.stages[S.si],k=key(S.ci,S.si),a=S.ans[k];
+  const answered=st.type==="sort"?!!(a&&a.done):a!=null;
+  app.innerHTML=`<div class="wrap"><ol class="steps" aria-label="Decisions in this case">${c.stages.map((s,i)=>`<li class="${i===S.si?"on":ptsFor(S.ci,i)!=null?"done":""}">${s.label}</li>`).join("")}</ol>
+  <div class="game">
+   <article class="file"><div class="top"><div class="mono" aria-hidden="true">${c.mono}</div><div><h2>${c.name}</h2><small>${c.court}</small></div></div>
+   <dl><dt>Accused</dt><dd>${c.who}</dd><dt>Charge</dt><dd>${c.charge}</dd></dl>
+   <div class="facts">${c.facts.map(f=>`<p>${f}</p>`).join("")}</div></article>
+   <section class="panel" aria-live="polite"><span class="tag">${st.label}</span><h3>${st.q}</h3>
+   <div id="body"></div>
+   <div class="actions" id="acts"></div>
+   <details class="book"><summary>Bench book: the law for this decision</summary><ul>${st.book.map(b=>`<li>${b}</li>`).join("")}</ul></details>
+   </section></div></div>`;
+  const body=document.getElementById("body"),acts=document.getElementById("acts");
+  if(st.type==="sort"){
+    const v=(a&&a.v)||[];
+    body.innerHTML=`<div class="sort">${st.items.map((it,i)=>{
+      const cls=answered?(v[i]===it.a?"right":"miss"):"";
+      return `<div class="row ${cls}"><div class="t">${it.t}</div><div class="seg" role="group" aria-label="${it.t.replace(/"/g,"&quot;")}">${["agg","mit","none"].map(x=>`<button data-i="${i}" data-x="${x}" aria-pressed="${v[i]===x}" ${answered?"disabled":""}>${LBL[x]}</button>`).join("")}</div>
+      ${answered?`<p class="why">${v[i]===it.a?"Correct. ":"Not quite. "}${it.f}</p>`:""}</div>`}).join("")}</div>`;
+    body.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{const cur=S.ans[k]||{v:[],done:false};cur.v[+b.dataset.i]=b.dataset.x;S.ans[k]=cur;render();save()});
+    if(!answered){const n=v.filter(Boolean).length;acts.innerHTML=`<button class="btn" id="sub" ${n<st.items.length?"disabled":""}>Check my sorting</button><span class="small">${n} of ${st.items.length} sorted</span>`;
+      document.getElementById("sub").onclick=()=>{S.ans[k].done=true;render();save()}}
+    else{const p=ptsFor(S.ci,S.si);acts.innerHTML=`<span><b>${p} / 10</b> for this decision</span>`+nextBtn()}
+  }else{
+    const best=Math.max(...st.o.map(o=>o.p));
+    const ord=st.o.map((o,i)=>i).sort((x,y)=>mix(S.ci,S.si,x)-mix(S.ci,S.si,y));
+    body.innerHTML=`<div class="opts">${ord.map(i=>{const o=st.o[i];
+      let cls="";if(answered){if(o.p===best)cls="best";else if(i===a)cls=o.p>=5?"part":"wrong"}
+      return `<button class="opt ${cls}" data-i="${i}" ${answered?"disabled":""}>${answered&&(i===a||o.p===best)?`<span class="pts">${o.p}</span>`:""}${o.t}</button>`}).join("")}</div>
+      ${answered?fbChoice(st,a,best):""}`;
+    body.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{S.ans[k]=+b.dataset.i;render();save();document.getElementById("acts")?.querySelector("button")?.focus()});
+    if(answered)acts.innerHTML=nextBtn();
+  }
+  const nb=document.getElementById("next");if(nb)nb.onclick=next;
+}
+function mix(a,b,c){let h=(a*73856093)^(b*19349663)^(c*83492791);h=Math.imul(h^(h>>>13),0x5bd1e995);return (h^(h>>>15))>>>0}
+function fbChoice(st,a,best){
+  const o=st.o[a],cls=o.p===best?"":o.p>=5?"mid":"bad";
+  const b=st.o.find(x=>x.p===best);
+  return `<div class="fb ${cls}"><p class="law">${o.p===best?"Well judged.":o.p>=5?"Reasonable, but not the strongest call.":"Not this time."} ${o.p} / 10</p><p>${o.f}</p>${o.p===best?"":`<p><b>Strongest answer:</b> ${b.t}. ${b.f}</p>`}</div>`;
+}
+function nextBtn(){const last=S.ci===CASES.length-1&&S.si===CASES[S.ci].stages.length-1;const endCase=S.si===CASES[S.ci].stages.length-1;
+  return `<button class="btn" id="next">${last?"See my verdict":endCase?"Call the next case":"Next decision"}</button>`}
+function next(){const c=CASES[S.ci];if(S.si<c.stages.length-1)S.si++;else if(S.ci<CASES.length-1){S.ci++;S.si=0}else S.scr="end";go()}
+
+function end(){
+  const sc=score(),pct=Math.round(100*sc/total);
+  const rank=pct>=85?"Ready for the bench":pct>=65?"Sound judgement":pct>=45?"Time to reread the Act":"Back to the bench book";
+  const areas={};CASES.forEach((c,ci)=>c.stages.forEach((st,si)=>{const p=ptsFor(ci,si)??0;areas[st.area]=areas[st.area]||[0,0];areas[st.area][0]+=p;areas[st.area][1]+=10}));
+  const ranked=Object.entries(areas).sort((x,y)=>x[1][0]/x[1][1]-y[1][0]/y[1][1]);
+  const weak=ranked[0][0];
+  const misses=[];CASES.forEach((c,ci)=>c.stages.forEach((st,si)=>{const p=ptsFor(ci,si)??0;if(p<10)misses.push(`<li><b>${c.name}, ${st.label.toLowerCase()}:</b> ${p} / 10</li>`)}));
+  app.innerHTML=`<section class="end"><div class="wrap">
+  <div class="verdict"><div class="big">${sc}<span style="font-size:.4em;color:#f3efe2"> / ${total}</span></div><h2>${rank}</h2>
+  <p>Your weakest area was <b>${weak.toLowerCase()}</b>. Open the bench book for those decisions if you play again.</p>
+  <div class="bars">${Object.entries(areas).map(([n,[p,m]])=>`<div class="bar"><span>${n}</span><span class="tr"><i style="width:${Math.round(100*p/m)}%"></i></span><span>${p}/${m}</span></div>`).join("")}</div>
+  <div class="actions"><button class="btn" id="again">Play again</button></div></div>
+  <div><h2 style="font-size:clamp(1.7rem,3vw,2.2rem)">Debrief: plan an extended response</h2>
+  <p>Choose a question. Plan your answer using at least two of today's cases as examples, then add real legislation, cases and media reports from class.</p>
+  <div class="qs">${QUESTIONS.map((q,i)=>`<button class="q" data-i="${i}" aria-pressed="${S.q===i}">${q}</button>`).join("")}</div>
+  <label for="notes"><b>Your plan</b> <span class="small">(kept in this browser only)</span></label>
+  <textarea id="notes" placeholder="Judgement: …&#10;Point 1, with a case from today: …&#10;Point 2: …&#10;Counter-argument: …"></textarea>
+  <div class="actions"><button class="btn ghost" id="copy">Copy my plan and results</button><span class="small" id="copied" role="status"></span></div>
+  <div class="review"><h3>Decisions to revisit</h3>${misses.length?`<ul>${misses.join("")}</ul>`:"<p>None. Every decision earned full marks.</p>"}
+  <h3 style="margin-top:16px">Talk it over</h3><ul><li>Which decision would you change now, and why?</li><li>Where did the law leave you the most discretion? Was that a strength or a weakness?</li><li>Whose interests did the bail decisions protect: the accused, the victim or the community?</li></ul></div>
+  </div></div></section>`;
+  const ta=document.getElementById("notes");ta.value=S.notes;ta.oninput=()=>{S.notes=ta.value;save()};
+  app.querySelectorAll(".q").forEach(b=>b.onclick=()=>{S.q=+b.dataset.i;app.querySelectorAll(".q").forEach(x=>x.setAttribute("aria-pressed",x===b));save()});
+  document.getElementById("again").onclick=()=>{S={scr:"play",ci:0,si:0,ans:{},q:-1,notes:""};go()};
+  document.getElementById("copy").onclick=async()=>{
+    const txt=`Court in session: ${sc}/${total} (${rank})\n`+Object.entries(areas).map(([n,[p,m]])=>`${n}: ${p}/${m}`).join("\n")+`\n\nQuestion: ${S.q>=0?QUESTIONS[S.q]:"(not chosen)"}\n\nPlan:\n${S.notes}`;
+    const out=document.getElementById("copied");
+    try{await navigator.clipboard.writeText(txt);out.textContent="Copied."}catch(e){out.textContent="Copying isn't allowed here. Select your plan and copy it by hand."}
+  };
+}
+
+function render(){if(S.scr==="play")play();else if(S.scr==="end")end();else start();hud()}
+
+document.getElementById("home").onclick=()=>{S.scr="start";go()};
+const bt=document.getElementById("bigtxt");
+function setBig(on){document.documentElement.classList.toggle("big",on);bt.setAttribute("aria-pressed",on);try{localStorage.setItem("cis-big",on?"1":"0")}catch(e){}}
+bt.onclick=()=>setBig(!document.documentElement.classList.contains("big"));
+try{if(localStorage.getItem("cis-big")==="1")setBig(true)}catch(e){}
+
+function boot(d){if(d&&d.scr){S=Object.assign(S,d)}else{try{const s=JSON.parse(localStorage.getItem("cis-state")||"null");if(s&&s.scr)S=Object.assign(S,s)}catch(e){}}render()}
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>

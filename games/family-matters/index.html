@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family matters</title>
+<meta name="claude:search" content="A classroom decision game for HSC Legal Studies on the Family topic. Students take on the roles of a celebrant, family lawyer, judge, mediator and magistrate across seven fictional cases on marriage, divorce, de facto property, parenting, domestic violence, surrogacy and child protection, with instant feedback citing the law, a score and an HSC-style extended response debrief. Styled as a night-time street of lit windows in deep blue and warm gold; a family law simulator or legal studies quiz game.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f5f6fa,#0f1320);--ink:light-dark(#161b2b,#eceef5);--soft:light-dark(#4a5168,#b4b9ca);
+--night:light-dark(#1d2b4a,#18233d);--night2:light-dark(#2c3f68,#2c3d63);--gold:#f2b544;--coral:light-dark(#c9493a,#ff8b78);
+--paper:light-dark(#ffffff,#181d2c);--line:light-dark(#d9dce6,#30364a);
+--ok:light-dark(#1f7a4a,#5fd39a);--okbg:light-dark(#e3f4ea,#13301f);--bad:light-dark(#a4281d,#ff8a7a);--badbg:light-dark(#fbe7e3,#3a1a16);--mid:light-dark(#8a5a00,#f0c460);--midbg:light-dark(#fbf0d6,#33290f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+html.big{font-size:125%}
+body{background:var(--bg);color:var(--ink);font:1.0625rem/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Literata,Georgia,serif;line-height:1.08;margin:0}
+button{font:inherit;cursor:pointer}
+button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
+.btn{min-height:48px;padding:10px 22px;border-radius:10px;border:0;background:var(--gold);color:#1d1606;font-weight:700;font-size:1.05rem}
+.btn:hover{filter:brightness(1.06)}
+.btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+header{background:var(--night);color:#eef0f7}
+header .wrap{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;padding-block:12px}
+.brand{display:flex;gap:10px;align-items:center;font-family:Literata,serif;font-weight:700;font-size:1.25rem;background:none;border:0;color:inherit;padding:4px 0}
+.brand svg{width:30px;height:30px}
+.hud{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.hud b{font-size:1.2rem;color:var(--gold)}
+.hud button{min-height:44px;background:transparent;border:1.5px solid #eef0f766;color:inherit;border-radius:8px;padding:6px 12px}
+.hero{background:var(--night);color:#eef0f7}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(28px,5vw,60px)}
+.hero h1{font-size:clamp(2.3rem,5vw,3.4rem)}
+.hero p{font-size:1.15rem;max-width:34em;color:#d6dbea}
+.hero .lead{margin:14px 0 22px}
+.hero svg{width:100%;height:auto}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.band{padding-block:clamp(26px,4vw,52px)}
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:0;padding:0;list-style:none}
+.cases li{background:var(--paper);border-radius:12px;padding:14px 16px;border:1px solid var(--line);border-top:4px solid var(--gold)}
+.cases li small{display:block;color:var(--soft)}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.how div{border-top:3px solid var(--night2);padding-top:10px}
+.how h3{font-size:1.25rem;margin-bottom:4px}
+.note{border-left:5px solid var(--coral);background:var(--paper);border-radius:10px;padding:12px 16px;margin-top:18px}
+.steps{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0;padding:0;list-style:none}
+.steps li{padding:6px 12px;border-radius:999px;background:light-dark(#e4e7f0,#232a3d);color:var(--soft);font-weight:600;font-size:.92rem}
+.steps li.on{background:var(--night2);color:#fff}
+.steps li.done{background:light-dark(#cfe6d8,#1e3a2b);color:var(--ok)}
+.game{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(16px,3vw,32px);padding-block:20px 48px;align-items:start}
+@media(max-width:900px){.game{grid-template-columns:minmax(0,1fr)}}
+.file{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.file .top{background:var(--night);color:#eef0f7;padding:16px 20px;display:flex;gap:14px;align-items:center}
+.mono{flex:none;width:56px;height:56px;border-radius:50%;background:var(--gold);color:#1d1606;display:grid;place-items:center;font:700 1.3rem Literata,serif}
+.file .top h2{font-size:1.6rem}
+.file .top small{color:#c9d0e4;font-size:.95rem}
+.role{background:light-dark(#fdf3dc,#2e2610);padding:10px 20px;font-weight:600;border-bottom:1px solid var(--line)}
+.file dl{margin:0;padding:14px 20px 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px}
+.file dt{color:var(--soft);font-weight:600}
+.file dd{margin:0}
+.file .facts{padding:12px 20px 20px}
+.file .facts p{margin:.5em 0}
+.help{margin:0 20px 20px;border-radius:10px;padding:10px 14px;background:light-dark(#eef1f9,#1f2638);font-size:.95rem}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2.5vw,26px)}
+.panel .tag{display:inline-block;font-weight:700;color:var(--coral);margin-bottom:6px}
+.panel h3{font-size:clamp(1.35rem,2.5vw,1.75rem);margin-bottom:14px}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;min-height:52px;padding:12px 16px;border-radius:10px;border:2px solid var(--line);background:transparent;color:inherit;font-size:1.05rem}
+.opt:hover:not(:disabled){border-color:var(--night2)}
+.opt:disabled{cursor:default}
+.opt.best{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt.part{border-color:var(--mid);background:var(--midbg)}
+.opt .pts{float:right;font-weight:700;margin-left:10px}
+.fb{margin-top:16px;border-radius:12px;padding:14px 16px;border-left:6px solid var(--ok);background:var(--okbg)}
+.fb.mid{border-color:var(--mid);background:var(--midbg)}
+.fb.bad{border-color:var(--bad);background:var(--badbg)}
+.fb p{margin:.35em 0}
+.fb .law{font-weight:600}
+.sort{display:grid;gap:12px}
+.row{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.row .t{font-weight:600;margin-bottom:8px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{flex:1 1 130px;min-height:44px;border-radius:8px;border:2px solid var(--line);background:transparent;color:inherit;font-weight:600}
+.seg button[aria-pressed=true]{background:var(--night2);border-color:var(--night2);color:#fff}
+.seg button:disabled{cursor:default}
+.row.right{border-color:var(--ok);background:var(--okbg)}
+.row.miss{border-color:var(--bad);background:var(--badbg)}
+.row .why{margin:8px 0 0}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}
+details.book{margin-top:18px;border:1px dashed var(--line);border-radius:10px;padding:10px 14px}
+details.book summary{cursor:pointer;font-weight:700;min-height:28px}
+details.book ul{margin:8px 0 0;padding-left:1.2em}
+.end .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px);padding-block:clamp(26px,4vw,52px)}
+@media(max-width:860px){.end .wrap{grid-template-columns:minmax(0,1fr)}}
+.verdict{background:var(--night);color:#eef0f7;border-radius:16px;padding:clamp(20px,3vw,32px)}
+.verdict .big{font:700 clamp(3.2rem,8vw,5rem)/1 Literata,serif;color:var(--gold)}
+.verdict h2{font-size:clamp(1.8rem,3.5vw,2.4rem);margin:10px 0}
+.bars{display:grid;gap:10px;margin-top:18px}
+.bar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3.8em;gap:10px;align-items:center}
+.bar .tr{height:14px;border-radius:7px;background:#ffffff26;overflow:hidden}
+.bar .tr i{display:block;height:100%;background:var(--gold)}
+.qs{display:grid;gap:10px;margin:12px 0}
+.q{text-align:left;padding:14px 16px;border-radius:12px;border:2px solid var(--line);background:var(--paper);color:inherit;min-height:52px}
+.q[aria-pressed=true]{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold) inset}
+textarea{width:100%;min-height:180px;font:1rem/1.5 "Source Sans 3",sans-serif;padding:12px;border-radius:10px;border:2px solid var(--line);background:var(--paper);color:inherit}
+.small{font-size:.92rem;color:var(--soft)}
+.review{margin-top:22px}
+.review h3{font-size:1.3rem;margin-bottom:8px}
+.review li{margin:4px 0}
+footer{border-top:1px solid var(--line)}
+footer details{padding:18px 0}
+footer summary{font-weight:700;cursor:pointer}
+@media(prefers-reduced-motion:no-preference){.fb,.row .why{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <button class="brand" id="home" aria-label="Family matters, back to start"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 16 5l12 10v13H4z" fill="none" stroke="#f2b544" stroke-width="2.2" stroke-linejoin="round"/><rect x="13" y="17" width="6" height="6" fill="#f2b544"/></svg>Family matters</button>
+  <div class="hud"><span id="hudcase"></span><span>Score <b id="hudscore">0</b></span><button id="bigtxt" aria-pressed="false">Large text</button></div>
+</div></header>
+<main id="app"></main>
+<footer><div class="wrap"><details><summary>Teacher notes</summary>
+<p>Built for the HSC Legal Studies Family option: the changing legal definition of family, marriage and its alternatives, divorce, property, parenting and dispute resolution, domestic violence, surrogacy and birth technologies, and the care and protection of children. Every person and event is fictional.</p>
+<p>The law reflects the position as at 17 December 2026, including the Family Law Amendment Act 2023 (Cth) parenting changes from 6 May 2024, the Family Law Amendment Act 2024 (Cth) property changes from 10 June 2025, the NSW coercive control offence from 1 July 2024, the tougher AVO breach offences from 31 March 2025, and the Australian Law Reform Commission's surrogacy report (Report 145), tabled on 17 November 2026. Older textbooks still describe the presumption of equal shared parental responsibility, so that's worth a class discussion.</p>
+<p>Case 5 deals with domestic abuse. It describes controlling behaviour and a threat, with no graphic violence. Consider a short heads-up before the class reaches it. Support: 000 in an emergency, 1800RESPECT on 1800 737 732, Kids Helpline on 1800 55 1800.</p>
+<p>Ideas for class: play in pairs and have each pair justify one call aloud before revealing feedback; on a projector, turn on Large text and let the class vote. Scores are kept only in this browser.</p>
+<p class="small">Feedback simplifies the law for teaching and is not legal advice. Where courts could reasonably differ, several answers earn partial marks.</p>
+</details></div></footer>
+<script>
+{
+const YN=[["ok","Fine"],["bad","A problem"]];
+const CASES=[
+{name:"Ana and Josh's wedding",mono:"AJ",court:"Marriage",role:"You are the authorised marriage celebrant",who:"Ana, 27, and Josh, 29",matter:"A beach wedding planned for this Saturday",
+facts:["Ana and Josh gave you their Notice of Intended Marriage three weeks ago. They want to marry this Saturday because Josh's grandmother is visiting from overseas.","Josh was married before. His divorce took effect last month."],
+stages:[
+{area:"Marriage",label:"Notice",q:"Can you marry Ana and Josh this Saturday?",
+book:["Marriage Act 1961 (Cth) s 42: the Notice of Intended Marriage must be given to the celebrant at least one month, and no more than 18 months, before the wedding.","A prescribed authority can shorten the one-month period in set circumstances, such as work or travel commitments, medical reasons, legal proceedings or an error in giving notice."],
+o:[
+{t:"Only if a prescribed authority approves shortening the notice period",p:10,f:"Right. One month's notice is required (s 42). A relative travelling from overseas may support an application to shorten the time, but it's the prescribed authority's decision, not yours."},
+{t:"Yes. Three weeks is close enough when both freely consent",p:0,f:"Consent doesn't cure missing notice. Without a shortening approval the one-month rule stands."},
+{t:"Yes, if they both sign a statutory declaration",p:2,f:"Couples do sign a declaration that there's no legal impediment to the marriage, but it doesn't replace the one-month notice period."},
+{t:"No. They must wait 18 months",p:0,f:"18 months is the latest a notice can be given before the wedding, not a waiting period."}]},
+{area:"Marriage",label:"Valid marriage",type:"sort",labels:YN,q:"The shortening is approved. Sort each fact about the wedding.",
+book:["Marriage Act s 23B: a marriage is void if a party is already married, the parties are in a prohibited relationship (parent, grandparent, child, grandchild, brother or sister), there's no real consent, or a party is under marriageable age.","Two witnesses aged 18 or over must be present, the celebrant must use the words the Act requires, and both parties must generally be 18 (a court can approve a marriage where one party is 16 or 17)."],
+items:[
+{t:"Josh's divorce from his first marriage took effect last month",a:"ok",f:"Fine. Once a divorce order takes effect, the person is free to marry again."},
+{t:"Ana's 17-year-old cousin wants to be one of the two witnesses",a:"bad",f:"A problem. Witnesses must be at least 18. Ask them to choose another witness."},
+{t:"Ana and Josh are second cousins",a:"ok",f:"Fine. Cousins aren't in a prohibited relationship under the Marriage Act."},
+{t:"Josh tells you privately that his family is pressuring him and he doesn't want to go through with it",a:"bad",f:"A serious problem. A marriage without real consent is void (s 23B), and forced marriage is a Commonwealth crime. You must not go ahead."},
+{t:"You'll use the words the Marriage Act requires during the ceremony",a:"ok",f:"Fine. The ceremony must include the words the Act requires, such as each person taking the other as their lawful wedded spouse."}]},
+{area:"Marriage",label:"Alternatives to marriage",q:"Ana's sister Mel and her partner Ruby have lived together for four years. They ask what legal recognition they have without marrying.",
+book:["Marriage Amendment (Definition and Religious Freedoms) Act 2017 (Cth): same-sex couples can marry, from 9 December 2017. Ministers of religion and religious marriage celebrants may refuse to solemnise a marriage.","Family Law Act 1975 (Cth) s 4AA: a de facto relationship is a couple, not married or related, living together on a genuine domestic basis, whatever their sex.","Relationships Register Act 2010 (NSW): a couple can register their relationship, which is proof that it exists."],
+o:[
+{t:"They're already de facto partners in law. They can also register their relationship, or marry",p:10,f:"Correct. De facto recognition doesn't depend on registering (s 4AA), but registration under the Relationships Register Act 2010 (NSW) is simple proof. Since 2017 they can also marry."},
+{t:"They must register before the law recognises them as a couple",p:3,f:"Registration is optional proof. A couple living together on a genuine domestic basis is already de facto."},
+{t:"They can marry, but only in a civil ceremony",p:2,f:"Any willing authorised celebrant can marry them. The 2017 Act lets ministers of religion refuse, which shows the balance struck with religious freedom."},
+{t:"None until they marry",p:0,f:"De facto couples, including same-sex couples, have had broad recognition in NSW and federal law for years, including property rights since 2009."}]}
+]},
+{name:"Priya and Dev",mono:"PD",court:"Divorce",role:"You are Priya's family lawyer",who:"Priya, 33, and Dev, 35",matter:"Ending a marriage",
+facts:["Priya and Dev married 18 months ago. They separated seven months ago, but Dev still sleeps in the spare room because neither can afford to move out yet.","They have no children. Priya says Dev's affair ended the marriage and wants the divorce papers to say so."],
+stages:[
+{area:"Divorce",label:"Grounds",q:"Priya asks whether she can apply for a divorce now.",
+book:["Family Law Act s 48: the only ground for divorce is irretrievable breakdown of the marriage, shown by 12 months' separation with no reasonable likelihood of getting back together.","s 49(2): couples can be separated while living under one roof. The court will want evidence, usually affidavits.","Australia has had no-fault divorce since the Family Law Act 1975 began in 1976."],
+o:[
+{t:"Not yet. She needs 12 months' separation, and the time under one roof can count with evidence",p:10,f:"Correct. Seven months isn't enough (s 48). Separation under one roof counts (s 49(2)) if they can show the relationship had ended, such as separate finances and no shared social life."},
+{t:"Yes. The affair proves the marriage has broken down",p:0,f:"Divorce is no-fault. Conduct like an affair plays no part, and the papers won't record who was to blame."},
+{t:"No. Living in the same house means they aren't separated",p:3,f:"Close, but couples can be separated under one roof (s 49(2)). It just needs evidence."},
+{t:"Yes. Divorce is available at any time if both agree",p:0,f:"Agreement doesn't remove the 12-month separation rule."}]},
+{area:"Divorce",label:"Short marriage",q:"Five months later they've been separated for 12 months, but married for less than two years. What extra step applies before Priya can apply?",
+book:["Family Law Act s 44(1B): if a couple has been married for less than two years, they need a certificate showing they've attended counselling about reconciliation, unless the court gives leave in special circumstances."],
+o:[
+{t:"A counselling certificate about reconciliation, or the court's permission",p:10,f:"Correct (s 44(1B)). The law asks couples in short marriages to consider reconciliation first. The court can excuse this in special circumstances, such as family violence."},
+{t:"Nothing extra",p:2,f:"For marriages under two years, there is an extra step: counselling about reconciliation (s 44(1B))."},
+{t:"A section 60I certificate from family dispute resolution",p:2,f:"A s 60I certificate is for disputes about children. Divorce in a short marriage needs a reconciliation counselling certificate."},
+{t:"They must wait until they've been married five years",p:0,f:"There's no five-year rule. The two-year mark only triggers the counselling requirement."}]},
+{area:"Divorce",label:"After the order",q:"The court makes the divorce order. Priya asks what happens now.",
+book:["s 55: a divorce order takes effect one month after it's made.","s 44(3): property and spousal maintenance applications must be made within 12 months of the divorce taking effect, unless the court allows a late application."],
+o:[
+{t:"It takes effect after one month. Property is separate, and she has 12 months to apply",p:10,f:"Correct. Divorce only ends the marriage (s 55). Property and children are separate matters, and the 12-month limit for property applies (s 44(3))."},
+{t:"The divorce divides their property automatically",p:0,f:"A divorce order says nothing about property. That needs agreement (consent orders or a financial agreement) or a separate court application."},
+{t:"She has two years to apply for property orders",p:4,f:"Two years is the limit for de facto couples, counted from separation. For married couples it's 12 months from the divorce taking effect."},
+{t:"She can remarry the same day",p:1,f:"Not quite. The order takes effect one month after it's made, so she can't remarry before then."}]}
+]},
+{name:"Kai and Jordan",mono:"KJ",court:"Federal Circuit and Family Court",role:"You are the judge",who:"Kai, 58, and Jordan, 34",matter:"Property after a de facto relationship",
+facts:["Kai and Jordan lived together for six years and never married. The house is in Kai's name; Kai owned it before they met. Jordan paid half the mortgage repayments and did most of a major renovation.","For two years Kai controlled all the bank accounts and talked Jordan out of taking any paid work. They separated 14 months ago. Their dog, Biscuit, is living with Kai."],
+stages:[
+{area:"Property",label:"Jurisdiction",q:"Kai's lawyer says the court can't hear Jordan's property claim because they never married and the house is in Kai's name.",
+book:["Family Law Act s 4AA defines a de facto relationship. Since 1 March 2009, de facto property disputes in NSW are heard under the Family Law Act.","s 90SB: the court can make orders if the relationship lasted at least two years, there's a child, it was registered, or one partner made substantial contributions.","s 44(5): de facto partners must apply within two years of separating."],
+o:[
+{t:"The court can hear it: a de facto relationship over two years, and Jordan is within the two-year limit",p:10,f:"Correct. Six years together satisfies s 90SB, and 14 months since separation is inside the s 44(5) limit. Whose name is on the title doesn't decide the outcome."},
+{t:"Agree: only married couples can seek property orders",p:0,f:"Not since 2009. De facto couples, including same-sex couples, use the same Family Law Act framework."},
+{t:"The court can hear it, but can only return the cash Jordan paid",p:3,f:"The court looks at all contributions, financial and non-financial, such as the renovation, and at each person's future needs."},
+{t:"Agree: the name on the title decides who owns the house",p:0,f:"Legal title is only the starting point. The court can adjust interests in property to reach a just and equitable result."}]},
+{area:"Property",label:"First step",q:"Since 10 June 2025 the Act sets out the steps for property orders (s 79 for married couples, s 90SM for de facto couples). What do you do first?",
+book:["Family Law Amendment Act 2024 (Cth) codified the steps: identify the parties' property and debts; assess each party's contributions; assess each party's current and future circumstances; and make only orders that are just and equitable.","The court must also be satisfied it's just and equitable to make any order at all."],
+o:[
+{t:"Identify all their property and debts",p:10,f:"Correct. The court first works out the property pool. Then it weighs contributions, then current and future circumstances, and checks the result is just and equitable."},
+{t:"Assess each party's contributions",p:4,f:"That's the second step. You can't weigh contributions until you know what's in the pool."},
+{t:"Decide whether the final orders are just and equitable",p:3,f:"That's the overall test the orders must meet, applied at the end."},
+{t:"Decide who caused the relationship to end",p:0,f:"Fault isn't part of family law property decisions."}]},
+{area:"Property",label:"Weighing the facts",type:"sort",labels:[["con","Contributions"],["fut","Current and future circumstances"],["none","Not relevant"]],q:"Sort each fact into the part of the process where it counts.",
+book:["Contributions include financial ones (income, mortgage payments), non-financial ones (renovations) and contributions as a homemaker or parent.","Current and future circumstances include age, health, earning capacity and care of children.","From 10 June 2025 the court must consider the economic effect of family violence, including economic or financial abuse, where relevant."],
+items:[
+{t:"Kai owned the house before the relationship began",a:"con",f:"Contributions: an initial financial contribution. Its weight can lessen over a long relationship."},
+{t:"Jordan paid half the mortgage and did most of the renovation",a:"con",f:"Contributions: financial and non-financial contributions to the property."},
+{t:"Jordan now earns far less than Kai after two years kept out of paid work",a:"fut",f:"Current and future circumstances: earning capacity. Since June 2025, the economic effect of family violence, such as controlling all the money, must be considered."},
+{t:"Kai is 58 and has a back injury; Jordan is 34",a:"fut",f:"Current and future circumstances: age and health affect future needs."},
+{t:"Kai says Jordan's new relationship caused the split",a:"none",f:"Not relevant. Who ended the relationship, and why, doesn't affect property orders."}]},
+{area:"Property",label:"The dog",q:"Both want Biscuit. Jordan says Kai once threatened to hurt the dog during an argument. What order do you make?",
+book:["From 10 June 2025, companion animals have their own rules. The court considers matters such as any animal abuse or threats (including as family violence), each party's and any child's attachment to the animal, and who cared for it.","The court can order that one party keeps the animal, or that it be transferred or sold. It can't order joint ownership or that the parties share possession."],
+o:[
+{t:"Biscuit lives with Jordan. A threat to harm a pet can be family violence",p:10,f:"A strong call. Threatening a pet is a recognised form of family violence, and the court weighs that alongside each person's attachment and care of the dog."},
+{t:"Shared ownership, a week each",p:0,f:"Not allowed. Since June 2025 the court can't order joint ownership or shared possession of a pet."},
+{t:"Whoever paid for Biscuit keeps him",p:3,f:"That's how pets were treated as ordinary property. The 2025 changes add specific considerations, including threats and attachment."},
+{t:"Order Biscuit sold and the money split",p:2,f:"Sale is an available order, but it ignores the threat and both partners' attachment."}]}
+]},
+{name:"Sophie and Matt",mono:"SM",court:"Family dispute resolution, then court",role:"You are the mediator, then the judge",who:"Sophie and Matt, separated parents of Mia, 11, and Leo, 5",matter:"Where the children live and who they spend time with",
+facts:["Sophie and Matt separated in March. Mia and Leo have been living mostly with Sophie and seeing Matt every second weekend.","Matt wants more time and plans to go to court. There's no history of family violence."],
+stages:[
+{area:"Children",label:"Before court",q:"Matt wants to apply for parenting orders straight away. What usually has to happen first?",
+book:["Family Law Act s 60I: before applying for parenting orders, parents must attempt family dispute resolution (FDR) and get a certificate from an accredited practitioner.","Exceptions include urgency, family violence or child abuse (or a risk of it), and a person being unable to participate effectively."],
+o:[
+{t:"Attempt family dispute resolution and get a section 60I certificate",p:10,f:"Correct. With no family violence or urgency, Matt must attempt FDR first. The certificate shows they attended, that one didn't, or that FDR wasn't appropriate."},
+{t:"Nothing. Anyone can apply at any time",p:0,f:"Not for parenting orders. The court will reject the application without a certificate or a valid exemption."},
+{t:"They must get divorced first",p:0,f:"Parenting matters don't depend on divorce, or even on marriage. They're decided separately."},
+{t:"Each parent must hire a lawyer",p:1,f:"Lawyers can help, but they aren't required. Many parents use FDR services such as Family Relationship Centres."}]},
+{area:"Children",label:"Making it stick",q:"At mediation, Sophie and Matt agree on a new schedule. As their mediator, how do you explain their options?",
+book:["s 63C: a parenting plan is a written, signed and dated agreement. It isn't legally enforceable, but a court considers the most recent plan.","Consent orders are an agreement the court approves. They're enforceable like any other court order.","FDR practitioners help parents reach their own agreement. They don't make decisions."],
+o:[
+{t:"Write it as a parenting plan, or ask the court for consent orders if they want it enforceable",p:10,f:"Correct. A parenting plan is flexible and cheap but not enforceable (s 63C). Consent orders give certainty. Many families start with a plan."},
+{t:"I'll decide the schedule for them, and it's binding",p:0,f:"Mediators don't decide. That's the point of FDR: the parents shape the outcome themselves."},
+{t:"A parenting plan can be enforced by police",p:2,f:"Parenting plans aren't enforceable. Only court orders are."},
+{t:"Their spoken agreement in mediation is legally binding",p:0,f:"Nothing said in FDR is binding, and what's said there is generally confidential and can't be used in court."}]},
+{area:"Children",label:"Equal time?",q:"Six months later they're in court. Matt asks for equal time because \"the law presumes equal shared parental responsibility\". Is he right?",
+book:["Family Law Amendment Act 2023 (Cth), from 6 May 2024: the presumption of equal shared parental responsibility was removed, along with the requirement to consider equal or substantial time.","s 60CA: the best interests of the child are the paramount consideration.","The court can give decision-making responsibility to one parent or both, and for some issues or all of them."],
+o:[
+{t:"No. That presumption was removed from 6 May 2024. The question is the children's best interests",p:10,f:"Correct. The 2023 amendments removed the presumption and the link to equal time. Equal time is possible, but only if it's in the children's best interests."},
+{t:"Yes. Equal time is the starting point",p:0,f:"Equal time was never automatic, and since May 2024 there's no presumption at all."},
+{t:"Yes, unless there's family violence",p:2,f:"That describes the old law, before May 2024. Even then, the presumption was about decision-making, not time."},
+{t:"No. Young children usually stay with their mother",p:0,f:"There's no presumption favouring either parent. The court looks at each child's best interests."}]},
+{area:"Children",label:"Best interests",type:"sort",labels:[["yes","A best interests consideration"],["no","Not a factor"]],q:"Sort each matter. Which are considerations under the new s 60CC?",
+book:["s 60CC (from 6 May 2024): what arrangements promote the safety of the child and their carers; the child's views; the child's developmental, psychological, emotional and cultural needs; each person's capacity to meet those needs; the benefit of a relationship with parents and other significant people, where safe; and anything else relevant.","For Aboriginal and Torres Strait Islander children, the court must also consider their right to enjoy their culture."],
+items:[
+{t:"Keeping the children and their carers safe from harm",a:"yes",f:"A consideration. Safety, including from family violence, comes first in s 60CC."},
+{t:"Mia's views about where she lives",a:"yes",f:"A consideration. The child's views are weighed according to maturity and understanding."},
+{t:"Leo's developmental and emotional needs at five",a:"yes",f:"A consideration: the child's developmental, psychological, emotional and cultural needs."},
+{t:"The children's bond with their grandmother, where it's safe",a:"yes",f:"A consideration: the benefit of relationships with parents and other significant people, where safe."},
+{t:"Matt blames Sophie for ending the relationship",a:"no",f:"Not a factor. Who ended the relationship doesn't decide the children's best interests."},
+{t:"Matt earns twice what Sophie does",a:"no",f:"Not a factor in itself. What matters is each parent's capacity to meet the children's needs, not who earns more."}]},
+{area:"Children",label:"The child's views",q:"Mia tells the Independent Children's Lawyer she'd like to live mostly with her dad. How much weight do her views carry?",
+book:["s 60CC: the court considers any views the child expresses, with weight depending on their maturity and understanding.","s 60CE: children can't be required to express their views.","From 6 May 2024, an Independent Children's Lawyer must meet a child aged 5 or older and give them a chance to express views, unless exceptional circumstances apply."],
+o:[
+{t:"They're weighed according to her maturity and understanding, alongside the other considerations",p:10,f:"Correct. There's no age at which a child's views decide a case. An 11-year-old's considered views can carry real weight."},
+{t:"At 11, her wishes decide the case",p:0,f:"No age makes a child's views decisive. Children shouldn't carry the burden of choosing."},
+{t:"Children's views only count from 14",p:1,f:"There's no minimum age. Even young children's views can be considered."},
+{t:"Mia must give evidence in court",p:0,f:"Children rarely give evidence. Their views usually reach the court through a family report or the ICL, and s 60CE says they can't be made to express views."}]}
+]},
+{name:"Leah's protection",mono:"LR",court:"Local Court",role:"You are the magistrate",who:"Leah, 26, and her former partner Ryan, 28",matter:"An application for an apprehended domestic violence order (ADVO)",warn:true,
+facts:["Leah and Ryan lived together for three years. Ryan checked Leah's phone, put a tracking app on it without telling her, took control of her pay and stopped her seeing friends.","Last week, during an argument, he punched a wall and told her she'd \"regret it\" if she left. Leah has moved in with her sister. A neighbour called the police."],
+help:"This case deals with domestic abuse. If it brings anything up for you, talk to someone you trust. Support: 000 in an emergency, 1800RESPECT 1800 737 732, Kids Helpline 1800 55 1800.",
+stages:[
+{area:"Violence",label:"Tonight",q:"Police attend at 11 pm. What can they do to protect Leah right away?",
+book:["Crimes (Domestic and Personal Violence) Act 2007 (NSW): senior police officers can make a provisional ADVO, or police can apply to a court for one, at any hour. It protects the person until the court decides the application.","From 3 February 2025, police must serve provisional orders as soon as practicable."],
+o:[
+{t:"Make or apply for a provisional ADVO, which protects Leah once it's served on Ryan",p:10,f:"Correct. Police can get a provisional order straight away. The court then decides whether to make a final ADVO."},
+{t:"Nothing until Leah goes to court herself",p:0,f:"Police can act immediately. For domestic violence, police usually apply on the person's behalf."},
+{t:"Send Leah to the Family Court for an order",p:1,f:"ADVOs are made under NSW law by the Local Court. Family courts deal with separation, children and property."},
+{t:"Charge Ryan with coercive control on the spot",p:3,f:"Police can investigate and charge if the evidence supports it, but a provisional ADVO is what protects Leah tonight."}]},
+{area:"Violence",label:"Domestic abuse",type:"sort",labels:[["yes","Domestic abuse"],["no","Not abuse"]],q:"Sort each behaviour. Which counts as domestic abuse under the Act?",
+book:["s 6A (from 1 February 2024) defines domestic abuse. It includes violent or threatening behaviour, behaviour that coerces or controls, economic abuse, stalking and isolating a person from friends and family.","From 1 December 2024, stalking includes monitoring or tracking someone with technology, even without contact."],
+items:[
+{t:"Putting a tracking app on Leah's phone without telling her",a:"yes",f:"Domestic abuse. Tracking by technology is stalking (s 8, since December 2024). Covert stalking became a specific offence in 2026."},
+{t:"Taking control of her pay",a:"yes",f:"Domestic abuse: economic abuse, which restricts a person's independence."},
+{t:"Stopping her from seeing friends",a:"yes",f:"Domestic abuse: isolating a person is a recognised form of coercive control."},
+{t:"Punching a wall and saying she'd regret leaving",a:"yes",f:"Domestic abuse: intimidation and a threat."},
+{t:"Arguing about which suburb to move to",a:"no",f:"Not abuse on its own. Ordinary disagreements aren't abuse; the law targets patterns of control and fear."},
+{t:"Suggesting they set a household budget together",a:"no",f:"Not abuse. A shared, agreed budget is very different from one person taking control of the other's money."}]},
+{area:"Violence",label:"Coercive control",q:"Ryan is also charged under s 54D of the Crimes Act 1900 (NSW), abusive behaviour towards an intimate partner. What must the prosecution prove?",
+book:["s 54D, in force from 1 July 2024: an adult engages in a course of conduct of abusive behaviour against a current or former intimate partner, intending to coerce or control them, and a reasonable person would consider it likely to cause fear of violence or a serious adverse impact on their ability to carry out daily activities.","Maximum penalty: 7 years' imprisonment. The fear or impact doesn't have to have actually happened."],
+o:[
+{t:"A pattern of abusive behaviour, intended to coerce or control, that a reasonable person would see as likely to cause fear or serious harm to her daily life",p:10,f:"Correct. It's the course of conduct that matters, not a single incident, and no physical injury is needed. The test is what a reasonable person would think likely."},
+{t:"That Leah was physically injured",p:0,f:"Coercive control laws exist precisely because much abuse leaves no physical injury."},
+{t:"That Leah actually felt afraid",p:3,f:"The test is whether a reasonable person would consider the conduct likely to cause fear or serious impact. Actual fear doesn't have to be proved."},
+{t:"One incident of shouting",p:1,f:"The offence needs a course of conduct: behaviour that's repeated or continuous."}]},
+{area:"Violence",label:"The final order",q:"At the hearing, Ryan agrees to a final ADVO without admitting any of the allegations. Which statement is right?",
+book:["s 36: every ADVO includes mandatory conditions banning the defendant from assaulting, threatening, stalking, harassing or intimidating the protected person, and from damaging their property.","s 14: breaching an ADVO is a criminal offence (maximum 2 years). From 31 March 2025, a breach intended to cause harm or fear has a 3-year maximum, and repeated breaches within 28 days a 5-year maximum.","An ADVO is a civil order, not a criminal conviction. Only the court can vary or revoke it."],
+o:[
+{t:"The order has mandatory conditions such as no threats, stalking or intimidation, and breaching it is a crime",p:10,f:"Correct. Consenting without admissions is common, and the order is fully enforceable. Since March 2025, deliberate or repeated breaches carry heavier penalties."},
+{t:"Because he admitted nothing, the order has no force",p:0,f:"Orders made by consent without admissions are just as enforceable."},
+{t:"An ADVO means Ryan now has a criminal record",p:2,f:"An ADVO is a civil order, not a conviction. Breaching it, though, is a criminal offence."},
+{t:"Leah can cancel the order herself by inviting Ryan over",p:1,f:"Only the court can change or revoke an ADVO. A protected person can't give permission to breach it."}]}
+]},
+{name:"Ella, Sam and baby Ivy",mono:"ES",court:"Supreme Court of NSW",role:"You are the judge",who:"Ella and Sam, intended parents; Nina, 31, the birth mother",matter:"An application for a parentage order after surrogacy",
+facts:["Ella and Sam couldn't carry a pregnancy. Their friend Nina offered to be their surrogate. Before she became pregnant, all three got counselling and separate legal advice and signed a written agreement.","Baby Ivy was born ten weeks ago and lives with Ella and Sam. Nina supports the application."],
+stages:[
+{area:"Surrogacy",label:"Who are the parents?",q:"Until you make a parentage order, who are Ivy's legal parents?",
+book:["Status of Children Act 1996 (NSW): the woman who gives birth, and her partner if she has one, are presumed to be the child's parents.","Surrogacy Act 2010 (NSW): a parentage order from the Supreme Court transfers parentage to the intended parents."],
+o:[
+{t:"Nina, as the birth mother, and her partner if she has one",p:10,f:"Correct. Until the order, the law treats the birth mother as the parent, even if the child isn't genetically hers. That's why the parentage order matters."},
+{t:"Ella and Sam, as Ivy's genetic parents",p:2,f:"Genetics doesn't decide legal parentage here. They need the parentage order."},
+{t:"Nobody until the order is made",p:0,f:"Ivy always has legal parents. Until the order, that's Nina (and her partner, if any)."},
+{t:"The Minister for Families",p:0,f:"The Minister has no role in a surrogacy arrangement that's working as planned."}]},
+{area:"Surrogacy",label:"The requirements",type:"sort",labels:[["ok","Supports the order"],["bad","A problem"]],q:"Sort each fact, including one what-if.",
+book:["Surrogacy Act 2010 (NSW): the court must find the order is in the child's best interests. The arrangement must be altruistic, with a written agreement made before conception, after counselling and independent legal advice.","The birth mother must have been at least 25 when the agreement was made, and the intended parents at least 18. Applications are made 30 days to 6 months after the birth.","s 8: commercial surrogacy is an offence (up to 2 years' imprisonment). Reasonable, receipted expenses are allowed."],
+items:[
+{t:"Ella and Sam paid Nina's IVF, medical bills and two weeks' lost pay, all with receipts",a:"ok",f:"Supports the order. Reasonable expenses actually incurred are allowed, so the arrangement is still altruistic."},
+{t:"The agreement was in writing before Nina became pregnant",a:"ok",f:"Supports the order. A pre-conception agreement is required."},
+{t:"Nina was 30 when she signed the agreement",a:"ok",f:"Supports the order. The birth mother must have been at least 25."},
+{t:"Ivy is ten weeks old",a:"ok",f:"Supports the order. Applications are made between 30 days and 6 months after the birth."},
+{t:"What if Ella and Sam had also given Nina $20,000 as a thank-you?",a:"bad",f:"A problem. A payment beyond reasonable expenses makes it commercial surrogacy, an offence under s 8, and puts the parentage order at risk."}]},
+{area:"Surrogacy",label:"Overseas surrogacy",q:"In another case, a NSW couple, Tom and Ari, paid an overseas agency for a commercial surrogacy and came home with their baby. What's their legal position?",
+book:["Surrogacy Act 2010 (NSW): the commercial surrogacy offence applies to NSW residents even when the arrangement is made overseas. A NSW parentage order isn't available for a commercial arrangement.","Bernieres and Dhopal (2017, Full Court of the Family Court): the intended father of a child born through commercial surrogacy overseas wasn't the child's legal parent under the Family Law Act, even though he was the genetic father. Parenting orders gave the couple responsibility instead."],
+o:[
+{t:"They may have committed an offence and can't get a parentage order, but they can seek parenting orders",p:10,f:"Correct. This gap between law and practice is a key contemporary issue: many families have children through overseas surrogacy, yet the law doesn't recognise them as parents."},
+{t:"The overseas birth certificate makes them the legal parents",p:2,f:"Australian law doesn't automatically recognise overseas parentage from a commercial surrogacy. That's the problem in Bernieres and Dhopal."},
+{t:"NSW law can't reach anything done overseas",p:0,f:"The NSW offence expressly applies to residents acting overseas."},
+{t:"The baby must be adopted by someone else",p:0,f:"Courts focus on the child's best interests, which usually means staying with the family raising them, through parenting orders."}]},
+{area:"Surrogacy",label:"Law reform",q:"The Australian Law Reform Commission's surrogacy report was tabled on 17 November 2026. Which reform did it recommend to deal with problems like Tom and Ari's?",
+book:["ALRC Report 145, Enhancing Responsible Access: An Effective Regulatory Framework for Surrogacy (2026): 47 recommendations, including a national framework and regulator, an administrative pathway to legal parentage for approved arrangements, keeping the ban on surrogacy for profit, and repealing the criminal offences for overseas commercial surrogacy in NSW, Queensland, the ACT and WA.","The recommendations aren't law unless parliaments act on them."],
+o:[
+{t:"A national framework with a clear pathway to legal parentage, replacing the overseas offences with regulation",p:10,f:"Correct. The ALRC found the patchwork of state laws pushes people overseas. Whether governments adopt the recommendations is still to be seen, which makes it a good evaluation point."},
+{t:"Allowing surrogates to be paid for profit",p:1,f:"The ALRC recommended keeping the ban on surrogacy for profit, while protecting surrogates from financial disadvantage."},
+{t:"Banning all forms of surrogacy",p:0,f:"The ALRC aimed to make domestic altruistic surrogacy easier to access, not to ban it."},
+{t:"Leaving each state's law as it is",p:2,f:"The ALRC found inconsistent state laws were a core problem."}]}
+]},
+{name:"Noah",mono:"N",court:"Children's Court of NSW",role:"You are the teacher, then the magistrate",who:"Noah, 8",matter:"Care and protection",
+facts:["Noah often arrives at school hungry and unwashed and has missed 30 days this term. His mother has been in hospital for long periods, and there's often no other adult at home.","Noah's grandmother lives nearby and is close to him."],
+stages:[
+{area:"Care",label:"Reporting",q:"As Noah's teacher, you're worried about him. What must you do?",
+book:["Children and Young Persons (Care and Protection) Act 1998 (NSW) s 23: a child is at risk of significant harm (ROSH) if there are current concerns about their safety, welfare or wellbeing, including neglect of basic needs.","s 27: mandatory reporters, including teachers, must report reasonable grounds to suspect ROSH to the Department of Communities and Justice, usually through the Child Protection Helpline (132 111)."],
+o:[
+{t:"Report your concerns as a mandatory reporter, following your school's procedures",p:10,f:"Correct. Teachers are mandatory reporters (s 27). Neglect of basic needs is a ROSH concern. You don't need proof, only reasonable grounds to suspect."},
+{t:"Talk to Noah's mother first and wait to see if things improve",p:2,f:"Waiting can leave a child at risk. Mandatory reporting is a legal duty, not a choice."},
+{t:"Do nothing unless you see injuries",p:0,f:"Neglect is harm too. Hunger, poor hygiene and missed school can all point to risk of significant harm."},
+{t:"Apply to the Federal Circuit and Family Court",p:0,f:"Child protection is a state responsibility. Cases go to the Children's Court."}]},
+{area:"Care",label:"Permanency",q:"The case reaches the Children's Court. Noah can't safely go home for now, and his grandmother can care for him long term. What does the law prefer?",
+book:["s 10A permanent placement principles, in order of preference: restoration to parents; guardianship to a relative, kin or other suitable person; long-term care with suitable people; adoption; and, last, parental responsibility to the Minister.","For Aboriginal and Torres Strait Islander children, adoption comes after parental responsibility to the Minister."],
+o:[
+{t:"A guardianship order to his grandmother",p:10,f:"Correct. When restoration isn't possible, guardianship with family comes next (s 10A). It keeps Noah with someone he knows."},
+{t:"Adoption by foster carers",p:3,f:"Adoption sits lower in the order of preference, after placement with family."},
+{t:"Parental responsibility to the Minister",p:2,f:"That's the last option on the list, used when nothing better is possible."},
+{t:"Noah decides where he lives",p:0,f:"Noah's views are considered, but the court decides, applying the permanent placement principles."}]},
+{area:"Care",label:"Culture and connection",q:"If Noah were an Aboriginal child, what else would the court have to apply?",
+book:["Children and Young Persons (Care and Protection) Act 1998 (NSW) ss 11–13: the Aboriginal and Torres Strait Islander Child Placement Principles, which prioritise placement with family, kin and community and keeping connection to culture.","s 10A: for Aboriginal and Torres Strait Islander children, adoption is the last option."],
+o:[
+{t:"The Aboriginal and Torres Strait Islander Child Placement Principles, keeping him connected to family, community and culture",p:10,f:"Correct. These principles respond to the history of the Stolen Generations and the over-representation of Aboriginal children in out-of-home care today."},
+{t:"Nothing different",p:0,f:"The law adds specific principles for Aboriginal and Torres Strait Islander children."},
+{t:"Adoption would become the first option",p:0,f:"The opposite. Adoption becomes the last option for Aboriginal and Torres Strait Islander children."},
+{t:"Only that he could keep his surname",p:1,f:"The principles go much further, covering where a child is placed and their connection to culture."}]}
+]}
+];
+const QUESTIONS=[
+"Evaluate the effectiveness of legal and non-legal responses in protecting victims of domestic violence.",
+"To what extent has the law kept pace with changing definitions of family?",
+"Assess the effectiveness of the law in achieving just outcomes for children when relationships break down.",
+"Evaluate the role of law reform in responding to surrogacy and birth technologies.",
+"Assess how effectively the legal system resolves property disputes when relationships end."];
+const AREAS={Marriage:"Marriage",Divorce:"Divorce",Property:"Property",Children:"Parenting",Violence:"Family violence",Surrogacy:"Surrogacy",Care:"Child protection"};
+const app=document.getElementById("app");
+const total=CASES.reduce((s,c)=>s+c.stages.length,0)*10;
+let S={scr:"start",ci:0,si:0,ans:{},q:-1,notes:""};
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+const key=(ci,si)=>ci+"-"+si;
+function ptsFor(ci,si){
+  const st=CASES[ci].stages[si],a=S.ans[key(ci,si)];
+  if(a==null)return null;
+  if(st.type==="sort"){if(!a.done)return null;const ok=st.items.filter((it,i)=>a.v[i]===it.a).length;return Math.round(10*ok/st.items.length)}
+  return st.o[a].p;
+}
+function caseDone(ci){return CASES[ci].stages.every((s,si)=>ptsFor(ci,si)!=null)}
+function score(){let s=0;CASES.forEach((c,ci)=>c.stages.forEach((st,si)=>{const p=ptsFor(ci,si);if(p!=null)s+=p}));return s}
+function hud(){
+  document.getElementById("hudscore").textContent=score()+" / "+total;
+  document.getElementById("hudcase").textContent=S.scr==="play"?"Case "+(S.ci+1)+" of "+CASES.length:"";
+}
+function save(){window.claude?.hot?.snapshot?.(()=>S);try{localStorage.setItem("fm-state",JSON.stringify(S))}catch(e){}}
+
+function streetSVG(){
+  const win=(x,y,i)=>{const d=caseDone(i),on=S.scr==="play"&&S.ci===i;
+    return `<g><rect x="${x}" y="${y}" width="58" height="66" rx="4" fill="${d?"#f2b544":on?"#ffd985":"#2a3a63"}" stroke="#0e1528" stroke-width="3"/><path d="M${x+29} ${y}v66M${x} ${y+33}h58" stroke="#0e1528" stroke-width="2.5" opacity=".7"/><text x="${x+29}" y="${y+40}" text-anchor="middle" font-family="Literata,serif" font-weight="700" font-size="20" fill="${d||on?"#3a2a05":"#9fb0d6"}">${i+1}</text></g>`};
+  const W=[[70,120],[160,120],[290,96],[380,96],[470,96],[120,226],[400,226]];
+  return `<svg viewBox="0 0 560 380" role="img" aria-label="A night-time pair of terrace houses with seven numbered windows, one for each case. Windows light up gold as cases are finished.">
+  <circle cx="500" cy="46" r="22" fill="#f6e7b8"/><circle cx="510" cy="40" r="20" fill="#1d2b4a"/>
+  ${[[40,30],[120,60],[210,24],[330,50],[440,90],[260,70]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="1.8" fill="#dfe6ff"/>`).join("")}
+  <path d="M40 104 140 52l100 52z" fill="#a2433a"/><rect x="48" y="102" width="184" height="234" fill="#e8dcc6"/>
+  <path d="M262 80 375 26l113 54z" fill="#7d3530"/><rect x="270" y="78" width="210" height="258" fill="#d9c9ab"/>
+  <rect x="300" y="40" width="20" height="30" fill="#7d3530"/>
+  ${W.map(([x,y],i)=>win(x,y,i)).join("")}
+  <rect x="190" y="262" width="34" height="74" rx="17" fill="#2c3f68"/><circle cx="216" cy="300" r="3" fill="#f2b544"/>
+  <rect x="300" y="262" width="34" height="74" rx="17" fill="#2c3f68"/><circle cx="326" cy="300" r="3" fill="#f2b544"/>
+  <rect x="0" y="336" width="560" height="44" fill="#121a30"/><rect x="0" y="336" width="560" height="6" fill="#2c3f68"/>
+  <g fill="#0e1528"><path d="M500 336v-60h6v60z"/><circle cx="503" cy="272" r="9" fill="#ffd985"/></g>
+  </svg>`}
+
+function start(){
+  const begun=Object.keys(S.ans).length>0;
+  app.innerHTML=`<section class="hero"><div class="wrap">
+  <div><h1>Behind every door, a family matter</h1>
+  <p class="lead">Seven fictional cases. Step into the shoes of a celebrant, a family lawyer, a mediator, a judge and a magistrate. Every call gets instant feedback grounded in the law as it stands in December 2026.</p>
+  <button class="btn" id="go">${begun?"Continue":"Open the first door"}</button>
+  ${begun?' <button class="btn ghost" id="restart">Start again</button>':""}</div>
+  ${streetSVG()}
+  </div></section>
+  <section class="band"><div class="wrap">
+  <h2 style="font-size:1.8rem;margin-bottom:14px">The cases</h2>
+  <ul class="cases">${CASES.map((c,i)=>`<li><b>${i+1}. ${c.name}</b><small>${c.court} · ${c.stages.map(s=>s.label).join(", ")}</small></li>`).join("")}</ul>
+  <p class="note"><b>Before you start:</b> case 5 deals with domestic abuse. It describes controlling behaviour and a threat, with no graphic violence. Support is listed in that case if you need it.</p>
+  </div></section>
+  <section class="band" style="padding-top:0"><div class="wrap how">
+  <div><h3>Read the file</h3><p>Each case tells you who you are, who's involved and what's happened. Open the law book under any question for the legislation you need.</p></div>
+  <div><h3>Make the call</h3><p>Each decision is worth 10 points. Where the law leaves room for judgement, reasonable but weaker answers earn partial marks.</p></div>
+  <div><h3>Write it up</h3><p>Finish with your score by topic and an HSC-style extended response question to plan from your cases.</p></div>
+  </div></section>`;
+  document.getElementById("go").onclick=()=>{const lc=CASES.length-1,ls=CASES[lc].stages.length-1;S.scr=ptsFor(lc,ls)!=null?"end":"play";go()};
+  const r=document.getElementById("restart");if(r)r.onclick=()=>{S={scr:"play",ci:0,si:0,ans:{},q:-1,notes:""};go()};
+}
+
+function go(){render();save();window.scrollTo({top:0,behavior:"auto"})}
+
+function play(){
+  const c=CASES[S.ci],st=c.stages[S.si],k=key(S.ci,S.si),a=S.ans[k];
+  const answered=st.type==="sort"?!!(a&&a.done):a!=null;
+  app.innerHTML=`<div class="wrap"><ol class="steps" aria-label="Decisions in this case">${c.stages.map((s,i)=>`<li class="${i===S.si?"on":ptsFor(S.ci,i)!=null?"done":""}">${s.label}</li>`).join("")}</ol>
+  <div class="game">
+   <article class="file"><div class="top"><div class="mono" aria-hidden="true">${c.mono}</div><div><h2>${c.name}</h2><small>${c.court}</small></div></div>
+   <div class="role">${c.role}</div>
+   <dl><dt>People</dt><dd>${c.who}</dd><dt>Matter</dt><dd>${c.matter}</dd></dl>
+   <div class="facts">${c.facts.map(f=>`<p>${f}</p>`).join("")}</div>
+   ${c.help?`<p class="help">${c.help}</p>`:""}</article>
+   <section class="panel" aria-live="polite"><span class="tag">${st.label}</span><h3>${st.q}</h3>
+   <div id="body"></div>
+   <div class="actions" id="acts"></div>
+   <details class="book"><summary>Law book: the law for this decision</summary><ul>${st.book.map(b=>`<li>${b}</li>`).join("")}</ul></details>
+   </section></div></div>`;
+  const body=document.getElementById("body"),acts=document.getElementById("acts");
+  if(st.type==="sort"){
+    const v=(a&&a.v)||[],L=st.labels;
+    body.innerHTML=`<div class="sort">${st.items.map((it,i)=>{
+      const cls=answered?(v[i]===it.a?"right":"miss"):"";
+      return `<div class="row ${cls}"><div class="t">${it.t}</div><div class="seg" role="group" aria-label="${esc(it.t)}">${L.map(([x,lb])=>`<button data-i="${i}" data-x="${x}" aria-pressed="${v[i]===x}" ${answered?"disabled":""}>${lb}</button>`).join("")}</div>
+      ${answered?`<p class="why">${v[i]===it.a?"Correct. ":"Not quite. "}${it.f}</p>`:""}</div>`}).join("")}</div>`;
+    body.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{const cur=S.ans[k]||{v:[],done:false};cur.v[+b.dataset.i]=b.dataset.x;S.ans[k]=cur;render();save()});
+    if(!answered){const n=v.filter(Boolean).length;acts.innerHTML=`<button class="btn" id="sub" ${n<st.items.length?"disabled":""}>Check my sorting</button><span class="small">${n} of ${st.items.length} sorted</span>`;
+      document.getElementById("sub").onclick=()=>{S.ans[k].done=true;render();save()}}
+    else{const p=ptsFor(S.ci,S.si);acts.innerHTML=`<span><b>${p} / 10</b> for this decision</span>`+nextBtn()}
+  }else{
+    const best=Math.max(...st.o.map(o=>o.p));
+    const ord=st.o.map((o,i)=>i).sort((x,y)=>mix(S.ci,S.si,x)-mix(S.ci,S.si,y));
+    body.innerHTML=`<div class="opts">${ord.map(i=>{const o=st.o[i];
+      let cls="";if(answered){if(o.p===best)cls="best";else if(i===a)cls=o.p>=5?"part":"wrong"}
+      return `<button class="opt ${cls}" data-i="${i}" ${answered?"disabled":""}>${answered&&(i===a||o.p===best)?`<span class="pts">${o.p}</span>`:""}${o.t}</button>`}).join("")}</div>
+      ${answered?fbChoice(st,a,best):""}`;
+    body.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{S.ans[k]=+b.dataset.i;render();save();document.getElementById("acts")?.querySelector("button")?.focus()});
+    if(answered)acts.innerHTML=nextBtn();
+  }
+  const nb=document.getElementById("next");if(nb)nb.onclick=next;
+}
+function mix(a,b,c){let h=(a*73856093)^(b*19349663)^(c*83492791);h=Math.imul(h^(h>>>13),0x5bd1e995);return (h^(h>>>15))>>>0}
+function fbChoice(st,a,best){
+  const o=st.o[a],cls=o.p===best?"":o.p>=5?"mid":"bad";
+  const b=st.o.find(x=>x.p===best);
+  return `<div class="fb ${cls}"><p class="law">${o.p===best?"Well judged.":o.p>=5?"Reasonable, but not the strongest call.":"Not this time."} ${o.p} / 10</p><p>${o.f}</p>${o.p===best?"":`<p><b>Strongest answer:</b> ${b.t}. ${b.f}</p>`}</div>`;
+}
+function nextBtn(){const last=S.ci===CASES.length-1&&S.si===CASES[S.ci].stages.length-1;const endCase=S.si===CASES[S.ci].stages.length-1;
+  return `<button class="btn" id="next">${last?"See my results":endCase?"Open the next door":"Next decision"}</button>`}
+function next(){const c=CASES[S.ci];if(S.si<c.stages.length-1)S.si++;else if(S.ci<CASES.length-1){S.ci++;S.si=0}else S.scr="end";go()}
+
+function end(){
+  const sc=score(),pct=Math.round(100*sc/total);
+  const rank=pct>=85?"Ready to practise family law":pct>=65?"Sound judgement":pct>=45?"Time to reread the Acts":"Back to the law book";
+  const areas={};CASES.forEach((c,ci)=>c.stages.forEach((st,si)=>{const p=ptsFor(ci,si)??0;const n=AREAS[st.area];areas[n]=areas[n]||[0,0];areas[n][0]+=p;areas[n][1]+=10}));
+  const weak=Object.entries(areas).sort((x,y)=>x[1][0]/x[1][1]-y[1][0]/y[1][1])[0][0];
+  const misses=[];CASES.forEach((c,ci)=>c.stages.forEach((st,si)=>{const p=ptsFor(ci,si)??0;if(p<10)misses.push(`<li><b>${c.name}, ${st.label.toLowerCase()}:</b> ${p} / 10</li>`)}));
+  app.innerHTML=`<section class="end"><div class="wrap">
+  <div class="verdict"><div class="big">${sc}<span style="font-size:.4em;color:#eef0f7"> / ${total}</span></div><h2>${rank}</h2>
+  <p>Your weakest area was <b>${weak.toLowerCase()}</b>. Open the law book for those decisions if you play again.</p>
+  <div class="bars">${Object.entries(areas).map(([n,[p,m]])=>`<div class="bar"><span>${n}</span><span class="tr"><i style="width:${Math.round(100*p/m)}%"></i></span><span>${p}/${m}</span></div>`).join("")}</div>
+  <div class="actions"><button class="btn" id="again">Play again</button></div></div>
+  <div><h2 style="font-size:clamp(1.7rem,3vw,2.2rem)">Debrief: plan an extended response</h2>
+  <p>Choose a question. Plan your answer using at least two of today's cases, then add real legislation, cases and media reports from class.</p>
+  <div class="qs">${QUESTIONS.map((q,i)=>`<button class="q" data-i="${i}" aria-pressed="${S.q===i}">${q}</button>`).join("")}</div>
+  <label for="notes"><b>Your plan</b> <span class="small">(kept in this browser only)</span></label>
+  <textarea id="notes" placeholder="Judgement: …&#10;Point 1, with a case from today: …&#10;Point 2: …&#10;Non-legal responses (e.g. FDR, support services, the media): …&#10;Counter-argument: …"></textarea>
+  <div class="actions"><button class="btn ghost" id="copy">Copy my plan and results</button><span class="small" id="copied" role="status"></span></div>
+  <div class="review"><h3>Decisions to revisit</h3>${misses.length?`<ul>${misses.join("")}</ul>`:"<p>None. Every decision earned full marks.</p>"}
+  <h3 style="margin-top:16px">Talk it over</h3><ul><li>Which change since 2024 do you think will make the biggest difference to families, and why?</li><li>Where did a non-legal response, such as mediation, counselling or a support service, do more than the courts could?</li><li>Whose interests came first in each case: the adults', the children's or the community's?</li><li>The ALRC's surrogacy recommendations aren't law yet. What would make governments act on them?</li></ul></div>
+  </div></div></section>`;
+  const ta=document.getElementById("notes");ta.value=S.notes;ta.oninput=()=>{S.notes=ta.value;save()};
+  app.querySelectorAll(".q").forEach(b=>b.onclick=()=>{S.q=+b.dataset.i;app.querySelectorAll(".q").forEach(x=>x.setAttribute("aria-pressed",x===b));save()});
+  document.getElementById("again").onclick=()=>{S={scr:"play",ci:0,si:0,ans:{},q:-1,notes:""};go()};
+  document.getElementById("copy").onclick=async()=>{
+    const txt=`Family matters: ${sc}/${total} (${rank})\n`+Object.entries(areas).map(([n,[p,m]])=>`${n}: ${p}/${m}`).join("\n")+`\n\nQuestion: ${S.q>=0?QUESTIONS[S.q]:"(not chosen)"}\n\nPlan:\n${S.notes}`;
+    const out=document.getElementById("copied");
+    try{await navigator.clipboard.writeText(txt);out.textContent="Copied."}catch(e){out.textContent="Copying isn't allowed here. Select your plan and copy it by hand."}
+  };
+}
+
+function render(){if(S.scr==="play")play();else if(S.scr==="end")end();else start();hud()}
+
+document.getElementById("home").onclick=()=>{S.scr="start";go()};
+const bt=document.getElementById("bigtxt");
+function setBig(on){document.documentElement.classList.toggle("big",on);bt.setAttribute("aria-pressed",on);try{localStorage.setItem("fm-big",on?"1":"0")}catch(e){}}
+bt.onclick=()=>setBig(!document.documentElement.classList.contains("big"));
+try{if(localStorage.getItem("fm-big")==="1")setBig(true)}catch(e){}
+
+function boot(d){if(d&&d.scr){S=Object.assign(S,d)}else{try{const s=JSON.parse(localStorage.getItem("fm-state")||"null");if(s&&s.scr)S=Object.assign(S,s)}catch(e){}}render()}
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
