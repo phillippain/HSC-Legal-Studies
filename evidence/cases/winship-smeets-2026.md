@@ -10,6 +10,7 @@ core: fam.2.5, inv.1.6
 support: fam.2.2, inv.4.1, inv.1.2, inv.1.4, inv.4.3, inv.3.2, dis.2.8
 themes: fam.t.effectiveness, fam.t.compliance, inv.t.justice
 criteria: resource, justice, accessibility
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/659.html
 document: Cases/Family/Winship and Smeets [2026] FedCFamC1F 659 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Winship and Smeets [2026] FedCFamC1F 659 - Case Summary.pdf
 added: 2026-10-29

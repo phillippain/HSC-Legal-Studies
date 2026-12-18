@@ -10,6 +10,7 @@ core: hr.3.1, hr.2.11, exp.5.3
 support: hr.2.9, hr.2.1, fam.2.4, dis.3.4, exp.4.2, exp.5.1
 themes: hr.t.sovereignty, hr.t.effectiveness
 criteria: rights, society
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1735
 document: Cases/Human Rights/PDYY v Minister for Immigration and Citizenship [2026] FCA 1735 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - PDYY v Minister for Immigration and Citizenship [2026] FCA 1735 - Case Summary.pdf
 related: kwo24-v-minister-2026, hiu26-v-minister-2026

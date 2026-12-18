@@ -10,6 +10,7 @@ core: fam.2.4
 support: fam.2.2, fam.3.4, fam.1.5, crime.1.5, inv.1.4, dis.1.3
 themes: fam.t.effectiveness, fam.t.values, fam.t.compliance
 criteria: rights, society, justice, responsiveness
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FamCA/2017/1039.html
 document: Family/Cases/2.3 Family law cases.pdf
 related: kendrick-kendrick-2016, crimes-domestic-personal-violence-act-2007, care-and-protection-of-children-evidence-sheet
 added: 2026-09-20

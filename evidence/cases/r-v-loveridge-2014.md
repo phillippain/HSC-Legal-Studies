@@ -10,6 +10,7 @@ core: crime.4.2, crime.4.5
 support: crime.4.1, crime.4.3, crime.4.4, crime.1.8, chg.1, chg.2.1, dis.1.7
 themes: crime.t.reform, crime.t.balance, crime.t.discretion, crime.t.moral
 criteria: justice, society, responsiveness
+source: https://www.caselaw.nsw.gov.au/decision/54a63dab3004de94513dc02b
 document: Cases/Crime/R v Loveridge [2014] NSWCCA 120 - Case Summary.pdf
 related: one-punch-laws-mandatory-sentencing, crimes-sentencing-procedure-act-1999, markarian-v-the-queen-2005, veen-v-the-queen-no2-1988
 added: 2026-10-23

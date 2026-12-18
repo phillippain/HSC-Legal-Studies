@@ -10,6 +10,7 @@ core: fam.2.3
 support: fam.2.5, dis.2.7
 themes: fam.t.effectiveness
 criteria: justice, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/717.html
 document: Cases/Family/Yonkers & Ramires [2026] FedCFamC1F 717 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Yonkers & Ramires [2026] FedCFamC1F 717 - Case Summary.pdf
 related: family-law-act-1975

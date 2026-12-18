@@ -10,6 +10,7 @@ core: hr.2.9, hr.2.11
 support: hr.2.4, hr.3.1, hr.1.3, dis.2.5, inv.7.2, inv.7.4, inv.7.3
 themes: hr.t.effectiveness, hr.t.compliance, hr.t.values
 criteria: accessibility, rights, enforceability, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2G/2026/2081.html
 document: Cases/Human Rights/Cordle v Brooks [2026] FedCFamC2G 2081 - Evidence Summary.pdf
 related: australian-human-rights-commission-act-1986, commonwealth-discrimination-acts-housing, ktm24-v-rio-tinto-2026, australian-constitution-rights-and-powers
 added: 2026-10-24

@@ -10,6 +10,7 @@ core: crime.6.2, crime.1.5, inv.5.2, inv.5.3, inv.5.4
 support: crime.6.1, crime.2.1, crime.3.1, hr.3.1, hr.2.9, inv.7.4, dis.1.1, dis.1.3, dis.1.5
 themes: crime.t.balance, crime.t.reform, crime.t.effectiveness, inv.t.justice
 criteria: rights, ruleoflaw, enforceability, society
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/2007/33.html
 document: Cases/Crime/Thomas v Mowbray [2007] HCA 33 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Thomas v Mowbray [2007] HCA 33 - Case Summary.pdf
 related: r-v-lodhi-2006, terrorism-police-powers-act-2002, criminal-code-cth-transnational-offences

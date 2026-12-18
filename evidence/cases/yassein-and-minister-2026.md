@@ -10,6 +10,7 @@ core: dis.3.4, exp.5.3
 support: dis.3.2, exp.4.2, exp.6.2
 themes: dis.t.justice, exp.t.justice
 criteria: justice, accessibility
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2788.html
 document11: Cases/Year 11/Year 11 - Yassein and Minister for Immigration and Citizenship (Citizenship) [2026] ARTA 2788 - Case Summary.pdf
 related: 
 added: 2026-11-24

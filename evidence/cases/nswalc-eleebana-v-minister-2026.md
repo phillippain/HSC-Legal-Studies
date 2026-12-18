@@ -10,6 +10,7 @@ core: hr.2.9, hr.2.11
 support: hr.3.1, hr.1.2, chg.1.1, inv.2.4, dis.3.4
 themes: hr.t.effectiveness, hr.t.reform
 criteria: rights, justice, responsiveness
+source: https://www.caselaw.nsw.gov.au/decision/1a1f243ea23afa88cbaf7b7c
 document: Cases/Human Rights/NSW Aboriginal Land Council (Eleebana) v Minister [2026] NSWLEC 151 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - NSW Aboriginal Land Council (Eleebana) v Minister [2026] NSWLEC 151 - Case Summary.pdf
 related: aboriginal-land-rights-act-1983, nsw-audit-office-aboriginal-land-claims-2022

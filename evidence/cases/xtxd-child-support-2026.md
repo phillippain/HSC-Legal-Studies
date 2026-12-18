@@ -10,6 +10,7 @@ core: fam.1.5, fam.2.5, fam.2.3
 support: fam.1.1, fam.2.2, fam.3.2, dis.3.4, inv.1.4, inv.1.6, dis.1.5, dis.2.5, hr.3.1, shel.3.1
 themes: fam.t.effectiveness, fam.t.cooperation, fam.t.compliance, dis.t.effectiveness
 criteria: accessibility, responsiveness, enforceability, justice, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2401.html
 document: Cases/Family/XTXD and Child Support Registrar [2026] ARTA 2401 - Case Summary.pdf
 related: wnzp-child-support-2026, three-child-support-reviews-2026, devine-kitson-2026, glancey-glancey-2026, swynnerton-swynnerton-2026, rolland-fraser-2025
 added: 2026-10-22

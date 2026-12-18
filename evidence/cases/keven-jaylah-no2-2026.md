@@ -10,6 +10,7 @@ core: fam.2.5, dis.2.7, dis.2.5
 support: fam.3.2, fam.2.2, fam.2.4, shel.3.1, dis.2.8
 themes: fam.t.compliance, fam.t.effectiveness, fam.t.cooperation, dis.t.effectiveness
 criteria: enforceability, justice, responsiveness
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1045.html
 document: Cases/Family/Keven & Jaylah (No 2) [2026] FedCFamC2F 1045 - Case Summary.pdf
 related: murchin-enfield-no3-2026, vacek-novosel-no7-2026, family-law-act-1975
 added: 2026-09-24

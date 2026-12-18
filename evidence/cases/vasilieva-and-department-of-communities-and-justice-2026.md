@@ -10,6 +10,7 @@ core: fam.1.5, inv.6.3, inv.7.3
 support: fam.2.2, fam.2.5, inv.4.1
 themes: fam.t.compliance
 criteria: rights, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1A/2026/226.html
 document: Cases/Family/Vasilieva & Department of Communities and Justice [2026] FedCFamC1A 226 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Vasilieva & Department of Communities and Justice [2026] FedCFamC1A 226 - Case Summary.pdf
 related: 

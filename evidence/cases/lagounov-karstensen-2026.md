@@ -11,7 +11,7 @@ support: fam.2.4, fam.1.4, fam.1.5, fam.3.2, dis.1.5, dis.1.6, dis.2.5, inv.4.1,
 themes: fam.t.cooperation, fam.t.effectiveness, fam.t.compliance, fam.t.values
 criteria: accessibility, enforceability, responsiveness, resource, rights, justice
 document: Jade Cases/Raw Cases/Lagounov & Karstensen [2026] FedCFamC1F 524.rtf
-source: https://www.fedcfamcourt.gov.au/
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/524.html
 related: hemswold-hemswold-2026, sullivan-warren-2026, escarro-kopp-2026, family-courts-and-dispute-resolution, family-law-amendment-act-2023, family-law-act-1975
 added: 2026-10-24
 updated_at: 2026-10-24 09:47

@@ -10,6 +10,7 @@ core: dis.3.4, inv.5.2, inv.4.1
 support: inv.5.4, inv.3.2, inv.3.4, inv.1.7
 themes: dis.t.justice
 criteria: rights, ruleoflaw
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1889
 document11: Cases/Year 11/Year 11 - Culleton v State of Western Australia (No 2) [2026] FCA 1889 - Case Summary.pdf
 related: 
 added: 2026-12-08

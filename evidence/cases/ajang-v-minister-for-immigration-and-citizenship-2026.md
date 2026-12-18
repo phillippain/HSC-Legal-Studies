@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1, dis.3.8
 support: inv.1.6, inv.1.7, dis.3.2, dis.1.7
 themes: dis.t.justice
 criteria: ruleoflaw, justice
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1930
 document11: Cases/Year 11/Year 11 - Ajang v Minister for Immigration and Citizenship [2026] FCA 1930 - Case Summary.pdf
 related: 
 added: 2026-12-14

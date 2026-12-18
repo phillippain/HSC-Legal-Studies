@@ -10,6 +10,7 @@ core: dis.1.7, dis.1.1
 support: dis.1.3, dis.2.1
 themes: dis.t.justice
 criteria: justice, enforceability
+source: https://www.caselaw.nsw.gov.au/decision/1a21aa3634de4ac33ce8b8fb
 document11: Cases/Year 11/Year 11 - SafeWork NSW v Leaver [2026] NSWIC 74 - Case Summary.pdf
 related: 
 added: 2026-12-01

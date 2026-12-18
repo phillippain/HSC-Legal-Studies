@@ -10,6 +10,7 @@ core: dis.3.4, inv.4.1
 support: dis.3.8, inv.1.6
 themes: dis.t.justice
 criteria: justice, accessibility
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1795
 document11: Cases/Year 11/Year 11 - JDM25 v Minister for Immigration and Citizenship [2026] FCA 1795 - Evidence Summary.pdf
 related: 
 added: 2026-11-26

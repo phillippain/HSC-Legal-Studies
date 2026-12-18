@@ -10,6 +10,7 @@ core: fam.2.4, fam.2.3, shel.2.1, dis.2.5, dis.2.7
 support: fam.2.5, fam.3.4, shel.1.4, shel.2.5, shel.3.1, shel.3.3, dis.2.8, exp.1.1
 themes: fam.t.compliance, fam.t.effectiveness, fam.t.reform, shel.t.compliance, shel.t.effectiveness, dis.t.justice, dis.t.effectiveness
 criteria: enforceability, rights, justice, accessibility
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1001.html
 document: Cases/Family/Tanvil & Batta [2026] FedCFamC2F 1001 - Case Summary.pdf
 related: family-law-act-1975, strata-schemes-management-act-2015, crimes-domestic-personal-violence-act-2007
 added: 2026-09-22

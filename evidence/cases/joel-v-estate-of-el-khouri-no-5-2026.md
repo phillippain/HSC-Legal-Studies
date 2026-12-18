@@ -10,6 +10,7 @@ core: dis.2.3, dis.2.4
 support: dis.2.2, dis.2.5, dis.2.7, dis.2.8
 themes: dis.t.justice
 criteria: justice, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a239f5876697ec06e06fbc6
 document11: Cases/Year 11/Year 11 - Joel v The Estate of the late Said El Khouri (No 5) [2026] NSWSC 1588 - Case Summary.pdf
 related: 
 added: 2026-12-05

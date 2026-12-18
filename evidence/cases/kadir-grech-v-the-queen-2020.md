@@ -10,6 +10,7 @@ core: crime.2.3, dis.1.5, dis.1.8
 support: crime.2.1, crime.3.1, hr.3.1, inv.3.2, inv.1.7
 themes: crime.t.balance, crime.t.compliance, crime.t.moral, dis.t.justice
 criteria: ruleoflaw, justice, rights, society
+source: https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/kadir-v-queen
 document: Cases/Crime/Kadir v The Queen; Grech v The Queen [2020] HCA 1 - Case Summary.pdf
 related: evidence-act-1995, ridgeway-v-the-queen-1995
 added: 2026-10-23

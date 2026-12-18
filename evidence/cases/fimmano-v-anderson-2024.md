@@ -12,7 +12,7 @@ themes: shel.t.compliance, shel.t.effectiveness, shel.t.cooperation, dis.t.justi
 criteria: accessibility, enforceability, justice
 document: Cases/Shelter/Fimmano v Anderson [2024] NSWCATAP 22 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Fimmano v Anderson [2024] NSWCATAP 22 - Case Summary.pdf
-source: https://www.caselaw.nsw.gov.au/
+source: https://www.caselaw.nsw.gov.au/decision/18daf49ebf2e84458d7c3994
 related: residential-tenancies-act-2010, ncat-act-2013, ncat-tenancy-disputes, shelter-dispute-resolution-map
 added: 2026-10-23
 updated_at: 2026-10-24 14:39

@@ -10,6 +10,7 @@ core: crime.3.9
 support: crime.3.7, crime.3.2, crime.4.5, chg.1.3, chg.6.1, inv.1.6, chg.1, chg.3, dis.1.6, dis.1.5, inv.4.3
 themes: crime.t.compliance, crime.t.reform, crime.t.balance, crime.t.effectiveness
 criteria: rights, ruleoflaw, justice, enforceability
+source: https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/hoang-v-queen
 document: Cases/Crime/Hoang v The Queen [2022] HCA 14 - Case Summary.pdf
 related: skaf-brothers-rule-of-law, jury-act-1977, role-of-juries, chris-dawson-judge-alone-2022, r-v-kl-2025
 added: 2026-10-22

@@ -10,6 +10,7 @@ core: inv.5.2, inv.4.1
 support: inv.5.1, inv.5.4, inv.4.5, dis.2.5, dis.3.4
 themes: inv.t.justice, inv.t.effectiveness
 criteria: ruleoflaw, justice
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1677
 document11: Cases/Year 11/Year 11 - Peers v Eastern Health [2026] FCA 1677 - Case Summary.pdf
 related: australian-constitution-rights-and-powers, commonwealth-v-tasmania-1983
 added: 2026-11-11

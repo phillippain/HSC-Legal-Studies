@@ -10,6 +10,7 @@ core: fam.2.3, fam.1.4
 support: fam.2.1, fam.1.2, fam.2.5, inv.4.1
 themes: fam.t.values, fam.t.reform, fam.t.effectiveness
 criteria: accessibility, resource, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1077.html
 document: Jade Cases/Raw Cases/Duff & Horner [2026] FedCFamC2F 1077.rtf
 added: 2026-09-19
 updated_at: 2026-10-24 08:27

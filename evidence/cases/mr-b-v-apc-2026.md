@@ -10,6 +10,7 @@ core: dis.2.4, dis.2.5
 support: dis.2.7, dis.2.8, inv.1.6
 themes: dis.t.justice
 criteria: justice, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a239f307eb4c17ee7e2df22
 document11: Cases/Year 11/Year 11 - Mr B v APC [2026] NSWCA 262 - Case Summary.pdf
 related: 
 added: 2026-12-05

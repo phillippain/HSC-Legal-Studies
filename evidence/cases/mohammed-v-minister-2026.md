@@ -10,6 +10,7 @@ core: dis.3.4
 support: inv.3.4, inv.1.6
 themes: dis.t.justice
 criteria: justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2G/2026/2338.html
 document11: Cases/Year 11/Year 11 - Mohammed v Minister for Immigration and Citizenship [2026] FedCFamC2G 2338 - Case Summary.pdf
 related: singh-v-minister-2026
 added: 2026-11-30

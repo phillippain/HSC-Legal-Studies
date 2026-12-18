@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.2
 support: dis.3.1, dis.3.8, inv.3.3
 themes: dis.t.justice, dis.t.effectiveness
 criteria: justice, accessibility
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2756.html
 document11: Cases/Year 11/Year 11 - QFPD and Secretary, Department of Social Services (Social security second review) [2026] ARTA 2756 - Case Summary.pdf
 related: robodebt-royal-commission-2023, administrative-review-tribunal-act-2024
 added: 2026-11-21

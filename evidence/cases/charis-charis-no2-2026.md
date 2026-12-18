@@ -10,6 +10,7 @@ core: fam.2.3, fam.2.5, fam.2.2
 support: fam.1.1, fam.1.5, fam.3.2, hr.3.1, hr.2.11, shel.1.1, shel.2.1, inv.4.1, inv.1.7, dis.1.8, dis.2.8
 themes: fam.t.compliance, fam.t.effectiveness, fam.t.cooperation, inv.t.justice
 criteria: enforceability, responsiveness, rights, resource, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/572.html
 document: Cases/Family/Charis & Charis (No 2) [2026] FedCFamC1F 572 - Case Summary.pdf
 related: zeelan-abney-no3-2026, vacek-novosel-no7-2026, family-law-act-1975, family-courts-and-dispute-resolution, daalman-daalman-no2-2026
 added: 2026-10-22

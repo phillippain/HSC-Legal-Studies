@@ -10,6 +10,7 @@ core: crime.3.7
 support: crime.3.9, crime.2.6, dis.1.5
 themes: crime.t.balance
 criteria: justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/19e3d211b2fcd6be4594b239
 document: Cases/Crime/R v Bell [2026] NSWSC 546 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Bell [2026] NSWSC 546 - Case Summary.pdf
 related: r-v-bell-no2-2026, evidence-act-1995

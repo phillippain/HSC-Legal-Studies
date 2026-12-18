@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.5, dis.2.5
 support: dis.2.8, dis.2.1, fam.1.5, inv.4.1
 themes: fam.t.effectiveness
 criteria: justice, enforceability
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1A/2026/225.html
 document: Cases/Family/Hampson & Alting [2026] FedCFamC1A 225 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Hampson & Alting [2026] FedCFamC1A 225 - Case Summary.pdf
 related: 

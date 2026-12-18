@@ -10,6 +10,7 @@ core: crime.2.1
 support: crime.2.3, hr.3.1, hr.2.4, inv.1.3, dis.3.1
 themes: crime.t.balance, crime.t.compliance, crime.t.reform
 criteria: rights, ruleoflaw, society, justice
+source: https://www.caselaw.nsw.gov.au/decision/199929f8d037c787dd8bacb7
 document: Cases/Crime/Meredith v State of NSW (No 5) [2025] NSWSC 1133 - Case Summary.pdf
 related: lepra-2002, lecc-strip-search-inquiry-2020, telegraph-2022-kempsey-baby-strip-search
 added: 2026-10-23

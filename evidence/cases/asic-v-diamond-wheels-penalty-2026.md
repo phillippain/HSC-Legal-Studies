@@ -10,6 +10,7 @@ core: dis.2.7, dis.2.1
 support: dis.2.4, dis.1.1, inv.1.3, chg.1.6
 themes: dis.t.justice, dis.t.effectiveness
 criteria: enforceability, justice
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1734
 document11: Cases/Year 11/Year 11 - ASIC v Diamond Wheels Pty Ltd (Penalty Hearing) [2026] FCA 1734 - Case Summary.pdf
 related: national-consumer-credit-protection-act-2009, funding-solved-v-aravanopoulos-2026
 added: 2026-11-16

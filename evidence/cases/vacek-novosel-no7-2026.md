@@ -10,6 +10,7 @@ core: fam.2.5, fam.2.3
 support: fam.2.4, fam.3.2, shel.2.1, dis.2.3, inv.1.4
 themes: fam.t.compliance, fam.t.effectiveness, fam.t.cooperation, fam.t.reform
 criteria: enforceability, resource, justice, responsiveness
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1040.html
 document: Cases/Family/Vacek & Novosel (No 7) [2026] FedCFamC2F 1040 - Case Summary.pdf
 related: family-law-act-1975, tanvil-batta-2026
 added: 2026-09-22

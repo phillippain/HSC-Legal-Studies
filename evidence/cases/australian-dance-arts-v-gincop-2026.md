@@ -10,6 +10,7 @@ core: dis.2.4, dis.2.3
 support: dis.2.1, dis.2.2, dis.2.7, dis.2.8, inv.4.3
 themes: dis.t.justice
 criteria: justice, enforceability
+source: https://www.caselaw.nsw.gov.au/decision/1a1a48f60c8a8cdd1969ea7d
 document11: Cases/Year 11/Year 11 - Australian Dance Arts Pty Ltd v Gincop Nominees 3 Pty Ltd [2026] NSWSC 1379 - Case Summary.pdf
 related: resolving-disputes-between-individuals, evidence-act-1995, the-adversary-system-and-court-jurisdiction
 added: 2026-11-07

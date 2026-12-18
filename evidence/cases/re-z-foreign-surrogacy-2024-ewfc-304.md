@@ -11,7 +11,7 @@ support: fam.1.4, fam.1.2, fam.3.1, fam.3.2, fam.2.2, hr.2.9, chg.1.3, inv.1.4, 
 themes: fam.t.values, fam.t.effectiveness, fam.t.reform, fam.t.compliance
 criteria: accessibility, enforceability, rights, responsiveness, justice
 document: Family/Re Z Surrogacy arrangements overseas | Law Gazette.pdf
-source: https://www.lawgazette.co.uk/
+source: https://www.judiciary.uk/wp-content/uploads/2024/10/Re-Z-Foreign-Surrogacy.pdf
 related: abc-2025-commercial-surrogacy-prosecution-referral, international-surrogacy-parentage-declarations, bbc-fenton-glynn-international-surrogacy-rules, overseas-surrogacy-as-a-commonwealth-issue, abc-2025-surrogacy-patchwork, farnell-chanbua-2016
 added: 2026-10-24
 updated_at: 2026-10-24 21:55

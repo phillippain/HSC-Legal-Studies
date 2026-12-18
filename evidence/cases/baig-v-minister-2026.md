@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1
 support: inv.1.6, inv.1.5, dis.3.8
 themes: dis.t.justice, dis.t.values
 criteria: justice, ruleoflaw
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2G/2026/2266.html
 document11: Cases/Year 11/Year 11 - Baig v Minister for Immigration and Citizenship [2026] FedCFamC2G 2266 - Case Summary.pdf
 related: 
 added: 2026-11-21

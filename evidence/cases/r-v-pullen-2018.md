@@ -10,6 +10,7 @@ core: crime.4.6, crime.4.7
 support: crime.4.1, crime.4.2, crime.4.5, crime.4.8, chg.1, dis.1.7
 themes: crime.t.reform, crime.t.effectiveness, crime.t.balance
 criteria: society, justice, resource, responsiveness
+source: https://www.caselaw.nsw.gov.au/decision/5bf3987be4b0b9ab40211455
 document: Cases/Crime/R v Pullen [2018] NSWCCA 264 - Case Summary.pdf
 related: crimes-sentencing-procedure-act-1999, kristian-white-clare-nowland, road-transport-act-2013-strict-liability, nswlrc-report-139-sentencing-2013, bocsar-cjb207-ico
 added: 2026-10-23

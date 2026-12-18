@@ -10,6 +10,7 @@ core: fam.1.5
 support: fam.2.2, fam.2.5, dis.3.4, dis.3.5, dis.3.6, inv.1.6, crime.3.7
 themes: fam.t.effectiveness, dis.t.justice, dis.t.effectiveness
 criteria: rights, responsiveness, accessibility, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/1947.html
 document: Cases/Family/Palgrave and Blackwall 2026 ARTA 1947 - Case Summary.pdf
 related: devine-kitson-2026, glancey-glancey-2026
 added: 2026-09-19

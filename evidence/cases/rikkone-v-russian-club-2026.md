@@ -10,6 +10,7 @@ core: hr.2.9, hr.2.11
 support: hr.3.1, hr.1.2, dis.2.5, dis.3.4
 themes: hr.t.effectiveness
 criteria: rights, accessibility
+source: https://www.caselaw.nsw.gov.au/decision/1a1d21f39e3373d7083fde40
 document: Cases/Human Rights/Rikkone v The Russian Club Ltd [2026] NSWCATAD 353 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Rikkone v The Russian Club Ltd [2026] NSWCATAD 353 - Case Summary.pdf
 related: moltter-v-aboriginal-housing-office-2026, bechelli-v-cba-giordano-v-cba-2026, anti-discrimination-act-1977

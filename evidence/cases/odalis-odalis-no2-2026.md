@@ -10,6 +10,7 @@ core: fam.2.5, fam.2.2, inv.1.6, inv.1.4
 support: fam.2.4, inv.4.3, inv.3.3, dis.2.8, exp.1.1
 themes: fam.t.effectiveness, inv.t.justice
 criteria: accessibility, justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/609.html
 document: Cases/Family/Odalis and Odalis (No 2) [2026] FedCFamC1F 609 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Odalis and Odalis (No 2) [2026] FedCFamC1F 609 - Case Summary.pdf
 added: 2026-10-29

@@ -10,6 +10,7 @@ core: fam.2.3
 support: fam.2.2, fam.1.5, fam.2.1, fam.2.5, inv.1.4, dis.2.3
 themes: fam.t.values, fam.t.effectiveness, fam.t.compliance
 criteria: justice, rights, society, enforceability
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FamCA/2018/767.html
 document: Family/Cases/2.2.2 Family law cases.pdf
 related: family-law-act-1975, three-child-support-reviews-2026
 added: 2026-09-20

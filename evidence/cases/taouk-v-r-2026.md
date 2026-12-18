@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.5
 support: crime.4.1, fam.2.4, dis.1.7
 themes: crime.t.discretion
 criteria: justice
+source: https://www.caselaw.nsw.gov.au/decision/1a2065f02a387dc41b52a232
 document: Cases/Crime/Taouk v R [2026] NSWCCA 201 - Evidence Summary.pdf
 related: crimes-sentencing-procedure-act-1999
 added: 2026-11-26

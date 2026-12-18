@@ -10,6 +10,7 @@ core: crime.4.8, crime.6.2
 support: crime.6.1, crime.3.6, crime.4.2, hr.3.1, dis.1.7, dis.1.8, dis.3.4
 themes: crime.t.balance, crime.t.discretion, crime.t.effectiveness
 criteria: rights, society, justice
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1639
 document: Cases/Crime/Staunton v Zahab (No 3) [2026] FCA 1639 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Staunton v Zahab (No 3) [2026] FCA 1639 - Case Summary.pdf
 related: staunton-v-el-matari-2026, criminal-code-cth-transnational-offences, r-v-rk-2026

@@ -10,6 +10,7 @@ core: chg.5.4, chg.5.5, shel.2.1, chg.6
 support: inv.2.1, inv.2.2, dis.2.3, shel.1.4, shel.2.8, shel.3.4, hr.3.1, chg.5.1
 themes: chg.t.values, chg.t.justice, shel.t.effectiveness, shel.t.reform
 criteria: accessibility, resource, rights, justice
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1074
 document: Cases/Shelter/12_Metropolitan_LALC_4_v_Attorney_General_NSW_2026_FCA_1074.pdf
 related: mabo-no2-1992, wik-1996, native-title-act-1993, austin-eastern-maar-no3-2026
 added: 2026-09-19

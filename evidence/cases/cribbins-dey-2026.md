@@ -10,6 +10,7 @@ core: fam.2.3, fam.1.4
 support: fam.2.4, fam.2.5, dis.2.7, dis.2.8, dis.2.4, dis.2.5, dis.2.6, dis.2.2, chg.1.1
 themes: fam.t.values, fam.t.effectiveness, dis.t.justice, dis.t.values
 criteria: justice, society
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/604.html
 document: Cases/Family/Cribbins & Dey [2026] FedCFamC2F 604 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Cribbins & Dey [2026] FedCFamC2F 604 - Case Summary.pdf
 related: family-law-act-1975, evidence-act-1995

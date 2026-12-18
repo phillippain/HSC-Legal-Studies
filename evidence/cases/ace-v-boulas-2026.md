@@ -10,6 +10,7 @@ core: dis.2.8, dis.2.5
 support: dis.2.4, dis.2.1, inv.4.3, inv.1.6, chg.1.3, inv.7.3
 themes: dis.t.justice
 criteria: justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/1a1c915bac7e72fa5e99070b
 document11: Cases/Year 11/Year 11 - Ace v Boulas [2026] NSWSC 1436 - Case Summary.pdf
 related: evidence-act-1995, surveillance-devices-act-2007-and-tia-act-1979, kadir-grech-v-the-queen-2020
 added: 2026-11-12

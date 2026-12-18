@@ -11,7 +11,7 @@ support: hr.2.9, hr.2.12, hr.2.13, hr.1.1, crime.1.4, exp.4.1, exp.5.2, exp.6.2,
 themes: hr.t.effectiveness, hr.t.compliance, hr.t.values, hr.t.reform
 criteria: enforceability, accessibility, responsiveness, rights, society, justice
 document: Crime/Media/Australia slavery: Woman forced into sexual servitude advising anti-slavery commissioner.pdf
-source: https://www.smh.com.au/
+source: https://www.smh.com.au/national/sarah-escaped-a-cult-she-found-herself-in-a-living-hell-20241126-p5ktp1.html
 related: modern-slavery-act-2018, modern-slavery-in-australia, global-slavery-index-2023, un-rapporteur-slavery-palm-2025, criminal-code-cth-transnational-offences, anti-slavery-australia-frontline-guide-2024
 added: 2026-10-24
 updated_at: 2026-10-24 21:54

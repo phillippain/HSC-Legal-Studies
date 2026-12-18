@@ -10,6 +10,7 @@ core: crime.4.5, crime.3.4, crime.4.3
 support: crime.4.2, crime.4.1, crime.3.3
 themes: crime.t.discretion, crime.t.balance, dis.t.justice
 criteria: justice, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a20698919862e61395f29b4
 document: Cases/Crime/Hamzy v R [2026] NSWCCA 200 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Hamzy v R [2026] NSWCCA 200 - Case Summary.pdf
 related: hamzy-v-commissioner-2026

@@ -11,7 +11,7 @@ support: crime.1.5, inv.1.7, inv.3.1, inv.3.2, hr.2.4, inv.7.2, inv.7.3, dis.1.3
 themes: crime.t.balance, crime.t.reform, crime.t.moral
 criteria: rights, ruleoflaw, responsiveness, society
 document: Cases/Crime/Jarrett v State of New South Wales [2026] NSWCA 62 - Case Summary.pdf
-source: https://www.caselaw.nsw.gov.au
+source: https://www.caselaw.nsw.gov.au/decision/19d9354aeb610427262d9102
 added: 2026-10-20
 updated_at: 2026-10-24 21:54
 ---

@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.5
 support: crime.4.1, crime.4.6, crime.1.5, dis.1.7
 themes: crime.t.discretion
 criteria: justice, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a1a4e80aede483cee4d526c
 document: Cases/Crime/Brooker v R [2026] NSWCCA 181 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Brooker v R [2026] NSWCCA 181 - Case Summary.pdf
 related: crimes-sentencing-procedure-act-1999, gatt-v-r-2026, markarian-v-the-queen-2005

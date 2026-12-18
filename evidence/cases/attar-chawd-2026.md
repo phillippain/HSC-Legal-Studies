@@ -10,6 +10,7 @@ core: fam.3.4, fam.2.4, dis.2.5, dis.2.8
 support: fam.2.2, fam.3.2, hr.2.7, hr.3.1, exp.1.1
 themes: fam.t.values, fam.t.effectiveness, hr.t.values, hr.t.compliance, dis.t.justice, dis.t.effectiveness
 criteria: rights, enforceability, society, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1012.html
 document: Jade Cases/Raw Cases/Attar & Chawd [2026] FedCFamC2F 1012.rtf
 added: 2026-09-19
 updated_at: 2026-10-24 21:54

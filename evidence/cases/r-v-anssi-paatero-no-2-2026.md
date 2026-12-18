@@ -10,6 +10,7 @@ core: crime.3.4, dis.1.5, dis.1.8
 support: crime.3.5, crime.3.3, dis.1.6, inv.1.4
 themes: crime.t.balance
 criteria: justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/1a2634fdd0222d776e0c95fd
 document: Cases/Crime/R v Anssi Paatero (No 2) [2026] NSWDC 463 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Anssi Paatero (No 2) [2026] NSWDC 463 - Case Summary.pdf
 related: 

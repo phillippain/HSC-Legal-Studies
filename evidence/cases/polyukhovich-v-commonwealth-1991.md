@@ -10,6 +10,7 @@ core: crime.6.1, crime.6.2, inv.5.2, inv.5.4
 support: crime.1.5, crime.3.1, hr.2.7, hr.3.1, inv.1.7, inv.6.3, dis.1.3, dis.1.5
 themes: crime.t.moral, crime.t.reform, crime.t.balance, inv.t.justice
 criteria: ruleoflaw, justice, rights, enforceability
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1991/32.html
 document: Cases/Crime/Polyukhovich v The Commonwealth (1991) 172 CLR 501 - Case Summary.pdf
 related: afghanistan-war-crimes-prosecutions, international-law-and-australian-law, rome-statute-1998
 added: 2026-10-23

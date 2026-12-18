@@ -10,6 +10,7 @@ core: dis.2.3, dis.2.4
 support: dis.2.8, dis.2.7, dis.2.5
 themes: dis.t.justice
 criteria: justice
+source: https://www.caselaw.nsw.gov.au/decision/1a1e286f9dd188b0f56317fa
 document11: Cases/Year 11/Year 11 - Cabezz Future Growth Holdings Pty Ltd v McShane [2026] NSWSC 1462 - Case Summary.pdf
 related: funding-solved-v-aravanopoulos-2026
 added: 2026-11-16

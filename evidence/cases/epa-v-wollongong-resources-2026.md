@@ -10,6 +10,7 @@ core: crime.4.6, crime.4.7
 support: crime.1.3, crime.1.7, crime.4.3, dis.1.7, dis.1.3
 themes: crime.t.compliance, crime.t.effectiveness
 criteria: enforceability, society
+source: https://www.caselaw.nsw.gov.au/decision/1a1e19699aeb2deef3a19fc2
 document: Cases/Crime/EPA v Wollongong Resources Pty Ltd [2026] NSWLEC 146 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - EPA v Wollongong Resources Pty Ltd [2026] NSWLEC 146 - Case Summary.pdf
 related: safework-nsw-v-deemah-stone-no2-2026

@@ -10,6 +10,7 @@ core: crime.4.3, fam.2.4
 support: crime.4.1, crime.4.2, crime.3.4, crime.2.5, crime.4.4, dis.1.7
 themes: crime.t.balance, crime.t.moral, fam.t.effectiveness
 criteria: justice, rights, society
+source: https://www.caselaw.nsw.gov.au/decision/1a167732b59eb75f81de44e3
 document: Cases/Crime/R v Walker [2026] NSWDC 384 - Evidence Summary.pdf
 related: crimes-domestic-personal-violence-act-2007, bugmy-v-the-queen-2013, early-appropriate-guilty-plea-reforms-2018, r-v-billings-2026, r-v-blair-2026, bail-act-2013
 added: 2026-10-24

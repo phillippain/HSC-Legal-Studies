@@ -10,6 +10,7 @@ core: hr.2.11, hr.2.9
 support: hr.2.4, hr.3.1, dis.2.5, dis.2.4
 themes: hr.t.effectiveness, hr.t.compliance
 criteria: accessibility, justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/1a1a9e278ba8579a0494eacc
 document: Cases/Human Rights/Priestley v Blackfisch Films Pty Ltd [2026] NSWCATAD 343 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Priestley v Blackfisch Films Pty Ltd [2026] NSWCATAD 343 - Case Summary.pdf
 related: anti-discrimination-act-1977, gavin-v-greenstone-2026, ncat-act-2013

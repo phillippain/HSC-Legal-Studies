@@ -12,7 +12,7 @@ themes: crime.t.balance, crime.t.discretion
 criteria: justice, rights, ruleoflaw
 document: Cases/Crime/O'Connell v DPP; DPP v O'Connell [2026] HCA 41 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - O'Connell v DPP; DPP v O'Connell [2026] HCA 41 - Case Summary.pdf
-source: https://www.abc.net.au/news/2026-11-04/high-court-reinstates-canberra-mans-murder-conviction/107344352
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/2026/41.html
 related: martin-v-dpp-2026, jury-act-1977, crimes-act-homicide-defences, the-adversary-system-and-court-jurisdiction
 added: 2026-11-05
 added_at: 2026-11-05 07:33

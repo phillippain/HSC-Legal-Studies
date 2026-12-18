@@ -10,6 +10,7 @@ core: fam.2.5
 support: fam.2.4, fam.2.3, crime.3.5, dis.2.6, dis.2.5, dis.2.8
 themes: fam.t.effectiveness, fam.t.compliance
 criteria: accessibility, justice, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/627.html
 document: Cases/Family/Hult & Ezra [2026] FedCFamC1F 627 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Hult & Ezra [2026] FedCFamC1F 627 - Case Summary.pdf
 related: family-courts-and-dispute-resolution, legal-representation-and-legal-aid, family-law-act-1975

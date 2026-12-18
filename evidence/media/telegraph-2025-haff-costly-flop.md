@@ -10,6 +10,7 @@ core: shel.3.4, shel.2.10, shel.3.1
 support: shel.1.3, shel.2.8, inv.3.3, inv.4.4, chg.3
 themes: shel.t.effectiveness, shel.t.reform, shel.t.values
 criteria: resource, responsiveness, enforceability, society
+source: https://www.urbantaskforce.com.au/?p=19056
 document: Shelter/Housing Australia Future Fund (HAFF) Daily Telegraph.pdf
 related: anao-haff-2026, shelter-social-housing-evidence-sheet, four-corners-2026-unaffordable, homelessness-nsw-place-to-call-home-2025
 added: 2026-10-22

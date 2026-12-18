@@ -10,6 +10,7 @@ core: crime.5.1
 support: crime.3.6, crime.5.3, hr.3.1, exp.1.3, exp.2.3, dis.1.4
 themes: crime.t.balance, crime.t.moral, crime.t.reform
 criteria: rights, justice, ruleoflaw
+source: https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/rp-v-queen
 related: dpp-nsw-v-nw-doli-incapax, children-criminal-proceedings-act-1987, bocsar-cjb268-doli-incapax, doli-incapax-diversion-reforms-2025
 added: 2026-10-20
 updated_at: 2026-10-24 21:47

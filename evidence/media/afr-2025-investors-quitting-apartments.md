@@ -11,7 +11,7 @@ support: shel.2.1, shel.2.4, shel.3.4, shel.1.3, chg.1.3, chg.2.2, inv.1.2, dis.
 themes: shel.t.effectiveness, shel.t.reform, shel.t.cooperation, shel.t.values
 criteria: resource, responsiveness, accessibility, enforceability, society, justice
 document: News Articles/Shelter/Shelter - Landlords pull out of flats in city markets.pdf
-source: https://www.afr.com/
+source: https://www.afr.com/property/residential/landlords-pull-out-of-melbourne-sydney-apartment-markets-20250206-p5la01
 related: residential-tenancies-amendment-act-2024, nsw-no-grounds-reform-2026, smh-2025-renting-retirees-grattan, conversation-2025-eviction-experiences, grattan-sydney-housing-2026, smh-2025-missing-middle-delay, knight-frank-prime-real-estate-2025
 added: 2026-10-24
 updated_at: 2026-10-24 10:46

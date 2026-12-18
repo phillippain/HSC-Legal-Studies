@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1, inv.1.6
 support: dis.3.2, dis.3.8, exp.5.3, exp.6.2, inv.1.7, inv.4.1
 themes: dis.t.justice
 criteria: justice, ruleoflaw, accessibility
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2G/2026/2379.html
 document11: Cases/Year 11/Year 11 - EJE24 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2379 - Case Summary.pdf
 related: 
 added: 2026-12-04

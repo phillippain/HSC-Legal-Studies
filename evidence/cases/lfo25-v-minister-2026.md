@@ -10,6 +10,7 @@ core: dis.3.4
 support: inv.4.1, dis.3.8
 themes: dis.t.justice
 criteria: justice
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1822
 document11: Cases/Year 11/Year 11 - LFO25 v Minister for Immigration and Citizenship [2026] FCA 1822 - Case Summary.pdf
 related: cbo20-v-minister-2026
 added: 2026-12-01

@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1
 support: dis.3.8, inv.1.6, inv.1.7, chg.3.2, hr.3.1
 themes: dis.t.justice
 criteria: justice, ruleoflaw
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/full/2026/2026fcafc0158
 document11: Cases/Year 11/Year 11 - Korat v Minister for Immigration and Citizenship [2026] FCAFC 158 - Case Summary.pdf
 related: 
 added: 2026-12-09

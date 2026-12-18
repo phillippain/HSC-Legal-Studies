@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.5
 support: crime.4.1, crime.4.6, crime.2.1, crime.4.4, dis.1.7, dis.1.5, dis.1.8
 themes: crime.t.discretion, crime.t.moral, crime.t.balance, crime.t.compliance
 criteria: justice, ruleoflaw, enforceability
+source: https://www.caselaw.nsw.gov.au/decision/1a1adeacaa7dce55bae6b348
 document: Cases/Crime/Black v R; Trautsch v R [2026] NSWCCA 185 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Black v R; Trautsch v R [2026] NSWCCA 185 - Case Summary.pdf
 related: crimes-sentencing-procedure-act-1999, r-v-binge-2026, markarian-v-the-queen-2005, police-and-law-enforcement-agencies

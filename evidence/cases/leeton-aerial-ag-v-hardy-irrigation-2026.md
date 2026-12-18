@@ -10,6 +10,7 @@ core: dis.2.2, dis.2.4
 support: dis.2.1, dis.2.3, dis.2.7, inv.3.2, inv.4.1
 themes: dis.t.justice
 criteria: justice
+source: https://www.caselaw.nsw.gov.au/decision/1a258eaddb0c33a6a9f78f10
 document11: Cases/Year 11/Year 11 - Leeton Aerial Ag Pty Ltd v Hardy Irrigation Pty Ltd [2026] NSWCA 266 - Case Summary.pdf
 related: 
 added: 2026-12-11

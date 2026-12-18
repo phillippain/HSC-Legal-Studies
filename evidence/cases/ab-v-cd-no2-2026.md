@@ -10,6 +10,7 @@ core: dis.2.5, dis.2.8
 support: dis.2.4, inv.1.6, hr.2.13
 themes: dis.t.justice
 criteria: justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/1a1ed9648a42dd6dfda4d6e2
 document11: Cases/Year 11/Year 11 - AB v CD (No 2) [2026] NSWSC 1483 - Case Summary.pdf
 related: evidence-act-1995
 added: 2026-11-16

@@ -10,6 +10,7 @@ core: fam.2.5
 support: crime.3.5, inv.1.6, inv.1.4
 themes: fam.t.effectiveness
 criteria: accessibility, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1388.html
 document: Cases/Family/Rankin & Sampat (No 2) [2026] FedCFamC2F 1388 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Rankin & Sampat (No 2) [2026] FedCFamC2F 1388 - Case Summary.pdf
 related: rankin-sampat-2026, legal-representation-and-legal-aid

@@ -10,6 +10,7 @@ core: dis.2.4, dis.2.5
 support: dis.2.3, dis.2.8
 themes: dis.t.justice
 criteria: justice
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1827
 document11: Cases/Year 11/Year 11 - Fine China Capital Investment v Qi [2026] FCA 1827 - Case Summary.pdf
 related: 
 added: 2026-12-01

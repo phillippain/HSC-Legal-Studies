@@ -10,6 +10,7 @@ core: fam.1.6, fam.3.4, exp.1.1, exp.2.1
 support: fam.3.2, fam.2.5, inv.3.3, inv.4.2, inv.1.6, inv.1.4, inv.3.2, exp.2.3
 themes: fam.t.effectiveness, exp.t.justice
 criteria: rights, justice, society
+source: https://www.caselaw.nsw.gov.au/decision/1a17c13b0abbbe5b2528f058
 document: Cases/Family/Adoption of Bellini [2026] NSWSC 1341 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Adoption of Bellini [2026] NSWSC 1341 - Case Summary.pdf
 added: 2026-10-29

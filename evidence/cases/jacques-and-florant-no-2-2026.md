@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.4, dis.2.7
 support: dis.2.1, dis.2.8, fam.2.5, dis.2.5, exp.1.1
 themes: fam.t.effectiveness, dis.t.justice
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1264.html
 document: Cases/Family/Jacques & Florant (No 2) [2026] FedCFamC2F 1264 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Jacques & Florant (No 2) [2026] FedCFamC2F 1264 - Case Summary.pdf
 related: 

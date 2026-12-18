@@ -10,6 +10,7 @@ core: inv.1.6
 support: inv.1.4, inv.1.7, inv.1.3, dis.3.1, dis.3.4, hr.2.9, crime.2.6
 themes: inv.t.justice
 criteria: rights, ruleoflaw, accessibility, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1985/81.html
 related: australian-communist-party-1951, basic-legal-concepts
 added: 2026-09-19
 updated_at: 2026-10-24 21:54

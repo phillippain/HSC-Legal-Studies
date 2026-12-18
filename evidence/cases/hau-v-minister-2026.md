@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1
 support: dis.3.2
 themes: dis.t.justice
 criteria: justice, ruleoflaw
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2G/2026/2399.html
 document11: Cases/Year 11/Year 11 - Hau v Minister for Immigration and Multicultural Affairs [2026] FedCFamC2G 2399 - Case Summary.pdf
 related: 
 added: 2026-12-08

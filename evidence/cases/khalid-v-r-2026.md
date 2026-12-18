@@ -10,6 +10,7 @@ core: crime.3.6, dis.1.5, dis.1.8
 support: crime.3.1, crime.3.7, crime.4.8, inv.4.1
 themes: crime.t.balance
 criteria: justice, society
+source: https://www.caselaw.nsw.gov.au/decision/1a22eb835b412859a8c527ea
 document: Cases/Crime/Khalid v R [2026] NSWCCA 207 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Khalid v R [2026] NSWCCA 207 - Case Summary.pdf
 related: 

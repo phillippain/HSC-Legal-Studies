@@ -10,6 +10,7 @@ core: crime.4.5, crime.3.1
 support: crime.3.2, crime.3.3, crime.3.5, crime.3.9, inv.1.4, inv.1.6, inv.4.1, dis.1.5, dis.1.8, dis.3.4
 themes: crime.t.balance, crime.t.discretion, crime.t.moral, crime.t.effectiveness, crime.t.reform, inv.t.justice, dis.t.justice
 criteria: justice, accessibility, rights, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a1a4a74aae5ead4d7bace56
 document: Cases/Crime/Singh v District Court of NSW [2026] NSWCCA 180 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Singh v District Court of NSW [2026] NSWCCA 180 - Case Summary.pdf
 related: the-adversary-system-and-court-jurisdiction, criminal-procedure-act-1986, crimes-appeal-and-review-act-2001, oconnell-v-dpp-2026

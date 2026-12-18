@@ -10,6 +10,7 @@ core: fam.3.2, fam.2.2, exp.1.1
 support: fam.2.4, fam.2.5, fam.1.5, exp.1.3, exp.2.1, dis.2.7, inv.1.6, inv.1.4, inv.3.3, inv.4.3
 themes: fam.t.compliance, fam.t.effectiveness, exp.t.justice
 criteria: rights, justice, enforceability
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/626.html
 document: Cases/Family/Batraz and Magni [2026] FedCFamC1F 626 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Batraz and Magni [2026] FedCFamC1F 626 - Case Summary.pdf
 added: 2026-10-29

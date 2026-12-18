@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.2, dis.3.1
 support: dis.3.8, inv.3.4, inv.1.4, dis.1.7
 themes: dis.t.justice
 criteria: justice, ruleoflaw
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2907.html
 document11: Cases/Year 11/Year 11 - Pako and Minister for Immigration and Citizenship (Migration) [2026] ARTA 2907 - Case Summary.pdf
 related: 
 added: 2026-12-03

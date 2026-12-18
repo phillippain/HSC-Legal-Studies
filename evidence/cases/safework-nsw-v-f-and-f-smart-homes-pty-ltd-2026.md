@@ -10,6 +10,7 @@ core: crime.4.3, dis.1.7, dis.1.4
 support: crime.4.2, crime.4.1, crime.4.6, crime.3.4, crime.3.6
 themes: crime.t.effectiveness
 criteria: justice, enforceability
+source: https://www.caselaw.nsw.gov.au/decision/1a22fd21a2c5689b80b7bfd0
 document: Cases/Crime/SafeWork NSW v F & F Smart Homes Pty Ltd [2026] NSWIC 76 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - SafeWork NSW v F & F Smart Homes Pty Ltd [2026] NSWIC 76 - Case Summary.pdf
 related: 

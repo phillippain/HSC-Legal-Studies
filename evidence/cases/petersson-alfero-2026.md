@@ -10,6 +10,7 @@ core: fam.2.4, fam.3.2, fam.2.2
 support: fam.1.5, fam.2.5, fam.3.4, chg.1.1, chg.1.5, chg.4.2, inv.1.4, inv.4.3, dis.2.8
 themes: fam.t.reform, fam.t.values, fam.t.effectiveness
 criteria: justice, rights, enforceability, responsiveness
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/651.html
 document: Cases/Family/Petersson & Alfero [2026] FedCFamC1F 651 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Petersson & Alfero [2026] FedCFamC1F 651 - Case Summary.pdf
 related: family-law-act-1975, family-law-amendment-act-2023, coercive-control-nsw-2-page-explainer-2026, coercive-control-nsw-full-explainer-2026, zeelan-abney-no3-2026

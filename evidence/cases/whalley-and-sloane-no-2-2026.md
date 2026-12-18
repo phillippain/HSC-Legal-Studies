@@ -10,6 +10,7 @@ core: fam.2.3, dis.2.7, dis.2.8
 support: fam.2.5, dis.2.4, dis.2.5, dis.2.1, inv.3.2, chg.3.1
 themes: fam.t.effectiveness
 criteria: justice, responsiveness
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1166.html
 document: Cases/Family/Whalley & Sloane (No 2) [2026] FedCFamC2F 1166 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Whalley & Sloane (No 2) [2026] FedCFamC2F 1166 - Case Summary.pdf
 related: 

@@ -10,6 +10,7 @@ core: fam.2.3
 support: fam.2.5, fam.1.2, dis.2.4, dis.2.8, dis.2.5
 themes: fam.t.compliance, fam.t.effectiveness
 criteria: justice, enforceability
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1203.html
 document: Cases/Family/Rahman & Rahman (No 3) [2026] FedCFamC2F 1203 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Rahman & Rahman (No 3) [2026] FedCFamC2F 1203 - Case Summary.pdf
 related: family-law-act-1975, family-law-amendment-act-2024-property, statham-statham-2026

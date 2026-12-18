@@ -10,6 +10,7 @@ core: crime.4.3, dis.1.7, dis.1.8
 support: crime.1.2, crime.4.4, crime.3.4, dis.1.2, dis.1.4
 themes: crime.t.balance
 criteria: justice, society
+source: https://www.caselaw.nsw.gov.au/decision/1a271f3e46ce98d0e22edd1f
 document: Cases/Crime/R v Johnson [2026] NSWSC 1653 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Johnson [2026] NSWSC 1653 - Case Summary.pdf
 related: 

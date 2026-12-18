@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1
 support: dis.3.2, dis.3.8, chg.3.2, exp.4.3
 themes: dis.t.justice
 criteria: justice, society
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/3095.html
 document11: Cases/Year 11/Year 11 - KJLV and Minister for Immigration and Citizenship [2026] ARTA 3095 - Case Summary.pdf
 related: 
 added: 2026-12-14

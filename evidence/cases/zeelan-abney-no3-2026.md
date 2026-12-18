@@ -10,6 +10,7 @@ core: fam.2.3, fam.1.4, fam.2.4
 support: fam.1.1, fam.2.1, fam.2.2, fam.2.5, fam.3.2, shel.1.1, shel.2.1, inv.3.1, inv.3.2, chg.1, dis.1.8, dis.2.8
 themes: fam.t.effectiveness, fam.t.reform, fam.t.values, fam.t.compliance, shel.t.values
 criteria: justice, enforceability, responsiveness, rights, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/605.html
 document: Cases/Family/Zeelan & Abney (No 3) [2026] FedCFamC1F 605 - Case Summary.pdf
 related: sha-cham-2017, daalman-daalman-no2-2026, connor-cosgrove-no2-2018, charis-charis-no2-2026, family-law-act-1975, family-law-amendment-act-2023
 added: 2026-10-22

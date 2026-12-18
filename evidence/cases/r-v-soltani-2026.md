@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.1
 support: crime.4.2, crime.1.7, crime.4.6, dis.1.7
 themes: crime.t.discretion
 criteria: justice, society
+source: https://www.caselaw.nsw.gov.au/decision/1a210300fc519c01bda63cd8
 document: Cases/Crime/R v Soltani [2026] NSWDC 425 - Evidence Summary.pdf
 related: crimes-sentencing-procedure-act-1999
 added: 2026-11-26

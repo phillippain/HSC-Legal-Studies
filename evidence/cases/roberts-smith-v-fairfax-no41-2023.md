@@ -10,6 +10,7 @@ core: crime.6.1, dis.2.4, dis.2.1
 support: crime.6.2, crime.3.1, crime.3.5, hr.3.1, dis.1.4, dis.2.3, dis.1.5, dis.2.6
 themes: crime.t.moral, crime.t.effectiveness, crime.t.balance, dis.t.justice
 criteria: justice, ruleoflaw, enforceability
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2023/2023fca0555
 document: Cases/Crime/Roberts-Smith v Fairfax Media (No 41) [2023] FCA 555 - Case Summary.pdf
 related: afghanistan-war-crimes-prosecutions, international-crime-evidence-summary-2026
 added: 2026-10-23

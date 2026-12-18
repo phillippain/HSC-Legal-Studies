@@ -10,6 +10,7 @@ core: fam.1.4
 support: fam.1.1, fam.1.2, fam.2.3, fam.2.5, fam.2.4, shel.1.1, shel.2.1, dis.2.3
 themes: fam.t.values, fam.t.effectiveness, fam.t.cooperation, fam.t.reform
 criteria: justice, rights, accessibility, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1037.html
 document: Cases/Family/Corella & Nagar [2026] FedCFamC2F 1037 - Case Summary.pdf
 related: duff-horner-2026, sha-cham-2017, family-law-act-1975
 added: 2026-09-22

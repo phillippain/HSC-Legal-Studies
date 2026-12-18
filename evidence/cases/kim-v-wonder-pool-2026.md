@@ -10,6 +10,7 @@ core: dis.2.2, dis.2.5, dis.2.7
 support: dis.2.1, dis.2.3, dis.2.4, dis.2.6, dis.2.8
 themes: dis.t.justice
 criteria: justice, accessibility, enforceability
+source: https://www.caselaw.nsw.gov.au/decision/1a234c3fa5bf7782a625fbde
 document11: Cases/Year 11/Year 11 - Kim v Wonder Pool Company Pty Ltd [2026] NSWCATCD 161 - Case Summary.pdf
 related: 
 added: 2026-12-09

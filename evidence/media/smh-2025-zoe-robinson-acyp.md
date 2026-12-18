@@ -11,7 +11,7 @@ support: fam.2.7, fam.2.6, hr.2.4, hr.2.12, crime.5.5, exp.2.2, exp.2.5, exp.3.1
 themes: fam.t.effectiveness, fam.t.values, fam.t.reform, fam.t.compliance
 criteria: accessibility, responsiveness, resource, rights, society, justice
 document: Family/Lunch with Zoe Robinson: The time Mark Latham savaged the NSW advocate for children and young people.pdf
-source: https://www.smh.com.au/
+source: https://www.smh.com.au/national/nsw/zoe-said-that-adults-don-t-always-know-best-mark-latham-savaged-her-20240924-p5kd77.html
 related: acyp-special-inquiry-aca-2024, telegraph-2025-aca-ended, children-and-young-persons-care-and-protection-act-1998, croc-1989, smh-2026-marcus-foster-care, telegraph-2025-life-without-barriers-whistleblowers, senate-youth-justice-inquiry-2026
 added: 2026-10-24
 updated_at: 2026-10-24 21:54

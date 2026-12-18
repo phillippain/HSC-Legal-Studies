@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1
 support: dis.3.2, dis.3.8, inv.1.7, inv.5.4, inv.4.5, chg.3.2
 themes: dis.t.justice
 criteria: ruleoflaw, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/2026/45.html
 document11: Cases/Year 11/Year 11 - Hatewar v Minister for Immigration and Citizenship [2026] HCA 45 - Case Summary.pdf
 related: chowdhury-v-minister-2026, abideen-v-minister-2026, australian-constitution-rights-and-powers
 added: 2026-11-12

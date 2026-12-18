@@ -10,6 +10,7 @@ core: fam.2.4, fam.2.5
 support: fam.2.2, fam.3.2, chg.3.3, chg.1.1, inv.3.2
 themes: fam.t.effectiveness, fam.t.reform, fam.t.values
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1A/2026/206.html
 document: Cases/Family/Cannon & Moore [2026] FedCFamC1A 206 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Cannon & Moore [2026] FedCFamC1A 206 - Case Summary.pdf
 related: family-law-act-1975, benzema-devi-2026, ashdown-markin-no3-2026, coercive-control-nsw-full-explainer-2026

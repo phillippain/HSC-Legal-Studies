@@ -10,6 +10,7 @@ core: fam.1.5, fam.3.2, dis.3.4, dis.3.1
 support: fam.2.1, fam.2.2, fam.2.5, shel.1.4, shel.3.1, dis.3.8
 themes: fam.t.effectiveness, fam.t.values, fam.t.reform, fam.t.cooperation, dis.t.effectiveness
 criteria: accessibility, justice, responsiveness
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2033.html
 document: Cases/Family/Swynnerton and Swynnerton [2026] ARTA 2033 - Case Summary.pdf
 related: brigham-hibler-2026, three-child-support-reviews-2026
 added: 2026-09-22

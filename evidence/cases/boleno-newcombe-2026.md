@@ -10,6 +10,7 @@ core: fam.1.5, fam.2.2, fam.2.5, exp.1.1, inv.4.1
 support: fam.3.2, fam.3.4, fam.1.2, inv.3.2, inv.1.6, inv.1.4, inv.4.3, dis.2.4
 themes: fam.t.effectiveness, fam.t.compliance, fam.t.cooperation, dis.t.justice
 criteria: rights, justice, enforceability
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1A/2026/191.html
 document: Cases/Family/Boleno & Newcombe [2026] FedCFamC1A 191 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Boleno & Newcombe [2026] FedCFamC1A 191 - Case Summary.pdf
 related: rangel-bird-no-2-2026

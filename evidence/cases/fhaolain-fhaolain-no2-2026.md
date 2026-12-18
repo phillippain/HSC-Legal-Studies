@@ -10,6 +10,7 @@ core: fam.2.3, fam.2.5
 support: fam.2.1, dis.2.5, dis.2.7
 themes: fam.t.compliance, fam.t.effectiveness
 criteria: enforceability, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1A/2026/207.html
 document: Cases/Family/Fhaolain & Fhaolain (No 2) [2026] FedCFamC1A 207 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Fhaolain & Fhaolain (No 2) [2026] FedCFamC1A 207 - Case Summary.pdf
 related: family-law-act-1975, merckx-merckx-2026

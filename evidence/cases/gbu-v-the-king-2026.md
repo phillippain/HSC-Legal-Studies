@@ -10,6 +10,7 @@ core: crime.4.2, crime.4.3, crime.3.8
 support: crime.1.2, crime.4.5, dis.1.7, dis.1.8, inv.3.2, inv.4.1
 themes: crime.t.discretion, crime.t.balance
 criteria: justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/2026/48.html
 document: Cases/Crime/GBU v The King [2026] HCA 48 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - GBU v The King [2026] HCA 48 - Case Summary.pdf
 related: 

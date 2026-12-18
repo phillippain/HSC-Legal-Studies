@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.2
 support: inv.1.4, dis.3.8, exp.6.2
 themes: dis.t.justice
 criteria: justice, accessibility
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2G/2026/2295.html
 document11: Cases/Year 11/Year 11 - NMT26 v Minister for Immigration and Citizenship (No 2) [2026] FedCFamC2G 2295 - Case Summary.pdf
 related: dyo21-v-minister-2026
 added: 2026-11-24

@@ -10,6 +10,7 @@ core: fam.1.4, fam.2.3
 support: fam.2.5, dis.2.5
 themes: fam.t.effectiveness, fam.t.values
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/669.html
 document: Cases/Family/Messina & Geddies [2026] FedCFamC1F 669 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Messina & Geddies [2026] FedCFamC1F 669 - Case Summary.pdf
 related: family-law-act-1975, flipson-ceelen-2026

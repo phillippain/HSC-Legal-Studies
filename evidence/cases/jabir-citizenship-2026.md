@@ -10,6 +10,7 @@ core: dis.3.4
 support: dis.3.1, dis.3.2, dis.3.8, inv.1.6
 themes: dis.t.justice
 criteria: justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2947.html
 document11: Cases/Year 11/Year 11 - Jabir and Minister for Immigration and Citizenship (Citizenship) [2026] ARTA 2947 - Case Summary.pdf
 related: 
 added: 2026-12-08

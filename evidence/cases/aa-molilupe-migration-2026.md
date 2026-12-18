@@ -10,6 +10,7 @@ core: dis.3.4
 support: dis.3.1, inv.1.6
 themes: dis.t.justice
 criteria: justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2883.html
 document11: Cases/Year 11/Year 11 - AA Molilupe (Migration) and Minister for Immigration and Citizenship [2026] ARTA 2883 - Case Summary.pdf
 related: 
 added: 2026-11-30

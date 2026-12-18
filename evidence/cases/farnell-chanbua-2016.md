@@ -10,6 +10,7 @@ core: fam.3.3
 support: fam.1.5, fam.3.4, fam.1.6, fam.2.7, hr.3.1, crime.6.1, inv.6.2
 themes: fam.t.values, fam.t.reform, fam.t.effectiveness, fam.t.compliance
 criteria: rights, enforceability, society, justice, responsiveness
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/wa/FCWA/2016/17.html
 document: Family/Cases/3.3 Family law cases.pdf
 related: surrogacy-birth-technology-evidence-file, smh-2026-surrogacy-baby-broker, telegraph-2025-monash-ivf-mixup
 added: 2026-09-20

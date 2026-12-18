@@ -10,6 +10,7 @@ core: chg.5.2
 support: inv.2.3, inv.2.1, dis.2.5
 themes: chg.t.justice
 criteria: justice, rights
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1770
 document11: Cases/Year 11/Year 11 - Briggs on behalf of the Wulli Wulli People #3 v State of Queensland (No 3) [2026] FCA 1770 - Case Summary.pdf
 related: native-title-act-1993
 added: 2026-11-24

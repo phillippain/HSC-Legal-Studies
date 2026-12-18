@@ -10,6 +10,7 @@ core: crime.3.7
 support: crime.2.3, crime.3.6, dis.1.5, dis.1.6
 themes: crime.t.balance
 criteria: justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/1a12d254eb1bd4eb9645d5b2
 document: Cases/Crime/R v Govendir (Nos 1 and 2) [2026] NSWSC 1251 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Govendir (Nos 1 and 2) [2026] NSWSC 1251 - Case Summary.pdf
 related: govendir-cold-case-verdict-2026, evidence-act-1995

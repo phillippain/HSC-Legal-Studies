@@ -10,6 +10,7 @@ core: hr.2.9, hr.2.4, hr.3.1
 support: hr.2.11, hr.2.7, hr.2.14, inv.7.2, inv.7.3, inv.7.1, dis.2.5, dis.3.4, dis.1.5
 themes: hr.t.compliance, hr.t.values, hr.t.effectiveness, inv.t.justice
 criteria: rights, enforceability, accessibility, responsiveness, justice
+source: https://www.caselaw.nsw.gov.au/decision/1a0a300f4c4e7c034e3e9258
 document: Cases/Human Rights/HGY v Secretary, Ministry of Health [2026] NSWCATAD 278 - Case Summary.pdf
 related: fowler-v-forestville-rsl-2026, haji-zadeh-v-woolworths-2026, jones-v-commissioner-of-police-2026
 added: 2026-09-19

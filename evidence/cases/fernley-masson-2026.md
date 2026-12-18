@@ -10,6 +10,7 @@ core: fam.1.5
 support: fam.3.2, fam.2.2, fam.2.5, fam.3.4, shel.1.1, inv.1.4
 themes: fam.t.compliance, fam.t.effectiveness, fam.t.values, fam.t.reform
 criteria: enforceability, justice, rights, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/958.html
 document: Cases/Family/Fernley & Masson [2026] FedCFamC2F 958 - Case Summary.pdf
 related: family-law-act-1975, three-child-support-reviews-2026, brigham-hibler-2026
 added: 2026-09-22

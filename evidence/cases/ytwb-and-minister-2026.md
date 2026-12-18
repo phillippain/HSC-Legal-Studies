@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1
 support: dis.3.2, inv.3.4, dis.3.8, exp.5.3
 themes: dis.t.justice, dis.t.values
 criteria: justice, society
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2753.html
 document11: Cases/Year 11/Year 11 - YTWB and Minister for Immigration and Citizenship (Migration) [2026] ARTA 2753 - Case Summary.pdf
 related: duong-and-minister-2026
 added: 2026-11-21

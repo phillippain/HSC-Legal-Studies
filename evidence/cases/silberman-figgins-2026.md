@@ -11,7 +11,7 @@ support: fam.2.5, fam.1.5, fam.2.1, dis.2.5, dis.2.7, inv.1.4, inv.4.1
 themes: fam.t.compliance, fam.t.effectiveness, fam.t.values
 criteria: accessibility, enforceability, responsiveness, resource, rights, justice
 document: Jade Cases/Raw Cases/Silberman & Figgins [2026] FedCFamC1F 490.rtf
-source: https://www.fedcfamcourt.gov.au/
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/490.html
 related: pratley-pratley-no9-2026, beitel-beitel-2026, legal-representation-and-legal-aid, family-law-act-1975
 added: 2026-10-24
 updated_at: 2026-10-24 09:45

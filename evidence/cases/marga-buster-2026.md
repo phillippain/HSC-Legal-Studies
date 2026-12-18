@@ -10,6 +10,7 @@ core: fam.2.2, fam.3.2, exp.1.1
 support: fam.2.4, fam.2.5, inv.1.7, dis.2.7, exp.1.3, exp.2.1, dis.2.5, inv.3.3, inv.3.2
 themes: fam.t.compliance, fam.t.effectiveness, exp.t.justice
 criteria: enforceability, rights, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/622.html
 document: Cases/Family/Marga and Buster [2026] FedCFamC1F 622 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Marga and Buster [2026] FedCFamC1F 622 - Case Summary.pdf
 added: 2026-10-29

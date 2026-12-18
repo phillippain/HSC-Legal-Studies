@@ -10,6 +10,7 @@ core: fam.2.5, inv.1.6
 support: fam.2.2, fam.3.2, inv.1.4, inv.4.1, inv.3.2, exp.1.3, dis.2.8
 themes: fam.t.effectiveness, fam.t.cooperation, fam.t.compliance, inv.t.justice
 criteria: justice, ruleoflaw, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/618.html
 document: Cases/Family/Gin and Hing (No 14) [2026] FedCFamC1F 618 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Gin and Hing (No 14) [2026] FedCFamC1F 618 - Case Summary.pdf
 added: 2026-10-29

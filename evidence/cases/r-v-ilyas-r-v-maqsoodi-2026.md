@@ -10,6 +10,7 @@ core: crime.4.3, dis.1.7, dis.1.8
 support: crime.3.4, crime.1.5, dis.1.3, inv.5.2, dis.1.5
 themes: crime.t.discretion
 criteria: justice, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a258d07f39a865a908a1f50
 document: Cases/Crime/R v Ilyas; R v Maqsoodi [2026] NSWDC 453 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Ilyas; R v Maqsoodi [2026] NSWDC 453 - Case Summary.pdf
 related: 

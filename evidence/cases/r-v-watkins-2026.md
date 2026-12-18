@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.2, dis.1.7
 support: crime.4.1, dis.1.8, crime.3.6, crime.1.2, crime.3.9
 themes: crime.t.balance
 criteria: justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/1a23f1818eb6840aa66ca34d
 document: Cases/Crime/R v Watkins [2026] NSWDC 439 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Watkins [2026] NSWDC 439 - Case Summary.pdf
 related: 

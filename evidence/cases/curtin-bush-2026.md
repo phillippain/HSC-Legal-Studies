@@ -10,6 +10,7 @@ core: fam.3.4, fam.2.5, dis.2.5, exp.2.1
 support: fam.3.2, fam.2.2, fam.1.2, fam.2.4, hr.2.1, hr.2.3, inv.6.3, inv.6.2, dis.2.7, exp.1.1, inv.6.5
 themes: fam.t.compliance, fam.t.effectiveness, fam.t.cooperation, hr.t.sovereignty, dis.t.effectiveness, exp.t.justice
 criteria: responsiveness, enforceability, rights, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1021.html
 document: Cases/Family/Curtin & Bush [2026] FedCFamC2F 1021 and 1165 - Case Summary.pdf
 related: family-law-act-1975, care-and-protection-of-children-evidence-sheet
 added: 2026-09-22

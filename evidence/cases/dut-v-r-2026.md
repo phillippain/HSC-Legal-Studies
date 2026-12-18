@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.5
 support: crime.2.5, crime.4.1, dis.1.7, dis.1.5
 themes: crime.t.discretion
 criteria: justice
+source: https://www.caselaw.nsw.gov.au/decision/1a1aa1b51a34f2301bf5b282
 document: Cases/Crime/Dut v R [2026] NSWCCA 184 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Dut v R [2026] NSWCCA 184 - Case Summary.pdf
 related: crimes-sentencing-procedure-act-1999, bail-act-2013

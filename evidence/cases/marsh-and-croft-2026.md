@@ -10,6 +10,7 @@ core: fam.2.2, exp.1.1, exp.2.1
 support: fam.2.5, exp.2.2, hr.2.7, inv.4.1, dis.2.5
 themes: fam.t.effectiveness, exp.t.justice
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1447.html
 document: Cases/Family/Marsh & Croft [2026] FedCFamC2F 1447 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Marsh & Croft [2026] FedCFamC2F 1447 - Case Summary.pdf
 related: 

@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1, exp.5.3
 support: inv.1.6, inv.3.3, exp.4.2, exp.5.1, exp.6.2
 themes: dis.t.justice
 criteria: justice, accessibility
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1760
 document11: Cases/Year 11/Year 11 - FFT19 v Minister for Immigration and Multicultural Affairs [2026] FCA 1760 - Case Summary.pdf
 related: 
 added: 2026-11-21

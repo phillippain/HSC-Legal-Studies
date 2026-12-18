@@ -10,6 +10,7 @@ core: crime.3.7
 support: crime.3.9, crime.2.6, dis.1.5
 themes: crime.t.balance
 criteria: justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/1a1d1d6a530180b21629afe2
 document: Cases/Crime/R v Lamarre-Condon (No 8) [2026] NSWSC 1449 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Lamarre-Condon (No 8) [2026] NSWSC 1449 - Case Summary.pdf
 related: lamarre-condon-murder-trial-2026, r-v-lamarre-condon-rulings-2026

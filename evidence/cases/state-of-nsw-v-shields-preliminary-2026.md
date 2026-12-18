@@ -10,6 +10,7 @@ core: crime.4.8
 support: crime.4.2, crime.4.6, dis.1.7, dis.3.4
 themes: crime.t.balance, crime.t.discretion, crime.t.compliance
 criteria: rights, society, justice
+source: https://www.caselaw.nsw.gov.au/decision/1a1c40a7a731b08f414b7e53
 document: Cases/Crime/State of NSW v Shields (Preliminary) [2026] NSWSC 1427 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - State of NSW v Shields (Preliminary) [2026] NSWSC 1427 - Case Summary.pdf
 related: staunton-v-zahab-no3-2026, staunton-v-el-matari-2026

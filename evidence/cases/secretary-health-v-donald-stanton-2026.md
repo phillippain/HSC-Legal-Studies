@@ -10,6 +10,7 @@ core: hr.2.9, hr.2.11
 support: hr.3.1, hr.1.3, dis.2.5, dis.3.4
 themes: hr.t.effectiveness, hr.t.values
 criteria: rights, justice, enforceability
+source: https://www.caselaw.nsw.gov.au/decision/1a1eb988c55f3eee56fd9e9b
 document: Cases/Human Rights/Secretary, Ministry of Health v Donald-Stanton [2026] NSWCATAP 372 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Secretary, Ministry of Health v Donald-Stanton [2026] NSWCATAP 372 - Case Summary.pdf
 related: anti-discrimination-act-1977, disability-discrimination-act-1992, chernyi-v-commissioner-of-police-2026

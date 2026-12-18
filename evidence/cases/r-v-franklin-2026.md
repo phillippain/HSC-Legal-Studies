@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.6
 support: crime.4.1, crime.2.3, dis.1.7
 themes: crime.t.discretion
 criteria: justice, society
+source: https://www.caselaw.nsw.gov.au/decision/1a21492baf691de021d8a707
 document: Cases/Crime/R v Franklin [2026] NSWDC 428 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Franklin [2026] NSWDC 428 - Case Summary.pdf
 related: crimes-sentencing-procedure-act-1999

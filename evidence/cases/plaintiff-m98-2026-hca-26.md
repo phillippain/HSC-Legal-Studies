@@ -10,6 +10,7 @@ core: hr.3.1, hr.2.4, inv.5.4, exp.5.3
 support: hr.1.2, hr.2.7, hr.2.9, dis.3.4, inv.4.1, inv.6.3, inv.7.2, exp.4, inv.6.2, exp.4.2, exp.5.1
 themes: hr.t.sovereignty, hr.t.compliance, inv.t.justice
 criteria: accessibility, rights, ruleoflaw, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/2026/26.html
 document: Jade Cases/Completed Case Summaries/05_Plaintiff_M98-2025_v_Minister_2026_HCA_26.pdf
 added: 2026-09-19
 updated_at: 2026-10-24 21:54

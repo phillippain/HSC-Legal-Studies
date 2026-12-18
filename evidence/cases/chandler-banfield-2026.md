@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.4, fam.3.4
 support: fam.3.2, fam.2.5, exp.1.1, exp.2.1, exp.2.4, dis.2.5, dis.2.7, dis.2.8, inv.1.6, inv.4.1
 themes: fam.t.compliance, fam.t.effectiveness, exp.t.justice, dis.t.justice
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1237.html
 document: Cases/Family/Chandler & Banfield [2026] FedCFamC2F 1237 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Chandler & Banfield [2026] FedCFamC2F 1237 - Case Summary.pdf
 related: family-law-act-1975

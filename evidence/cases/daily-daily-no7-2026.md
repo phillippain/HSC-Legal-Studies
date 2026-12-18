@@ -10,6 +10,7 @@ core: fam.2.3, fam.2.5
 support: fam.2.1, fam.2.4, chg.3.1, dis.2.5, dis.2.7, dis.2.8
 themes: fam.t.reform, fam.t.effectiveness
 criteria: justice, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/635.html
 document: Cases/Family/Daily & Daily (No 7) [2026] FedCFamC1F 635 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Daily & Daily (No 7) [2026] FedCFamC1F 635 - Case Summary.pdf
 related: family-law-act-1975, family-courts-and-dispute-resolution, family-court-systems-abuse-2026

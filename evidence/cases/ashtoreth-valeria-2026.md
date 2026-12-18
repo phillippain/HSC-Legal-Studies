@@ -10,6 +10,7 @@ core: fam.1.5, fam.3.1, fam.3.3, dis.2.8, inv.1.4
 support: fam.1.4, fam.2.2, fam.3.2, fam.3.4, shel.3.3, hr.2.7, dis.2.5, exp.1.1, chg.1.1
 themes: fam.t.values, fam.t.effectiveness, fam.t.reform, shel.t.values, dis.t.values, dis.t.justice
 criteria: rights, responsiveness, society, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/389.html
 document: Cases/Family/12LS_Ashtoreth_and_Valeria_case_study_card.pdf
 related: wilkerson-croxford-2026, daniels-rooney-2026
 added: 2026-09-19

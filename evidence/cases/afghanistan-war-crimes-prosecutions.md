@@ -10,7 +10,7 @@ core: crime.6.2, inv.6.3, inv.6.6
 support: crime.6.1, crime.3.1, crime.3.5, hr.2.4, hr.3.1, dis.1.5, inv.6.2
 themes: crime.t.compliance, crime.t.moral, crime.t.effectiveness, inv.t.effectiveness, inv.t.justice
 criteria: justice, rights, resource, ruleoflaw, enforceability
-source: https://www.cdpp.gov.au/
+source: https://www.defence.gov.au/about/reviews-inquiries/afghanistan-inquiry
 related: rome-statute-1998, international-crime-evidence-summary-2026
 added: 2026-10-20
 updated_at: 2026-10-24 10:52

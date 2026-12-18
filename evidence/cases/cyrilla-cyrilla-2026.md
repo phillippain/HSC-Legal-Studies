@@ -10,6 +10,7 @@ core: fam.2.5
 support: fam.2.3, inv.1.6, dis.2.5
 themes: fam.t.effectiveness
 criteria: justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/698.html
 document: Cases/Family/Cyrilla & Cyrilla [2026] FedCFamC1F 698 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Cyrilla & Cyrilla [2026] FedCFamC1F 698 - Case Summary.pdf
 related: family-law-act-1975

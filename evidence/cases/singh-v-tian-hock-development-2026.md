@@ -10,6 +10,7 @@ core: dis.2.4, dis.2.5
 support: dis.2.8, dis.2.7, dis.2.3, inv.1.6
 themes: dis.t.justice
 criteria: justice, accessibility
+source: https://www.caselaw.nsw.gov.au/decision/1a1c817b8298c96f5bc5cd06
 document11: Cases/Year 11/Year 11 - Singh v Tian Hock Development Pty Ltd [2026] NSWSC 1432 - Case Summary.pdf
 related: home-building-act-1989, mclean-v-quirk-orford-2026
 added: 2026-11-16

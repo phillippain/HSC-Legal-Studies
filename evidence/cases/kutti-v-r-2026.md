@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.5
 support: crime.4.2, crime.4.1, dis.1.7
 themes: crime.t.discretion
 criteria: justice
+source: https://www.caselaw.nsw.gov.au/decision/1a1e6c790609850e8a6d7dd5
 document: Cases/Crime/Kutti v R [2026] NSWCCA 195 - Evidence Summary.pdf
 related: crimes-sentencing-procedure-act-1999, crimes-appeal-and-review-act-2001
 added: 2026-11-26

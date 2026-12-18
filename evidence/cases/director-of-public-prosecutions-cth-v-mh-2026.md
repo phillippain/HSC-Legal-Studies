@@ -10,6 +10,7 @@ core: crime.5.4, crime.5.3, exp.2.3
 support: crime.4.5, crime.4.1, dis.1.5, dis.1.7, inv.4.5, inv.4.2
 themes: crime.t.reform, crime.t.balance
 criteria: justice, responsiveness
+source: https://www.caselaw.nsw.gov.au/decision/1a2727f1055ee11ad9e2579d
 document: Cases/Crime/Director of Public Prosecutions (Cth) v MH [2026] NSWSC 1655 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Director of Public Prosecutions (Cth) v MH [2026] NSWSC 1655 - Case Summary.pdf
 related: 

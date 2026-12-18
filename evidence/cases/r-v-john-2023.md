@@ -11,7 +11,7 @@ support: crime.5.3, crime.4.2, crime.4.3, hr.2.7, inv.2.1, inv.2.2, inv.6.3, inv
 themes: crime.t.effectiveness, crime.t.balance, crime.t.discretion
 criteria: justice, rights, accessibility, society
 document: Cases/Crime/R v John [2023] NSWChC 6 - Case Summary.pdf
-source: https://www.judcom.nsw.gov.au/publications/benchbks/children/cm_important_cases_youth_koori_court.html
+source: https://www.caselaw.nsw.gov.au/decision/188e6864a0a92db95f19444c
 related: circle-sentencing-and-walama, children-criminal-proceedings-act-1987, croc-1989, bugmy-v-the-queen-2013, sentencing-young-offenders-gdp-kt, bocsar-cjb248-youth-koori-court, young-offenders-act-1997
 added: 2026-10-23
 updated_at: 2026-10-24 21:47

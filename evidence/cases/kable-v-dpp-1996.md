@@ -10,6 +10,7 @@ core: inv.5.3, crime.4.8
 support: inv.4.1, inv.5.1, inv.5.2, inv.5.4, inv.1.2, inv.1.7, inv.1.3, dis.3.1, crime.4.1, crime.4.2, hr.2.8, dis.1.7
 themes: inv.t.justice, inv.t.values, crime.t.balance
 criteria: ruleoflaw, rights, justice, society
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1996/24.html
 document: Cases/Crime/Kable v DPP (NSW) (1996) 189 CLR 51 - Case Summary.pdf
 related: australian-communist-party-1951, hamzy-v-commissioner-2026, fardon-v-ag-qld-2004, crimes-high-risk-offenders-act-2006, australian-constitution-rights-and-powers, veen-v-the-queen-no2-1988
 added: 2026-09-19

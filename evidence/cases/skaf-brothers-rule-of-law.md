@@ -11,7 +11,7 @@ support: crime.3.1, crime.3.2, crime.3.6, crime.3.7, crime.4.1, crime.4.2, crime
 themes: crime.t.discretion, crime.t.balance, crime.t.effectiveness, crime.t.reform, crime.t.moral
 criteria: justice, rights, ruleoflaw, enforceability, society, accessibility
 document: Cases/Crime/R v Skaf [2004] NSWCCA 37 - Case Summary.pdf
-source: https://www.ruleoflaw.org.au
+source: https://www.caselaw.nsw.gov.au/decision/549fae663004262463b72455
 related: hoang-v-the-queen-2022, jury-act-1977, role-of-juries, crimes-sentencing-procedure-act-1999, use-of-evidence-and-witnesses, r-v-lodhi-2006
 added: 2026-10-13
 updated_at: 2026-10-24 21:47

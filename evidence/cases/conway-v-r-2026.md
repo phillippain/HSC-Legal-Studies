@@ -10,6 +10,7 @@ core: crime.4.3, dis.1.5, dis.1.7
 support: crime.4.5, crime.4.2, crime.4.4, dis.1.8, inv.4.1
 themes: crime.t.balance, dis.t.justice
 criteria: justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/1a25e943c66e9d53b0128cec
 document: Cases/Crime/Conway v R [2026] NSWCCA 214 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Conway v R [2026] NSWCCA 214 - Case Summary.pdf
 related: 

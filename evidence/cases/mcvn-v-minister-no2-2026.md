@@ -10,6 +10,7 @@ core: hr.3.1, hr.2.11
 support: hr.1.3, hr.2.1, exp.5.3, dis.3.4, inv.1.6
 themes: hr.t.compliance, hr.t.sovereignty
 criteria: rights, justice, ruleoflaw
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1829
 document: Cases/Human Rights/MCVN v Minister for Immigration and Citizenship (No 2) [2026] FCA 1829 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - MCVN v Minister for Immigration and Citizenship (No 2) [2026] FCA 1829 - Case Summary.pdf
 related: eix18-and-minister-2026, al-kateb-v-godwin-2004

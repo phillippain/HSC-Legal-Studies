@@ -10,6 +10,7 @@ core: crime.4.2, dis.1.7, dis.1.8
 support: crime.4.3, crime.4.6, dis.1.4, dis.1.5
 themes: crime.t.reform
 criteria: justice, society
+source: https://www.caselaw.nsw.gov.au/decision/1a257a8e770d73725d464b28
 document: Cases/Crime/R v Bright [2026] NSWDC 449 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Bright [2026] NSWDC 449 - Case Summary.pdf
 related: 

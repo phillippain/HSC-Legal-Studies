@@ -10,6 +10,7 @@ core: fam.2.3, fam.1.4
 support: fam.2.5, dis.2.5
 themes: fam.t.effectiveness
 criteria: justice, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/621.html
 document: Cases/Family/Flipson & Ceelen [2026] FedCFamC1F 621 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Flipson & Ceelen [2026] FedCFamC1F 621 - Case Summary.pdf
 related: family-law-act-1975, messina-geddies-2026

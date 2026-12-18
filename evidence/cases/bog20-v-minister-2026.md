@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1
 support: dis.3.8, dis.3.2
 themes: dis.t.justice
 criteria: justice, rights, ruleoflaw
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2G/2026/2419.html
 document11: Cases/Year 11/Year 11 - BOG20 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2419 - Case Summary.pdf
 related: 
 added: 2026-12-08

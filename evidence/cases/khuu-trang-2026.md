@@ -10,6 +10,7 @@ core: fam.2.3, fam.2.4
 support: fam.2.1, fam.2.5, fam.3.2, dis.2.3, crime.1.5, dis.1.3
 themes: fam.t.compliance, fam.t.reform, fam.t.effectiveness, fam.t.values
 criteria: enforceability, rights, responsiveness, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/260.html
 document: Cases/Family/Khuu&Trang_Case_Summary.pdf
 related: ziskind-greco-no2-2026, family-law-amendment-act-2023
 added: 2026-09-19

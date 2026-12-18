@@ -10,6 +10,7 @@ core: crime.4.8
 support: crime.4.1, crime.4.3, dis.1.7, inv.4.1, inv.5.2, inv.3.3, inv.1.4, chg.3.3, dis.1.1
 themes: crime.t.balance, crime.t.discretion, crime.t.compliance, dis.t.justice
 criteria: enforceability, society, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a199e53673ee90c6dc77ef3
 document: Cases/Crime/State of NSW v Wheatley (Variation) [2026] NSWSC 1364 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - State of NSW v Wheatley (Variation) [2026] NSWSC 1364 - Case Summary.pdf
 added: 2026-11-03

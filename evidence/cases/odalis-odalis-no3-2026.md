@@ -10,6 +10,7 @@ core: inv.1.6, inv.4.3
 support: dis.2.5, fam.2.5
 themes: inv.t.justice
 criteria: justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/720.html
 document11: Cases/Year 11/Year 11 - Odalis & Odalis (No 3) [2026] FedCFamC1F 720 - Case Summary.pdf
 related: 
 added: 2026-11-27

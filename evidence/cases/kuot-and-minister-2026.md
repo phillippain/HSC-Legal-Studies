@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1, exp.5.3
 support: dis.3.2, dis.3.8, exp.4.2, exp.5.1
 themes: dis.t.justice
 criteria: society, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2748.html
 document11: Cases/Year 11/Year 11 - Kuot and Minister for Immigration and Citizenship (Migration) [2026] ARTA 2748 - Case Summary.pdf
 related: spring-and-minister-2026, parsons-v-assistant-minister-2026
 added: 2026-11-16

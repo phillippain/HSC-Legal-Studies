@@ -10,6 +10,7 @@ core: crime.3.1, dis.1.7, dis.1.4
 support: crime.3.2, crime.3.6, crime.3.8, crime.3.9, crime.4.1, crime.4.3, dis.1.2, dis.1.8, dis.1.5, inv.4.3, dis.1.6
 themes: crime.t.balance, crime.t.effectiveness, crime.t.moral, dis.t.justice
 criteria: ruleoflaw, justice, society, rights
+source: https://www.caselaw.nsw.gov.au/decision/54a63da23004de94513dbc6c
 document: Crime/Criminal Trial Process/3a. Court Jurisdiction, the Adversary System & Legal Personnel.docx
 related: the-adversary-system-and-court-jurisdiction
 added: 2026-09-19

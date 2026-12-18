@@ -10,6 +10,7 @@ core: fam.2.2, fam.3.2, fam.2.4
 support: fam.2.3, fam.1.4, fam.1.5, fam.2.5, fam.3.4, crime.4.5, inv.3.1, inv.3.2
 themes: fam.t.effectiveness, fam.t.reform, fam.t.values
 criteria: rights, enforceability, resource, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1A/2026/148.html
 document: Jade Cases/Completed Case Summaries/Bergsma_and_Hyde_2026_FedCFamC1A_148_Case_Summary.pdf
 added: 2026-09-19
 updated_at: 2026-10-24 08:27

@@ -10,6 +10,7 @@ core: fam.2.3, dis.2.8, dis.2.5
 support: fam.2.4, fam.1.3, fam.2.5, shel.2.1, shel.3.1, shel.3.3, inv.1.4, dis.2.7
 themes: fam.t.values, fam.t.reform, fam.t.effectiveness, fam.t.compliance, dis.t.justice
 criteria: justice, rights, accessibility, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/830.html
 document: Cases/Family/Daalman & Daalman (No 2) [2026] FedCFamC2F 830 - Case Summary.pdf
 related: olmstead-olmstead-2026, connor-cosgrove-no2-2018, family-law-amendment-act-2023
 added: 2026-09-24

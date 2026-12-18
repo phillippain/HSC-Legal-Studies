@@ -10,6 +10,7 @@ core: crime.5.4, crime.4.8
 support: crime.4.5, crime.5.3, crime.4.3, hr.1.3, inv.4.2, exp.2.3, exp.1.3
 themes: crime.t.balance, crime.t.discretion
 criteria: justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/19ff3a458a814862d995287a
 document: Cases/Crime/Application by Matthew Milat (s 78 review) [2026] NSWSC 966 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Application by Matthew Milat (s 78 review) [2026] NSWSC 966 - Case Summary.pdf
 related: crimes-appeal-and-review-act-2001, children-criminal-proceedings-act-1987, young-offenders-in-the-cjs, croc-1989

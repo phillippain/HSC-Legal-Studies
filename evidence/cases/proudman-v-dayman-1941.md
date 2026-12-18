@@ -10,6 +10,7 @@ core: crime.1.3, crime.1.2
 support: crime.3.6, crime.3.8, crime.1.6, inv.3.1, inv.3.2, dis.1.3, dis.1.2, dis.1.4
 themes: crime.t.moral, crime.t.balance, crime.t.compliance
 criteria: justice, rights, enforceability
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1941/28.html
 document: Cases/Crime/Proudman v Dayman [1941] HCA 28 - Case Summary.pdf
 related: road-transport-act-2013-strict-liability, crime-nature-and-classification, defences-to-criminal-charges, woolmington-v-dpp-1935
 added: 2026-10-23

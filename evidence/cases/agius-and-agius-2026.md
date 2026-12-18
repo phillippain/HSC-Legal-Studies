@@ -10,6 +10,7 @@ core: inv.3.2
 support: dis.2.5, dis.2.7, dis.2.4, inv.1.4
 themes: dis.t.justice
 criteria: justice, enforceability
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1325.html
 document11: Cases/Year 11/Year 11 - Agius & Agius [2026] FedCFamC2F 1325 - Case Summary.pdf
 related: 
 added: 2026-12-03

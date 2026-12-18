@@ -11,7 +11,7 @@ support: hr.2.9, hr.2.10, hr.2.7, hr.2.14, hr.1.1, hr.1.3, hr.2.12, hr.2.13, inv
 themes: hr.t.values, hr.t.compliance, hr.t.effectiveness, hr.t.reform, inv.t.justice
 criteria: accessibility, enforceability, responsiveness, rights, society, justice
 document: Human Rights/Key Legal Issues in Wertheim v Haddad.docx
-source: https://www.hrlc.org.au/case-summaries/wertheim-haddad-fed-court/
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2025/2025fca0720
 related: nsw-hate-crime-laws-2025-26, human-rights-in-australia-common-law-courts-media-charter, iccpr-1966, udhr-1948
 added: 2026-10-24
 updated_at: 2026-10-24 21:54

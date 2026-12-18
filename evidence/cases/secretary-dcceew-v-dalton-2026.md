@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.6, dis.1.3, dis.1.7
 support: crime.4.1, crime.4.2, crime.1.3, dis.1.2, dis.1.4, inv.4.1, inv.1.5, inv.7.1, dis.1.8
 themes: crime.t.effectiveness, crime.t.compliance, crime.t.balance, dis.t.justice, dis.t.effectiveness
 criteria: enforceability, society, justice
+source: https://www.caselaw.nsw.gov.au/decision/1a198f35604cb7b4dda43e90
 document: Cases/Crime/Secretary DCCEEW v Dalton [2026] NSWLEC 138 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Secretary DCCEEW v Dalton [2026] NSWLEC 138 - Case Summary.pdf
 related: safework-nsw-v-axentra-projects-2026

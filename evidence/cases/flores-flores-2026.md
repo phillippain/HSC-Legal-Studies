@@ -10,6 +10,7 @@ core: fam.2.3, fam.2.5
 support: fam.1.1, inv.1.6
 themes: fam.t.effectiveness, fam.t.cooperation
 criteria: justice, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1A/2026/196.html
 document: Cases/Family/Flores & Flores [2026] FedCFamC1A 196 - Case Summary.pdf
 related: massen-massen-2026, family-law-act-1975, family-courts-and-dispute-resolution
 added: 2026-11-12

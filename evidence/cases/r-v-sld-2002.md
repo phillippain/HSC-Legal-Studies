@@ -10,6 +10,7 @@ core: crime.5.4, crime.5.3
 support: crime.4.2, crime.4.3, hr.3.1, exp.2.4, exp.2.3, dis.1.7
 themes: crime.t.moral, crime.t.balance, crime.t.discretion
 criteria: justice, society, rights
+source: https://www.caselaw.nsw.gov.au/decision/549fa81d3004262463b55e60
 related: children-criminal-proceedings-act-1987, sentencing-young-offenders-gdp-kt, bugmy-v-the-queen-2013
 added: 2026-10-20
 updated_at: 2026-10-24 21:47

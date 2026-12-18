@@ -10,6 +10,7 @@ core: crime.2.1
 support: crime.2.3, crime.2.4, crime.2.6, crime.3.7, inv.1.6
 themes: crime.t.discretion, crime.t.balance, crime.t.compliance
 criteria: rights, ruleoflaw, enforceability, justice
+source: https://www.caselaw.nsw.gov.au/decision/549fa1543004262463b33df8
 document: Crime/NSW Police Powers - Two-Page Summary.pdf
 related: detention-and-interrogation-rights, dpp-v-carr-2002
 added: 2026-09-19

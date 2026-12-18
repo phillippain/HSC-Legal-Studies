@@ -11,7 +11,7 @@ support: hr.2.1, hr.2.9, hr.2.11, hr.2.4, dis.2.7, dis.3.4, inv.6.4, exp.4.1, ex
 themes: hr.t.sovereignty, hr.t.effectiveness, hr.t.compliance, hr.t.reform
 criteria: enforceability, rights, responsiveness, accessibility, justice
 document: Crime/Media/Modern slavery Embassies on notice over treatment of servants.pdf
-source: https://www.smh.com.au/
+source: https://www.smh.com.au/politics/federal/embassies-on-notice-for-treating-servants-like-slaves-20250103-p5l1ua.html
 related: modern-slavery-act-2018, smh-2024-sarah-sexual-servitude, global-slavery-index-2023, wage-theft-fair-work-act-s327a, un-rapporteur-slavery-palm-2025, modern-slavery-in-australia
 added: 2026-10-24
 updated_at: 2026-10-24 21:55

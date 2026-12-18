@@ -10,6 +10,7 @@ core: crime.3.8, crime.3.9, dis.1.2
 support: crime.3.6, crime.4.4, dis.1.5, dis.1.8
 themes: crime.t.balance
 criteria: justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/1a263b2484a2e37a4df2650e
 document: Cases/Crime/R v Miller [2026] NSWSC 1646 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Miller [2026] NSWSC 1646 - Case Summary.pdf
 related: 

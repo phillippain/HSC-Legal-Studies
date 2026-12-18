@@ -10,6 +10,7 @@ core: crime.3.9, crime.4.5
 support: crime.3.2, crime.3.7, crime.3.3, dis.1.6, inv.1.6, inv.4.3, dis.1.5
 themes: crime.t.balance, crime.t.compliance, crime.t.effectiveness
 criteria: rights, justice, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a15b8846e32b4bf51892a94
 document: Cases/Crime/Pele v R [2026] NSWCCA 172 - Evidence Summary.pdf
 related: hoang-v-the-queen-2022, skaf-brothers-rule-of-law, jury-act-1977, role-of-juries, chris-dawson-judge-alone-2022
 added: 2026-10-24

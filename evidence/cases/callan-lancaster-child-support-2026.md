@@ -10,6 +10,7 @@ core: fam.1.5, fam.2.5
 support: fam.2.2, fam.2.1, dis.3.4, dis.3.1, dis.3.8
 themes: fam.t.effectiveness, fam.t.values
 criteria: justice, accessibility
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2698.html
 document: Cases/Family/Callan and Lancaster (Child support) [2026] ARTA 2698 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Callan and Lancaster (Child support) [2026] ARTA 2698 - Case Summary.pdf
 related: bymore-mistral-child-support-2026, rogge-and-loos-child-support-2026, three-child-support-reviews-2026, child-support-financial-abuse-2026

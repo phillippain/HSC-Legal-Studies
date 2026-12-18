@@ -10,6 +10,7 @@ core: crime.4.1
 support: crime.4.3, crime.4.5, crime.4.6, crime.6.1, inv.3.3, inv.4.4, chg.1, dis.1.7
 themes: crime.t.discretion, crime.t.reform, crime.t.balance
 criteria: justice, enforceability, ruleoflaw, society
+source: https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/hurt-v-king
 document: Cases/Crime/Hurt v The King; Delzotto v The King [2024] HCA 8 - Case Summary.pdf
 related: markarian-v-the-queen-2005, muldrock-v-the-queen-2011, one-punch-laws-mandatory-sentencing, criminal-code-cth-transnational-offences, online-safety-act-2021-and-social-media-minimum-age
 added: 2026-10-23

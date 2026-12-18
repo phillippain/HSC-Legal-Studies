@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.4
 support: fam.3.2, fam.2.5, dis.2.8
 themes: fam.t.cooperation, fam.t.values
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1328.html
 document: Cases/Family/Romero & Molerov [2026] FedCFamC2F 1328 - Evidence Summary.pdf
 related: family-law-act-1975, haig-zorner-2026
 added: 2026-11-26

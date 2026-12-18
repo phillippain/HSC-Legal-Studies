@@ -10,6 +10,7 @@ core: fam.2.3, fam.2.5
 support: fam.1.2, fam.2.1, inv.4.1, dis.2.3
 themes: fam.t.compliance, fam.t.effectiveness, fam.t.cooperation
 criteria: resource, accessibility, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/468.html
 related: duff-horner-2026, eadgar-amiri-2026
 document: Jade Cases/Completed Case Summaries/Burke_and_Morgan_No3_2026_FedCFamC1F_468_Case_Summary.pdf
 added: 2026-09-19

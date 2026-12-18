@@ -10,6 +10,7 @@ core: fam.2.3, fam.2.4
 support: fam.2.5, dis.2.7, dis.2.8
 themes: fam.t.effectiveness, fam.t.values
 criteria: justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1468.html
 document: Cases/Family/Haswell & Haswell [2026] FedCFamC2F 1468 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Haswell & Haswell [2026] FedCFamC2F 1468 - Case Summary.pdf
 related: fhaolain-fhaolain-no2-2026, family-court-systems-abuse-2026

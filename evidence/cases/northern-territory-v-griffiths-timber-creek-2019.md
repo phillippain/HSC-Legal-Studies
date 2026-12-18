@@ -10,7 +10,7 @@ core: chg.5.5, chg.5.3
 support: chg.5.4, chg.4.1, chg.4.2, inv.5.4, inv.2.3
 themes: chg.t.justice, chg.t.effectiveness
 criteria: justice, rights, resource, responsiveness
-source: https://www.hcourt.gov.au/assets/publications/judgment-summaries/2019/hca-7-2019-03-13.pdf
+source: https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/northern-territory-v-mr-griffiths-deceased-and-lorraine-jones-behalf-ngaliwurru-and-nungali-peoples
 related: mabo-no2-1992, native-title-act-1993, commonwealth-v-yunupingu-2025, wik-1996
 added: 2026-10-24
 updated_at: 2026-10-24 21:47

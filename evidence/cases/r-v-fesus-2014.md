@@ -9,7 +9,7 @@ significance: Refused bail under the 1978 Act, a murder accused was released und
 core: crime.2.5
 themes: crime.t.reform, crime.t.balance, crime.t.discretion
 criteria: responsiveness, rights, society, justice
-source: https://www.illawarramercury.com.au/story/2355609/accused-wife-killer-steve-fesus-granted-bail/
+source: https://www.caselaw.nsw.gov.au/decision/54a63da83004de94513dbf00
 related: bail-act-2013, r-v-hawi-2014, nswlrc-report-133-bail-2012, lindt-siege-inquest-findings-2017
 added: 2026-10-29
 added_at: 2026-11-10 12:04

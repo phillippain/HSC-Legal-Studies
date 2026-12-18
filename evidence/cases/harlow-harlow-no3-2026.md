@@ -11,7 +11,7 @@ support: fam.2.5, fam.2.1, fam.1.5, dis.2.1, dis.2.2, dis.2.7, dis.3.4, inv.6.2,
 themes: fam.t.effectiveness, fam.t.compliance, fam.t.values
 criteria: accessibility, resource, enforceability, responsiveness, ruleoflaw, justice
 document: Jade Cases/Raw Cases/Harlow & Harlow (No 3) [2026] FedCFamC1F 527.rtf
-source: https://www.fedcfamcourt.gov.au/
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/527.html
 related: pratley-pratley-no9-2026, beitel-beitel-2026, duffy-duffy-2026, court-hierarchy-and-jurisdiction, federal-circuit-and-family-court-act-2021, australian-constitution-rights-and-powers, family-law-act-1975
 added: 2026-10-24
 updated_at: 2026-10-24 21:55

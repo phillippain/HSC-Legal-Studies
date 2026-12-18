@@ -10,6 +10,7 @@ core: dis.3.4, hr.2.4
 support: hr.2.9, hr.3.1, inv.1.6, inv.1.3, dis.3.1, dis.1.5, dis.2.5, dis.3.5, dis.3.6, exp.4, inv.6.2
 themes: dis.t.justice, hr.t.compliance
 criteria: accessibility, rights, ruleoflaw, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/1492.html
 document: Jade Cases/Completed Case Summaries/07_McAlley_and_Minister_2026_ARTA_1492.pdf
 related: plaintiff-m98-2026-hca-26
 added: 2026-09-19

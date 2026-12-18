@@ -10,6 +10,7 @@ core: crime.3.8, crime.3.6
 support: crime.1.2, crime.1.8, crime.3.1, crime.4.2, crime.4.8, inv.1.5, dis.1.4, dis.1.2, dis.1.5, dis.1.7
 themes: crime.t.moral, crime.t.balance, crime.t.reform
 criteria: justice, rights, society
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1933/1.html
 document: Cases/Crime/R v Porter (1933) 55 CLR 182 - Case Summary.pdf
 related: mhcifpa-2020-s14, woolmington-v-dpp-1935, r-v-kl-2025, shine-v-r-2016, defences-to-criminal-charges
 added: 2026-10-22

@@ -10,6 +10,7 @@ core: crime.4.5, crime.3.1
 support: crime.1.6, inv.4.1, inv.1.6, inv.1.7
 themes: crime.t.effectiveness, crime.t.compliance
 criteria: ruleoflaw, justice
+source: https://www.caselaw.nsw.gov.au/decision/1a1c3ca8e177b9955bcb59d1
 document: Cases/Crime/Gamage v DPP (NSW) [2026] NSWCA 243 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Gamage v DPP (NSW) [2026] NSWCA 243 - Case Summary.pdf
 related: court-hierarchy-and-jurisdiction, the-adversary-system-and-court-jurisdiction

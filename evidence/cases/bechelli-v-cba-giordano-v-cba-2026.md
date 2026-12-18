@@ -10,6 +10,7 @@ core: hr.2.9, hr.2.11
 support: hr.3.1, hr.2.4, hr.1.2, dis.2.5, dis.2.8
 themes: hr.t.effectiveness, hr.t.reform, hr.t.values
 criteria: rights, accessibility, justice
+source: https://www.caselaw.nsw.gov.au/decision/1a1c26943f9eaa58166455fb
 document: Cases/Human Rights/Bechelli v CBA; Giordano v CBA [2026] NSWCATAD 347 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Bechelli v CBA; Giordano v CBA [2026] NSWCATAD 347 - Case Summary.pdf
 related: anti-discrimination-act-1977, disability-discrimination-act-1992, disability-commissioners-ahrc-nsw

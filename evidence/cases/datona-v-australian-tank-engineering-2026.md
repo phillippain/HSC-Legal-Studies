@@ -10,6 +10,7 @@ core: dis.2.3, dis.2.7
 support: dis.2.2, dis.2.4, dis.2.1
 themes: dis.t.justice
 criteria: justice, enforceability
+source: https://www.caselaw.nsw.gov.au/decision/1a1f714c031758ab5c2ba43f
 document11: Cases/Year 11/Year 11 - Datona Pty Ltd v Australian Tank Engineering Pty Ltd [2026] NSWDC 419 - Case Summary.pdf
 related: 
 added: 2026-11-21

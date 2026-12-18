@@ -10,6 +10,7 @@ core: crime.3.8
 support: crime.1.2, crime.3.7, dis.1.2
 themes: crime.t.moral, crime.t.effectiveness
 criteria: justice, rights
+source: https://www.smh.com.au/national/victoria/woman-freed-of-charge-of-murdering-husband-after-sleep-study-20250204-p5l9e5.html
 document: Crime/Media/Prosecutors drop murder charge against woman after sleep study.pdf
 added: 2026-10-20
 updated_at: 2026-10-24 21:47

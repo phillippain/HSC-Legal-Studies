@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.1
 support: crime.4.4, crime.4.6, crime.4.8, dis.1.7
 themes: crime.t.discretion, crime.t.moral
 criteria: justice, society
+source: https://www.caselaw.nsw.gov.au/decision/1a21ba07a0e82009e572ba49
 document: Cases/Crime/R v Young [2026] NSWDC 432 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Young [2026] NSWDC 432 - Case Summary.pdf
 related: crimes-sentencing-procedure-act-1999, bugmy-v-the-queen-2013

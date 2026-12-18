@@ -10,6 +10,7 @@ core: crime.4.8, crime.6.1
 support: crime.4.2, crime.2.1, hr.1.1, hr.2.11, dis.1.1, inv.1.6, inv.5.3
 themes: crime.t.balance, crime.t.effectiveness
 criteria: rights, society, ruleoflaw
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1622
 document: Cases/Crime/Staunton v El Matari [2026] FCA 1622 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Staunton v El Matari [2026] FCA 1622 - Case Summary.pdf
 related: thomas-v-mowbray-2007, fardon-v-ag-qld-2004, state-of-nsw-v-mustapha-2026, mckenna-high-risk-offender-supervision-2026, terrorism-police-powers-act-2002

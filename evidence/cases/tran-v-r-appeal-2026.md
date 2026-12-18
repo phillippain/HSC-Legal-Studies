@@ -10,6 +10,7 @@ core: crime.3.9, crime.4.5
 support: crime.1.2, crime.3.6, crime.3.7, crime.6.1, dis.1.6
 themes: crime.t.balance
 criteria: justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/1a20b2135af44565079573f4
 document: Cases/Crime/Tran v R [2026] NSWCCA 202 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Tran v R [2026] NSWCCA 202 - Case Summary.pdf
 related: tran-v-r-2026, role-of-juries, evidence-act-1995

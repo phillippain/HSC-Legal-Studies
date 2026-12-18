@@ -10,6 +10,7 @@ core: fam.2.3, dis.2.7
 support: fam.2.5, dis.2.8, dis.2.5, inv.1.4, inv.3.3, inv.4.1, inv.3.2
 themes: fam.t.cooperation, fam.t.effectiveness, dis.t.justice
 criteria: justice, resource, accessibility
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/570.html
 document: Cases/Family/McFall and McFall [2026] FedCFamC1F 570 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - McFall and McFall [2026] FedCFamC1F 570 - Case Summary.pdf
 added: 2026-10-29

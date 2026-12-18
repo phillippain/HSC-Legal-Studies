@@ -10,6 +10,7 @@ core: crime.6.1, inv.6.1, inv.6.2, inv.4.5
 support: crime.6.2, crime.1.5, hr.2.7, hr.2.9, hr.3.1, inv.3.3, dis.1.3
 themes: crime.t.reform, crime.t.moral, crime.t.effectiveness, inv.t.effectiveness, inv.t.justice
 criteria: ruleoflaw, justice, enforceability, rights
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/1999/1999fca1192
 document: Cases/Crime/Nulyarimma v Thompson [1999] FCA 1192 - Case Summary.pdf
 related: international-law-and-australian-law, rome-statute-1998, international-crime-evidence-summary-2026
 added: 2026-10-23

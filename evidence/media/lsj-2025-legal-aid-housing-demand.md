@@ -10,6 +10,7 @@ core: shel.2.5, shel.2.9, shel.2.8
 support: shel.2.2, shel.2.3, shel.2.6, shel.3.1, shel.3.3, inv.1.4, dis.2.5
 themes: shel.t.effectiveness, shel.t.cooperation, shel.t.reform
 criteria: accessibility, resource, responsiveness, justice
+source: https://lsj.com.au/articles/cost-of-living-pressures-drive-record-demand-for-housing-legal-assistance/
 document: Shelter/Cost of living pressures drive record demand for housing legal assistance.pdf
 related: taap-funding-submission-2024, ncat-tenancy-disputes, ncat-annual-report-2024-25, residential-tenancies-amendment-act-2024, nsw-rental-taskforce-2025, dietrich-v-the-queen-1992
 added: 2026-10-22

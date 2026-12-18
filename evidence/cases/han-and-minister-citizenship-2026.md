@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1
 support: dis.3.2, fam.3.3, fam.1.4
 themes: dis.t.justice
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2747.html
 document11: Cases/Year 11/Year 11 - Han and Minister for Immigration and Citizenship (Citizenship) [2026] ARTA 2747 - Case Summary.pdf
 related: altruistic-surrogacy-alrc-review-2026
 added: 2026-11-16

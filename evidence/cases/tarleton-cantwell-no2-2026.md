@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.5
 support: fam.2.3, fam.3.2, dis.2.5
 themes: fam.t.values, fam.t.effectiveness
 criteria: justice, accessibility
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1493.html
 document: Cases/Family/Tarleton & Cantwell (No 2) [2026] FedCFamC2F 1493 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Tarleton & Cantwell (No 2) [2026] FedCFamC2F 1493 - Case Summary.pdf
 related: wick-hopper-2026, family-law-act-1975

@@ -10,6 +10,7 @@ core: hr.2.7, hr.2.11, dis.3.4
 support: dis.3.1, dis.3.2, dis.3.8, inv.6.3, inv.7.3
 themes: hr.t.sovereignty, dis.t.justice
 criteria: rights, ruleoflaw, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2910.html
 document: Cases/Human Rights/So and Minister for Immigration and Citizenship (Migration) [2026] ARTA 2910 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - So and Minister for Immigration and Citizenship (Migration) [2026] ARTA 2910 - Case Summary.pdf
 related: 

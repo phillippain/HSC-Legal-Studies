@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.4, fam.3.2
 support: fam.2.5, fam.3.4, dis.2.5, dis.2.7, dis.2.8, inv.1.6, inv.4.1, inv.1.4, inv.1.5
 themes: fam.t.compliance, fam.t.effectiveness, fam.t.values, dis.t.justice, dis.t.effectiveness
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1202.html
 document: Cases/Family/Geratos & Roldan [2026] FedCFamC2F 1202 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Geratos & Roldan [2026] FedCFamC2F 1202 - Case Summary.pdf
 related: family-law-act-1975

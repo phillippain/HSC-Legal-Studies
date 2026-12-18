@@ -10,6 +10,7 @@ core: fam.2.2, fam.3.2, dis.2.7
 support: dis.2.5, fam.2.5, dis.2.8, dis.2.1, exp.1.1, chg.1.1
 themes: fam.t.cooperation
 criteria: justice, society
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1368.html
 document: Cases/Family/Ashbury & Merrick [2026] FedCFamC2F 1368 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Ashbury & Merrick [2026] FedCFamC2F 1368 - Case Summary.pdf
 related: 

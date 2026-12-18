@@ -10,6 +10,7 @@ core: fam.3.2, fam.3.4, fam.1.5
 support: fam.2.2, fam.2.4, fam.2.5, fam.2.6, inv.4.1, dis.2.8
 themes: fam.t.effectiveness, fam.t.cooperation, fam.t.reform
 criteria: justice, responsiveness, resource, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/628.html
 document: Cases/Family/Robustelli & Dustin (No 3) [2026] FedCFamC1F 628 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Robustelli & Dustin (No 3) [2026] FedCFamC1F 628 - Case Summary.pdf
 related: family-law-act-1975, family-law-amendment-act-2023, care-and-protection-of-children-evidence-sheet

@@ -10,6 +10,7 @@ core: fam.3.4, fam.3.2, fam.1.2
 support: fam.1.1, fam.1.5, fam.2.4, fam.2.5, hr.2.7, hr.3.1, shel.3.3, inv.1.6, inv.5.1, inv.5.2, inv.6.3, inv.7.2
 themes: fam.t.effectiveness, fam.t.compliance, fam.t.cooperation, hr.t.compliance, hr.t.effectiveness
 criteria: responsiveness, accessibility, enforceability, rights, resource, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/598.html
 document: Cases/Family/DFFH & Haraldson [2026] FedCFamC1F 598 - Case Summary.pdf
 related: care-and-protection-of-children-evidence-sheet, croc-1989, family-law-act-1975, kegler-mansons-2026, kurbonova-hennigsen-2026, deng-2026
 added: 2026-10-22

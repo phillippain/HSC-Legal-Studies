@@ -10,6 +10,7 @@ core: fam.1.5, fam.3.2, fam.2.2
 support: fam.1.1, fam.1.2, fam.2.4, fam.2.5, hr.2.7, hr.3.1, inv.6.2, inv.6.3, inv.7.2, dis.3.2
 themes: fam.t.effectiveness, fam.t.cooperation, fam.t.values, hr.t.sovereignty
 criteria: rights, enforceability, responsiveness, accessibility, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/613.html
 document: Cases/Family/Shung & Khun [2026] FedCFamC1F 613 - Case Summary.pdf
 related: kurbonova-hennigsen-2026, croc-1989, billings-clowes-no2-2026, seaton-fogarty-2018, family-law-act-1975, deng-2026
 added: 2026-10-22

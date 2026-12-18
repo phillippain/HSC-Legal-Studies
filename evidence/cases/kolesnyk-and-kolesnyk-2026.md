@@ -10,6 +10,7 @@ core: fam.2.5, fam.2.2, dis.2.5
 support: dis.2.6, inv.1.6, fam.2.4, inv.4.3
 themes: fam.t.effectiveness
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1A/2026/223.html
 document: Cases/Family/Kolesnyk & Kolesnyk [2026] FedCFamC1A 223 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Kolesnyk & Kolesnyk [2026] FedCFamC1A 223 - Case Summary.pdf
 related: 

@@ -10,6 +10,7 @@ core: crime.4.2, crime.4.3
 support: crime.4.5, crime.4.1, crime.6.1, dis.1.7, dis.1.5
 themes: crime.t.discretion, crime.t.balance, crime.t.effectiveness
 criteria: justice, society
+source: https://www.caselaw.nsw.gov.au/decision/1a1cd892ed8e961d5edbb6ab
 document: Cases/Crime/Kinnaird v R [2026] NSWCCA 192 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Kinnaird v R [2026] NSWCCA 192 - Case Summary.pdf
 related: crimes-sentencing-procedure-act-1999, markarian-v-the-queen-2005

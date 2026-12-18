@@ -10,6 +10,7 @@ core: crime.4.8
 support: crime.3.1, crime.3.6, crime.3.7, crime.1.5, crime.4.2
 themes: crime.t.balance
 criteria: justice, society
+source: https://www.caselaw.nsw.gov.au/decision/1a22958f6099e345fdde774d
 document: Cases/Crime/State of New South Wales v Costellia-Kamm (Preliminary) [2026] NSWSC 1563 - Case Summary.pdf
 related: 
 added: 2026-12-03

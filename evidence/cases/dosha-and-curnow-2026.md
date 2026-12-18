@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.4, dis.2.7
 support: dis.2.8, exp.1.1, dis.2.5, fam.2.5, hr.2.7, inv.3.2
 themes: fam.t.effectiveness, dis.t.justice
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1337.html
 document: Cases/Family/Dosha & Curnow [2026] FedCFamC2F 1337 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Dosha & Curnow [2026] FedCFamC2F 1337 - Case Summary.pdf
 related: 

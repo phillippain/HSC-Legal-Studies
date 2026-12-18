@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.5, dis.2.1
 support: fam.3.2, dis.2.7, dis.2.8, exp.1.1, fam.1.5
 themes: fam.t.effectiveness
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/703.html
 document: Cases/Family/Semmler & Levron [2026] FedCFamC1F 703 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Semmler & Levron [2026] FedCFamC1F 703 - Case Summary.pdf
 related: 

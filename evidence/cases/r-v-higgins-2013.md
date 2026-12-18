@@ -10,6 +10,7 @@ core: crime.3.6
 support: crime.3.7, crime.4.5, crime.3.1, crime.2.2, inv.1.4, dis.1.4, dis.1.5
 themes: crime.t.balance, crime.t.effectiveness, crime.t.moral
 criteria: rights, ruleoflaw, justice, enforceability
+source: https://www.caselaw.nsw.gov.au/decision/54a63ed33004de94513dc151
 document: Crime/Criminal Trial Process/3c. Legal representation & Standard and burden of Proof.docx
 related: legal-representation-and-legal-aid, use-of-evidence-and-witnesses
 added: 2026-09-19

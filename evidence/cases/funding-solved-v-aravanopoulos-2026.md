@@ -10,6 +10,7 @@ core: dis.2.3, dis.2.8
 support: dis.2.7, dis.2.4, inv.1.4, inv.3.2
 themes: dis.t.justice, dis.t.values
 criteria: justice
+source: https://www.caselaw.nsw.gov.au/decision/1a1cdcc61b68388838ed69df
 document11: Cases/Year 11/Year 11 - Funding Solved Pty Ltd v Aravanopoulos [2026] NSWSC 1440 - Case Summary.pdf
 related: national-consumer-credit-protection-act-2009
 added: 2026-11-16

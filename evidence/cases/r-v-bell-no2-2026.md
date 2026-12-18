@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.2
 support: crime.4.1, crime.4.6, crime.4.8, dis.1.7
 themes: crime.t.discretion, crime.t.moral
 criteria: justice, society
+source: https://www.caselaw.nsw.gov.au/decision/1a1e2e947db251a95effda98
 document: Cases/Crime/R v Bell (No 2) [2026] NSWSC 1467 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Bell (No 2) [2026] NSWSC 1467 - Case Summary.pdf
 related: r-v-bell-2026, bugmy-v-the-queen-2013, crimes-sentencing-procedure-act-1999

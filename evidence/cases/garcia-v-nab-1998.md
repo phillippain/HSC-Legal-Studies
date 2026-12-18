@@ -12,7 +12,7 @@ themes: shel.t.values, shel.t.reform, shel.t.effectiveness, dis.t.justice, dis.t
 criteria: rights, justice, society
 document: Cases/Shelter/Garcia v NAB [1998] HCA 48 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Garcia v NAB [1998] HCA 48 - Case Summary.pdf
-source: https://www.hcourt.gov.au/
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1998/48.html
 related: amadio-1983, khoshaba-2006, shelter-dispute-resolution-map
 added: 2026-10-23
 updated_at: 2026-10-24 13:21

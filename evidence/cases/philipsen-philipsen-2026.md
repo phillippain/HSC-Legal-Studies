@@ -10,6 +10,7 @@ core: fam.1.3, fam.2.3
 support: fam.2.1, fam.1.2, dis.2.5
 themes: fam.t.values
 criteria: justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1517.html
 document: Cases/Family/Philipsen & Philipsen [2026] FedCFamC2F 1517 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Philipsen & Philipsen [2026] FedCFamC2F 1517 - Case Summary.pdf
 related: marriage-act-1961, family-law-act-1975

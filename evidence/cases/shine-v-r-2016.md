@@ -10,6 +10,7 @@ core: crime.3.4
 support: crime.3.8, crime.4.1, crime.4.3, crime.4.5, crime.2.6, inv.1.4
 themes: crime.t.discretion, crime.t.balance, crime.t.effectiveness
 criteria: resource, rights, justice, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/579a94ade4b058596cb9de98
 document: Cases/Crime/Shine v R [2016] NSWCCA 149 - Case Summary.pdf
 related: crimes-sentencing-procedure-act-1999, mhcifpa-2020-s14, early-appropriate-guilty-plea-reforms-2018, r-v-billings-2026
 added: 2026-09-19

@@ -10,6 +10,7 @@ core: chg.5.2, chg.5.4
 support: inv.3.1, inv.3.2, inv.5.4, inv.2.1, inv.2.2, chg.3
 themes: chg.t.values, chg.t.justice
 criteria: responsiveness, rights, justice, ruleoflaw
+source: https://aiatsis.gov.au/ntpd-resource/742
 related: native-title-act-1993, wik-1996
 added: 2026-09-19
 document11: Cases/Year 11/Year 11 - Mabo v Queensland (No 2) [1992] HCA 23 - Case Summary.pdf

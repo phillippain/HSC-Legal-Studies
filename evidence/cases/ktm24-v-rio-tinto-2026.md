@@ -10,6 +10,7 @@ core: hr.2.9, hr.2.11, hr.3.1
 support: hr.2.4, hr.2.7, dis.2.5, chg.2.3, chg.1.6, inv.7.2, inv.7.3
 themes: hr.t.effectiveness, hr.t.compliance, hr.t.reform
 criteria: enforceability, accessibility, rights, justice
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1579
 document: Cases/Human Rights/KTM24 v Rio Tinto Limited (Strike Out) [2026] FCA 1579 - Evidence Summary.pdf
 related: australian-human-rights-commission-act-1986, ahrc-balancing-act-2026, commonwealth-discrimination-acts-housing, cordle-v-brooks-2026
 added: 2026-10-24

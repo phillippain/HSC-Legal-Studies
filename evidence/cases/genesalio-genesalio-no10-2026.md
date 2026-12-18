@@ -10,6 +10,7 @@ core: fam.2.3, fam.2.5
 support: inv.4.1, dis.2.7
 themes: fam.t.effectiveness, fam.t.compliance
 criteria: enforceability, justice, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/682.html
 document: Cases/Family/Genesalio & Genesalio (No 10) [2026] FedCFamC1F 682 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Genesalio & Genesalio (No 10) [2026] FedCFamC1F 682 - Case Summary.pdf
 related: family-law-act-1975

@@ -10,6 +10,7 @@ core: fam.2.5, fam.2.2
 support: fam.3.2, fam.2.4
 themes: fam.t.effectiveness
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1A/2026/215.html
 document: Cases/Family/Clawfer [2026] FedCFamC1A 215 - Case Summary.pdf
 related: family-law-act-1975
 added: 2026-12-01

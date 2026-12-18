@@ -10,6 +10,7 @@ core: fam.1.3
 support: fam.2.1, inv.3.3, inv.1.3
 themes: fam.t.values
 criteria: justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/699.html
 document: Cases/Family/Parashara & Dipaka [2026] FedCFamC1F 699 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Parashara & Dipaka [2026] FedCFamC1F 699 - Case Summary.pdf
 related: marriage-act-1961

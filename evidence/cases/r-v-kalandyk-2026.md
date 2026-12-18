@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.2
 support: crime.4.1, crime.4.6, crime.1.8, dis.1.7
 themes: crime.t.discretion, crime.t.balance
 criteria: justice, society
+source: https://www.caselaw.nsw.gov.au/decision/1a2066cf12a8665e656a82b7
 document: Cases/Crime/R v Kalandyk [2026] NSWDC 422 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Kalandyk [2026] NSWDC 422 - Case Summary.pdf
 related: crimes-sentencing-procedure-act-1999

@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.4, fam.3.2
 support: fam.2.5, fam.3.4, fam.1.5, hr.2.4, dis.1.8, dis.2.8, crime.3.3, crime.3.7, dis.1.6
 themes: fam.t.effectiveness, fam.t.cooperation, fam.t.compliance, hr.t.compliance
 criteria: enforceability, accessibility, rights, resource, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1367.html
 document: Cases/Family/Billings and Clowes (No 2) 2026 FedCFamC2F 1367 - Case Summary.pdf
 added: 2026-09-19
 updated_at: 2026-10-24 21:54

@@ -10,6 +10,7 @@ core: dis.3.4, inv.4.1
 support: dis.3.8, exp.5.3
 themes: dis.t.justice
 criteria: justice
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1803
 document11: Cases/Year 11/Year 11 - DJF18 v Minister for Immigration and Multicultural Affairs [2026] FCA 1803 - Case Summary.pdf
 related: dji20-v-minister-2026
 added: 2026-11-30

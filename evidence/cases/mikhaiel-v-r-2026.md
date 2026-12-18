@@ -10,6 +10,7 @@ core: crime.3.7, crime.4.5
 support: crime.3.9, crime.3.6, crime.3.2, dis.1.5, dis.1.6, dis.1.8
 themes: crime.t.balance, crime.t.effectiveness
 criteria: justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/1a1bdb5e0d7462005db0d58f
 document: Cases/Crime/Mikhaiel v R [2026] NSWCCA 186 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Mikhaiel v R [2026] NSWCCA 186 - Case Summary.pdf
 related: evidence-act-1995, evidence-amendment-tendency-coincidence-2020, use-of-evidence-and-witnesses

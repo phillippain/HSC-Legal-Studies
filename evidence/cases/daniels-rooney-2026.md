@@ -10,6 +10,7 @@ core: fam.3.3, fam.3.1
 support: fam.2.3, fam.1.4, fam.2.5, chg.1.3, chg.6.1, chg.6
 themes: fam.t.values, fam.t.reform, chg.t.values
 criteria: responsiveness, rights, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/896.html
 document: Jade Cases/Raw Cases/Daniels & Rooney [2026] FedCFamC2F 896.rtf
 added: 2026-09-19
 updated_at: 2026-10-24 10:51

@@ -10,6 +10,7 @@ core: crime.4.8
 support: crime.4.2, crime.4.6, dis.1.7, inv.1.7
 themes: crime.t.balance, crime.t.moral
 criteria: justice, rights, society
+source: https://www.caselaw.nsw.gov.au/decision/1a1e6a4a024b59c49bac30b1
 document: Cases/Crime/State of New South Wales v Warren (Preliminary) [2026] NSWSC 1471 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - State of New South Wales v Warren (Preliminary) [2026] NSWSC 1471 - Case Summary.pdf
 related: crimes-high-risk-offenders-act-2006, mckenna-high-risk-offender-supervision-2026

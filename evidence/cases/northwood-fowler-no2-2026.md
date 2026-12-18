@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.4
 support: fam.2.5, fam.3.2, dis.2.5, dis.2.4
 themes: fam.t.effectiveness, fam.t.cooperation
 criteria: rights, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1198.html
 document: Cases/Family/Northwood & Fowler (No 2) [2026] FedCFamC2F 1198 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Northwood & Fowler (No 2) [2026] FedCFamC2F 1198 - Case Summary.pdf
 related: ashdown-markin-no3-2026, family-law-act-1975

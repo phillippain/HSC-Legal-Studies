@@ -10,6 +10,7 @@ core: crime.4.8
 support: crime.4.2
 themes: crime.t.balance
 criteria: society, justice
+source: https://www.caselaw.nsw.gov.au/decision/1a23909196619caef8b28993
 document: Cases/Crime/State of New South Wales v Doherty (Preliminary) [2026] NSWSC 1584 - Case Summary.pdf
 related: 
 added: 2026-12-04

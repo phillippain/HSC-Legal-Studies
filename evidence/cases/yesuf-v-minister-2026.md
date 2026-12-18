@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1, inv.1.6
 support: dis.3.2, dis.3.8, inv.1.7, inv.4.1, inv.4.5
 themes: dis.t.justice
 criteria: justice, ruleoflaw
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/2026/52.html
 document11: Cases/Year 11/Year 11 - Yesuf v Minister for Home Affairs [2026] HCA 52 - Case Summary.pdf
 related: 
 added: 2026-12-11

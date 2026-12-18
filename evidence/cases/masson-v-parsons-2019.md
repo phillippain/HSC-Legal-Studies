@@ -10,7 +10,7 @@ core: fam.3.3, fam.1.5
 support: fam.1.1, fam.1.4, fam.2.2, fam.3.1, fam.3.2, fam.1.2, inv.4.1, inv.5.1, inv.5.2, inv.5.4, inv.1.5, dis.1.8, dis.2.8
 themes: fam.t.values, fam.t.reform, fam.t.effectiveness, inv.t.justice, inv.t.values
 criteria: accessibility, enforceability, responsiveness, rights, justice
-source: https://www.hcourt.gov.au/
+source: https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/masson-v-parsons
 related: surrogacy-birth-technology-evidence-file, international-surrogacy-parentage-declarations, farnell-chanbua-2016, family-law-act-1975, sha-cham-2017
 added: 2026-10-23
 updated_at: 2026-10-24 10:51

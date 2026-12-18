@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.4
 support: fam.3.2, fam.2.5, exp.1.1, exp.2.1
 themes: fam.t.effectiveness, fam.t.values
 criteria: rights, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1236.html
 document: Cases/Family/Rankin & Sampat [2026] FedCFamC2F 1236 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Rankin & Sampat [2026] FedCFamC2F 1236 - Case Summary.pdf
 related: rankin-sampat-no2-2026, family-law-act-1975

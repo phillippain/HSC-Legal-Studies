@@ -10,6 +10,7 @@ core: fam.1.5
 support: fam.2.3, fam.2.5, dis.3.4, dis.3.5, dis.3.6, inv.1.3, dis.3.1
 themes: fam.t.compliance, fam.t.effectiveness, dis.t.effectiveness, dis.t.justice
 criteria: enforceability, accessibility, ruleoflaw, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/1945.html
 document: Cases/Family/Glancey and Glancey 2026 ARTA 1945 - Case Summary.pdf
 related: devine-kitson-2026, palgrave-blackwall-2026
 added: 2026-09-19

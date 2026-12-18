@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1
 support: inv.1.6, inv.1.4, dis.3.8, exp.5.3
 themes: dis.t.justice
 criteria: ruleoflaw, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2G/2026/2351.html
 document11: Cases/Year 11/Year 11 - DGW19 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2351 - Case Summary.pdf
 related: 
 added: 2026-12-03

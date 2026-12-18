@@ -10,6 +10,7 @@ core: crime.3.8, crime.4.5
 support: crime.1.2, crime.1.1, fam.2.4, chg.1.3, chg.3.3, inv.3.2
 themes: crime.t.reform, crime.t.balance
 criteria: justice, responsiveness, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a1a9fe04c038272cfb724d7
 document: Cases/Crime/R v Xerri (a pseudonym) [2026] NSWCCA 183 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Xerri (a pseudonym) [2026] NSWCCA 183 - Case Summary.pdf
 related: crimes-act-homicide-defences, zecevic-v-dpp-1987, crimes-domestic-personal-violence-act-2007, crimes-appeal-and-review-act-2001

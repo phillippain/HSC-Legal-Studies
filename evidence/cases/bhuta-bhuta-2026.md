@@ -10,6 +10,7 @@ core: fam.2.1, fam.2.5
 support: dis.2.5, inv.1.6, inv.4.1, dis.2.7, inv.1.4, chg.1.1, chg.1.3
 themes: fam.t.effectiveness, fam.t.values, fam.t.compliance, dis.t.effectiveness
 criteria: accessibility, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1265.html
 document: Cases/Family/Bhuta & Bhuta [2026] FedCFamC2F 1265 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Bhuta & Bhuta [2026] FedCFamC2F 1265 - Case Summary.pdf
 related: family-law-act-1975

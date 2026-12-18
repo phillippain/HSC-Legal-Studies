@@ -10,6 +10,7 @@ core: crime.3.8, crime.1.2
 support: crime.3.6, crime.4.4, crime.4.6, crime.3.9, fam.2.4, dis.1.2, dis.1.4
 themes: crime.t.moral, crime.t.balance
 criteria: justice, rights, society
+source: https://www.caselaw.nsw.gov.au/decision/1a1a3fb557b8bbd88616389e
 document: Cases/Crime/R v Sharma [2026] NSWDC 402 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Sharma [2026] NSWDC 402 - Case Summary.pdf
 related: crimes-act-homicide-defences, crimes-domestic-personal-violence-act-2007, lamarre-condon-murder-trial-2026

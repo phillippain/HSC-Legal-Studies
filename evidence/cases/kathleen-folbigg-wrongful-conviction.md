@@ -10,7 +10,7 @@ core: crime.3.9, crime.4.5
 support: crime.3.6, crime.3.7, crime.4.8, hr.2.10, inv.1.7, dis.1.6, dis.1.4, dis.3.8
 themes: crime.t.effectiveness, crime.t.reform, crime.t.moral
 criteria: justice, rights, responsiveness, ruleoflaw
-source: https://www.ruleoflaw.org.au/case-note-kathleen-folbigg
+source: https://www.caselaw.nsw.gov.au/decision/549fbb593004262463b9e6de
 added: 2026-10-20
 updated_at: 2026-10-24 21:54
 ---

@@ -10,6 +10,7 @@ core: fam.2.4, fam.2.2, exp.2.1, exp.1.1
 support: fam.2.5, fam.3.2, inv.3.3, inv.1.6, dis.2.5, inv.4.1
 themes: fam.t.cooperation, fam.t.effectiveness, exp.t.justice
 criteria: rights, enforceability, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/656.html
 document: Cases/Family/Gearalt and Gearalt [2026] FedCFamC1F 656 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Gearalt and Gearalt [2026] FedCFamC1F 656 - Case Summary.pdf
 added: 2026-10-29

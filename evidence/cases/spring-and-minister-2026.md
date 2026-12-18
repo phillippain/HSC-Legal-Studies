@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1
 support: dis.3.2, dis.3.8, crime.1.3
 themes: dis.t.justice, dis.t.values
 criteria: justice, society
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2743.html
 document11: Cases/Year 11/Year 11 - Spring and Minister for Immigration and Citizenship [2026] ARTA 2743 - Case Summary.pdf
 related: parsons-v-assistant-minister-2026, belmont-v-assistant-minister-2026
 added: 2026-11-16

@@ -10,6 +10,7 @@ core: hr.2.9, hr.2.4
 support: hr.2.11, hr.2.7, hr.3.1, dis.2.5, dis.3.4, dis.3.5, dis.3.6, dis.1.5, inv.7.2, inv.7.3
 themes: hr.t.compliance, hr.t.effectiveness, dis.t.justice, dis.t.effectiveness
 criteria: accessibility, enforceability, rights, justice
+source: https://www.caselaw.nsw.gov.au/decision/19fdac81fb424b2de07b83cd
 document: Jade Cases/Raw Cases/Fowler v Forestville RSL Club Ltd - NSW Caselaw.pdf
 related: haji-zadeh-v-woolworths-2026, jones-v-commissioner-of-police-2026, shelter-discrimination-evidence-sheet
 added: 2026-09-19

@@ -10,6 +10,7 @@ core: fam.2.2, dis.2.5, dis.2.8
 support: fam.2.5, inv.7.1, dis.2.1, dis.2.7, inv.1.4, exp.1.1
 themes: fam.t.cooperation
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/775.html
 document: Cases/Family/Zenta & Zenta [2026] FedCFamC2F 775 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Zenta & Zenta [2026] FedCFamC2F 775 - Case Summary.pdf
 related: 

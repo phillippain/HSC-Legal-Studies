@@ -10,6 +10,7 @@ core: crime.4.3, crime.1.2, hr.3.1
 support: crime.1.1, crime.1.5, crime.2.3, crime.2.6, crime.3.6, crime.3.9, crime.4.1, crime.4.2, crime.4.8, crime.6.1, crime.6.2, hr.2.7, hr.2.9, chg.1, dis.1.2, dis.1.1, dis.1.3, dis.1.4, dis.1.6, dis.1.7
 themes: crime.t.discretion, crime.t.balance, crime.t.reform, crime.t.moral, crime.t.effectiveness, hr.t.sovereignty
 criteria: rights, justice, ruleoflaw, enforceability, responsiveness, society
+source: https://www.caselaw.nsw.gov.au/decision/549fceae3004262463bd87fc
 document: Cases/Crime/R v Lodhi [2006] NSWSC 691 - Case Summary.pdf
 related: role-of-juries, crimes-sentencing-procedure-act-1999, international-crime-evidence-summary-2026
 added: 2026-10-13

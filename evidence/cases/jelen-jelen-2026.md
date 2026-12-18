@@ -10,6 +10,7 @@ core: fam.2.3, dis.2.5
 support: fam.2.1, fam.2.5, fam.3.2, fam.2.4, shel.1.1, shel.3.1, dis.2.8
 themes: fam.t.compliance, fam.t.effectiveness, fam.t.reform, fam.t.values, dis.t.effectiveness
 criteria: enforceability, justice, resource, accessibility
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/532.html
 document: Cases/Family/Jelen & Jelen [2026] FedCFamC1F 532 - Case Summary.pdf
 related: family-law-act-1975, vacek-novosel-no7-2026, tanvil-batta-2026
 added: 2026-09-24

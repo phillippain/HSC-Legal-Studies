@@ -10,6 +10,7 @@ core: fam.1.6, fam.3.2
 support: fam.1.5, fam.1.2, fam.1.4, inv.4.1, inv.5.2
 themes: fam.t.values, fam.t.cooperation
 criteria: rights, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/664.html
 document: Cases/Family/Ysmaiylova & Sedlakova [2026] FedCFamC1F 664 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Ysmaiylova & Sedlakova [2026] FedCFamC1F 664 - Case Summary.pdf
 related: adoption-of-bellini-2026, adoption-of-amb-and-jje-2018, family-law-act-1975

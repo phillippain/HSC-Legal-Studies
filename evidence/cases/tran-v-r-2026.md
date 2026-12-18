@@ -10,6 +10,7 @@ core: crime.2.5
 support: crime.4.5, crime.6.1, crime.3.6, crime.2.4, dis.1.5, dis.1.4
 themes: crime.t.balance, crime.t.discretion, crime.t.compliance
 criteria: rights, justice, enforceability
+source: https://www.caselaw.nsw.gov.au/decision/1a1c4129eb22796e6b7b7920
 document: Cases/Crime/Tran v R [2026] NSWCCA 187 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Tran v R [2026] NSWCCA 187 - Case Summary.pdf
 related: bail-act-2013, statement-on-bail-chief-justice-2025, criminal-code-cth-transnational-offences, tran-v-r-appeal-2026

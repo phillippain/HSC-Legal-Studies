@@ -10,6 +10,7 @@ core: fam.2.3, fam.2.5, dis.2.7
 support: dis.2.8, inv.1.4, inv.4.1, inv.3.3, inv.3.2
 themes: fam.t.compliance, fam.t.effectiveness, dis.t.justice
 criteria: resource, enforceability, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/643.html
 document: Cases/Family/Pratley and Pratley (No 10) [2026] FedCFamC1F 643 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Pratley and Pratley (No 10) [2026] FedCFamC1F 643 - Case Summary.pdf
 related: pratley-pratley-no9-2026

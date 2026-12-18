@@ -10,6 +10,7 @@ core: inv.4.3, dis.2.6
 support: dis.2.5, inv.1.6, crime.3.7, crime.3.3, crime.3.2, dis.1.6, dis.1.5
 themes: inv.t.justice, dis.t.justice
 criteria: rights, justice, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a1607cffe75d992ff69dee8
 document: Cases/Year 11/McCall v SMRT Log Pty Ltd (Privilege) [2026] NSWSC 1308 - Evidence Summary.pdf
 related: evidence-act-1995, the-adversary-system-and-court-jurisdiction, civil-procedure-act-2005, use-of-evidence-and-witnesses
 added: 2026-10-24

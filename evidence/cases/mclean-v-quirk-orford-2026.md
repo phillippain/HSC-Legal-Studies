@@ -10,6 +10,7 @@ core: dis.2.3, dis.2.7
 support: dis.2.2, dis.2.4, dis.2.5, dis.2.8
 themes: dis.t.justice
 criteria: justice, accessibility
+source: https://www.caselaw.nsw.gov.au/decision/1a1d350f2dff28eedb214bd2
 document11: Cases/Year 11/Year 11 - McLean v Quirk-Orford [2026] NSWCATCD 138 - Case Summary.pdf
 related: home-building-act-1989, singh-v-tian-hock-development-2026, ncat-act-2013
 added: 2026-11-16

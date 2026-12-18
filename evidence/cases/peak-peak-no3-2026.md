@@ -11,7 +11,7 @@ support: fam.2.1, fam.1.5, dis.2.5, dis.2.7, dis.1.8, inv.4.1, inv.1.4
 themes: fam.t.compliance, fam.t.effectiveness, fam.t.cooperation
 criteria: enforceability, responsiveness, resource, accessibility, justice
 document: Jade Cases/Raw Cases/Peak & Peak (No 3) [2026] FedCFamC1F 553.rtf
-source: https://www.fedcfamcourt.gov.au/
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/553.html
 related: pratley-pratley-no9-2026, harlow-harlow-no3-2026, duffy-duffy-2026, silberman-figgins-2026, family-law-act-1975
 added: 2026-10-24
 updated_at: 2026-10-24 09:48

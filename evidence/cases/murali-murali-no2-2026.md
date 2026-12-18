@@ -10,6 +10,7 @@ core: fam.2.4, fam.1.5, fam.3.2
 support: fam.2.2, fam.2.5, fam.3.4, crime.3.6, crime.3.7, hr.3.1, inv.1.6, dis.1.5, dis.2.5, dis.1.4
 themes: fam.t.effectiveness, fam.t.compliance, fam.t.values, fam.t.cooperation
 criteria: rights, enforceability, justice, responsiveness, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/604.html
 document: Cases/Family/Murali & Murali (No 2) [2026] FedCFamC1F 604 - Case Summary.pdf
 related: kegler-mansons-2026, selley-dorner-2026, billings-clowes-no2-2026, morse-duarte-2017, family-law-act-1975, care-and-protection-of-children-evidence-sheet
 added: 2026-10-22

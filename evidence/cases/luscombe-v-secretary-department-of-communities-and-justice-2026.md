@@ -10,6 +10,7 @@ core: dis.2.5, dis.2.4, dis.2.8
 support: dis.2.7, inv.1.4, inv.7.3, inv.1.6
 themes: dis.t.justice, dis.t.effectiveness
 criteria: justice, accessibility
+source: https://www.caselaw.nsw.gov.au/decision/1a276e338295b40f05d1bd73
 document11: Cases/Year 11/Year 11 - Luscombe v Secretary, Department of Communities and Justice [2026] NSWCATAD 384 - Case Summary.pdf
 related: 
 added: 2026-12-17

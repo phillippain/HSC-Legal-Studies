@@ -10,6 +10,7 @@ core: fam.1.5, dis.2.7, inv.1.4
 support: dis.2.5, dis.2.4, dis.2.8, dis.3.2, inv.4.1, chg.1.5
 themes: fam.t.compliance
 criteria: justice, enforceability
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1312.html
 document: Cases/Family/Bishop & Renkin [2026] FedCFamC2F 1312 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Bishop & Renkin [2026] FedCFamC2F 1312 - Case Summary.pdf
 related: 

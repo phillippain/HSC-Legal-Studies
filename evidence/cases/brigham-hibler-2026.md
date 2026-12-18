@@ -10,6 +10,7 @@ core: fam.1.5, fam.2.5
 support: fam.2.2, fam.1.2, shel.3.1, dis.2.3
 themes: fam.t.compliance, fam.t.effectiveness, fam.t.cooperation
 criteria: accessibility, resource, enforceability, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2053.html
 document: Cases/Family/Brigham and Hibler [2026] ARTA 2053 - Case Summary.pdf
 related: three-child-support-reviews-2026, swynnerton-swynnerton-2026, fernley-masson-2026
 added: 2026-09-22

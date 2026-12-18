@@ -10,6 +10,7 @@ core: crime.3.9, crime.4.5
 support: crime.3.7, crime.3.6, crime.1.5, dis.1.6, dis.1.4
 themes: crime.t.balance, crime.t.moral
 criteria: justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/1a1cd23f99e5030d7d9152d5
 document: Cases/Crime/Givens v R [2026] NSWCCA 191 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Givens v R [2026] NSWCCA 191 - Case Summary.pdf
 related: grooming-tactics-victim-myths-2026, conversation-2026-rape-myths, role-of-juries

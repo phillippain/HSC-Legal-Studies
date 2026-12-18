@@ -11,7 +11,7 @@ support: shel.2.5, shel.2.6, shel.3.1, dis.2.2, inv.3.3
 themes: shel.t.reform, shel.t.compliance, shel.t.values, dis.t.justice, dis.t.effectiveness
 criteria: enforceability, rights, justice
 document: Cases/Shelter/Jobema v Zhu [2016] NSWSC 3 - Case Summary.pdf
-source: https://www.caselaw.nsw.gov.au/
+source: https://www.caselaw.nsw.gov.au/decision/569d7b89e4b05f2c4f04aa1a
 related: conveyancing-act-1919, garcia-v-nab-1998, brookfield-multiplex-2014
 added: 2026-10-23
 updated_at: 2026-10-24 10:52

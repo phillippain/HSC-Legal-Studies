@@ -10,6 +10,7 @@ core: fam.3.2, fam.3.4, fam.2.4, dis.2.5
 support: fam.1.5, fam.2.2, fam.2.5, hr.3.1, shel.3.3, exp.1.3, exp.1.1, inv.1.6
 themes: fam.t.compliance, fam.t.effectiveness, fam.t.reform, fam.t.values, dis.t.justice
 criteria: rights, responsiveness, enforceability, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/593.html
 document: Cases/Family/Kawakami & Urbonaite [2026] FedCFamC1F 593 - Case Summary.pdf
 related: croc-1989, family-law-amendment-act-2023, gizela-elmas-2026
 added: 2026-09-24

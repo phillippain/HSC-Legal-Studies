@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.1, dis.1.7
 support: dis.1.8, dis.1.5, crime.3.4, crime.1.5, inv.5.2, crime.2.3
 themes: crime.t.discretion, crime.t.balance
 criteria: justice, society
+source: https://www.caselaw.nsw.gov.au/decision/1a27dc7cd20f741a925ecfa6
 document: Cases/Crime/R v Hachem; R v Misa [2026] NSWDC 475 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Hachem; R v Misa [2026] NSWDC 475 - Case Summary.pdf
 related: 

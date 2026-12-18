@@ -10,6 +10,7 @@ core: dis.3.4, inv.4.1, exp.5.3
 support: dis.3.8, inv.1.4, inv.4.3, exp.4.2, exp.5.1, exp.6.2
 themes: dis.t.justice
 criteria: justice, accessibility
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1755
 document11: Cases/Year 11/Year 11 - DJI20 v Minister for Immigration and Citizenship [2026] FCA 1755 - Case Summary.pdf
 related: rani-v-minister-2026
 added: 2026-11-20

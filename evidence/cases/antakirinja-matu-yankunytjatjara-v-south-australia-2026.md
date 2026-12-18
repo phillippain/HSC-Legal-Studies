@@ -10,6 +10,7 @@ core: chg.5.2, chg.5.5
 support: chg.5.4, chg.2.3, chg.3.3, chg.4.2, inv.2.3, inv.1.6, inv.4.1, inv.3.2, dis.3.4
 themes: chg.t.justice, chg.t.effectiveness
 criteria: justice, rights, accessibility, ruleoflaw
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1663
 document: Cases/Year 11/Year 11 - Antakirinja Matu-Yankunytjatjara Aboriginal Corporation RNTBC v State of South Australia [2026] FCA 1663 - Case Summary.pdf
 related: native-title-act-1993, mabo-no2-1992, wik-1996
 added: 2026-11-06

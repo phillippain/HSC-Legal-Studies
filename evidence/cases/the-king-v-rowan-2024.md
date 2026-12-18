@@ -10,6 +10,7 @@ core: crime.3.8, fam.2.4
 support: crime.3.6, crime.3.7, crime.1.8, crime.1.7, fam.3.4, chg.1, dis.1.4
 themes: crime.t.moral, crime.t.balance, crime.t.reform, fam.t.values
 criteria: justice, rights, responsiveness, society
+source: https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/king-v-anna-rowan-pseudonym
 document: Cases/Crime/The King v Rowan [2024] HCA 9 - Case Summary.pdf
 related: crimes-act-1900-s54d, zecevic-v-dpp-1987, woolmington-v-dpp-1935, smh-2026-fairleigh-coercive-control, bocsar-coercive-control-june-2026, defences-to-criminal-charges
 added: 2026-10-22

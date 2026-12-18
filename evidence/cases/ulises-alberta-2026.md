@@ -10,6 +10,7 @@ core: fam.2.4, fam.2.2
 support: fam.3.2, exp.1.1, exp.2.1, dis.2.8
 themes: fam.t.effectiveness, fam.t.values, exp.t.justice
 criteria: rights, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/673.html
 document: Cases/Family/Ulises & Alberta [2026] FedCFamC1F 673 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Ulises & Alberta [2026] FedCFamC1F 673 - Case Summary.pdf
 related: family-law-act-1975, coercive-control-nsw-full-explainer-2026

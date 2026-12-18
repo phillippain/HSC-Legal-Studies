@@ -10,6 +10,7 @@ core: dis.2.5
 support: fam.2.3, fam.2.5, inv.4.1
 themes: dis.t.effectiveness
 criteria: justice, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1A/2026/208.html
 document11: Cases/Year 11/Year 11 - Furnadjiev & B Pty Ltd [2026] FedCFamC1A 208 - Case Summary.pdf
 related: family-law-act-1975
 added: 2026-11-24

@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.3, fam.2.4, dis.2.5
 support: fam.2.5, fam.3.2, fam.3.4, fam.2.1, crime.1.8, crime.3.6, crime.3.7, dis.2.8, dis.1.4
 themes: fam.t.effectiveness, fam.t.compliance, fam.t.values, fam.t.reform, dis.t.values, dis.t.justice
 criteria: rights, enforceability, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/378.html
 document: Cases/Family/Ziskind_Greco_Case_Summary.pdf
 related: bergsma-hyde-2026, billings-clowes-no2-2026
 added: 2026-09-19

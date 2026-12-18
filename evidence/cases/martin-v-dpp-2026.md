@@ -10,6 +10,7 @@ core: crime.4.5, crime.3.6
 support: crime.3.1, crime.3.2, crime.3.3, crime.3.7, crime.1.6, inv.1.6, inv.4.1, dis.2.5
 themes: crime.t.balance, crime.t.effectiveness
 criteria: justice, rights, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a15616f94f4eb24e763385f
 document: Cases/Crime/Martin v DPP (NSW) [2026] NSWSC 1288 - Case Summary.pdf
 related: woolmington-v-dpp-1935, criminal-procedure-act-1986, evidence-act-1995, the-adversary-system-and-court-jurisdiction
 added: 2026-10-28

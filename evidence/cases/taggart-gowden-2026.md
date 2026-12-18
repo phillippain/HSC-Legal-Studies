@@ -11,7 +11,7 @@ support: fam.2.2, fam.1.4, fam.1.6, fam.3.2, fam.3.4, hr.2.9, dis.2.3, dis.2.5, 
 themes: fam.t.values, fam.t.effectiveness, fam.t.compliance, fam.t.cooperation
 criteria: enforceability, rights, responsiveness, accessibility, justice
 document: Cases/Family/Taggart & Gowden [2026] FedCFamC2F 673 (Summary).pdf
-source: https://www.fedcfamcourt.gov.au/
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/673.html
 related: surrogacy-act-2010-and-art-act-2007, masson-v-parsons-2019, international-surrogacy-parentage-declarations, abc-2025-commercial-surrogacy-prosecution-referral, qld-unrelated-twins-2026, nit-2024-family-is-culture, family-law-act-1975
 added: 2026-10-24
 updated_at: 2026-10-24 21:54

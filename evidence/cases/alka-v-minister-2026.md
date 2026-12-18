@@ -10,6 +10,7 @@ core: dis.3.4, inv.4.1
 support: inv.3.4, inv.1.6, dis.3.8
 themes: dis.t.justice, dis.t.values
 criteria: justice, ruleoflaw
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1751
 document11: Cases/Year 11/Year 11 - Alka v Minister for Immigration and Citizenship [2026] FCA 1751 - Case Summary.pdf
 related: 
 added: 2026-11-21

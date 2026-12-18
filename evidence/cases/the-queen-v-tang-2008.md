@@ -10,6 +10,7 @@ core: crime.6.1, inv.6.3, dis.1.1
 support: crime.6.2, crime.1.5, crime.1.2, hr.2.7, hr.3.1, inv.7.2, inv.3.3, dis.1.3, dis.1.2
 themes: crime.t.moral, crime.t.effectiveness, crime.t.reform, inv.t.justice
 criteria: justice, rights, enforceability
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/2008/39.html
 document: Cases/Crime/The Queen v Tang [2008] HCA 39 - Case Summary.pdf
 related: criminal-code-cth-transnational-offences, untoc-and-cybercrime-convention
 added: 2026-10-23

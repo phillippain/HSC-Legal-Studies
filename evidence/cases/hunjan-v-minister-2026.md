@@ -10,6 +10,7 @@ core: dis.3.4
 support: inv.4.3, dis.3.8
 themes: dis.t.justice
 criteria: justice, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2G/2026/2281.html
 document11: Cases/Year 11/Year 11 - Hunjan v Minister for Immigration and Citizenship [2026] FedCFamC2G 2281 - Case Summary.pdf
 related: shaik-v-minister-no2-2026
 added: 2026-11-21

@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1
 support: inv.4.1, inv.1.7, dis.3.8
 themes: dis.t.justice, dis.t.values
 criteria: justice, ruleoflaw
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/full/2026/2026fcafc0153
 document11: Cases/Year 11/Year 11 - Fetelika v Assistant Minister for Immigration [2026] FCAFC 153 - Case Summary.pdf
 related: hung-v-minister-2026
 added: 2026-11-30

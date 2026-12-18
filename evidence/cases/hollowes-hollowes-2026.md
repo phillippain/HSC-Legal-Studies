@@ -10,6 +10,7 @@ core: fam.2.3, fam.2.4
 support: fam.2.5, dis.2.5, dis.2.7
 themes: fam.t.values, fam.t.effectiveness
 criteria: justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1410.html
 document: Cases/Family/Hollowes & Hollowes [2026] FedCFamC2F 1410 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Hollowes & Hollowes [2026] FedCFamC2F 1410 - Case Summary.pdf
 related: benzema-devi-2026, family-law-act-1975

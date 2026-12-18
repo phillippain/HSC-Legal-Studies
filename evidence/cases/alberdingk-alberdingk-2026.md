@@ -11,7 +11,7 @@ support: fam.2.4, fam.1.5, fam.2.5, fam.3.2, crime.2.3, exp.1.1, exp.2.3, dis.2.
 themes: fam.t.effectiveness, fam.t.values, fam.t.compliance, fam.t.cooperation
 criteria: rights, enforceability, responsiveness, accessibility, justice
 document: Family/Alberdingk_Family_CaseStudy.pdf
-source: https://www.fedcfamcourt.gov.au/
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/9.html
 related: cerinza-moreau-2026, hemswold-hemswold-2026, melzer-powles-no2-2026, morse-duarte-2017, escarro-kopp-2026, family-law-amendment-act-2023, schindeler-2019-supervised-contact-orders
 added: 2026-10-24
 updated_at: 2026-10-24 13:46

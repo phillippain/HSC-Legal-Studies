@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.4
 support: fam.1.5, fam.2.5, fam.3.2, crime.3.6, dis.2.4, dis.2.7, exp.1.1
 themes: fam.t.effectiveness, fam.t.values
 criteria: rights, justice, society
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/58.html
 document: Cases/Family/Daphne & Nirmal [2026] FedCFamC2F 58 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Daphne & Nirmal [2026] FedCFamC2F 58 - Case Summary.pdf
 related: family-law-act-1975, crimes-domestic-personal-violence-act-2007, family-law-amendment-act-2023

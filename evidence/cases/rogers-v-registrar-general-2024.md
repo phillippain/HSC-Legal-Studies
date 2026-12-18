@@ -11,7 +11,7 @@ support: shel.2.6, shel.1.1, shel.1.2, shel.3.3, inv.3.1, inv.3.2, dis.2.3, dis.
 themes: shel.t.values, shel.t.compliance, shel.t.effectiveness
 criteria: enforceability, justice, rights, society
 document: Shelter/Squatter’s rights case of the Gymea Bay fibro.pdf
-source: https://www.smh.com.au/national/nsw/how-squatter-s-rights-delivered-a-sydney-home-to-one-man-20240731-p5jxxh.html
+source: https://www.caselaw.nsw.gov.au/decision/18f7fa4bffd263033f3eccba
 related: willis-v-abraham-no2-2025, real-property-act-1900, shelter-what-it-means
 added: 2026-10-22
 updated_at: 2026-10-24 21:28

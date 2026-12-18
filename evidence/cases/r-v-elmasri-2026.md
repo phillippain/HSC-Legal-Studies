@@ -10,6 +10,7 @@ core: crime.4.3, dis.1.7, dis.1.8
 support: crime.4.1, crime.4.4, crime.4.8, dis.1.6, dis.1.2
 themes: crime.t.balance
 criteria: justice, society
+source: https://www.caselaw.nsw.gov.au/decision/1a25a033130ad83ce83f5f0f
 document: Cases/Crime/R v Elmasri [2026] NSWDC 452 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Elmasri [2026] NSWDC 452 - Case Summary.pdf
 related: 

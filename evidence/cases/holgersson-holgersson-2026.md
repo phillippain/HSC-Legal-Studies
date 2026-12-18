@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.4
 support: fam.2.5, inv.1.6
 themes: fam.t.effectiveness
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/704.html
 document: Cases/Family/Holgersson & Holgersson [2026] FedCFamC1F 704 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Holgersson & Holgersson [2026] FedCFamC1F 704 - Case Summary.pdf
 related: family-law-act-1975

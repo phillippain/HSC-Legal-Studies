@@ -10,6 +10,7 @@ core: hr.2.9, hr.2.4
 support: hr.2.11, hr.3.1, crime.2.1, crime.2.2, dis.3.2, dis.2.5, dis.3.4, dis.3.5, dis.3.6, dis.1.5, inv.7.2, inv.7.3
 themes: hr.t.compliance, hr.t.effectiveness, dis.t.justice, crime.t.discretion
 criteria: accessibility, enforceability, rights, responsiveness, justice
+source: https://www.caselaw.nsw.gov.au/decision/19fe8e66a725b2ac4a2be09b
 document: Jade Cases/Raw Cases/Jones v Commissioner of Police, NSW Police Force - NSW Caselaw.pdf
 related: fowler-v-forestville-rsl-2026, haji-zadeh-v-woolworths-2026, crpd-2006
 added: 2026-09-19

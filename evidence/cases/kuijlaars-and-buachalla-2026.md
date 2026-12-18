@@ -10,6 +10,7 @@ core: fam.1.4, inv.1.6, inv.4.1
 support: fam.2.5, dis.2.8, dis.2.5
 themes: fam.t.effectiveness
 criteria: justice, accessibility
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1A/2026/219.html
 document: Cases/Family/Kuijlaars & Buachalla [2026] FedCFamC1A 219 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Kuijlaars & Buachalla [2026] FedCFamC1A 219 - Case Summary.pdf
 related: 

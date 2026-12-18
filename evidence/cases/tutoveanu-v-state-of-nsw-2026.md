@@ -10,6 +10,7 @@ core: hr.2.9, hr.2.11, dis.3.4
 support: hr.3.1, hr.2.4, dis.3.2, dis.3.1, dis.3.8, chg.1.1, dis.2.4
 themes: hr.t.effectiveness, hr.t.values, dis.t.justice, dis.t.values
 criteria: accessibility, rights, enforceability
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1624
 document: Cases/Human Rights/Tutoveanu v State of NSW [2026] FCA 1624 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Tutoveanu v State of NSW [2026] FCA 1624 - Case Summary.pdf
 added: 2026-11-03

@@ -10,6 +10,7 @@ core: crime.4.6, crime.4.3
 support: crime.4.1, crime.4.2, crime.4.7, crime.3.4, dis.1.7
 themes: crime.t.discretion, crime.t.balance, crime.t.effectiveness
 criteria: justice, society, resource
+source: https://www.caselaw.nsw.gov.au/decision/1a1673b004ffe0f3e8ac9d2f
 document: Cases/Crime/R v Bale [2026] NSWDC 383 - Evidence Summary.pdf
 related: r-v-pullen-2018, kristian-white-clare-nowland, crimes-sentencing-procedure-act-1999, early-appropriate-guilty-plea-reforms-2018, muldrock-v-the-queen-2011
 added: 2026-10-24

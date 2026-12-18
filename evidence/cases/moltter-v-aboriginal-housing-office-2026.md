@@ -10,6 +10,7 @@ core: hr.2.9, hr.2.11
 support: hr.3.1, hr.1.2, hr.2.4, dis.2.5, dis.3.4
 themes: hr.t.effectiveness, hr.t.reform
 criteria: rights, accessibility, justice
+source: https://www.caselaw.nsw.gov.au/decision/1a1c8dd9210b706e7333bf4b
 document: Cases/Human Rights/Moltter v Aboriginal Housing Office [2026] NSWCATAD 351 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Moltter v Aboriginal Housing Office [2026] NSWCATAD 351 - Case Summary.pdf
 related: bechelli-v-cba-giordano-v-cba-2026, anti-discrimination-act-1977

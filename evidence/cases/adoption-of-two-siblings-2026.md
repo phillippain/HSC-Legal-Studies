@@ -10,6 +10,7 @@ core: fam.1.6, fam.3.4, exp.1.1
 support: fam.3.2, fam.2.5, exp.2.3, dis.2.8, inv.1.6
 themes: fam.t.effectiveness
 criteria: rights, justice
+source: https://www.caselaw.nsw.gov.au/decision/1a25e90250cd56eaaff293a8
 document: Cases/Family/Adoption of Two Siblings [2026] NSWSC 1637 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Adoption of Two Siblings [2026] NSWSC 1637 - Case Summary.pdf
 related: 

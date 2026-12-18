@@ -10,6 +10,7 @@ core: fam.2.5, fam.2.3
 support: fam.2.1, dis.2.5, dis.2.8, chg.3.1
 themes: fam.t.cooperation, fam.t.effectiveness, fam.t.compliance
 criteria: justice, enforceability, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/693.html
 document: Cases/Family/Merckx & Merckx [2026] FedCFamC1F 693 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Merckx & Merckx [2026] FedCFamC1F 693 - Case Summary.pdf
 related: family-courts-and-dispute-resolution, family-law-act-1975

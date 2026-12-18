@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.5
 support: fam.1.2, inv.6.2, dis.2.5
 themes: fam.t.cooperation, fam.t.effectiveness
 criteria: justice, enforceability
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/678.html
 document: Cases/Family/Margarit & Ravi (No 3) [2026] FedCFamC1F 678 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Margarit & Ravi (No 3) [2026] FedCFamC1F 678 - Case Summary.pdf
 related: family-law-act-1975

@@ -10,6 +10,7 @@ core: crime.3.9, crime.1.7
 support: crime.3.8, crime.1.2, dis.1.6
 themes: crime.t.balance
 criteria: justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/1a1f0f6c62a9b964d7746492
 document: Cases/Crime/R v Tavui; R v Tavui (No 7) [2026] NSWSC 1489 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Tavui; R v Tavui (No 7) [2026] NSWSC 1489 - Case Summary.pdf
 related: role-of-juries

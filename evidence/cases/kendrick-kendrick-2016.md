@@ -10,6 +10,7 @@ core: fam.2.2
 support: fam.1.5, fam.3.2, fam.3.4, fam.2.4, crime.5.1, inv.1.4, exp.1.3
 themes: fam.t.cooperation, fam.t.effectiveness, fam.t.values
 criteria: rights, society, justice, enforceability
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FamCA/2016/1047.html
 document: Family/Cases/2.2 Family law cases.pdf
 related: family-law-amendment-act-2023, morse-duarte-2017
 added: 2026-09-20

@@ -10,6 +10,7 @@ core: fam.2.3, fam.2.5
 support: dis.2.7, dis.2.5, dis.2.1, dis.2.8, chg.3.3
 themes: fam.t.compliance, fam.t.effectiveness, dis.t.effectiveness, dis.t.justice
 criteria: enforceability, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1266.html
 document: Cases/Family/Coric & Coric (No 2) [2026] FedCFamC2F 1266 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Coric & Coric (No 2) [2026] FedCFamC2F 1266 - Case Summary.pdf
 related: family-law-act-1975

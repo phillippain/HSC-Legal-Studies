@@ -10,6 +10,7 @@ core: crime.6.1, crime.4.3, crime.4.5, dis.1.7, dis.1.5
 support: crime.4.2, crime.1.5, crime.6.2, inv.3.3, dis.1.3
 themes: crime.t.discretion, crime.t.balance, crime.t.effectiveness, dis.t.justice, dis.t.effectiveness
 criteria: justice, ruleoflaw, enforceability
+source: https://www.caselaw.nsw.gov.au/decision/18f7a86d0af9553543575187
 document: Cases/Crime/Flower v R; Mafiti v R [2024] NSWCCA 76 - Case Summary.pdf
 related: klomfar-v-r-2019, criminal-code-cth-transnational-offences
 added: 2026-10-23

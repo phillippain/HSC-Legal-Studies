@@ -10,6 +10,7 @@ core: crime.3.8, crime.3.9, crime.3.6
 support: crime.1.7, crime.4.5, dis.1.4, dis.1.6, inv.4.1
 themes: crime.t.balance
 criteria: justice, ruleoflaw
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/2026/47.html
 document: Cases/Crime/Edmunds v The King [2026] HCA 47 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Edmunds v The King [2026] HCA 47 - Case Summary.pdf
 related: 

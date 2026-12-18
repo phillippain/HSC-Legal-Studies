@@ -10,6 +10,7 @@ core: fam.2.2
 support: fam.3.2, fam.2.5, dis.2.8
 themes: fam.t.cooperation, fam.t.effectiveness
 criteria: justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/684.html
 document: Cases/Family/Basile & Villalba [2026] FedCFamC1F 684 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Basile & Villalba [2026] FedCFamC1F 684 - Case Summary.pdf
 related: family-law-act-1975, family-law-amendment-act-2023

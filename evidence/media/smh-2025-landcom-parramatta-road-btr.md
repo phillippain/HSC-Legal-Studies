@@ -11,7 +11,7 @@ support: shel.3.1, shel.2.4, shel.2.8, shel.2.2, shel.1.3, chg.1.3, chg.2.2, inv
 themes: shel.t.reform, shel.t.effectiveness, shel.t.values, shel.t.cooperation
 criteria: resource, accessibility, responsiveness, society, justice
 document: News Articles/Shelter/Parramatta Road site for build-to-rent.pdf
-source: https://www.smh.com.au/
+source: https://www.smh.com.au/politics/nsw/this-plateau-of-concrete-will-soon-be-home-to-teachers-and-nurses-20250209-p5lanq.html
 related: build-to-rent-tax-concessions-2024, housing-australia-future-fund-act-2023, planning-system-reforms-act-2025, nras-ending-2026, smh-2025-missing-middle-delay, pawson-2023-social-housing-in-australia, shelter-social-housing-evidence-sheet
 added: 2026-10-24
 updated_at: 2026-10-24 11:40

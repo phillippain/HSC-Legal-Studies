@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.1, dis.1.7
 support: crime.4.2, dis.1.8, crime.2.3
 themes: crime.t.balance
 criteria: justice
+source: https://www.caselaw.nsw.gov.au/decision/1a23eb8f3adf2a65a0e91c3b
 document: Cases/Crime/R v Amyouni [2026] NSWDC 438 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Amyouni [2026] NSWDC 438 - Case Summary.pdf
 related: 

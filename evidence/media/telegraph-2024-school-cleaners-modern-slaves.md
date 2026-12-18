@@ -11,7 +11,7 @@ support: hr.2.4, hr.2.9, hr.2.12, hr.2.13, chg.1.3, chg.2.2, dis.3.3, dis.3.4, e
 themes: hr.t.reform, hr.t.effectiveness, hr.t.compliance, hr.t.values
 criteria: enforceability, responsiveness, rights, resource, society, justice
 document: Human Rights/School cleaners are 'modern slaves' and taxpayers foot bill.pdf
-source: https://www.dailytelegraph.com.au/
+source: https://www.dailytelegraph.com.au/new-south-wales-education/a-normal-person-would-be-horrified-school-cleaners-call-for-end-to-privatised-contracts/news-story/25709c8de0ac979c578aae772f314d1d
 related: modern-slavery-act-2018, smh-2024-sarah-sexual-servitude, smh-2025-embassies-domestic-workers, global-slavery-index-2023, wage-theft-fair-work-act-s327a, un-rapporteur-slavery-palm-2025
 added: 2026-10-24
 updated_at: 2026-10-24 21:54

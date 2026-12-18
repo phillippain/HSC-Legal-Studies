@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.1
 support: crime.4.2, crime.4.6, crime.1.2, dis.1.7, dis.1.2
 themes: crime.t.discretion, crime.t.balance
 criteria: justice, society
+source: https://www.caselaw.nsw.gov.au/decision/1a1f5d782a0c77ee07167614
 document: Cases/Crime/R v Bobak (Sentence) [2026] NSWSC 1501 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Bobak (Sentence) [2026] NSWSC 1501 - Case Summary.pdf
 related: crimes-sentencing-procedure-act-1999, markarian-v-the-queen-2005

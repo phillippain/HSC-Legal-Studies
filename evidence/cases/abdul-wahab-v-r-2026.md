@@ -10,6 +10,7 @@ core: crime.4.5, crime.3.6
 support: crime.3.7, crime.1.2, crime.3.2, hr.2.8, hr.2.9, inv.1.6, dis.1.5, dis.1.4, inv.7.2, chg.1.5
 themes: crime.t.balance, crime.t.reform, crime.t.moral, inv.t.justice, inv.t.values
 criteria: justice, rights, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a1815d7c8a82642b7c1365e
 document: Cases/Crime/Abdul-Wahab v R (Nos 1 and 2) [2026] NSWDC 394 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Abdul-Wahab v R (Nos 1 and 2) [2026] NSWDC 394 - Case Summary.pdf
 related: crimes-appeal-and-review-act-2001, evidence-act-1995

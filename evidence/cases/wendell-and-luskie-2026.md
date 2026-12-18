@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.5, inv.1.6
 support: dis.2.5, inv.4.1
 themes: fam.t.effectiveness
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1A/2026/227.html
 document: Cases/Family/Wendell & Luskie [2026] FedCFamC1A 227 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Wendell & Luskie [2026] FedCFamC1A 227 - Case Summary.pdf
 related: 

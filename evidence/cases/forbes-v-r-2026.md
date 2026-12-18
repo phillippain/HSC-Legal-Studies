@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.2, dis.1.7
 support: crime.4.5, crime.4.1, dis.1.8, dis.1.5
 themes: crime.t.balance
 criteria: justice, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a254172662d1f2b45fe77f4
 document: Cases/Crime/Forbes v R [2026] NSWCCA 213 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Forbes v R [2026] NSWCCA 213 - Case Summary.pdf
 related: 

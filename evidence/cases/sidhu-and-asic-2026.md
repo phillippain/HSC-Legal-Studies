@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1
 support: dis.3.2, inv.1.6
 themes: dis.t.justice
 criteria: justice, enforceability
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2892.html
 document11: Cases/Year 11/Year 11 - Sidhu and ASIC [2026] ARTA 2892 - Case Summary.pdf
 related: davis-and-asic-2026
 added: 2026-11-30

@@ -10,6 +10,7 @@ core: fam.2.3, fam.2.5, shel.3.1
 support: fam.1.1, fam.1.5, fam.2.2, fam.3.2, shel.1.1, shel.2.2, shel.2.5, inv.1.4
 themes: fam.t.effectiveness, fam.t.cooperation, fam.t.compliance, shel.t.effectiveness
 criteria: accessibility, resource, justice, responsiveness, enforceability
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/601.html
 document: Cases/Family/Van & Aixin (No 3) [2026] FedCFamC1F 601 - Case Summary.pdf
 related: charis-charis-no2-2026, zeelan-abney-no3-2026, family-courts-and-dispute-resolution, daalman-daalman-no2-2026, family-law-act-1975
 added: 2026-10-22

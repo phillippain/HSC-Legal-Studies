@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.5
 support: fam.1.5, inv.4.3, dis.2.5
 themes: fam.t.values, fam.t.effectiveness
 criteria: rights, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/692.html
 document: Cases/Family/Nuri & Nuri (No 2) [2026] FedCFamC1F 692 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Nuri & Nuri (No 2) [2026] FedCFamC1F 692 - Case Summary.pdf
 related: family-law-act-1975, evidence-act-1995

@@ -10,6 +10,7 @@ core: crime.4.1, crime.4.2, crime.4.3, crime.4.6, dis.1.7
 support: crime.1.5, crime.3.4, crime.4.4, dis.1.3, dis.1.5, dis.1.8, inv.3.2, inv.3.3, inv.1.2, inv.4.1
 themes: crime.t.discretion, crime.t.balance, crime.t.compliance, crime.t.effectiveness, dis.t.justice
 criteria: justice, enforceability, society
+source: https://www.caselaw.nsw.gov.au/decision/1a137aee35aa3822b1524223
 document: Cases/Crime/SafeWork NSW v Toll Transport (No 2) [2026] NSWIC 63 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - SafeWork NSW v Toll Transport (No 2) [2026] NSWIC 63 - Case Summary.pdf
 related: markarian-v-the-queen-2005, veen-v-the-queen-no2-1988

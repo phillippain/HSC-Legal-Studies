@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.2
 support: crime.3.4, crime.4.1, crime.1.8, fam.2.4, dis.1.7, dis.1.2
 themes: crime.t.discretion, crime.t.balance, crime.t.moral
 criteria: justice, society, rights
+source: https://www.caselaw.nsw.gov.au/decision/1a1d156f29385cd71bc240e0
 document: Cases/Crime/R v Kirby [2026] NSWSC 1444 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Kirby [2026] NSWSC 1444 - Case Summary.pdf
 related: bugmy-v-the-queen-2013, r-v-lardner-no10-2026, crimes-act-homicide-defences

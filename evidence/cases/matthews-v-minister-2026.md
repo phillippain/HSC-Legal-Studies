@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.8
 support: inv.1.6, dis.3.1
 themes: dis.t.justice
 criteria: justice, rights
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1841
 document11: Cases/Year 11/Year 11 - Matthews v Minister for Immigration and Citizenship [2026] FCA 1841 - Case Summary.pdf
 related: ngo-v-minister-2026, fetelika-v-assistant-minister-2026
 added: 2026-12-01

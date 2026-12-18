@@ -10,6 +10,7 @@ core: fam.2.5, fam.2.2, dis.2.7, dis.2.2
 support: fam.2.4, fam.3.2, crime.4.6, dis.2.8, dis.1.7
 themes: fam.t.compliance, fam.t.effectiveness, crime.t.compliance, dis.t.effectiveness
 criteria: enforceability, justice, society
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1058.html
 document: Jade Cases/Raw Cases/Merran & Salter [2026] FedCFamC2F 1058.rtf
 added: 2026-09-19
 updated_at: 2026-10-24 21:47

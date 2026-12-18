@@ -10,6 +10,7 @@ core: shel.2.3, shel.2.6
 support: shel.2.2, shel.2.5
 themes: shel.t.compliance
 criteria: enforceability, justice
+source: https://www.abc.net.au/news/2026-12-01/nsw-sheriff-officer-stabbed-during-eviction-in-liverpool/107446380
 document: Shelter/Evidence Sheets/Shelter - Sheriff Officer Stabbed During Liverpool Eviction Evidence Summary.pdf
 related: ncat-tenancy-disputes, residential-tenancies-act-2010
 added: 2026-12-03

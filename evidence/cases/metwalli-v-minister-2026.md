@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.8
 support: inv.1.6, dis.3.1
 themes: dis.t.justice
 criteria: justice, rights
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1808
 document11: Cases/Year 11/Year 11 - Metwalli v Minister for Immigration and Citizenship [2026] FCA 1808 - Case Summary.pdf
 related: migration-2308340-2026-arta-2870
 added: 2026-11-30

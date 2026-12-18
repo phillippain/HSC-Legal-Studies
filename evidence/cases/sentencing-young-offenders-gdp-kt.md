@@ -10,7 +10,7 @@ core: crime.5.4
 support: crime.4.2, crime.4.3, crime.5.3, exp.2.4, exp.2.3, dis.1.7
 themes: crime.t.discretion, crime.t.balance, crime.t.moral
 criteria: justice, society, rights
-source: https://www.judcom.nsw.gov.au/publications/benchbks/children/CM_Sentencing_juvenile_offenders_on_indictment.html
+source: https://www.caselaw.nsw.gov.au/decision/549fda783004262463c04576
 related: children-criminal-proceedings-act-1987, r-v-sld-2002, bugmy-v-the-queen-2013
 added: 2026-10-20
 updated_at: 2026-10-24 21:47

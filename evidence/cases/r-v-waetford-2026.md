@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.2, dis.1.7
 support: crime.4.1, crime.1.5, dis.1.2, dis.1.8, crime.3.9
 themes: crime.t.balance
 criteria: justice, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a23fd5299f2e165f2e7a0f5
 document: Cases/Crime/R v Waetford [2026] NSWDC 441 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Waetford [2026] NSWDC 441 - Case Summary.pdf
 related: 

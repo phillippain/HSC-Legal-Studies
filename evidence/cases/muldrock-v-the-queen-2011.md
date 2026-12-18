@@ -10,6 +10,7 @@ core: crime.4.1
 support: crime.4.3, crime.4.5, crime.4.2, inv.1.4, dis.1.7
 themes: crime.t.discretion, crime.t.balance
 criteria: justice, rights, ruleoflaw
+source: https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/muldrock-v-queen
 document: Cases/Crime/Muldrock v The Queen [2011] HCA 39 - Case Summary.pdf
 related: crimes-sentencing-procedure-act-1999, one-punch-laws-mandatory-sentencing, markarian-v-the-queen-2005, hurt-delzotto-v-the-king-2024
 added: 2026-10-19

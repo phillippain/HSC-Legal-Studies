@@ -10,6 +10,7 @@ core: fam.2.4, fam.3.2, fam.3.4
 support: fam.1.5, fam.2.5, fam.2.2, hr.3.1, inv.1.4
 themes: fam.t.values, fam.t.reform, fam.t.effectiveness, fam.t.compliance
 criteria: rights, justice, society, responsiveness
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/504.html
 document: Cases/Family/Patchett & Tapley [2026] FedCFamC1F 504 - Case Summary.pdf
 related: family-law-amendment-act-2023, croc-1989, gizela-elmas-2026
 added: 2026-09-24

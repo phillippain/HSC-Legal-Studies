@@ -10,6 +10,7 @@ core: crime.4.5, crime.4.3
 support: crime.4.1, crime.4.2, crime.4.8, crime.3.4, dis.1.7
 themes: crime.t.discretion, crime.t.balance, crime.t.effectiveness
 criteria: justice, ruleoflaw, enforceability
+source: https://www.caselaw.nsw.gov.au/decision/1a160d7afde1ee072447af3f
 document: Cases/Crime/Asanovic v R [2026] NSWCCA 173 - Evidence Summary.pdf
 related: markarian-v-the-queen-2005, crimes-sentencing-procedure-act-1999, r-v-xy-2026, r-v-loveridge-2014
 added: 2026-10-24

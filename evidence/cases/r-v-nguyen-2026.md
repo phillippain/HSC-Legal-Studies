@@ -10,6 +10,7 @@ core: crime.4.7, crime.4.3
 support: crime.4.2, crime.4.6, crime.3.4, dis.1.7, dis.1.8, dis.1.5, dis.1.3
 themes: crime.t.effectiveness, crime.t.discretion, crime.t.balance, dis.t.effectiveness, dis.t.justice
 criteria: justice, resource, society
+source: https://www.caselaw.nsw.gov.au/decision/1a1811f664cc603cb05c72d3
 document: Cases/Crime/R v Nguyen [2026] NSWDC 393 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Nguyen [2026] NSWDC 393 - Case Summary.pdf
 related: crimes-sentencing-procedure-act-1999, r-v-bale-2026

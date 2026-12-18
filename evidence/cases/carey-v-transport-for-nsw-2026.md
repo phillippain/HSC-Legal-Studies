@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1, dis.3.8
 support: dis.3.2, inv.1.6, inv.1.7, inv.4.1
 themes: dis.t.justice
 criteria: justice, ruleoflaw, accessibility
+source: https://www.caselaw.nsw.gov.au/decision/1a2717e0767b33eccae2901e
 document11: Cases/Year 11/Year 11 - Carey v Transport for NSW [2026] NSWCATOD 162 - Case Summary.pdf
 related: 
 added: 2026-12-17

@@ -11,7 +11,7 @@ support: fam.2.4, fam.1.3, fam.1.5, fam.2.5, fam.3.2, exp.1.3, exp.2.3, dis.2.5,
 themes: fam.t.effectiveness, fam.t.values, fam.t.compliance, fam.t.cooperation
 criteria: rights, responsiveness, accessibility, enforceability, justice
 document: Cases/Family/01_Cerinza_and_Moreau_2026_FedCFamC2F_785.pdf
-source: https://www.fedcfamcourt.gov.au/
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/785.html
 related: alberdingk-alberdingk-2026, hemswold-hemswold-2026, sullivan-warren-2026, escarro-kopp-2026, family-law-amendment-act-2023, morse-duarte-2017, family-law-council-2024-disincentives-and-systems-abuse
 added: 2026-10-24
 updated_at: 2026-10-24 13:45

@@ -10,6 +10,7 @@ core: dis.3.4
 support: dis.3.1, dis.3.8, inv.1.6, inv.1.4, fam.1.5
 themes: dis.t.justice
 criteria: justice, accessibility
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2987.html
 document11: Cases/Year 11/Year 11 - TQPQ and Child Support Registrar (Child support second review) [2026] ARTA 2987 - Case Summary.pdf
 related: 
 added: 2026-12-08

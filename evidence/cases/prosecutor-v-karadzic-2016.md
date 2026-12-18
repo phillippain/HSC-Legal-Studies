@@ -10,6 +10,7 @@ core: crime.6.1, crime.6.2, inv.6.6
 support: crime.3.1, crime.4.2, hr.2.7, hr.3.1, inv.6.1, dis.1.5, dis.1.7
 themes: crime.t.moral, crime.t.effectiveness, crime.t.balance, inv.t.justice
 criteria: justice, enforceability, ruleoflaw, rights
+source: https://www.icty.org/x/cases/karadzic/cis/en/cis_karadzic_en.pdf
 document: Cases/Crime/Prosecutor v Karadzic (ICTY, IT-95-5-18-T) 2016 - Case Summary.pdf
 related: rome-statute-1998, international-crime-evidence-summary-2026, prosecutor-v-duterte-icc
 added: 2026-10-23

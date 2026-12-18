@@ -10,6 +10,7 @@ core: crime.4.2, crime.4.3
 support: crime.4.1, crime.4.8, crime.3.8, inv.1.2, hr.2.10, dis.1.7
 themes: crime.t.balance, crime.t.moral, crime.t.discretion
 criteria: justice, rights, society, ruleoflaw
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1988/14.html
 document: Cases/Crime/Veen v The Queen (No 2) (1988) 164 CLR 465 - Case Summary.pdf
 related: kable-v-dpp-1996, fardon-v-ag-qld-2004, markarian-v-the-queen-2005, crimes-sentencing-procedure-act-1999, crimes-high-risk-offenders-act-2006, bugmy-v-the-queen-2013
 added: 2026-10-23

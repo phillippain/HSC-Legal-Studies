@@ -10,6 +10,7 @@ core: crime.2.4, crime.2.6
 support: crime.3.7, crime.5.2, hr.2.10, exp.2.3
 themes: crime.t.compliance, crime.t.balance, crime.t.effectiveness
 criteria: rights, enforceability, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/5c7c8279e4b0196eea404d04
 added: 2026-10-20
 updated_at: 2026-10-24 21:54
 ---

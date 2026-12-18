@@ -10,6 +10,7 @@ core: fam.2.3, fam.2.5
 support: fam.1.1, fam.1.2, shel.2.1, dis.2.3, inv.1.4
 themes: fam.t.effectiveness, fam.t.cooperation, fam.t.reform
 criteria: justice, accessibility, resource, enforceability
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1A/2026/153.html
 document: Cases/Family/Olmstead & Olmstead [2026] FedCFamC1A 153 - Case Summary.pdf
 related: daalman-daalman-no2-2026, family-law-act-1975
 added: 2026-09-24

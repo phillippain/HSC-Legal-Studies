@@ -10,6 +10,7 @@ core: fam.1.4, fam.2.3
 support: fam.1.3, fam.2.4, fam.2.5, fam.2.1, inv.1.4
 themes: fam.t.values, fam.t.compliance, fam.t.reform
 criteria: accessibility, rights, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/474.html
 related: burke-morgan-no3-2026
 document: Jade Cases/Completed Case Summaries/Eadgar & Amiri Case Summary.pdf
 added: 2026-09-19

@@ -10,6 +10,7 @@ core: fam.2.3, dis.2.7
 support: fam.3.2, fam.2.4, fam.2.5, inv.1.6, inv.1.2, inv.3.3, dis.2.8, inv.4.1, inv.3.2, exp.1.1
 themes: fam.t.compliance, dis.t.justice
 criteria: enforceability, justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/617.html
 document: Cases/Family/Duan and Ren (No 6) [2026] FedCFamC1F 617 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Duan and Ren (No 6) [2026] FedCFamC1F 617 - Case Summary.pdf
 added: 2026-10-29

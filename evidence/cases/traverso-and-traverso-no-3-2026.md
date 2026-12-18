@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.5, dis.2.4
 support: dis.2.7, dis.2.5, dis.2.8, inv.1.6
 themes: fam.t.compliance, dis.t.justice
 criteria: justice, enforceability, responsiveness
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1642.html
 document: Cases/Family/Traverso & Traverso (No 3) [2026] FedCFamC2F 1642 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Traverso & Traverso (No 3) [2026] FedCFamC2F 1642 - Case Summary.pdf
 related: 

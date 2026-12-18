@@ -10,6 +10,7 @@ core: fam.2.3, fam.2.5
 support: fam.2.1, dis.2.5, dis.2.8
 themes: fam.t.effectiveness
 criteria: justice, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1A/2026/205.html
 document: Cases/Family/Velery & Velery [2026] FedCFamC1A 205 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Velery & Velery [2026] FedCFamC1A 205 - Case Summary.pdf
 related: massen-massen-2026, flores-flores-2026, family-law-act-1975

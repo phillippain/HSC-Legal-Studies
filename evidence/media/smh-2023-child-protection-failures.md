@@ -10,6 +10,7 @@ core: fam.3.4
 support: fam.1.5, fam.2.6, fam.2.7, dis.2.3, dis.3.3
 themes: fam.t.effectiveness, fam.t.compliance, fam.t.reform
 criteria: resource, enforceability, responsiveness, rights, justice
+source: https://www.smh.com.au/national/nsw/children-robbed-of-their-future-amid-failures-to-protect-nsw-s-most-vulnerable-20230914-p5e4rr.html
 document: Family/NSW child protection system failures costing taxpayers billions.pdf
 related: care-and-protection-of-children-evidence-sheet, smh-2026-marcus-foster-care
 added: 2026-09-19

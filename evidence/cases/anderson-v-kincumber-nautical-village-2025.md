@@ -11,7 +11,7 @@ support: shel.2.2, shel.2.3, shel.2.5, shel.2.6, shel.2.9, dis.2.2, dis.2.3, dis
 themes: shel.t.effectiveness, shel.t.reform, shel.t.compliance, dis.t.effectiveness, dis.t.justice
 criteria: accessibility, enforceability, justice, resource
 document: Cases/Shelter/Anderson v Kincumber [2025] NSWCATCD 90 - Case Summary.pdf
-source: https://www.caselaw.nsw.gov.au/
+source: https://www.caselaw.nsw.gov.au/decision/199934a378c8df9febbd8679
 related: residential-land-lease-communities-act-2013, residential-land-lease-communities-amendment-act-2024, fair-trading-act-1987, kincumber-nautical-village-v-morris-2021, brooms-head-over-55s-rule-ncat-2026
 added: 2026-10-23
 updated_at: 2026-10-24 10:52

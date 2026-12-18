@@ -10,6 +10,7 @@ core: crime.3.8, crime.3.6
 support: crime.3.2, crime.3.9, crime.1.2, crime.4.5, inv.3.1, inv.3.2, inv.5.4, chg.3, dis.1.4, dis.1.5, inv.4.3, dis.1.6, dis.1.2
 themes: crime.t.balance, crime.t.moral, crime.t.reform
 criteria: justice, rights, ruleoflaw, society
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1987/26.html
 document: Cases/Crime/Zecevic v DPP (Vic) (1987) 162 CLR 645 - Case Summary.pdf
 related: symons-v-r-2024, woolmington-v-dpp-1935, crimes-act-homicide-defences, the-king-v-rowan-2024, defences-to-criminal-charges, r-v-kl-2025
 added: 2026-10-22

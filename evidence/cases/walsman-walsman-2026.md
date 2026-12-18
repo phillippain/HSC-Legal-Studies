@@ -10,6 +10,7 @@ core: fam.3.2, fam.2.2, dis.2.5
 support: fam.1.5, fam.2.5, fam.3.4, fam.2.4, exp.1.1, dis.2.8
 themes: fam.t.cooperation, fam.t.effectiveness, fam.t.reform, dis.t.justice, dis.t.effectiveness
 criteria: rights, responsiveness, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/391.html
 document: Jade Cases/Completed Case Summaries/02_Walsman_and_Walsman_2026_FedCFamC2F_391.pdf
 related: family-law-amendment-act-2023, pandeva-pandeva-2026
 added: 2026-09-19

@@ -10,6 +10,7 @@ core: crime.4.3
 support: crime.4.2, crime.4.5, crime.4.7, crime.5.5, hr.3.1, exp.2.4, dis.1.7
 themes: crime.t.balance, crime.t.discretion, crime.t.moral
 criteria: justice, rights, society
+source: https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/bugmy-v-queen
 document: Cases/Crime/Bugmy v The Queen [2013] HCA 37 - Case Summary.pdf
 related: crimes-sentencing-procedure-act-1999, bocsar-circle-sentencing, r-v-billings-2026, veen-v-the-queen-no2-1988, r-v-john-2023, circle-sentencing-and-walama
 added: 2026-10-19

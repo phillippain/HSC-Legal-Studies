@@ -10,6 +10,7 @@ core: dis.1.5, inv.1.4
 support: crime.3.5, crime.3.3, dis.1.6
 themes: dis.t.justice
 criteria: justice, accessibility, resource
+source: https://www.caselaw.nsw.gov.au/decision/19de151b608e183127ac6fd1
 document11: Cases/Year 11/Year 11 - R v Rokomaqisa [2026] NSWSC 448 - Case Summary.pdf
 related: r-v-rokomaqisa-series-2026, legal-representation-and-legal-aid
 added: 2026-11-30

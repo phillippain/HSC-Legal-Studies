@@ -10,6 +10,7 @@ core: crime.4.5, crime.4.8
 support: crime.3.1, dis.1.5, inv.1.7
 themes: crime.t.effectiveness, crime.t.balance
 criteria: ruleoflaw, justice
+source: https://www.caselaw.nsw.gov.au/decision/1a1ec245cc1a53db61bb3534
 document: Cases/Crime/Re Application by Sef Gonzales [2026] NSWCCA 197 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Re Application by Sef Gonzales [2026] NSWCCA 197 - Case Summary.pdf
 related: crimes-appeal-and-review-act-2001, kathleen-folbigg-wrongful-conviction

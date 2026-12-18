@@ -10,6 +10,7 @@ core: dis.3.4
 support: inv.1.6, inv.4.1, dis.3.8
 themes: dis.t.justice
 criteria: justice, accessibility
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1732
 document11: Cases/Year 11/Year 11 - CBO20 v Minister for Immigration and Citizenship [2026] FCA 1732 - Case Summary.pdf
 related: cyx24-v-minister-2026
 added: 2026-11-24

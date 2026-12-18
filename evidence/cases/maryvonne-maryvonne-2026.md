@@ -10,6 +10,7 @@ core: fam.2.2, inv.4.3
 support: fam.3.2, fam.2.5, inv.1.4, dis.2.7, dis.2.8, inv.4.1, inv.3.3
 themes: fam.t.cooperation, inv.t.justice
 criteria: responsiveness, justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/630.html
 document: Cases/Family/Maryvonne and Maryvonne [2026] FedCFamC1F 630 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Maryvonne and Maryvonne [2026] FedCFamC1F 630 - Case Summary.pdf
 added: 2026-10-29

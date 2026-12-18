@@ -10,6 +10,7 @@ core: fam.2.4, fam.2.2
 support: fam.2.3, fam.2.5, fam.3.2, dis.2.5, dis.2.7, dis.2.8
 themes: fam.t.effectiveness, fam.t.values, fam.t.compliance
 criteria: rights, justice, enforceability
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/632.html
 document: Cases/Family/Benzema & Devi [2026] FedCFamC1F 632 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Benzema & Devi [2026] FedCFamC1F 632 - Case Summary.pdf
 related: family-law-act-1975, coercive-control-nsw-full-explainer-2026, ashdown-markin-no3-2026

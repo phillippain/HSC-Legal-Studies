@@ -10,6 +10,7 @@ core: hr.3.1, hr.2.11, exp.5.3
 support: hr.2.9, hr.1.3, dis.3.4, inv.1.6, exp.4.2, exp.5.1
 themes: hr.t.effectiveness, hr.t.sovereignty
 criteria: rights, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2G/2026/2285.html
 document: Cases/Human Rights/AVJ21 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2285 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - AVJ21 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2285 - Case Summary.pdf
 related: cfs25-v-minister-2026, croc-1989

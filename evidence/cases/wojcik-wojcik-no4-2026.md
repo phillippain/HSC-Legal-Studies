@@ -10,6 +10,7 @@ core: fam.2.3, fam.2.5
 support: inv.4.3, dis.2.5
 themes: fam.t.effectiveness
 criteria: justice, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/707.html
 document: Cases/Family/Wojcik & Wojcik (No 4) [2026] FedCFamC1F 707 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Wojcik & Wojcik (No 4) [2026] FedCFamC1F 707 - Case Summary.pdf
 related: family-law-act-1975

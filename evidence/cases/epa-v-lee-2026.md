@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.6, dis.1.7
 support: crime.4.2, crime.4.1, crime.1.3, dis.1.3, dis.1.8
 themes: crime.t.compliance, crime.t.effectiveness
 criteria: enforceability, justice
+source: https://www.caselaw.nsw.gov.au/decision/1a23e2e4745fe6217f997c34
 document: Cases/Crime/Environment Protection Authority v Lee [2026] NSWLEC 165 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Environment Protection Authority v Lee [2026] NSWLEC 165 - Case Summary.pdf
 related: 

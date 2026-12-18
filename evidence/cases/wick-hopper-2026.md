@@ -10,6 +10,7 @@ core: fam.2.5, fam.2.2
 support: fam.3.2, fam.2.4, fam.1.5, dis.2.5, dis.2.4, dis.2.8, inv.1.6
 themes: fam.t.effectiveness, fam.t.values
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1A/2026/198.html
 document: Cases/Family/Wick & Hopper [2026] FedCFamC1A 198 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Wick & Hopper [2026] FedCFamC1A 198 - Case Summary.pdf
 related: family-law-act-1975, family-courts-and-dispute-resolution, federal-circuit-and-family-court-act-2021

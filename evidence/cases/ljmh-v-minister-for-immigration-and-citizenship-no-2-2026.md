@@ -10,6 +10,7 @@ core: exp.4.3, exp.6.2, dis.3.4
 support: exp.5.3, exp.5.1, inv.7.3
 themes: exp.t.justice, exp.t.effectiveness
 criteria: justice, ruleoflaw
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1945
 document11: Cases/Year 11/Year 11 - LJMH v Minister for Immigration and Citizenship (No 2) [2026] FCA 1945 - Case Summary.pdf
 related: 
 added: 2026-12-14

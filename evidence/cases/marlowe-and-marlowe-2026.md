@@ -10,6 +10,7 @@ core: fam.2.2, fam.3.2, dis.2.8
 support: fam.2.5, fam.1.5, exp.1.1, exp.1.3, inv.2.3
 themes: fam.t.cooperation, dis.t.justice
 criteria: justice, rights, responsiveness
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1656.html
 document: Cases/Family/Marlowe & Marlowe [2026] FedCFamC2F 1656 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Marlowe & Marlowe [2026] FedCFamC2F 1656 - Case Summary.pdf
 related: 

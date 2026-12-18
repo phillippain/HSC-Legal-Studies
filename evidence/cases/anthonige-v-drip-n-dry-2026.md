@@ -10,6 +10,7 @@ core: dis.2.8, dis.2.5
 support: dis.2.1, inv.1.4
 themes: dis.t.justice
 criteria: accessibility, justice
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1772
 document11: Cases/Year 11/Year 11 - Anthonige v Drip N Dry Services Pty Ltd [2026] FCA 1772 - Case Summary.pdf
 related: 
 added: 2026-11-24

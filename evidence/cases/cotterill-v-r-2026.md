@@ -10,6 +10,7 @@ core: crime.4.2, dis.1.7, dis.1.8
 support: crime.4.5, crime.4.3, crime.4.1, dis.1.5
 themes: crime.t.balance
 criteria: justice, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a252970dc748462fd6b2183
 document: Cases/Crime/Cotterill v R [2026] NSWCCA 212 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Cotterill v R [2026] NSWCCA 212 - Case Summary.pdf
 related: 

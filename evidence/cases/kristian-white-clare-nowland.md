@@ -11,7 +11,7 @@ support: crime.2.1, crime.2.4, crime.4.2, crime.4.3, crime.4.5, hr.2.10, inv.1.7
 themes: crime.t.discretion, crime.t.compliance, crime.t.moral, crime.t.balance
 criteria: enforceability, rights, justice, ruleoflaw, society
 document: Cases/Crime/R v White [2025] NSWSC 243 - Case Summary.pdf
-source: https://www.ruleoflaw.org.au/case-note-kristian-white
+source: https://www.caselaw.nsw.gov.au/decision/195b6cc1a17d09eebc380ce8
 related: chris-dawson-judge-alone-2022, lepra-2002, lecc-act-2016, victims-rights-and-support-act-2013, r-v-pullen-2018, crimes-sentencing-procedure-act-1999
 added: 2026-10-20
 updated_at: 2026-10-24 21:54

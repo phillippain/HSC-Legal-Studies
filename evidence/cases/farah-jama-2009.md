@@ -10,6 +10,7 @@ core: crime.2.3, crime.3.7, dis.1.8, dis.1.4
 support: crime.3.9, crime.3.6, crime.4.5, dis.1.5, dis.1.6
 themes: crime.t.effectiveness, crime.t.balance, dis.t.effectiveness, dis.t.justice
 criteria: justice, rights, ruleoflaw
+source: https://classic.austlii.edu.au/au/journals/JlLawInfoSci/2010/7.html
 added: 2026-10-20
 updated_at: 2026-10-24 21:47
 ---

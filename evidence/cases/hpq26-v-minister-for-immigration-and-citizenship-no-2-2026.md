@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1, inv.1.6
 support: dis.3.2, inv.4.1, dis.3.8
 themes: dis.t.justice
 criteria: justice, ruleoflaw, accessibility
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2G/2026/2449.html
 document11: Cases/Year 11/Year 11 - HPQ26 v Minister for Immigration and Citizenship (No 2) [2026] FedCFamC2G 2449 - Case Summary.pdf
 related: 
 added: 2026-12-15

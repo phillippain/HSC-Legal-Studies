@@ -11,7 +11,7 @@ support: shel.2.6, shel.1.1, shel.3.3, inv.3.1, inv.3.2, dis.2.3, dis.2.5, dis.1
 themes: shel.t.compliance, shel.t.values, shel.t.effectiveness
 criteria: enforceability, justice, rights, ruleoflaw
 document: Shelter/Adverse Possession - The lawyer who lost a squatter’s rights fight over a Rozelle home.pdf
-source: https://www.smh.com.au/national/nsw/yael-starred-on-australian-story-then-she-tried-to-take-over-an-inner-west-house-20250327-p5ln1q.html
+source: https://www.caselaw.nsw.gov.au/decision/195d046f199cfd3a73d52c9c
 related: rogers-v-registrar-general-2024, real-property-act-1900, shelter-what-it-means, ncat-act-2013
 added: 2026-10-22
 updated_at: 2026-10-24 21:28

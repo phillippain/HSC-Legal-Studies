@@ -10,6 +10,7 @@ core: crime.3.9, crime.4.5
 support: crime.3.2, crime.3.3, dis.1.6, inv.1.6
 themes: crime.t.balance
 criteria: justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/1a205bc4985c365e3fa3bbcd
 document: Cases/Crime/Scicluna v R [2026] NSWCCA 199 - Evidence Summary.pdf
 related: role-of-juries
 added: 2026-11-26

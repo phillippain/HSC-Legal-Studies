@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1
 support: dis.3.2, dis.3.8, inv.1.7
 themes: dis.t.justice
 criteria: ruleoflaw, justice
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1706
 document11: Cases/Year 11/Year 11 - Parsons v Assistant Minister for Immigration [2026] FCA 1706 - Case Summary.pdf
 related: belmont-v-assistant-minister-2026, hiu26-v-minister-2026
 added: 2026-11-16

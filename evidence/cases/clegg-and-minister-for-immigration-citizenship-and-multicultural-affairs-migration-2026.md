@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1
 support: dis.3.2, dis.3.8, inv.3.4, chg.3.2, inv.1.6
 themes: dis.t.justice
 criteria: justice, ruleoflaw
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2920.html
 document11: Cases/Year 11/Year 11 - Clegg and Minister for Immigration, Citizenship and Multicultural Affairs (Migration) [2026] ARTA 2920 - Case Summary.pdf
 related: 
 added: 2026-12-03

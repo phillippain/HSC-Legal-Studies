@@ -10,6 +10,7 @@ core: crime.3.8, crime.4.5
 support: crime.3.9, crime.3.5, crime.3.6, crime.1.7, inv.1.4, inv.1.7, dis.1.6, dis.1.5, dis.1.4
 themes: crime.t.balance, crime.t.discretion, crime.t.effectiveness
 criteria: justice, rights, ruleoflaw, accessibility
+source: https://www.caselaw.nsw.gov.au/decision/192df8dcb2c6a4bfd839e8b4
 document: Cases/Crime/Symons v R; McDonald v R [2024] NSWCCA 212 - Case Summary.pdf
 related: zecevic-v-dpp-1987, r-v-kl-2025, crimes-act-homicide-defences, dietrich-v-the-queen-1992, legal-aid-commission-act-1979, r-v-singh-2012
 added: 2026-10-22

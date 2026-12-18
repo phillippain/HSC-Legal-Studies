@@ -10,6 +10,7 @@ core: fam.2.3, fam.2.5, dis.2.5
 support: fam.1.4, dis.2.8, inv.1.6, inv.4.1
 themes: fam.t.effectiveness
 criteria: justice, accessibility
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1A/2026/220.html
 document: Cases/Family/Eaddy & Abram [2026] FedCFamC1A 220 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Eaddy & Abram [2026] FedCFamC1A 220 - Case Summary.pdf
 related: 

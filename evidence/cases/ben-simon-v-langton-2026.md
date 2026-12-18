@@ -10,6 +10,7 @@ core: dis.2.5, dis.2.8
 support: dis.2.3, inv.1.6, shel.2.6, shel.2.2
 themes: dis.t.justice
 criteria: justice, accessibility
+source: https://www.caselaw.nsw.gov.au/decision/1a15b90258d5ac0b40333b2a
 document11: Cases/Year 11/Year 11 - Ben-Simon v Langton [2026] NSWCATAP 328 - Case Summary.pdf
 related: ncat-tenancy-disputes, residential-tenancies-act-2010
 added: 2026-11-16

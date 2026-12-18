@@ -10,6 +10,7 @@ core: fam.1.2, fam.2.5, inv.4.1, inv.6.3
 support: fam.1.3, fam.3.2, fam.3.4, hr.2.1, hr.2.3, hr.3.1, shel.3.1, dis.2.5, exp.2.1, inv.6.2, inv.6.5
 themes: fam.t.effectiveness, fam.t.reform, hr.t.sovereignty, hr.t.compliance, dis.t.effectiveness, inv.t.effectiveness
 criteria: enforceability, accessibility, rights, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/520.html
 document: Cases/Family/Kurbonova & Hennigsen [2026] FedCFamC1F 520 - Case Summary.pdf
 related: family-law-act-1975, curtin-bush-2026, da-silva-v-minister-2026
 added: 2026-09-24

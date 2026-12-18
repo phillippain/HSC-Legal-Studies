@@ -11,7 +11,7 @@ support: hr.2.4, hr.2.7, hr.2.9, hr.3.1, dis.3.1, dis.3.2, dis.3.4, inv.1.4, inv
 themes: hr.t.effectiveness, hr.t.values, hr.t.compliance
 criteria: accessibility, responsiveness, rights, resource, ruleoflaw, justice
 document: Cases/Human Rights/FHST_citizenship_admin_law_summary.pdf
-source: https://www.arta.gov.au/
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/1237.html
 related: hallmann-v-southern-cross-no3-2026, administrative-review-tribunal-act-2024, refugee-2208816-2026-arta-1391, croc-1989, plaintiff-m98-2026-hca-26, samuelu-v-minister-2026
 added: 2026-10-24
 updated_at: 2026-10-24 21:54

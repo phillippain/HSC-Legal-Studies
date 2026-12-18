@@ -10,6 +10,7 @@ core: crime.4.5, crime.4.8
 support: crime.1.7, crime.3.6, dis.1.5, inv.1.4
 themes: crime.t.effectiveness, crime.t.balance
 criteria: justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/1a2051b0a5ab6b124f979214
 document: Cases/Crime/Application by Louise Spiteri-Ahern [2026] NSWSC 1504 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Application by Louise Spiteri-Ahern [2026] NSWSC 1504 - Case Summary.pdf
 related: crimes-appeal-and-review-act-2001

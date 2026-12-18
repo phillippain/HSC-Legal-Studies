@@ -10,6 +10,7 @@ core: crime.3.7, crime.3.2
 support: crime.3.9, crime.3.3, crime.1.5, dis.1.5, dis.1.6
 themes: crime.t.balance
 criteria: justice, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a0f44b451c9209034ecfdca
 document: Cases/Crime/R v Liu (No 6) [2026] NSWSC 1196 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Liu (No 6) [2026] NSWSC 1196 - Case Summary.pdf
 related: 

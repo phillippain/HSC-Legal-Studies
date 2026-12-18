@@ -10,6 +10,7 @@ core: dis.3.4
 support: dis.3.1, dis.3.2, dis.3.8, dis.2.5
 themes: dis.t.justice, dis.t.effectiveness
 criteria: accessibility, ruleoflaw, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2513.html
 document11: Cases/Year 11/Year 11 - Lee and Minister for Immigration and Citizenship [2026] ARTA 2513 - Case Summary.pdf
 added: 2026-11-03
 updated_at: 2026-11-03 08:23

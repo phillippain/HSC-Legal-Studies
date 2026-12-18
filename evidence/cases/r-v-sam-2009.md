@@ -10,6 +10,7 @@ core: fam.1.5
 support: fam.3.4, crime.1.2, crime.1.5, crime.3.8, crime.4.2, crime.4.3, inv.1.5, dis.1.2, dis.1.3, dis.1.7
 themes: fam.t.compliance, fam.t.values, crime.t.moral
 criteria: rights, enforceability, society, justice, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/549ff0593004262463c4f009
 document: Family/Cases/1.4 Family law cases.pdf
 related: care-and-protection-of-children-evidence-sheet, family-law-act-1975
 added: 2026-09-20

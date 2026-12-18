@@ -10,6 +10,7 @@ core: dis.3.4
 support: inv.3.4, inv.1.6
 themes: dis.t.justice
 criteria: justice, ruleoflaw
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2879.html
 document11: Cases/Year 11/Year 11 - Singh (Migration) [2026] ARTA 2879 - Case Summary.pdf
 related: 
 added: 2026-11-30

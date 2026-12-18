@@ -10,6 +10,7 @@ core: dis.2.5
 support: dis.2.1, dis.2.7, dis.2.8, inv.1.6, inv.3.3
 themes: dis.t.justice
 criteria: justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/1a2339dbac13ed78564b9b4b
 document11: Cases/Year 11/Year 11 - Zaoui v Zaoui [2026] NSWSC 1576 - Case Summary.pdf
 related: 
 added: 2026-12-04

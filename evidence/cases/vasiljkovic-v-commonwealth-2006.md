@@ -10,6 +10,7 @@ core: crime.6.2, inv.5.2, inv.6.3
 support: crime.6.1, crime.3.1, hr.2.7, hr.3.1, inv.7.3, dis.1.5
 themes: crime.t.balance, crime.t.effectiveness, crime.t.moral, inv.t.justice
 criteria: enforceability, rights, ruleoflaw, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/2006/40.html
 document: Cases/Crime/Vasiljkovic v Commonwealth [2006] HCA 40 - Case Summary.pdf
 related: extradition-act-1988, international-crime-evidence-summary-2026, prosecutor-v-duterte-icc
 added: 2026-10-23

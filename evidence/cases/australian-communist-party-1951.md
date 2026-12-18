@@ -10,6 +10,7 @@ core: inv.1.7
 support: inv.5.1, inv.5.2, inv.5.3, inv.5.4, inv.1.3, dis.3.1, inv.1.2, hr.2.8, inv.7.2, inv.7.3
 themes: inv.t.justice
 criteria: ruleoflaw, rights, justice, society
+source: https://www.hcourt.gov.au/cases-and-judgments/judgments/1-clr-100-clr/australian-communist-party-v-commonwealth
 related: kable-v-dpp-1996, kioa-v-west-1985, basic-legal-concepts
 added: 2026-09-19
 updated_at: 2026-10-24 10:51

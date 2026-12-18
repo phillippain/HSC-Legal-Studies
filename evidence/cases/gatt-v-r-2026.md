@@ -10,6 +10,7 @@ core: crime.4.5, crime.4.3
 support: crime.4.1, crime.4.4, crime.3.7, fam.2.4, inv.1.6, dis.1.7, dis.1.8
 themes: crime.t.discretion, crime.t.balance
 criteria: justice, rights, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a1a86a3626869be4cad54b9
 document: Cases/Crime/Gatt v R [2026] NSWCCA 182 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Gatt v R [2026] NSWCCA 182 - Case Summary.pdf
 related: crimes-sentencing-procedure-act-1999, crimes-domestic-personal-violence-act-2007, r-v-walker-2026, brooker-v-r-2026

@@ -10,6 +10,7 @@ core: crime.5.1, crime.5.2
 support: crime.1.2, crime.3.6, crime.5.3, crime.5.4, hr.3.1, inv.1.4, exp.1.3, exp.2.3, exp.2.4, dis.1.2, dis.1.4
 themes: crime.t.moral, crime.t.balance, crime.t.discretion
 criteria: rights, ruleoflaw, society, justice
+source: https://www.caselaw.nsw.gov.au/decision/566dfc0ae4b05f2c4f049c92
 document: Crime/Young Offenders/Young Offenders Case Studies.pdf
 related: children-criminal-proceedings-act-1987, croc-1989
 added: 2026-09-19

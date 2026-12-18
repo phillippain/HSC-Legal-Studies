@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.1
 support: crime.4.2, crime.4.4, crime.4.6, dis.1.7
 themes: crime.t.discretion, crime.t.moral
 criteria: justice, society
+source: https://www.caselaw.nsw.gov.au/decision/1a22966ddbdc8ca408e9762e
 document: Cases/Crime/R v Amon [2026] NSWSC 1558 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Amon [2026] NSWSC 1558 - Case Summary.pdf
 related: crimes-sentencing-procedure-act-1999

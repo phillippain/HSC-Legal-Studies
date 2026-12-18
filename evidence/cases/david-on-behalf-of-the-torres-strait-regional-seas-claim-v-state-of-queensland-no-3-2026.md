@@ -10,6 +10,7 @@ core: chg.5.2
 support: chg.5.5, inv.2.3, dis.2.5, inv.4.1, inv.1.4
 themes: chg.t.justice
 criteria: justice, accessibility
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1846
 document11: Cases/Year 11/Year 11 - David on behalf of the Torres Strait Regional Seas Claim v State of Queensland (No 3) [2026] FCA 1846 - Case Summary.pdf
 related: 
 added: 2026-12-03

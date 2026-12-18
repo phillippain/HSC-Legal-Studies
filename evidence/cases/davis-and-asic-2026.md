@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1
 support: inv.1.6, dis.3.8
 themes: dis.t.justice
 criteria: justice, ruleoflaw
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2754.html
 document11: Cases/Year 11/Year 11 - Davis and Australian Securities and Investments Commission (Practice and procedure) [2026] ARTA 2754 - Case Summary.pdf
 related: administrative-review-tribunal-act-2024
 added: 2026-11-21

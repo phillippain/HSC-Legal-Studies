@@ -10,6 +10,7 @@ core: crime.2.3
 support: crime.5.2, hr.2.10, exp.2.3
 themes: crime.t.compliance, crime.t.discretion
 criteria: rights, enforceability
+source: https://www.dailytelegraph.com.au/truecrimeaustralia/police-courts-nsw/baby-sues-police-after-alleged-strip-search-before-kempsey-jail-visit/news-story/33178b68253c39357d1d423d99b9a76c
 added: 2026-10-20
 updated_at: 2026-10-24 21:54
 ---

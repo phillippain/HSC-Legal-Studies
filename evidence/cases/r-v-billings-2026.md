@@ -10,6 +10,7 @@ core: crime.3.4, crime.4.3, crime.2.5
 support: crime.4.1, crime.4.2, crime.4.4, crime.4.5, crime.3.1, fam.2.4, chg.1, chg.2.1, dis.1.7, dis.1.5
 themes: crime.t.balance, crime.t.reform, crime.t.moral, fam.t.effectiveness
 criteria: justice, rights, responsiveness, society
+source: https://www.caselaw.nsw.gov.au/decision/1a08948db0e83a126b166543
 document: Cases/Crime/R v Billings [2026] NSWSC 1088 - Case Summary.pdf
 related: abc-2026-billings-sentenced-ticehurst, smh-2026-ticehurst-sentencing-delay, bail-act-2013, crimes-sentencing-procedure-act-1999, early-appropriate-guilty-plea-reforms-2018, shine-v-r-2016, victims-rights-and-support-act-2013
 added: 2026-10-22

@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.5
 support: crime.4.2, crime.4.1, crime.3.4, dis.1.7, dis.1.5
 themes: crime.t.discretion, crime.t.balance
 criteria: justice, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a1e7f273b711668103944fd
 document: Cases/Crime/Catanuto v R [2026] NSWCCA 196 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Catanuto v R [2026] NSWCCA 196 - Case Summary.pdf
 related: crimes-sentencing-procedure-act-1999, black-v-r-trautsch-v-r-2026

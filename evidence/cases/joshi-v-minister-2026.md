@@ -10,6 +10,7 @@ core: dis.3.4
 support: inv.4.3
 themes: dis.t.effectiveness
 criteria: resource, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2G/2026/2287.html
 document11: Cases/Year 11/Year 11 - Joshi v Minister for Immigration and Citizenship [2026] FedCFamC2G 2287 - Case Summary.pdf
 related: bls19-v-minister-2026, chs22-v-minister-2026
 added: 2026-11-21

@@ -10,6 +10,7 @@ core: crime.4.3, dis.1.7, dis.1.8
 support: crime.4.2, crime.4.4, dis.1.3, dis.1.5
 themes: crime.t.discretion, crime.t.balance
 criteria: justice, society
+source: https://www.caselaw.nsw.gov.au/decision/1a24f0f22dfbcf8ae13db33f
 document: Cases/Crime/R v Brown [2026] NSWDC 462 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Brown [2026] NSWDC 462 - Case Summary.pdf
 related: 

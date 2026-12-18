@@ -10,6 +10,7 @@ core: fam.2.3
 support: fam.2.5, dis.2.5
 themes: fam.t.effectiveness
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/625.html
 document: Cases/Family/Minami & Egawa (No 2) [2026] FedCFamC1F 625 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Minami & Egawa (No 2) [2026] FedCFamC1F 625 - Case Summary.pdf
 related: family-law-act-1975

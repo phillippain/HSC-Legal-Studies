@@ -11,7 +11,7 @@ support: crime.3.1, crime.4.3, crime.4.5, crime.4.8, inv.1.7, dis.1.6, dis.1.4, 
 themes: crime.t.balance, crime.t.effectiveness, crime.t.reform
 criteria: rights, justice, ruleoflaw, society
 document: Cases/Crime/R v Dawson [2022] NSWSC 1131 - Case Summary.pdf
-source: https://www.ruleoflaw.org.au/case-note-chris-dawson
+source: https://www.caselaw.nsw.gov.au/decision/182ce1b4f92b95e18df67cb0
 related: r-v-kl-2025, kristian-white-clare-nowland, woolmington-v-dpp-1935, hoang-v-the-queen-2022, jury-act-1977
 added: 2026-10-20
 updated_at: 2026-10-24 21:47

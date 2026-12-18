@@ -10,6 +10,7 @@ core: hr.2.9, hr.2.11
 support: hr.3.1, hr.2.4, dis.2.5, dis.2.4
 themes: hr.t.effectiveness
 criteria: rights, justice
+source: https://www.caselaw.nsw.gov.au/decision/1a1e1a3561182dc61842f3b1
 document: Cases/Human Rights/Welsh v Burrun Dalai Aboriginal Corporation [2026] NSWCATAD 355 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Welsh v Burrun Dalai Aboriginal Corporation [2026] NSWCATAD 355 - Case Summary.pdf
 related: moltter-v-aboriginal-housing-office-2026, anti-discrimination-act-1977

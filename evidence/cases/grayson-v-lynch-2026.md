@@ -10,6 +10,7 @@ core: dis.2.4, dis.2.5
 support: dis.2.1, dis.2.6, dis.2.8, inv.4.3, inv.1.6
 themes: dis.t.justice
 criteria: justice, accessibility
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1667
 document11: Cases/Year 11/Year 11 - Grayson Family Ltd Partnership LLLP v Lynch [2026] FCA 1667 - Case Summary.pdf
 related: the-adversary-system-and-court-jurisdiction, resolving-disputes-between-individuals
 added: 2026-11-07

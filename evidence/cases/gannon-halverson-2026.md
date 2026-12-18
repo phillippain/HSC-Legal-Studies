@@ -10,6 +10,7 @@ core: fam.2.2, fam.3.2
 support: fam.2.5, fam.1.5, dis.2.8
 themes: fam.t.cooperation, fam.t.effectiveness
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1261.html
 document: Cases/Family/Gannon & Halverson [2026] FedCFamC2F 1261 - Evidence Summary.pdf
 related: family-law-act-1975, family-law-amendment-act-2023
 added: 2026-11-26

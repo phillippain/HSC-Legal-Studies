@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.4, dis.2.4
 support: fam.2.5, dis.2.5, dis.2.6, dis.2.7, exp.1.1, dis.1.4
 themes: fam.t.effectiveness
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1289.html
 document: Cases/Family/Sinclair & Sinclair [2026] FedCFamC2F 1289 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Sinclair & Sinclair [2026] FedCFamC2F 1289 - Case Summary.pdf
 related: 

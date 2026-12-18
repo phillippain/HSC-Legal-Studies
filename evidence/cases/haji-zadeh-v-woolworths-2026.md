@@ -10,6 +10,7 @@ core: hr.2.9, hr.2.4
 support: hr.2.11, hr.2.7, hr.3.1, dis.2.5, dis.3.4, inv.7.2, inv.7.3, dis.1.5, inv.7.1
 themes: hr.t.compliance, hr.t.effectiveness, hr.t.values, dis.t.justice
 criteria: accessibility, enforceability, rights, justice
+source: https://www.caselaw.nsw.gov.au/decision/19fd9f63ee42692d2cfe4deb
 document: Jade Cases/Raw Cases/Haji Zadeh v Woolworths Group Limited - NSW Caselaw.pdf
 related: fowler-v-forestville-rsl-2026, jones-v-commissioner-of-police-2026
 added: 2026-09-19

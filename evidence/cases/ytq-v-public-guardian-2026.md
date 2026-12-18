@@ -10,6 +10,7 @@ core: inv.1.6, dis.2.5
 support: inv.1.4, dis.2.8, dis.3.4, inv.1.7
 themes: inv.t.justice, inv.t.effectiveness
 criteria: justice, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a25da4bd6544f965004d2ac
 document11: Cases/Year 11/Year 11 - YTQ v Public Guardian [2026] NSWCATAP 410 - Case Summary.pdf
 related: 
 added: 2026-12-14

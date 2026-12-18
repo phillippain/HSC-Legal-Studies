@@ -10,6 +10,7 @@ core: fam.2.2, fam.3.2
 support: fam.1.5, fam.2.5, dis.2.8
 themes: fam.t.values, fam.t.effectiveness
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/660.html
 document: Cases/Family/Haig & Zorner [2026] FedCFamC1F 660 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Haig & Zorner [2026] FedCFamC1F 660 - Case Summary.pdf
 related: family-law-act-1975, family-law-amendment-act-2023

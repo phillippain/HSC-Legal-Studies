@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.5, dis.2.5
 support: dis.2.1, dis.2.7, dis.2.8, inv.1.6, exp.3.2
 themes: fam.t.effectiveness
 criteria: justice, responsiveness
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/726.html
 document: Cases/Family/Maikel & Onerva [2026] FedCFamC1F 726 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Maikel & Onerva [2026] FedCFamC1F 726 - Case Summary.pdf
 related: 

@@ -10,6 +10,7 @@ core: fam.2.4, fam.2.2, dis.2.4
 support: dis.2.7, inv.4.1, fam.2.5
 themes: fam.t.compliance
 criteria: justice, rights, enforceability
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1A/2026/222.html
 document: Cases/Family/Rothman & Rothman (No 2) [2026] FedCFamC1A 222 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Rothman & Rothman (No 2) [2026] FedCFamC1A 222 - Case Summary.pdf
 related: 

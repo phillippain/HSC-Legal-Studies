@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.5
 support: fam.1.5, fam.3.2, hr.2.4, dis.3.4, dis.2.5
 themes: fam.t.effectiveness, fam.t.cooperation
 criteria: accessibility, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2605.html
 document: Cases/Family/Rogge and Loos (Child support) [2026] ARTA 2605 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Rogge and Loos (Child support) [2026] ARTA 2605 - Case Summary.pdf
 related: child-support-assessment-act-1989, srqy-and-child-support-registrar-2026, three-child-support-reviews-2026, child-support-financial-abuse-2026

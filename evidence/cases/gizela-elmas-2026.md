@@ -10,6 +10,7 @@ core: fam.3.4, fam.2.5, shel.3.3, dis.2.5, exp.1.1
 support: fam.3.2, fam.2.4, fam.1.5, fam.2.2, hr.3.1, dis.2.4, dis.2.8
 themes: fam.t.effectiveness, fam.t.compliance, fam.t.reform, dis.t.justice
 criteria: enforceability, justice, rights, responsiveness
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/494.html
 document: Cases/Family/Gizela & Elmas [2026] FedCFamC1F 494 - Case Summary.pdf
 related: kawakami-urbonaite-2026, patchett-tapley-2026, inquest-blgn-and-dg-2018
 added: 2026-09-24

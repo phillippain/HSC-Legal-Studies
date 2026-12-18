@@ -10,6 +10,7 @@ core: shel.2.1, shel.2.5
 support: shel.1.3, shel.3.4, inv.5.4, dis.2.3
 themes: shel.t.compliance, shel.t.effectiveness, shel.t.reform
 criteria: enforceability, rights, resource, justice
+source: https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/pafburn-pty-limited-v-owners-strata-plan-no-84674
 related: design-building-practitioners-act-2020, brookfield-multiplex-2014
 added: 2026-09-19
 updated_at: 2026-10-24 21:28

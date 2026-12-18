@@ -10,6 +10,7 @@ core: fam.2.5
 support: fam.2.2, fam.2.3, dis.2.5
 themes: fam.t.effectiveness, fam.t.compliance
 criteria: justice, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1593.html
 document: Cases/Family/Baum & Gunson (No 2) [2026] FedCFamC2F 1593 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Baum & Gunson (No 2) [2026] FedCFamC2F 1593 - Case Summary.pdf
 related: jacques-2026, family-law-act-1975

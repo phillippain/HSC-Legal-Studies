@@ -10,6 +10,7 @@ core: crime.3.7, crime.3.9
 support: crime.3.2, crime.3.3, crime.3.6, dis.1.5, dis.1.6
 themes: crime.t.balance, crime.t.discretion, crime.t.effectiveness
 criteria: justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/19eb023d81aa6a89e52c095a
 document: Cases/Crime/R v Rokomaqisa (Nos 11 to 29) 2026 NSWSC series - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Rokomaqisa (Nos 11 to 29) 2026 NSWSC series - Case Summary.pdf
 related: zakaria-permanent-stay-2026, r-v-rokomaqisa-no11-2026, r-v-rokomaqisa-no13-2026, r-v-rokomaqisa-no16-2026, r-v-rokomaqisa-no19-2026, r-v-rokomaqisa-no22-2026, r-v-rokomaqisa-no25-2026, jury-act-1977, evidence-act-1995

@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1
 support: dis.3.2, dis.3.8, inv.1.4, inv.1.6
 themes: dis.t.justice
 criteria: justice, accessibility
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2928.html
 document11: Cases/Year 11/Year 11 - KNJY and Secretary, Department of Social Services (Social security second review) [2026] ARTA 2928 - Case Summary.pdf
 related: 
 added: 2026-12-04

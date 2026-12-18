@@ -10,6 +10,7 @@ core: fam.2.5, fam.2.2, inv.4.3, dis.2.5
 support: fam.3.2, inv.1.6, inv.1.4, inv.4.1, dis.2.7, inv.3.3, dis.2.8
 themes: fam.t.cooperation, fam.t.effectiveness, inv.t.justice
 criteria: accessibility, justice, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/642.html
 document: Cases/Family/Silvestre and Meadow [2026] FedCFamC1F 642 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Silvestre and Meadow [2026] FedCFamC1F 642 - Case Summary.pdf
 added: 2026-10-29

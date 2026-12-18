@@ -11,7 +11,7 @@ support: crime.5.2, crime.5.4, crime.3.7, fam.2.4, dis.2.5, dis.2.7, inv.4.1, in
 themes: fam.t.effectiveness, fam.t.values, fam.t.reform, fam.t.compliance
 criteria: rights, accessibility, enforceability, responsiveness, justice
 document: Jade Cases/GTA v Children’s Guardian - NSW Caselaw.pdf
-source: https://www.caselaw.nsw.gov.au/
+source: https://www.caselaw.nsw.gov.au/decision/19fcf9ffc129fe98019cd830
 related: hcv-v-childrens-guardian-2026, child-protection-working-with-children-act-2012, rp-v-the-queen-2016, dpp-nsw-v-nw-doli-incapax, ncat-act-2013, administrative-decisions-review-act-1997
 added: 2026-10-24
 updated_at: 2026-10-24 09:41

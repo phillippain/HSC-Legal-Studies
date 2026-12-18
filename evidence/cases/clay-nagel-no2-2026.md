@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.5
 support: fam.3.2, inv.1.6, inv.4.3, dis.2.5
 themes: fam.t.effectiveness, fam.t.compliance
 criteria: justice, enforceability
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/688.html
 document: Cases/Family/Clay & Nagel (No 2) [2026] FedCFamC1F 688 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Clay & Nagel (No 2) [2026] FedCFamC1F 688 - Case Summary.pdf
 related: family-law-act-1975

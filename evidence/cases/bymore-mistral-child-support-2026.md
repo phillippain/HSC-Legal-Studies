@@ -10,6 +10,7 @@ core: fam.2.5, fam.2.2
 support: fam.1.5, fam.2.1, dis.3.4, dis.3.1, dis.3.8
 themes: fam.t.effectiveness, fam.t.cooperation
 criteria: justice, accessibility
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2700.html
 document: Cases/Family/Bymore and Mistral (Child support) [2026] ARTA 2700 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Bymore and Mistral (Child support) [2026] ARTA 2700 - Case Summary.pdf
 related: callan-lancaster-child-support-2026, rogge-and-loos-child-support-2026, three-child-support-reviews-2026, administrative-review-tribunal-act-2024

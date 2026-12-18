@@ -10,6 +10,7 @@ core: crime.4.5, crime.4.3
 support: crime.4.1, crime.4.6, dis.1.7
 themes: crime.t.discretion
 criteria: justice
+source: https://www.caselaw.nsw.gov.au/decision/1a1e1bfcc1afd85f5f0805f9
 document: Cases/Crime/Gavin Brown (a pseudonym) v R [2026] NSWCCA 193 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Gavin Brown (a pseudonym) v R [2026] NSWCCA 193 - Case Summary.pdf
 related: crimes-appeal-and-review-act-2001, crimes-sentencing-procedure-act-1999

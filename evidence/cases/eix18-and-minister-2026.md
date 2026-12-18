@@ -10,6 +10,7 @@ core: hr.3.1, hr.2.1, exp.5.3
 support: hr.1.3, hr.2.9, exp.4.2, exp.6.2, dis.3.4
 themes: hr.t.sovereignty, hr.t.compliance, exp.t.justice
 criteria: rights, society, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2791.html
 document: Cases/Human Rights/EIX18 and Minister for Immigration and Citizenship (Migration) [2026] ARTA 2791 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - EIX18 and Minister for Immigration and Citizenship (Migration) [2026] ARTA 2791 - Case Summary.pdf
 related: al-kateb-v-godwin-2004

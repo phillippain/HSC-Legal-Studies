@@ -10,7 +10,7 @@ core: chg.5.3, chg.5.5
 support: chg.5.4, inv.5.2, inv.5.4, inv.7.2, chg.3.3, chg.4.1
 themes: chg.t.justice, chg.t.values
 criteria: justice, rights, ruleoflaw, resource
-source: https://www.nntt.gov.au/News-and-Publications/latest-news/Pages/Commonwealth-of-Australia-v-Yunupingu-Summary.aspx
+source: https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/commonwealth-australia-v-yunupingu
 related: northern-territory-v-griffiths-timber-creek-2019, mabo-no2-1992, milirrpum-v-nabalco-1971, australian-constitution-rights-and-powers
 added: 2026-10-24
 updated_at: 2026-10-24 21:47

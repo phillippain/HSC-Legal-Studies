@@ -10,6 +10,7 @@ core: crime.3.7
 support: crime.1.7, crime.3.2, dis.1.5, dis.1.6
 themes: crime.t.balance
 criteria: justice
+source: https://www.caselaw.nsw.gov.au/decision/19f4aab6ec74ea1a79bafe5f
 document: Cases/Crime/R v Rokomaqisa (No 13) [2026] NSWSC 813 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Rokomaqisa (No 13) [2026] NSWSC 813 - Case Summary.pdf
 related: r-v-rokomaqisa-series-2026, evidence-act-1995

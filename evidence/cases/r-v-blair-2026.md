@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.8
 support: crime.4.1, crime.4.2, crime.3.4, crime.1.8, dis.1.7
 themes: crime.t.balance, crime.t.discretion, crime.t.moral
 criteria: justice, society, rights
+source: https://www.caselaw.nsw.gov.au/decision/1a165962a0fc2d8b891e1baa
 document: Cases/Crime/R v Blair [2026] NSWDC 382 - Evidence Summary.pdf
 related: bugmy-v-the-queen-2013, hamzy-v-commissioner-2026, crimes-administration-of-sentences-act-1999, crimes-sentencing-procedure-act-1999, r-v-walker-2026
 added: 2026-10-24

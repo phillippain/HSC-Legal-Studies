@@ -10,6 +10,7 @@ core: hr.3.1, chg.5.2, chg.5.1
 support: chg.5.5, inv.4.1, inv.3.3, dis.2.4
 themes: hr.t.reform, chg.t.justice
 criteria: rights, justice
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1864
 document: Cases/Human Rights/Tweed Byron Local Aboriginal Land Council v Attorney General of New South Wales [2026] FCA 1864 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Tweed Byron Local Aboriginal Land Council v Attorney General of New South Wales [2026] FCA 1864 - Case Summary.pdf
 related: 

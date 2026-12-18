@@ -10,6 +10,7 @@ core: fam.1.3
 support: fam.1.1, fam.1.4, fam.2.1, fam.1.2, inv.5.1, inv.5.2, dis.2.3
 themes: fam.t.compliance, fam.t.values, fam.t.cooperation
 criteria: ruleoflaw, rights, justice, enforceability
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FamCA/2016/1068.html
 document: Family/Cases/1.2 Family law cases.pdf
 related: family-law-act-1975, easterlefa-giannopoulos-2013
 added: 2026-09-20

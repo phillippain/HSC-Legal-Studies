@@ -10,6 +10,7 @@ core: crime.5.3
 support: crime.5.4, crime.4.7, hr.3.1, exp.2.3, exp.2.4, exp.3.1
 themes: crime.t.effectiveness, crime.t.balance, crime.t.reform
 criteria: justice, accessibility, society, resource
+source: https://bocsar.nsw.gov.au/research-evaluations/2022/cjb248-summary-impact-nsw-youth-koori-court-on-sentencing-and-reoffending-outcomes.html
 related: young-offenders-in-the-cjs, circle-sentencing-and-walama, children-criminal-proceedings-act-1987
 added: 2026-10-20
 updated_at: 2026-10-24 21:47

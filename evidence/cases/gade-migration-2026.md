@@ -10,6 +10,7 @@ core: dis.3.4
 support: dis.3.1
 themes: dis.t.justice
 criteria: justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2877.html
 document11: Cases/Year 11/Year 11 - Gade (Migration) [2026] ARTA 2877 - Case Summary.pdf
 related: zahid-v-minister-2026
 added: 2026-11-30

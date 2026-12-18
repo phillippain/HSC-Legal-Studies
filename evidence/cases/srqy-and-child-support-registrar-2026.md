@@ -10,6 +10,7 @@ core: fam.2.2, fam.1.5
 support: fam.2.5, fam.3.2, hr.2.4, inv.1.6, dis.3.1, dis.2.5
 themes: fam.t.effectiveness, fam.t.values
 criteria: justice, accessibility, enforceability
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2480.html
 document: Cases/Family/SRQY and Child Support Registrar [2026] ARTA 2480 - Case Summary.pdf
 related: child-support-assessment-act-1989, three-child-support-reviews-2026, wnzp-child-support-2026, xtxd-child-support-2026, administrative-review-tribunal-act-2024
 added: 2026-10-28

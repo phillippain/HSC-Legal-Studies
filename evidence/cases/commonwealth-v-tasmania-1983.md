@@ -10,6 +10,7 @@ core: inv.5.1, inv.5.2, inv.6.3, inv.7.2
 support: inv.6.2, inv.6.1, inv.5.4, chg.3, hr.2.9, hr.2.8, inv.7.3, chg.1.4
 themes: inv.t.justice, inv.t.values
 criteria: enforceability, responsiveness, society, ruleoflaw
+source: https://www.australianconstitutioncentre.org.au/nationhood-the-constitution-saves-the-franklin-river/
 related: international-law-and-australian-law, commonwealth-v-act-2013
 added: 2026-09-19
 updated_at: 2026-10-24 21:47

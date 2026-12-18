@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.2
 support: crime.4.6, crime.3.4, crime.1.2, crime.1.5, dis.1.7, dis.1.8, dis.1.3, dis.1.2, inv.1.5
 themes: crime.t.moral, crime.t.balance, crime.t.discretion, dis.t.justice, dis.t.values
 criteria: justice, society
+source: https://www.caselaw.nsw.gov.au/decision/1a180740915bd8a95aa57716
 document: Cases/Crime/R v Schade [2026] NSWSC 1345 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Schade [2026] NSWSC 1345 - Case Summary.pdf
 related: crimes-sentencing-procedure-act-1999

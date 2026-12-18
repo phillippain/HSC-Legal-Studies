@@ -10,6 +10,7 @@ core: crime.1.4
 support: crime.1.2, crime.1.1, crime.3.6, crime.3.7, crime.3.8, fam.2.4, inv.1.6, dis.1.2, dis.1.1, dis.1.4
 themes: crime.t.moral, crime.t.balance, crime.t.effectiveness
 criteria: ruleoflaw, justice, rights, society
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1991/27.html
 related: defences-to-criminal-charges, use-of-evidence-and-witnesses
 added: 2026-09-19
 updated_at: 2026-10-24 21:47

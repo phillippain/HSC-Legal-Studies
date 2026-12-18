@@ -10,6 +10,7 @@ core: fam.3.4
 support: fam.2.6, fam.2.7, fam.1.5, hr.3.1, chg.5.4, dis.3.3
 themes: fam.t.reform, fam.t.effectiveness, fam.t.values, fam.t.cooperation
 criteria: responsiveness, rights, society, enforceability, justice
+source: https://nit.com.au/13-11-2024/14838/enough-is-enough-nsw-child-protection-system-needs-to-be-in-the-hands-of-indigenous-led-organisations-experts-say
 document: Family/"Enough is enough": NSW child protection system nee... | National Indigenous Times.pdf
 related: care-and-protection-of-children-evidence-sheet, smh-2026-marcus-foster-care
 added: 2026-09-19

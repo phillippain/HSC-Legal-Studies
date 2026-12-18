@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.5, exp.1.1
 support: dis.2.5, exp.1.3, dis.2.7, dis.2.8, inv.3.2
 themes: fam.t.effectiveness, dis.t.justice
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1425.html
 document: Cases/Family/Cassar & Gilsson [2026] FedCFamC2F 1425 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Cassar & Gilsson [2026] FedCFamC2F 1425 - Case Summary.pdf
 related: 

@@ -10,6 +10,7 @@ core: fam.3.2, fam.2.4, fam.3.4
 support: fam.1.5, fam.2.2, fam.2.5, fam.2.6, crime.3.7, hr.3.1, shel.1.1, inv.1.6
 themes: fam.t.compliance, fam.t.effectiveness, fam.t.values, fam.t.cooperation
 criteria: enforceability, rights, justice, resource, responsiveness
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/587.html
 document: Cases/Family/Kegler & Mansons [2026] FedCFamC1F 587 - Case Summary.pdf
 related: dffh-haraldson-2026, murali-murali-no2-2026, selley-dorner-2026, billings-clowes-no2-2026, family-law-act-1975, family-law-amendment-act-2023, care-and-protection-of-children-evidence-sheet
 added: 2026-10-22

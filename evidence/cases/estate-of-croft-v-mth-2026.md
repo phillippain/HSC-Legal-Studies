@@ -10,6 +10,7 @@ core: crime.3.6, crime.3.7
 support: crime.4.4, crime.1.1, chg.3.3, dis.2.4, dis.2.1, dis.2.7, dis.1.4
 themes: crime.t.balance, crime.t.reform, crime.t.discretion
 criteria: justice, rights, accessibility
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/2026/44.html
 document: Cases/Crime/Estate of Croft v MTH [2026] HCA 44 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Estate of Croft v MTH [2026] HCA 44 - Case Summary.pdf
 related: evidence-act-1995, use-of-evidence-and-witnesses, victims-rights-and-support-act-2013

@@ -10,6 +10,7 @@ core: crime.4.5, crime.3.6
 support: crime.3.2, crime.3.7, dis.1.5, dis.1.6
 themes: crime.t.balance, crime.t.effectiveness
 criteria: justice, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a1cc98387dfe8c26362f4c2
 document: Cases/Crime/SAF v R [2026] NSWCCA 190 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - SAF v R [2026] NSWCCA 190 - Case Summary.pdf
 related: chris-dawson-judge-alone-2022, bocsar-cjb264-judge-alone-trials

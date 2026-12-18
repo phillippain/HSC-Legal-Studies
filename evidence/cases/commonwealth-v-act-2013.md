@@ -10,6 +10,7 @@ core: inv.5.1, inv.5.2
 support: inv.3.3, inv.4.4, inv.5.4, chg.3, fam.3.1, fam.1.3, inv.1.5, hr.2.8
 themes: inv.t.justice, inv.t.values
 criteria: ruleoflaw, responsiveness, society, rights
+source: https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/commonwealth-v-australian-capital-territory
 related: commonwealth-v-tasmania-1983, statute-law-and-delegated-legislation
 added: 2026-09-19
 updated_at: 2026-10-24 21:54

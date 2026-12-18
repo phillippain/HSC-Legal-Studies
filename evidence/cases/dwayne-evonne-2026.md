@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.5, fam.2.4
 support: fam.1.5, fam.3.2, fam.3.4, inv.1.4, inv.1.6, inv.4.1, inv.4.3, dis.1.4, dis.1.5, dis.2.5
 themes: fam.t.effectiveness, fam.t.compliance, fam.t.reform
 criteria: justice, rights, ruleoflaw, responsiveness
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/644.html
 document: Cases/Family/Dwayne & Evonne [2026] FedCFamC1F 644 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Dwayne & Evonne [2026] FedCFamC1F 644 - Case Summary.pdf
 related: family-law-act-1975, family-law-amendment-act-2023, zeelan-abney-no3-2026

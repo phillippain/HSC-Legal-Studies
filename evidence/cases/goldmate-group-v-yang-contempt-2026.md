@@ -10,6 +10,7 @@ core: dis.2.4, dis.2.7
 support: dis.2.5, dis.2.8, inv.1.7
 themes: dis.t.justice
 criteria: enforceability, ruleoflaw
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1733
 document11: Cases/Year 11/Year 11 - Goldmate Group Pty Ltd v Yang (Contempt) [2026] FCA 1733 - Case Summary.pdf
 related: cabezz-v-mcshane-2026
 added: 2026-11-16

@@ -10,6 +10,7 @@ core: dis.3.4, inv.1.6, dis.3.8
 support: dis.3.1, inv.4.1, inv.1.4, exp.5.3
 themes: dis.t.justice
 criteria: justice, rights
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1916
 document11: Cases/Year 11/Year 11 - BWG20 v Minister for Immigration and Citizenship [2026] FCA 1916 - Case Summary.pdf
 related: 
 added: 2026-12-14

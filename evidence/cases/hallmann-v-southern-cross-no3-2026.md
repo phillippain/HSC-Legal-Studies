@@ -11,7 +11,7 @@ support: hr.2.9, hr.2.4, hr.1.1, hr.3.1, dis.2.5, dis.2.7, dis.3.4, inv.1.4, inv
 themes: hr.t.effectiveness, hr.t.values, hr.t.compliance
 criteria: accessibility, rights, resource, responsiveness, enforceability, justice
 document: Cases/Human Rights/Hallmann_v_SCU_human_rights_summary.pdf
-source: https://www.caselaw.nsw.gov.au/
+source: https://www.caselaw.nsw.gov.au/decision/19f26309da92d4e830be16d0
 related: fhst-and-minister-2026-arta-1237, anti-discrimination-act-1977, ncat-act-2013, wertheim-v-haddad-2025, crpd-2006, goldman-v-inner-west-council-2026
 added: 2026-10-24
 updated_at: 2026-10-24 21:54

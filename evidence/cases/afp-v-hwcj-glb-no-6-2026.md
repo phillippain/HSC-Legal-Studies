@@ -10,6 +10,7 @@ core: dis.2.4
 support: dis.2.7, dis.2.1, dis.2.8, inv.3.2
 themes: dis.t.justice
 criteria: justice
+source: https://www.caselaw.nsw.gov.au/decision/1a24ee6f98f9923f2f143f69
 document11: Cases/Year 11/Year 11 - Commissioner of the Australian Federal Police v HWCJ GLB Pty Ltd (No 6) [2026] NSWSC 1609 - Case Summary.pdf
 related: 
 added: 2026-12-08

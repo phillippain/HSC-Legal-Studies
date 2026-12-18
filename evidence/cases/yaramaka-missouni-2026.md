@@ -10,6 +10,7 @@ core: fam.1.2, fam.2.2
 support: fam.1.5, inv.6.2, inv.4.1
 themes: fam.t.cooperation
 criteria: justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/588.html
 document: Cases/Family/Yaramaka & Missouni [2026] FedCFamC1F 588 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Yaramaka & Missouni [2026] FedCFamC1F 588 - Case Summary.pdf
 related: family-law-act-1975

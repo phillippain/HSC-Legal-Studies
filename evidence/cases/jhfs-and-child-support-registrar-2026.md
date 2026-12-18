@@ -10,6 +10,7 @@ core: fam.2.2, dis.3.4, dis.3.1
 support: dis.3.2, dis.2.4, dis.3.8, chg.3.3
 themes: dis.t.justice, fam.t.effectiveness
 criteria: justice, responsiveness
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2932.html
 document: Cases/Family/JHFS and Child Support Registrar (Child support second review) [2026] ARTA 2932 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - JHFS and Child Support Registrar (Child support second review) [2026] ARTA 2932 - Case Summary.pdf
 related: 

@@ -10,6 +10,7 @@ core: crime.2.1, crime.2.4
 support: crime.2.5, dis.2.3, dis.2.2, inv.7.4
 themes: crime.t.balance
 criteria: rights, justice, enforceability
+source: https://www.caselaw.nsw.gov.au/decision/1a20c1092b1f5f262bc2d86e
 document: Cases/Crime/MacFarlane v State of New South Wales [2026] NSWDC 423 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - MacFarlane v State of New South Wales [2026] NSWDC 423 - Case Summary.pdf
 related: bail-act-2013, lepra-2002

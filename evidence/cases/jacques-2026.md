@@ -10,6 +10,7 @@ core: fam.2.5
 support: fam.2.4, dis.2.5, dis.2.8
 themes: fam.t.effectiveness, fam.t.reform
 criteria: justice, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1A/2026/204.html
 document: Cases/Family/Jacques [2026] FedCFamC1A 204 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Jacques [2026] FedCFamC1A 204 - Case Summary.pdf
 related: daily-daily-no7-2026, family-court-systems-abuse-2026, family-law-act-1975

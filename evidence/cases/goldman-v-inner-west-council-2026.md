@@ -10,6 +10,7 @@ core: hr.2.9, hr.2.11, hr.3.1
 support: hr.2.4, hr.2.7, inv.7.2, inv.7.3, dis.2.5, inv.1.4, dis.2.3
 themes: hr.t.effectiveness, hr.t.compliance, hr.t.values
 criteria: rights, enforceability, accessibility, justice
+source: https://www.caselaw.nsw.gov.au/decision/1a0c71f6a5f69949e08f79f9
 document: Cases/Human Rights/Goldman v Inner West Council [2026] NSWCATAD 288.pdf
 related: hgy-v-secretary-ministry-of-health-2026, fowler-v-forestville-rsl-2026, haji-zadeh-v-woolworths-2026
 added: 2026-09-25

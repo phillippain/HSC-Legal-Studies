@@ -10,6 +10,7 @@ core: crime.3.5
 support: crime.3.2, crime.3.6, crime.4.5, inv.1.4, inv.1.6, inv.4.3, inv.7.2, inv.7.3, hr.2.9, dis.1.5, dis.1.4
 themes: crime.t.balance, crime.t.effectiveness, crime.t.moral
 criteria: accessibility, rights, ruleoflaw, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/1992/57.html
 document: Cases/Crime/Dietrich v The Queen (1992) 177 CLR 292 - Case Summary.pdf
 related: legal-representation-and-legal-aid, iccpr-1966, legal-aid-commission-act-1979, symons-v-r-2024, lawyer-magazine-2026-legal-aid-nsw
 added: 2026-09-19

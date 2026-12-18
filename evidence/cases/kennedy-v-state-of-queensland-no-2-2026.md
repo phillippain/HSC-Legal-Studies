@@ -10,6 +10,7 @@ core: hr.2.11, dis.2.4, dis.2.8
 support: hr.2.9, dis.2.2, inv.7.2, inv.7.4, hr.2.7
 themes: hr.t.effectiveness
 criteria: rights, enforceability
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1946
 document: Cases/Human Rights/Kennedy v State of Queensland (No 2) [2026] FCA 1946 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Kennedy v State of Queensland (No 2) [2026] FCA 1946 - Case Summary.pdf
 related: 

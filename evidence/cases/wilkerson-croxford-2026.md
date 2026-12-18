@@ -10,6 +10,7 @@ core: fam.1.5, fam.3.3, exp.2.1, inv.7.2
 support: fam.1.4, fam.2.5, fam.3.2, hr.2.7, hr.1.3, dis.2.5, inv.6.3
 themes: fam.t.values, fam.t.cooperation, hr.t.compliance, fam.t.reform, exp.t.justice, inv.t.justice
 criteria: rights, enforceability, responsiveness, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1063.html
 document: Jade Cases/Raw Cases/Wilkerson & Croxford [2026] FedCFamC2F 1063.rtf
 document11: Cases/Year 11/Year 11 - Wilkerson and Croxford [2026] FedCFamC2F 1063 - Case Summary.pdf
 added: 2026-09-19

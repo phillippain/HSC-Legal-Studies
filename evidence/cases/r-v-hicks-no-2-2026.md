@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.1, dis.1.7
 support: dis.1.8, dis.1.5, crime.4.2, crime.1.7
 themes: crime.t.discretion
 criteria: justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/1a2583f993097998d7ddfa8f
 document: Cases/Crime/R v Hicks (No 2) [2026] NSWSC 1624 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Hicks (No 2) [2026] NSWSC 1624 - Case Summary.pdf
 related: 

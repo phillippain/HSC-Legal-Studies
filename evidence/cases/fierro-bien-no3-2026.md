@@ -10,6 +10,7 @@ core: fam.2.5
 support: fam.1.1, fam.1.5, fam.3.2, dis.2.3, inv.1.4, chg.2.1
 themes: fam.t.cooperation, fam.t.effectiveness, fam.t.values
 criteria: accessibility, justice, resource, ruleoflaw
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/541.html
 document: Cases/Family/Fierro & Bien (No 3) [2026] FedCFamC1F 541 - Case Summary.pdf
 related: family-law-act-1975, keven-jaylah-no2-2026
 added: 2026-09-24

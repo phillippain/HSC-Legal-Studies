@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.1, dis.1.7
 support: crime.4.4, crime.4.2, dis.1.8, crime.3.7, dis.1.4
 themes: crime.t.balance, crime.t.discretion
 criteria: justice, society
+source: https://www.caselaw.nsw.gov.au/decision/1a27681c23c9413ccdda60e4
 document: Cases/Crime/R v McLeod [2026] NSWSC 1665 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v McLeod [2026] NSWSC 1665 - Case Summary.pdf
 related: 

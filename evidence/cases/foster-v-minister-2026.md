@@ -10,6 +10,7 @@ core: dis.3.4
 support: dis.3.8, inv.1.4
 themes: dis.t.justice
 criteria: justice, accessibility
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1750
 document11: Cases/Year 11/Year 11 - Foster v Minister for Immigration, Citizenship and Multicultural Affairs [2026] FCA 1750 - Case Summary.pdf
 related: 
 added: 2026-11-21

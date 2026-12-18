@@ -10,6 +10,7 @@ core: crime.3.7, crime.3.3
 support: crime.3.2, dis.1.6
 themes: crime.t.balance
 criteria: justice
+source: https://www.caselaw.nsw.gov.au/decision/1a1a894c7906f647020ce94f
 document: Cases/Crime/R v Beaumont Lamarre-Condon (No 6) [2026] NSWSC 1386 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Beaumont Lamarre-Condon (No 6) [2026] NSWSC 1386 - Case Summary.pdf
 related: lamarre-condon-murder-trial-2026, r-v-lamarre-condon-rulings-2026

@@ -10,6 +10,7 @@ core: dis.2.5, inv.1.6
 support: dis.3.4, dis.2.8, inv.1.4
 themes: dis.t.justice, dis.t.values
 criteria: accessibility, rights, justice
+source: https://www.caselaw.nsw.gov.au/decision/1a1993be792f9bcacb264aeb
 document11: Cases/Year 11/Year 11 - Kathy (a pseudonym) (No 2) [2026] NSWCATGD 21 - Case Summary.pdf
 added: 2026-11-03
 updated_at: 2026-11-03 08:23

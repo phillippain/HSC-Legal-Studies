@@ -10,6 +10,7 @@ core: fam.2.3, fam.2.5
 support: fam.1.1, dis.2.5, dis.2.8, dis.2.7, inv.1.6
 themes: fam.t.effectiveness, fam.t.values
 criteria: justice, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1A/2026/200.html
 document: Cases/Family/Massen & Massen [2026] FedCFamC1A 200 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Massen & Massen [2026] FedCFamC1A 200 - Case Summary.pdf
 related: family-law-act-1975, family-courts-and-dispute-resolution, federal-circuit-and-family-court-act-2021

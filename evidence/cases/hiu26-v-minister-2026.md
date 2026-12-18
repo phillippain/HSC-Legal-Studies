@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1, exp.5.3
 support: dis.3.2, dis.3.8, inv.3.2, inv.1.7, chg.3.2, exp.4.2, exp.5.1
 themes: dis.t.justice, dis.t.values
 criteria: ruleoflaw, justice, rights
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1711
 document11: Cases/Year 11/Year 11 - HIU26 v Minister for Immigration and Citizenship [2026] FCA 1711 - Case Summary.pdf
 related: belmont-v-assistant-minister-2026, hatewar-v-minister-2026
 added: 2026-11-16

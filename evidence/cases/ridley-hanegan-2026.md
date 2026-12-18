@@ -10,6 +10,7 @@ core: fam.2.2, fam.3.2
 support: fam.1.5, fam.2.5, exp.1.3
 themes: fam.t.values, fam.t.effectiveness
 criteria: rights, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/695.html
 document: Cases/Family/Ridley & Hanegan [2026] FedCFamC1F 695 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Ridley & Hanegan [2026] FedCFamC1F 695 - Case Summary.pdf
 related: family-law-act-1975

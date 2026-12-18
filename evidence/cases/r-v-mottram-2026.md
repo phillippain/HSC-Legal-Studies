@@ -10,6 +10,7 @@ core: crime.4.2, crime.4.7, crime.4.6
 support: crime.4.3, crime.4.1, dis.1.7, dis.1.8, dis.1.5, dis.1.3
 themes: crime.t.discretion, crime.t.balance, dis.t.justice, dis.t.effectiveness
 criteria: justice, society
+source: https://www.caselaw.nsw.gov.au/decision/1a18009a1389b7fb243fcd1a
 document: Cases/Crime/R v Mottram [2026] NSWDC 391 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Mottram [2026] NSWDC 391 - Case Summary.pdf
 related: crimes-sentencing-procedure-act-1999, r-v-bale-2026

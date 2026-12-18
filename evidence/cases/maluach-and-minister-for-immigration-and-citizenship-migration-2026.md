@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1, dis.3.2
 support: chg.3.2, dis.3.8, inv.1.7, inv.1.6
 themes: dis.t.justice, dis.t.values
 criteria: justice, ruleoflaw
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/3087.html
 document11: Cases/Year 11/Year 11 - Maluach and Minister for Immigration and Citizenship (Migration) [2026] ARTA 3087 - Case Summary.pdf
 related: 
 added: 2026-12-14

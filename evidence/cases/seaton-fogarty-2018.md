@@ -10,6 +10,7 @@ core: fam.3.2
 support: fam.2.2, fam.2.4, fam.1.5, fam.3.4, inv.1.4, chg.1
 themes: fam.t.values, fam.t.reform, fam.t.effectiveness
 criteria: rights, justice, society, responsiveness
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FamCA/2018/837.html
 document: Family/Cases/3.2 Family law cases.pdf
 related: lone-fathers-association, family-law-amendment-act-2023, croc-1989
 added: 2026-09-20

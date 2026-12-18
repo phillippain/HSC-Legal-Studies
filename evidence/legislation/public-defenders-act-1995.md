@@ -10,6 +10,7 @@ core: crime.3.3, crime.3.5
 support: crime.3.2, dis.1.6, dis.1.5, inv.4.3
 themes: crime.t.balance
 criteria: accessibility, rights, justice
+source: https://legislation.nsw.gov.au/view/html/inforce/current/act-1995-028
 added: 2026-10-20
 updated_at: 2026-10-24 21:47
 ---

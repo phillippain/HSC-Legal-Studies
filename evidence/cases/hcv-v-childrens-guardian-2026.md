@@ -11,7 +11,7 @@ support: crime.3.5, crime.4.4, fam.1.5, dis.2.5, dis.2.7, inv.1.4, inv.4.1, exp.
 themes: fam.t.values, fam.t.effectiveness, fam.t.compliance, fam.t.reform
 criteria: rights, accessibility, responsiveness, enforceability, justice
 document: Cases/Family/HCV v Children’s Guardian - NSW Caselaw.pdf
-source: https://www.caselaw.nsw.gov.au/
+source: https://www.caselaw.nsw.gov.au/decision/19fc6209755decddc1fdea52
 related: gta-v-childrens-guardian-2026, child-protection-working-with-children-act-2012, child-protection-offenders-registration-act-2000, ncat-act-2013, early-appropriate-guilty-plea-reforms-2018
 added: 2026-10-24
 updated_at: 2026-10-24 21:47

@@ -10,6 +10,7 @@ core: crime.4.3, crime.4.6
 support: crime.4.2, crime.4.8, crime.1.8, fam.2.4, dis.1.7
 themes: crime.t.discretion, crime.t.moral
 criteria: justice, society
+source: https://www.caselaw.nsw.gov.au/decision/1a20b1c35f2df93d24273206
 document: Cases/Crime/R v Russell [2026] NSWDC 421 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Russell [2026] NSWDC 421 - Case Summary.pdf
 related: bugmy-v-the-queen-2013, crimes-sentencing-procedure-act-1999

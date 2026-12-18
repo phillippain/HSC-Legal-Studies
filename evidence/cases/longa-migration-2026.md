@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1, dis.3.2
 support: dis.3.8, chg.3.2, hr.3.1
 themes: dis.t.justice
 criteria: justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2994.html
 document11: Cases/Year 11/Year 11 - Longa and Minister for Immigration and Citizenship (Migration) [2026] ARTA 2994 - Case Summary.pdf
 related: 
 added: 2026-12-09

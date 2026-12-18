@@ -10,6 +10,7 @@ core: shel.2.4, shel.2.5
 support: shel.2.3, shel.1.4, shel.3.2, inv.3.1, inv.3.2, dis.2.3
 themes: shel.t.values, shel.t.reform, shel.t.cooperation
 criteria: rights, responsiveness, justice
+source: https://www.caselaw.nsw.gov.au/decision/1750ba2de664989200f239fb
 related: residential-tenancies-act-2010
 document: Cases/Shelter/Cooper_v_The_Owners_SP_58068_2020_NSWCA_250_Case_Summary_1.pdf
 added: 2026-09-19

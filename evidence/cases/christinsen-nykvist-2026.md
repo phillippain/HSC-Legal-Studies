@@ -10,6 +10,7 @@ core: fam.1.2, fam.2.2, fam.3.4
 support: fam.1.5, fam.2.4, fam.2.5, fam.3.2, inv.4.1, inv.5.2, inv.6.3, exp.1.1, dis.2.5, dis.2.8
 themes: fam.t.effectiveness, fam.t.compliance
 criteria: enforceability, justice, rights, accessibility
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/653.html
 document: Cases/Family/Christinsen & Nykvist [2026] FedCFamC1F 653 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Christinsen & Nykvist [2026] FedCFamC1F 653 - Case Summary.pdf
 related: family-law-act-1975, croc-1989, zeelan-abney-no3-2026

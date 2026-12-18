@@ -10,6 +10,7 @@ core: fam.1.3, inv.3.3
 support: fam.1.1, fam.2.5, inv.1.2, inv.4.1, dis.2.4, dis.2.7, inv.3.2, dis.2.8
 themes: fam.t.compliance, fam.t.effectiveness, inv.t.justice
 criteria: ruleoflaw, justice, enforceability
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/665.html
 document: Cases/Family/Horackova and Abadjieva [2026] FedCFamC1F 665 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Horackova and Abadjieva [2026] FedCFamC1F 665 - Case Summary.pdf
 added: 2026-10-29

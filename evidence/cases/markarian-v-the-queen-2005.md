@@ -10,6 +10,7 @@ core: crime.4.1
 support: crime.4.3, crime.4.5, crime.4.2, inv.1.6, inv.3.1, inv.3.2, dis.1.7
 themes: crime.t.discretion, crime.t.balance
 criteria: justice, ruleoflaw, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/2005/25.html
 document: Cases/Crime/Markarian v The Queen [2005] HCA 25 - Case Summary.pdf
 related: muldrock-v-the-queen-2011, hurt-delzotto-v-the-king-2024, veen-v-the-queen-no2-1988, crimes-sentencing-procedure-act-1999
 added: 2026-10-23

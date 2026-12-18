@@ -10,6 +10,7 @@ core: crime.4.8, crime.4.2
 support: crime.4.3, crime.4.6, crime.1.8, crime.3.1, crime.3.6, inv.1.7, inv.4.1, dis.1.7, dis.1.8
 themes: crime.t.balance, crime.t.discretion, crime.t.compliance, crime.t.effectiveness, crime.t.reform, crime.t.moral, dis.t.justice
 criteria: society, rights, justice, enforceability
+source: https://www.caselaw.nsw.gov.au/decision/1a1a942cb2e9ecf677fe580f
 document: Cases/Crime/State of NSW v Leuthwaite (preliminary) [2026] NSWSC 1388 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - State of NSW v Leuthwaite (preliminary) [2026] NSWSC 1388 - Case Summary.pdf
 related: crimes-high-risk-offenders-act-2006, mckenna-high-risk-offender-supervision-2026, crimes-sentencing-procedure-act-1999

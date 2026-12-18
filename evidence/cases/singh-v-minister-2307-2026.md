@@ -10,6 +10,7 @@ core: dis.3.4
 support: inv.1.6, dis.2.7
 themes: dis.t.justice
 criteria: justice, rights
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2G/2026/2307.html
 document11: Cases/Year 11/Year 11 - Singh v Minister for Immigration and Citizenship [2026] FedCFamC2G 2307 - Case Summary.pdf
 related: imiarachchi-v-minister-2026
 added: 2026-11-25

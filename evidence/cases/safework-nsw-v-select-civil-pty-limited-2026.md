@@ -10,6 +10,7 @@ core: crime.4.2, crime.4.3, crime.4.6
 support: crime.4.4, crime.4.1, crime.3.4, crime.1.5, dis.1.7, dis.1.8
 themes: crime.t.compliance, crime.t.effectiveness
 criteria: justice, enforceability
+source: https://www.caselaw.nsw.gov.au/decision/1a22f0db99e56e49d74d5e0f
 document: Cases/Crime/SafeWork NSW v Select Civil Pty Limited [2026] NSWIC 75 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - SafeWork NSW v Select Civil Pty Limited [2026] NSWIC 75 - Case Summary.pdf
 related: 

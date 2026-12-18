@@ -10,7 +10,7 @@ core: crime.1.7
 support: crime.1.2, crime.3.8, crime.5.1, exp.1.3, dis.1.2
 themes: crime.t.balance, crime.t.moral
 criteria: justice, rights, society
-source: https://www.hcourt.gov.au/
+source: https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/miller-v-queen
 related: crime-nature-and-classification, crimes-act-1900-key-offences
 added: 2026-10-20
 updated_at: 2026-10-24 21:47

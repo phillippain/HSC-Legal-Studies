@@ -10,6 +10,7 @@ core: fam.2.2, fam.3.3, dis.2.8, exp.1.1
 support: fam.3.2, fam.1.5, fam.2.5, fam.3.1, dis.2.5
 themes: fam.t.cooperation, fam.t.values, fam.t.effectiveness, dis.t.justice, dis.t.values
 criteria: rights, responsiveness, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/882.html
 document: Cases/Family/Pandeva_and_Pandeva_case_study_card.pdf
 related: ashtoreth-valeria-2026, daniels-rooney-2026
 added: 2026-09-19

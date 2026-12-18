@@ -10,6 +10,7 @@ core: crime.6.1, crime.5.4
 support: crime.6.2, crime.4.1, crime.4.2, crime.5.3, hr.3.1, exp.2.4, exp.2.3, dis.1.7
 themes: crime.t.balance, crime.t.discretion, crime.t.reform
 criteria: justice, rights, society
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/vic/VChC/2018/4.html
 document: Cases/Crime/CDPP v TK (a child) [2018] VChC 4 - Case Summary.pdf
 related: soyke-v-r-2016, criminal-code-cth-transnational-offences
 added: 2026-10-23

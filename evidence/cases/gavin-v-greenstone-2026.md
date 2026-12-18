@@ -10,6 +10,7 @@ core: hr.2.11, hr.2.9
 support: hr.2.4, hr.3.1, dis.2.5, dis.2.7, dis.2.4
 themes: hr.t.effectiveness, hr.t.compliance
 criteria: accessibility, enforceability, rights, justice
+source: https://www.caselaw.nsw.gov.au/decision/1a19a7cd9b834b261a1fd34f
 document: Cases/Human Rights/Gavin v Greenstone Financial Services Pty Ltd [2026] NSWCATAD 339 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Gavin v Greenstone Financial Services Pty Ltd [2026] NSWCATAD 339 - Case Summary.pdf
 related: anti-discrimination-act-1977, disability-discrimination-act-1992, ncat-act-2013, giggle-for-girls-v-tickle-2026

@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1
 support: inv.7.1, dis.3.2
 themes: dis.t.justice, dis.t.values
 criteria: justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2905.html
 document11: Cases/Year 11/Year 11 - Byers and Minister for Immigration and Citizenship (Citizenship) [2026] ARTA 2905 - Case Summary.pdf
 related: 
 added: 2026-12-01

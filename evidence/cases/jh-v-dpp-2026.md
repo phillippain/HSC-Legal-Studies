@@ -10,6 +10,7 @@ core: crime.5.3, crime.5.2
 support: crime.1.3, crime.4.5, crime.5.4, exp.2.3, dis.1.4
 themes: crime.t.balance, crime.t.discretion
 criteria: rights, justice
+source: https://www.caselaw.nsw.gov.au/decision/1a20bccdc25b9f64fe97623a
 document: Cases/Crime/JH v Director of Public Prosecutions (NSW) [2026] NSWSC 1522 - Evidence Summary.pdf
 related: lepra-2002
 added: 2026-11-26

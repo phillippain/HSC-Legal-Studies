@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1
 support: dis.3.2, dis.3.8, inv.1.4, inv.1.6
 themes: dis.t.justice
 criteria: ruleoflaw, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2G/2026/2372.html
 document11: Cases/Year 11/Year 11 - CAL24 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2372 - Case Summary.pdf
 related: 
 added: 2026-12-03

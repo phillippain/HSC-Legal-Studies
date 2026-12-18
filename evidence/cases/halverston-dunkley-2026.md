@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.4
 support: fam.3.2, fam.1.5, exp.1.1, exp.3.2
 themes: fam.t.effectiveness, fam.t.values
 criteria: rights, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1281.html
 document: Cases/Family/Halverston & Dunkley [2026] FedCFamC2F 1281 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Halverston & Dunkley [2026] FedCFamC2F 1281 - Case Summary.pdf
 related: rankin-sampat-2026, family-law-act-1975

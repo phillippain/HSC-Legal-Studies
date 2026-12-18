@@ -10,6 +10,7 @@ core: dis.3.4, inv.1.6, dis.3.8
 support: inv.1.7, exp.4.3, exp.5.3
 themes: dis.t.justice
 criteria: justice, ruleoflaw
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1925
 document11: Cases/Year 11/Year 11 - EJY20 v Minister for Immigration and Citizenship [2026] FCA 1925 - Case Summary.pdf
 related: 
 added: 2026-12-11

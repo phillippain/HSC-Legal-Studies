@@ -10,6 +10,7 @@ core: hr.3.1, hr.2.11, exp.5.3
 support: hr.1.3, hr.2.9, inv.1.6, dis.3.4, dis.3.8, exp.4.2, exp.5.1
 themes: hr.t.effectiveness, hr.t.compliance
 criteria: rights, justice, enforceability
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1748
 document: Cases/Human Rights/LGC24 v Assistant Minister for Citizenship, Customs and Multicultural Affairs [2026] FCA 1748 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - LGC24 v Assistant Minister for Citizenship, Customs and Multicultural Affairs [2026] FCA 1748 - Case Summary.pdf
 related: croc-1989, cfs25-v-minister-2026

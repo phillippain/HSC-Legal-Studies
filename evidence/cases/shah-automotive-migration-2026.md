@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1
 support: inv.1.6, dis.3.8
 themes: dis.t.justice
 criteria: justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2026/2853.html
 document11: Cases/Year 11/Year 11 - Shah Automotive Pty Ltd (Migration) [2026] ARTA 2853 - Evidence Summary.pdf
 related: 
 added: 2026-11-26

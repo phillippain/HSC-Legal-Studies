@@ -10,6 +10,7 @@ core: fam.2.4, fam.3.2, fam.2.2
 support: fam.2.5, fam.1.5, fam.2.6, fam.3.4, shel.1.1, inv.1.6
 themes: fam.t.compliance, fam.t.effectiveness, fam.t.values, fam.t.reform, fam.t.cooperation
 criteria: enforceability, rights, responsiveness, justice, accessibility
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1161.html
 document: Cases/Family/Selley & Dorner [2026] FedCFamC2F 1161 - Case Summary (v2).pdf
 related: kawakami-urbonaite-2026, patchett-tapley-2026, family-law-amendment-act-2023, murchin-enfield-no3-2026, murali-murali-no2-2026, kegler-mansons-2026
 added: 2026-10-15

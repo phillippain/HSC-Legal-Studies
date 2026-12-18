@@ -10,6 +10,7 @@ core: fam.3.1
 support: fam.1.3, fam.1.4, fam.2.1, hr.3.1, inv.1.5, chg.1, chg.3
 themes: fam.t.values, fam.t.reform, fam.t.cooperation
 criteria: rights, society, justice, ruleoflaw, responsiveness
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FamCA/2018/953.html
 document: Family/Cases/3.1 Family law cases.pdf
 related: commonwealth-v-act-2013, landon-yin-2016
 added: 2026-09-20

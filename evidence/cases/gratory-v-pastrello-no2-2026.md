@@ -10,6 +10,7 @@ core: dis.2.1, dis.2.7
 support: dis.2.4, dis.2.2, dis.2.8
 themes: dis.t.justice
 criteria: justice, enforceability
+source: https://www.caselaw.nsw.gov.au/decision/1a1ee4f5f87e839b04ad1d75
 document11: Cases/Year 11/Year 11 - Gratory Pty Ltd v Pastrello (No 2) [2026] NSWSC 1485 - Case Summary.pdf
 related: 
 added: 2026-11-20

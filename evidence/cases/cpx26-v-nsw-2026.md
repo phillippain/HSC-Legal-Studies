@@ -10,6 +10,7 @@ core: shel.3.2, shel.3.4
 support: shel.2.5, shel.2.6, shel.2.8, shel.1.3, shel.2.3, hr.2.4, hr.2.9, hr.3.1, dis.3.5, dis.3.6, dis.2.5, shel.2.7, chg.2.1
 themes: shel.t.effectiveness, shel.t.compliance, shel.t.values, hr.t.compliance
 criteria: accessibility, rights, resource, enforceability, justice
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca0352
 document: Cases/Shelter/CPX26_HSC_Legal_Studies_Case_Summary_Updated.pdf
 related: shelter-discrimination-evidence-sheet, crpd-2006
 added: 2026-09-19

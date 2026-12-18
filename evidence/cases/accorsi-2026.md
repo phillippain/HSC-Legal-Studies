@@ -10,6 +10,7 @@ core: fam.1.5, fam.2.5, dis.2.8
 support: fam.3.2, fam.3.4, dis.2.1, dis.2.5, dis.2.7, exp.1.1
 themes: fam.t.effectiveness
 criteria: justice, responsiveness
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/733.html
 document: Cases/Family/Accorsi [2026] FedCFamC1F 733 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Accorsi [2026] FedCFamC1F 733 - Case Summary.pdf
 related: 

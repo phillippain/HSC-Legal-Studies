@@ -10,6 +10,7 @@ core: inv.3.1, inv.3.2
 support: inv.1.3, dis.2.3, dis.1.5, dis.2.5, inv.5.4, inv.1.1, shel.2.1
 themes: inv.t.values, inv.t.justice
 criteria: responsiveness, accessibility, justice, society
+source: https://www.scottishlawreports.org.uk/resources/donoghue-v-stevenson/case-report/
 related: basic-legal-concepts, court-hierarchy-and-jurisdiction
 added: 2026-09-19
 updated_at: 2026-10-24 21:28

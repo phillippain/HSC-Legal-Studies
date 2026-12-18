@@ -10,6 +10,7 @@ core: crime.3.9, crime.3.7, dis.1.6
 support: dis.1.8, dis.1.5, crime.4.5, crime.3.6, inv.1.6
 themes: crime.t.balance
 criteria: justice, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a23399a4816e7a5e1f4db16
 document: Cases/Crime/Bennett v R [2026] NSWCCA 209 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Bennett v R [2026] NSWCCA 209 - Case Summary.pdf
 related: 

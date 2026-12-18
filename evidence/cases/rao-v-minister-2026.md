@@ -10,6 +10,7 @@ core: dis.3.4, inv.4.1
 support: dis.3.8
 themes: dis.t.justice
 criteria: justice
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1837
 document11: Cases/Year 11/Year 11 - Rao v Minister for Immigration and Citizenship [2026] FCA 1837 - Case Summary.pdf
 related: baig-v-minister-2026
 added: 2026-11-30

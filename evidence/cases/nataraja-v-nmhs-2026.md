@@ -10,6 +10,7 @@ core: hr.2.9, hr.2.11
 support: hr.2.4, hr.3.1, dis.2.5
 themes: hr.t.effectiveness
 criteria: rights, accessibility
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2G/2026/2319.html
 document: Cases/Human Rights/Nataraja v North Metropolitan Health Service [2026] FedCFamC2G 2319 - Evidence Summary.pdf
 related: disability-discrimination-act-1992, australian-human-rights-commission-act-1986
 added: 2026-11-26

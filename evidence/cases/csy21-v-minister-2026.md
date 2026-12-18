@@ -10,6 +10,7 @@ core: dis.3.4
 support: inv.4.1, dis.3.8
 themes: dis.t.effectiveness
 criteria: justice, resource
+source: https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1784
 document11: Cases/Year 11/Year 11 - CSY21 v Minister for Immigration, Citizenship and Multicultural Affairs [2026] FCA 1784 - Case Summary.pdf
 related: dji20-v-minister-2026
 added: 2026-11-24

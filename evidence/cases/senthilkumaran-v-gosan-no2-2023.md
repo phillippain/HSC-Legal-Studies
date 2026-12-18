@@ -11,7 +11,7 @@ support: shel.2.2, shel.2.3, shel.2.5, shel.2.6, shel.2.7, shel.2.8, dis.2.8, in
 themes: shel.t.effectiveness, shel.t.cooperation, shel.t.compliance, dis.t.effectiveness, dis.t.justice
 criteria: accessibility, enforceability, justice
 document: Cases/Shelter/Senthilkumaran v Gosan (No 2) [2023] NSWSC 442 - Case Summary.pdf
-source: https://www.caselaw.nsw.gov.au/
+source: https://www.caselaw.nsw.gov.au/decision/187bffc0b517dabf5da7b58a
 related: anti-discrimination-act-1977, boarding-houses-act-2012, residential-tenancies-act-2010, shelter-discrimination-evidence-sheet, shelter-dispute-resolution-map
 added: 2026-10-23
 updated_at: 2026-10-24 10:52

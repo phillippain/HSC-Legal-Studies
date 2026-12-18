@@ -10,6 +10,7 @@ core: fam.1.5
 support: fam.2.3, fam.2.5, dis.3.4, inv.1.3, dis.3.1
 themes: fam.t.effectiveness, fam.t.cooperation, dis.t.effectiveness
 criteria: justice, resource, responsiveness, accessibility
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/ARTA/2025/3430.html
 document: Jade Cases/Completed Case Summaries/04_Rolland_and_Fraser_2025_ARTA_3430.pdf
 related: devine-kitson-2026, three-child-support-reviews-2026
 added: 2026-09-19

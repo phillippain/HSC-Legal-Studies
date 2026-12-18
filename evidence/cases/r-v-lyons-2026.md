@@ -10,6 +10,7 @@ core: crime.4.3, dis.1.7, dis.1.8
 support: crime.4.2, crime.4.8, dis.1.5, dis.1.3, inv.1.4
 themes: crime.t.balance
 criteria: justice, accessibility
+source: https://www.caselaw.nsw.gov.au/decision/1a25807f5827180d321e438d
 document: Cases/Crime/R v Lyons [2026] NSWLC 3 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - R v Lyons [2026] NSWLC 3 - Case Summary.pdf
 related: 

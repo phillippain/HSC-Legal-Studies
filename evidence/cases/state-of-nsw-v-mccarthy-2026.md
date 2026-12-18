@@ -10,6 +10,7 @@ core: crime.4.8
 support: crime.4.2, dis.1.4, dis.1.7, inv.1.7
 themes: crime.t.balance, crime.t.moral
 criteria: justice, rights, society
+source: https://www.caselaw.nsw.gov.au/decision/1a2068103d18fd3c5b18bc2e
 document: Cases/Crime/State of NSW v McCarthy [2026] NSWSC 1511 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - State of NSW v McCarthy [2026] NSWSC 1511 - Case Summary.pdf
 related: crimes-high-risk-offenders-act-2006, state-of-nsw-v-warren-2026, mckenna-high-risk-offender-supervision-2026

@@ -10,6 +10,7 @@ core: dis.3.4, exp.5.3
 support: inv.4.3, dis.3.8, exp.4.2, exp.5.1, exp.6.2
 themes: dis.t.effectiveness
 criteria: resource, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2G/2026/2288.html
 document11: Cases/Year 11/Year 11 - BLS19 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2288 - Case Summary.pdf
 related: chs22-v-minister-2026, joshi-v-minister-2026
 added: 2026-11-21

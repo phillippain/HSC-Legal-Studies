@@ -10,6 +10,7 @@ core: fam.2.2, fam.2.5
 support: fam.1.5, fam.3.2, dis.2.5, dis.2.6
 themes: fam.t.cooperation, fam.t.effectiveness
 criteria: rights, justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1247.html
 document: Cases/Family/Chapman & Whiley [2026] FedCFamC2F 1247 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Chapman & Whiley [2026] FedCFamC2F 1247 - Case Summary.pdf
 related: family-law-act-1975, family-courts-and-dispute-resolution

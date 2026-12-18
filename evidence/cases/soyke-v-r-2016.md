@@ -10,6 +10,7 @@ core: crime.6.1, crime.4.2
 support: crime.4.3, crime.4.5, crime.1.5, crime.5.4, crime.6.2, exp.2.4, dis.1.7, dis.1.3
 themes: crime.t.balance, crime.t.effectiveness, crime.t.discretion
 criteria: justice, enforceability, society
+source: https://www.caselaw.nsw.gov.au/decision/5757b5ffe4b058596cb9c17a
 document: Cases/Crime/Soyke v R [2016] NSWCCA 112 - Case Summary.pdf
 related: cdpp-v-tk-2018, criminal-code-cth-transnational-offences, untoc-and-cybercrime-convention
 added: 2026-10-23

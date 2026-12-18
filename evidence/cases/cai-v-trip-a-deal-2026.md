@@ -10,6 +10,7 @@ core: dis.2.4, dis.2.5
 support: dis.2.2, dis.2.3, dis.2.7, dis.2.1
 themes: dis.t.justice
 criteria: justice, accessibility
+source: https://www.caselaw.nsw.gov.au/decision/1a1bdb4400722e3d02aea896
 document11: Cases/Year 11/Year 11 - Cai v Trip A Deal Pty Ltd [2026] NSWCATCD 135 - Case Summary.pdf
 related: ncat-act-2013, resolving-disputes-between-individuals
 added: 2026-11-10

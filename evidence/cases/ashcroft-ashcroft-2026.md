@@ -10,6 +10,7 @@ core: fam.2.3, fam.2.4
 support: fam.2.5, dis.2.7
 themes: fam.t.effectiveness
 criteria: justice
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2F/2026/1291.html
 document: Cases/Family/Ashcroft & Ashcroft [2026] FedCFamC2F 1291 - Evidence Summary.pdf
 related: family-law-act-1975
 added: 2026-11-26

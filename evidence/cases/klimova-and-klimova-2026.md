@@ -10,6 +10,7 @@ core: fam.2.5, fam.2.4, inv.1.4, inv.1.6
 support: fam.2.2, inv.4.1, inv.4.3, inv.3.2, inv.3.3, inv.1.2, dis.2.8
 themes: fam.t.effectiveness, fam.t.reform, fam.t.compliance, inv.t.justice
 criteria: accessibility, justice, resource
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1A/2026/190.html
 document: Cases/Family/Klimova and Klimova [2026] FedCFamC1A 190 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Klimova and Klimova [2026] FedCFamC1A 190 - Case Summary.pdf
 related: vora-and-vora-2026

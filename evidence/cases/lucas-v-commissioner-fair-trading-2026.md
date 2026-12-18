@@ -10,6 +10,7 @@ core: dis.3.4, dis.2.5
 support: dis.3.1, inv.1.4
 themes: dis.t.justice
 criteria: justice
+source: https://www.caselaw.nsw.gov.au/decision/1a21119116bce09147fdd4b8
 document11: Cases/Year 11/Year 11 - Lucas v Commissioner for Fair Trading [2026] NSWCATAP 391 - Case Summary.pdf
 related: 
 added: 2026-11-27

@@ -10,6 +10,7 @@ core: crime.2.5
 support: crime.3.7, crime.1.5, dis.1.5, inv.1.7
 themes: crime.t.balance, crime.t.discretion
 criteria: justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/1a1f14d6d27c4112955d7f88
 document: Cases/Crime/Mackell v R [2026] NSWCCA 198 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Mackell v R [2026] NSWCCA 198 - Case Summary.pdf
 related: bail-act-2013, use-of-evidence-and-witnesses

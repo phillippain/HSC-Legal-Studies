@@ -10,6 +10,7 @@ core: crime.4.6, crime.4.3
 support: crime.1.3, crime.4.2, crime.1.7, dis.1.7, dis.1.3
 themes: crime.t.compliance, crime.t.discretion, crime.t.effectiveness
 criteria: enforceability, society, justice
+source: https://www.caselaw.nsw.gov.au/decision/1a1c85fa82f89246ef67455d
 document: Cases/Crime/SafeWork NSW v Deemah Stone Pty Ltd (No 2) [2026] NSWDC 412 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - SafeWork NSW v Deemah Stone Pty Ltd (No 2) [2026] NSWDC 412 - Case Summary.pdf
 related: safework-nsw-v-aj-bristow-no3-2026, safework-nsw-v-axentra-projects-2026, safework-nsw-v-toll-transport-no-2-2026

@@ -11,7 +11,7 @@ support: fam.2.4, fam.2.5, fam.1.5, fam.3.2, crime.3.7, crime.2.2, inv.4.2, inv.
 themes: fam.t.effectiveness, fam.t.compliance, fam.t.values, fam.t.cooperation
 criteria: accessibility, enforceability, responsiveness, rights, justice
 document: Jade Cases/Raw Cases/Sullivan & Warren [2026] FedCFamC1F 550.rtf
-source: https://www.fedcfamcourt.gov.au/
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC1F/2026/550.html
 related: cadel-galea-2026, melzer-powles-no2-2026, seaton-fogarty-2018, morse-duarte-2017, family-law-amendment-act-2023, care-and-protection-of-children-evidence-sheet
 added: 2026-10-24
 updated_at: 2026-10-24 09:45

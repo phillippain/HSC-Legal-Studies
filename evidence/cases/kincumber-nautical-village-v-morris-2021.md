@@ -11,7 +11,7 @@ support: shel.2.3, shel.2.5, shel.2.6, shel.3.1, dis.2.2, dis.2.7
 themes: shel.t.effectiveness, shel.t.compliance, shel.t.reform, dis.t.effectiveness
 criteria: enforceability, rights, justice
 document: Cases/Shelter/Kincumber v Morris [2021] NSWCATAP 275 - Case Summary.pdf
-source: https://www.caselaw.nsw.gov.au/
+source: https://www.caselaw.nsw.gov.au/decision/17bdd2e3487298a472abfb74
 related: residential-land-lease-communities-act-2013, residential-land-lease-communities-amendment-act-2024, anderson-v-kincumber-nautical-village-2025
 added: 2026-10-23
 updated_at: 2026-10-24 10:52

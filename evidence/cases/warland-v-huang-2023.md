@@ -12,7 +12,7 @@ themes: shel.t.compliance, shel.t.effectiveness, shel.t.cooperation, dis.t.effec
 criteria: enforceability, rights, justice
 document: Cases/Shelter/Warland v Huang [2023] NSWCATCD 115 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Warland v Huang [2023] NSWCATCD 115 - Case Summary.pdf
-source: https://www.caselaw.nsw.gov.au/
+source: https://www.caselaw.nsw.gov.au/decision/18ade801510fe040bd93be08
 related: residential-tenancies-act-2010, ncat-act-2013, fimmano-v-anderson-2024, ncat-tenancy-disputes
 added: 2026-10-23
 updated_at: 2026-10-24 13:21

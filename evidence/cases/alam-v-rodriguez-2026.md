@@ -10,6 +10,7 @@ core: crime.3.6, crime.3.7
 support: crime.4.5, crime.3.5, crime.2.1, fam.2.4, dis.2.5, inv.1.4
 themes: crime.t.balance, crime.t.effectiveness
 criteria: accessibility, justice, rights
+source: https://www.caselaw.nsw.gov.au/decision/1a17a1c38bf58bc2c61230f8
 document: Cases/Crime/Alam v Rodriguez (Nos 1-3) [2026] NSWDC 387 - Case Summary.pdf
 related: crimes-domestic-personal-violence-act-2007, legal-representation-and-legal-aid, evidence-act-1995
 added: 2026-10-28

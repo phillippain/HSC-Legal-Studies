@@ -10,6 +10,7 @@ core: dis.3.4, dis.3.1, exp.5.3
 support: dis.3.2, dis.3.8, inv.1.7, exp.4.2, exp.5.1
 themes: dis.t.justice
 criteria: justice, ruleoflaw
+source: https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/FedCFamC2G/2026/2241.html
 document11: Cases/Year 11/Year 11 - CXZ22 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2241 - Case Summary.pdf
 related: kljm-v-minister-2026, abideen-v-minister-2026
 added: 2026-11-16

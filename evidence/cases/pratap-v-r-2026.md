@@ -10,6 +10,7 @@ core: crime.4.5, dis.1.7, dis.1.8
 support: crime.4.2, crime.4.3, crime.4.6, dis.1.5
 themes: crime.t.balance
 criteria: justice, ruleoflaw
+source: https://www.caselaw.nsw.gov.au/decision/1a23e0291318d1690ee94be5
 document: Cases/Crime/Pratap v R [2026] NSWCCA 211 - Case Summary.pdf
 document11: Cases/Year 11/Year 11 - Pratap v R [2026] NSWCCA 211 - Case Summary.pdf
 related: 
