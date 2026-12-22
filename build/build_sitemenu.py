@@ -34,6 +34,8 @@ SITES = [
      '<circle cx="12" cy="6.5" r="3"/><path d="M12 9.5v6M8 12h8M12 15.5l-3 5M12 15.5l3 5"/>'),
     ("Writing tools", "plab", "Paragraph Lab", "Check and upgrade a TEEACL paragraph", "paragraph-lab/",
      '<path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 006 21h12a1.7 1.7 0 001.5-2.5L14 9V3M7.5 15h9"/>'),
+    ("Writing tools", "qlab", "Question Lab", "Unpack a question and write a thesis", "question-lab/",
+     '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8"/>'),
     ("Reference", "gloss", "Crime Glossary", "Key terms, flashcards and a quiz", "glossary/",
      '<path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v13c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v13"/>'),
     ("Reference", "map", "Topic Map", "See how the course fits together", "mind-map/",
@@ -52,6 +54,7 @@ PAGES = {
     "essay": dict(files=["essay-builder/index.html"], up="../", place="corner"),
     "yo":    dict(files=["young-offenders/index.html"], up="../", place="corner", gloss="#t=5"),
     "plab":  dict(files=["paragraph-lab/template.html"], up="../", place="corner"),
+    "qlab":  dict(files=["question-lab/template.html"], up="../", place="corner"),
 }
 
 # Where the menu goes the first time a page is patched. After that the markers are used.
