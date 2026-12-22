@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "build"))
 import evidence_lib as L
-from marker_content import PARA_SETS, FULL, RECORDS
+from marker_content import PARA_SETS, FULL, RECORDS, EXTRA_QUESTIONS
 
 TOPICS = {"shelter": dict(label="Shelter", marks=25)}
 
@@ -21,8 +21,8 @@ def check(s, text, top):
     for words, kind, note in s["notes"]:
         assert text.count(words) == 1, f"{s.get('id') or s.get('k')}: note text not found exactly once: {words!r}"
         assert kind in ("good", "issue")
-    assert len(s["lv"]) == 4 and all(0 <= x <= 3 for x in s["lv"])
-    if top:
+    assert all(0 <= x <= 3 for x in s["lv"])
+    if top and s.get("source") != "student":
         assert ":" not in text, "colon in a top-band sample"
 
 
@@ -39,6 +39,7 @@ def main():
                 continue
             g = guide.get(f"{it['y']}|{it['s']}|Q{it['q']}({it['part']})") or {}
             qs[f"{it['y']}{it['part']}"] = dict(y=it["y"], q=it["q"], part=it["part"], m=it["m"], t=it["t"], bands=g.get("criteria") or [])
+        qs.update(EXTRA_QUESTIONS)
         used = {}
         sets = [s for s in PARA_SETS if s["topic"] == key]
         for st in sets:
@@ -50,7 +51,8 @@ def main():
         full = [f for f in FULL if f["topic"] == key]
         for f in full:
             q = qs[f["qid"]]; used[f["qid"]] = q
-            assert len(q["bands"]) >= 4 and all(len(b["b"]) >= 4 for b in q["bands"][:4]), f["qid"]
+            n = len(q["bands"][0]["b"])
+            assert len(q["bands"]) >= 4 and all(len(b["b"]) == n for b in q["bands"][:4]) and len(f["lv"]) == n, f["qid"]
             check(f, "\n".join(f["paras"]), f["band"] == 0)
         data["topics"][key] = dict(label=tp["label"], marks=tp["marks"], questions=used, sets=sets, full=full)
         print(f"{key}: {len(sets)} paragraph sets ({sum(len(s['samples']) for s in sets)} samples), {len(full)} full responses")

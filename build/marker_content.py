@@ -163,3 +163,299 @@ FULL = [
          verdict="A mid-range response (13 out of 25). It is structured, shows some knowledge of legal and non-legal measures and makes some judgement, with some reference to examples. Paragraphs describe more than they assess, and the non-legal half is thin.",
          lift="Give each paragraph a judgement sentence at the start and the end, add specific evidence for the non-legal measures, and replace 'to some extent' with a real extent."),
 ]
+
+
+# Real student work. Typed by the student (PDF with a text layer), no name on the file, mark printed on the paper.
+# Source: shared drive, 2. Shelter/Example:exemplars/Shelter-essay-encouraging-cooperation-to-resolve-conflict-.pdf
+# The text is verbatim, including the student's own slips. Its law is as at 2022 and has not been checked.
+FULL.append({
+ "id": "student-2016a",
+ "topic": "shelter",
+ "qid": "2016a",
+ "title": "Student response (2022)",
+ "source": "student",
+ "band": 0,
+ "mark": 25,
+ "lv": [
+  0,
+  0,
+  0,
+  0
+ ],
+ "words_note": "A real student response from 2022, typed and de-identified. About 1050 words.",
+ "paras": [
+  "Due to the competing interests of all parties involved in the processes pertaining to shelter, the law has significantly placed emphasis on encouraging cooperation to resolve any sort of conflict that arises. Various mechanisms have been implemented to settle disputes including the NSW Civil and Administrative Tribunal (NCAT), the Home Building Service, and legislation regarding rental bonds as well as the rights and responsibilities of landlords and tenants, all of which attempt to achieve greater compliance to ensure cooperation. Thus, through these areas, it is evident that the law, to a great extent, aims to promote cooperation as a means for achieving a resolution for matters causing conflict in regard to shelter.",
+  "The establishment of NCAT under the Civil and Administrative Tribunal Act 2013 (NSW) has been a pivotal aspect of the law in resolving conflict as it provides an efficient avenue for those experiencing a wide range of tenancy disputes. NCAT highly encourages cooperation to resolve conflict through its conciliation process, whereby the disputing parties voluntarily talk about their issues in an informal meeting with the aim of reaching an agreement that both sides regard as acceptable. In such discussions, a lawyer is not required to be present, resulting in the process being less adversarial than courts and hence, encouraging greater cooperation. Further, there is a conciliator who assists by reducing animosity between the people in dispute, facilitating the achievement of an adequate resolution through increased cooperation. In addition, with the parties having a say over the final agreement, it is more likely that they will comply, reducing the possibility of additional conflict in the future. However, being voluntarily, the process is only effective if supported by both sides. Moreover, with NCAT’s jurisdiction being limited for cases of up to $15 000, except rental bond matters where it is $30 000, it cannot hear all disputes, hindering its ability to encourage cooperation to resolve other sorts of conflict that may occur for shelter. Thus, as exemplified by NCAT’s operation of conciliation, the law tremendously strives to encourage cooperation for resolving conflict.",
+  "As an arm of NSW Fair Trading, the Home Building Service attempts to resolve any disputes between a consumer and trader through the use of mediation, a process which greatly encourages cooperation to achieve an outcome that is suitable for all concerned. Mediation works by having the people in dispute come together with an independent mediator who assists the parties in their negotiations. It is through this procedure that the law facilitates cooperation for the purpose of resolving conflict as both sides are immensely encouraged to assess the issue by harmoniously communicating their individual viewpoint. As identified by statistics revealed from Fair Trading, this has been highly effective, with an average of over 70% of building disputes being resolved at the initial mediation stage, demonstrating that the law substantially encourages cooperation to deal with this type of conflict. As such, with mediation resulting in both sides being satisfied, there has been a reduction of approximately 30% of the number of disputes heard by NCAT. Although, in some instances where an agreement cannot be reached, an inspector will complete an assessment. If it is their opinion that the trader is at fault, they may issue a Rectification Order, with the Home Building Act 1989 (NSW) making non-compliance unlawful. Therefore, as elucidated by the Home Building Service through its application of meditation, it is to a large extent that the law encourages cooperation to resolve conflicts between consumers and traders.",
+  "For leasing, the Landlord and Tenant (Rental Bonds) Act 1977 (NSW) as administered by NSW Fair Trading stipulates that prior to moving into the premises, tenants must pay up to four weeks rent as a bond which can be used to settle a claim by the landlord in instances where the tenancy agreement is breached. This significantly encourages tenants to cooperate with the conditions of their tenancy agreement because of the monetary repercussions that occur on failure to do so as revealed in the case Groth v Kantipudi (2012), whereby the landlord was reimbursed for the tenants’ damages through the rental bond. This minimises conflict with the landlord who is given such protection. Additionally, tenants are likely to cooperate also due to the fact that the rental bonds are lodged with the Rental Bond Board who is an independent custodian of the money, as opposed to it being in direct control by the landlord where it may be wrongly used. Hence, to a substantial extent, the legislation regulating rental bonds encourages tenants to cooperate with landlords, extensively reducing conflict between the two.",
+  "With the Residential Tenancies Act 2010 (NSW) and its subsequent amendments better clarifying the main rights and responsibilities of landlords and tenants, it is apparent that the law, to a large degree, endeavours to encourage the cooperation of both parties as a way of minimising conflict. Particularly, the law has improved the rights of tenants, encouraging a positive relationship with landlords, in turn lessening the likelihood of conflict. For example, as articulated by 2010 SMH Article ‘Making The Lot Of Tenants A Happy One’ , the legislation (among other things) allows for “greater flexibility for tenants to make minor alterations”, ensuring the satisfaction of tenants and thus, somewhat preventing conflict. Moreover, the Residential Tenancies Amendment (Review) Act 2018 (NSW) introduced a range of improvements, including the seven minimum standards that rental properties have to meet. By fulfilling their obligations to meet these requirements, landlords significantly improve tenants’ renting experience, in turn, prompting tenants to better cooperate and hence, this reduces conflict. Thus, the law has greatly made efforts to encourage cooperation between landlords and tenants in its aim to resolve conflict.",
+  "In conclusion, the law immensely encourages cooperation to resolve conflict that occurs for shelter. This is evidenced by the method of alternative dispute resolution as employed by NCAT and the Home Building Service, whereby the contesting parties are brought together to talk about their issue in the hopes of reaching a mutually satisfactory agreement. Further, for landlords and tenants, rental bonds work to encourage tenants to cooperate, ultimately lessening the likelihood of conflict. The increased reform which makes explicit the rights and responsibilities of landlords and tenants also plays a vital role in preventing conflict by ensuring that both sides cooperate by complying with their obligations."
+ ],
+ "notes": [
+  [
+   "it is evident that the law, to a great extent, aims to promote cooperation",
+   "good",
+   "The introduction answers 'to what extent' and names the mechanisms the response will cover."
+  ],
+  [
+   "the process is only effective if supported by both sides",
+   "good",
+   "Limits are weighed inside the paragraph, which is what makes the judgement informed."
+  ],
+  [
+   "the law tremendously strives to encourage cooperation",
+   "issue",
+   "Even in a top response, 'strives' judges what the law aims to do more than what it achieves. Say how far it succeeds."
+  ],
+  [
+   "an average of over 70% of building disputes being resolved at the initial mediation stage",
+   "good",
+   "A statistic used to judge effectiveness, not just to describe."
+  ],
+  [
+   "Groth v Kantipudi (2012)",
+   "good",
+   "Case law, alongside legislation, media and statistics. A full range of examples, integrated."
+  ],
+  [
+   "2010 SMH Article",
+   "good",
+   "Media evidence, tied to a specific change in the law."
+  ],
+  [
+   "The increased reform which makes explicit the rights and responsibilities",
+   "good",
+   "The conclusion draws the paragraphs together instead of adding new material."
+  ]
+ ],
+ "verdict": "The teacher awarded this response 25 out of 25. It answers the question in every paragraph, covers four mechanisms, weighs limits as it goes and integrates legislation, a case, media and statistics. The notes on the text were added for this tool and are not the teacher's.",
+ "lift": "Nothing to lift, but note the date. It was written in 2022, so it does not include later changes such as the 2024 tenancy reforms, and its figures and monetary limits are the student's own and should be checked before you reuse them."
+})
+
+
+# ---- Questions that are not past HSC questions (school tasks and trial papers), with their own criteria ----
+EXTRA_QUESTIONS = {
+ "task-lawreform": {
+  "label": "School assessment task",
+  "m": 25,
+  "t": "‘Law reforms fails to keep pace with changing values and ethical standards’ To what extent is this statement true in protecting those seeking and providing shelter?",
+  "bands": [
+   {
+    "m": "21–25",
+    "b": [
+     "Clearly demonstrates extensive knowledge and understanding of the need for law reform to keep pace with changing values and ethical standards to protect those seeking and providing shelter",
+     "Makes extensive use of relevant legislation/documents/cases/international instruments and/or media reports to illustrate points made",
+     "Communicates an extensive, balanced and logical argument using appropriate legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "16–20",
+    "b": [
+     "Demonstrates sound knowledge and understanding of the need for law reform to keep pace with changing values and ethical standards to protect those seeking and providing shelter",
+     "Makes sound use of relevant legislation/documents/cases/international instruments and/or media reports to illustrate points made",
+     "Communicates a logical argument using appropriate legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "11–15",
+    "b": [
+     "Demonstrates some knowledge and understanding of the need for law reform to keep pace with changing values and ethical standards to protect those seeking and providing shelter",
+     "Makes use of some relevant legislation/documents/cases/international instruments and/or media reports to illustrate points made",
+     "Communicates a logical argument using appropriate legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "6–10",
+    "b": [
+     "Demonstrates basic knowledge and understanding of the need for law reform to keep pace with changing values and ethical standards to protect those seeking and providing shelter",
+     "Makes basic use of legislation/documents/cases/international instruments and/or media reports to illustrate points made",
+     "Communicates using legal terminology and concepts supported by legislation, cases, media, international instruments and documents"
+    ]
+   },
+   {
+    "m": "1–5",
+    "b": [
+     "Demonstrates limited knowledge of the law and how it protects those seeking and providing shelter",
+     "Makes limited use of legislation/documents/cases and/or media reports",
+     "Provides simple description and use of legal vocabulary"
+    ]
+   }
+  ]
+ },
+ "trial-2022": {
+  "label": "Trial HSC 2022, Question 26(a)",
+  "m": 25,
+  "t": "To what extent are legal and non-legal measures effective at providing just outcomes for those seeking and providing shelter?",
+  "bands": [
+   {
+    "m": "21–25",
+    "b": [
+     "Demonstrates extensive knowledge of legal and non-legal responses available for those seeking and providing shelter",
+     "Makes an informed judgment about the effectiveness of legal and non-legal responses in achieving just outcomes for those seeking and providing shelter",
+     "Integrates relevant examples as supporting evidence such as legislation, cases, media, international instruments and documents in the response",
+     "Presents a sustained, logical and cohesive answer, using appropriate legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "16–20",
+    "b": [
+     "Demonstrates substantial knowledge of legal and non-legal responses available for those seeking and providing shelter",
+     "Makes a sound judgment about the effectiveness of legal and non-legal responses in achieving just outcomes for those seeking and providing shelter",
+     "Uses relevant examples such as legislation, cases, media, international instruments and documents in the response",
+     "Presents a logical and cohesive answer, using relevant legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "11–15",
+    "b": [
+     "Demonstrates some knowledge of legal and non-legal responses available for those seeking and providing shelter",
+     "Makes some judgment about the effectiveness of legal and non-legal responses in achieving just outcomes for those seeking and providing shelter",
+     "Makes some reference to relevant examples such as legislation, cases, media, international instruments and documents in the response",
+     "Presents a structured answer, using some relevant legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "6–10",
+    "b": [
+     "Demonstrates limited knowledge of legal and non-legal responses available for those seeking and providing shelter",
+     "Makes general statements about the effectiveness of legal and non-legal responses in achieving just outcomes for those seeking and providing shelter",
+     "Makes limited reference to examples such as legislation, cases, media, international instruments and documents in the response",
+     "Uses some relevant legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "1–5",
+    "b": [
+     "Writes in general terms about law and shelter",
+     "May include reference to legislation, cases, media, international instruments and documents in the response",
+     "May refer to general legal terms"
+    ]
+   }
+  ]
+ }
+}
+
+# Real student work, de-identified. Sources in the shared drive, 2. Shelter/Example:exemplars/
+#   student-lawreform: 'Shelter Example 1.pdf' (typed; mark 24 given by Phillip on 22 Dec 2026; teacher comment from the file)
+#   student-trial-2022: 'shelter 4.pdf' (handwritten scan, transcribed by Claude; 25 and the comment are on its criteria sheet)
+# Text is verbatim apart from PDF ligature repairs in the first. Not fact-checked.
+FULL.append({
+ "id": "student-lawreform",
+ "topic": "shelter",
+ "qid": "task-lawreform",
+ "title": "Student response (law reform)",
+ "source": "student",
+ "band": 0,
+ "mark": 24,
+ "lv": [
+  0,
+  0,
+  0
+ ],
+ "words_note": "A real student response, typed and de-identified. About 1300 words.",
+ "paras": [
+  "Law reform is mostly effective at protecting those seeking shelter. However at times it fails to adjust to changing values and ethical standards of society. Shelter is a fundamental human right as mentioned in Article 25 of the UDHR, which states that everyone has the right to an adequate standard of living. As such Australian domestic legislation should reflect the standard set by the international community in order to aim to provide safe and secure housing for citizens. However, as a result of a housing affordability crisis, access to this is becoming harder to reach for Australians.",
+  "Law reform has the aimed to address issues in relation to lack of affordability such as the amendments made in 2022-23 to prohibit rental bidding. These amendments were effective at attempting to eliminate the practice to control the affordability of rental properties. The first home buyers assistance scheme has also assisted ensuring individuals seeking shelter are better provided opportunities to access it. However, both instances of law reform fail to address key issues in the housing affordability crisis, such as a lack of supply and negative gearing. As such, this lack of legislation to address issues affects the legal response an keep pace with changing values and ethical standards.",
+  "Law reform introduced to prohibit the practice of renal bidding is effective at responding to ethical standards through ensuring fairer access to rental properties. Most legislation relating to tenancy agreement is found in the Residential Tenancies Act 2010 (NSW). This act aims to protect the rights of those seeking and providing shelter equally. Rental bidding is a practice that means that individuals do not have an equal access to rental properties as can be swayed by real estate agents and landlords attempting to increase prices through having competition. In 2022 the Perrottet Government banned rental bidding under amendments of Residential Agreements (solicited rental bidding) amendment 2022. This amendment meant that those providing shelter encouraging requesting or soliciting potential tenants to offer higher prices illegal and punishable through a fine of up to $5,500. This act is effective in limiting the potential exploitation of those seeking shelter reflecting the ethical standards for it to be provided. However, further law reform in this year strengthened the response from July 21 it is illegal for anyone involved in negotiations including those seeking to participate in rental bidding. This demonstrates the reforms effectiveness developing adapting legislation that meets the demands of the community as a result of the needs that arise.",
+  "As a result of the housing affordability crisis the values of the community have shifted towards acknowledging the importance of legislation that aims to provide safe and affordable housing to everyone. The prevalence of rental bidding in NSW is also of significant importance as it can be seen in the gap between the rise of advertised rental rates 22% since 2020 and ABS actual rental rates 24% since 2020. This highlights the significance of the government developing legislation that’s effective to adequality address this problem which has been effective in the law reform response to rental bidding.",
+  "The first home buyers assistance scheme has been mostly effective at protecting those seeking and providing shelter through assisting first home buyers. The scheme introduced this year established exemptions from stamp duty for those buying houses valued at less than $800,000. This encourages young people to buy more houses assisting providing the community with shelter that is more affordable as a result. It is an effective use of law reform that responds to the issue of housing affordability and the changing needs of the community ethics and values. This exemption targets those most disadvantaged in the housing market which is younger generations. Reports from the ABS have found that 55% of millennials currently own a house compared to 66% of Baby Boomers that did when they were the same age. This highlights the need for legislation that addresses those specifically disadvantaged by the lack of housing affordability on the market. The First Home Buyers Assistance Scheme has been effective with assisting and protecting first home buyers through making the purchase of housing more affordable for them.",
+  "Despite both of these positive law reform measures both examples fail to address the rent problems created with housing affordability in Australia which is negative gearing and undersupply of houses. Without addressing these key concerns to ensure that housing is made more affordable and accessible for everyone within Australia the law reform cannot be deemed successful in protecting those seeking and providing shelter and keeping up to date with changing values and ethical standards. Negative gearing has contributed to the housing affordability crisis as it means that shelter is not being distributed equally throughout Australia. As such if law reform fails to protect these issues. Earnings from negative gearing go towards the top percentile of income earners 68% of the time and a report presented to the RBA found that if negative gearing was removed 80% of households would benefit from it. As such these figures show that law reform is needed in order to protect the right to shelter. An undersupply of houses is the main which agonises the housing affordability crisis. If the government had kept up with demand there would be a 75% increase in output of houses. Law reform that specifically targets undersupply is vital to developing a comprehensive legal framework that addresses the housing affordability crisis to ensure that the right to shelter is protected. Such law reform responses could include a further grant for strata scheme and developed projects. Legislation regarding hosing that are unoccupied and making the legal process of building houses and apartment easier to encourage the increase of shelter.",
+  "Law reform has been mostly in effective at with changing ethical values and standards and has not been able to protect those seeking and providing shelter despite some success in addressing the problems in this regard. Criteria • • • • • • • • • • • • • • • Clearly demonstrates extensive knowledge and understanding of the need for law reform to keep pace with changing values and ethical standards to protect those seeking and providing shelter Makes extensive use of relevant legislation/documents/cases/ international instruments and/or media reports to illustrate points made Communicates an extensive, balanced and logical argument using appropriate legal terminology and concepts Demonstrates sound knowledge and understanding of the need for law reform to keep pace with changing values and ethical standards to protect those seeking and providing shelter Makes sound use of relevant legislation/documents/cases/ international instruments and/or media reports to illustrate points made Communicates a logical argument using appropriate legal terminology and concepts Demonstrates some knowledge and understanding of the need for law reform to keep pace with changing values and ethical standards to protect those seeking and providing shelter Makes use of some relevant legislation/documents/cases/ international instruments and/or media reports to illustrate points made Communicates a logical argument using appropriate legal terminology and concepts Demonstrates basic knowledge and understanding of the need for law reform to keep pace with changing values and ethical standards to protect those seeking and providing shelter Makes basic use of legislation/documents/cases/ international instruments and/or media reports to illustrate points made Communicates using legal terminology and concepts supported by legislation, cases, media, international instruments and documents Demonstrates limited knowledge of the law and how it protects those seeking and providing shelter Makes limited use of legislation/documents/cases and/or media reports Provides simple description and use of legal vocabulary Marks 21 - 25 16 - 20 11 - 15 6 – 10 1- 5 Comments Sound introduction, which was too long reduce it, just answer questions. Great in use of legislation and explaining these. Need to go to the next step only available to a limited number of people. A solid response combining legislation and judgements."
+ ],
+ "notes": [
+  [
+   "Law reform is mostly effective at protecting those seeking shelter",
+   "good",
+   "A position in the first sentence, and the limit follows straight away."
+  ],
+  [
+   "Article 25 of the UDHR",
+   "good",
+   "An international instrument sets the standard that the domestic law is then judged against."
+  ],
+  [
+   "punishable through a fine of up to $5,500",
+   "good",
+   "Precise detail of what the reform does. The teacher's comment praises the use of legislation."
+  ],
+  [
+   "55% of millennials currently own a house compared to 66% of Baby Boomers",
+   "good",
+   "Statistics used to show why the community's values have shifted."
+  ],
+  [
+   "both examples fail to address",
+   "good",
+   "A whole paragraph on what the reforms leave out. This is what makes the argument balanced."
+  ],
+  [
+   "Law reform has been mostly in effective",
+   "issue",
+   "The conclusion says mostly ineffective, but the introduction said mostly effective. Decide on one judgement and keep it from start to finish."
+  ]
+ ],
+ "verdict": "This response would have received 24 out of 25. The teacher's comment was “Sound introduction, which was too long reduce it, just answer questions. Great in use of legislation and explaining these. Need to go to the next step only available to a limited number of people. A solid response combining legislation and judgements.” The notes on the text were added for this tool.",
+ "lift": "A shorter introduction that only answers the question, and a conclusion that matches it. The figures and the details of the reforms are the student's own and should be checked before you reuse them."
+})
+FULL.append({
+ "id": "student-trial-2022",
+ "topic": "shelter",
+ "qid": "trial-2022",
+ "title": "Student response (Trial 2022)",
+ "source": "student",
+ "band": 0,
+ "mark": 25,
+ "lv": [
+  0,
+  0,
+  0,
+  0
+ ],
+ "words_note": "A real student response, handwritten in a Trial HSC exam, typed up and de-identified. About 700 words.",
+ "paras": [
+  "Legal and Non-Legal Responses are effective, to a varied extent in achieving justice for those seeking and providing shelter. Legal responses have been effective in providing just and accessible dispute resolution mechanisms, but have been ineffective in protecting the rights of marginal renters such as boarders and lodgers. With regard to non-legal responses, specialist homelessness services have been effective in assisting homeless people to obtain shelter, but are hindered by a lack of resourcing.",
+  "Dispute resolution mechanisms are an integral process which achieves justice for both tenants and landlords. The NSW Civil and Administrative Tribunal was established under the Civil and Administrative Tribunal Act 2013 (NSW) and enforces the rights and responsibilities set out under the Residential Tenancies Act 2010 (NSW). NCAT is highly effective in achieving justice as it can make legally binding and enforceable decisions, and is highly accessible, as an application costs only $13–$54 dollars, and hearings can be held on the phone. This effectiveness is highlighted by the case of Lazarevska v Ozturk (2017) in which a landlord was ordered to reimburse their tenant after it was determined that they had failed to provide acceptable living conditions. However, NCAT is limited in some circumstances as tenants may fear retaliatory eviction if they bring a complaint to NCAT. This is highlighted by a Choice 2018 survey, which reported that 44% of tenants feared that they would be evicted if they were to complain to NCAT. In order to resolve this issue, legal responses must take steps to ensure that tenants are better protected against retaliatory eviction. Overall, NCAT is an effective legal response which achieves justice for those seeking and providing shelter.",
+  "Furthermore, legal responses have been ineffective in protecting the rights of those seeking shelter in boarding houses. Boarding Houses are governed by the Boarding Houses Act 2012 (NSW), which sets out the rights of boarding house tenants. NSW Fair Trading defines a boarding house as ‘a residence shared by five or more people for a fee, excluding the proprietor’. Boarding house residents have less rights than regular tenants, as they can be evicted at any time, with only a week’s notice. Furthermore, boarding house regulations are rarely enforced, as local councils are responsible for monitoring, but all fines go to the state government, leaving councils little incentive to regulate them. This issue is highlighted in the Guardian 2022 article ‘regulations in Sydney’s inner west under review following fatal Newtown fire’, which points out the poor living conditions of many boarding houses and the lack of enforceability of the Boarding Houses Act 2012 (NSW). The article quotes inner west mayor Darcy Byrne as stating the current legislation is ‘unacceptable’. Overall, legal responses have failed to achieve justice for those seeking shelter in boarding houses due to a lack of enforceability and protection of individual rights.",
+  "Specialist Homelessness Services (SHS) is a Non Legal response which aims to help achieve justice for homeless individuals seeking shelter. SHS is effective in achieving this goal, as it provides counseling, housing and addiction programs which effectively achieve justice. This is shown by figures from the Centre for Social Impact, which stated that in 2021, 9 out of 10 people who were homeless before accessing SHS had found housing by the end of their contact with the service. However, the effectiveness of SHS is severely hindered by a lack of resourcing from the DCJ and thus a lack of accessibility. In 2022, SHS went 27% over their budget, showing a clear need for further resourcing. Consequently, SHS is inaccessible for many individuals seeking shelter, as shown by statistics from the Productivity Commission 2022 which show that 48.2% of people attempting to access SHS were turned away. Overall, SHS is effective in achieving justice for homeless individuals seeking shelter, but is highly limited by a lack of resourcing, resulting in a lack of accessibility.",
+  "In conclusion, legal and non-legal responses have been effective to a varied extent, as while dispute resolution mechanisms such as NCAT have been highly effective, boarding houses legislation has failed to protect those seeking shelter. With regard to non-legal responses, SHS effectiveness is hindered by a lack of resourcing."
+ ],
+ "notes": [
+  [
+   "are effective, to a varied extent in achieving justice",
+   "good",
+   "The thesis gives an extent and then says exactly where legal and non-legal responses work and where they do not."
+  ],
+  [
+   "Lazarevska v Ozturk (2017)",
+   "good",
+   "A case used to show the tribunal's orders in action."
+  ],
+  [
+   "However, NCAT is limited in some circumstances",
+   "good",
+   "A counterpoint with its own evidence (the survey), followed by what the law should do."
+  ],
+  [
+   "Overall, NCAT is an effective legal response which achieves justice for those seeking and providing shelter",
+   "issue",
+   "This is the only place 'providing shelter' is judged. The later paragraphs deal with people seeking shelter, so the provider side is thin."
+  ],
+  [
+   "all fines go to the state government, leaving councils little incentive to regulate them",
+   "good",
+   "Analysis. It explains why the Act is not enforced, instead of just saying that it is not."
+  ],
+  [
+   "Specialist Homelessness Services (SHS) is a Non Legal response",
+   "good",
+   "The non-legal half of the question gets its own paragraph and its own evidence."
+  ],
+  [
+   "48.2% of people attempting to access SHS were turned away",
+   "good",
+   "A statistic tied to a criterion (accessibility) in the next sentence."
+  ]
+ ],
+ "verdict": "The teacher awarded this response 25 out of 25 and wrote “Strong analysis, well-supported judgments throughout, well done!” Notice how short it is. Every paragraph makes a judgement, proves it with evidence of different types, tests it with a counterpoint and judges again. The notes on the text were added for this tool.",
+ "lift": "More on people providing shelter would make it safer against the wording of the question. It was written in 2022, so its law and figures are as they stood then and are the student's own."
+})

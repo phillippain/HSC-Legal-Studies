@@ -216,7 +216,7 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eceeff;outline:none}
     <div class="flow"><div class="fl"><span>1</span><b>Read the question</b>Directive, content and conditions</div><div class="fl"><span>2</span><b>Read it all</b>Once, without stopping to judge</div><div class="fl"><span>3</span><b>Best-fit range</b>Which descriptions match most of it?</div><div class="fl"><span>4</span><b>High or low?</b>Place it within the range</div><div class="fl"><span>5</span><b>Check conditions</b>Both sides? A contemporary issue?</div></div></div>
   <div class="card"><h2>What separates the ranges</h2><p class="note">The same four criteria run through every range. Only one or two words change, and those words are the mark.</p><div style="overflow-x:auto"><table class="bt" id="words"></table></div></div>
   <div class="card"><h2>Things markers say</h2><div class="two"><ul><li><b>Mark what is there.</b> A response is rewarded for what it does, not punished for what it leaves out.</li><li><b>Length is not quality.</b> A short response that judges beats a long one that describes.</li><li><b>Evidence must be used.</b> A list of Acts is "reference to examples". Evidence that proves a point is "integrated".</li></ul><ul><li><b>Judgement runs all the way through.</b> If it only appears in the conclusion, it is "some judgement".</li><li><b>Answer this question.</b> A prepared essay on a different question rarely fits the top two ranges.</li><li><b>Conditions count.</b> Ignore "seeking and providing" or "at least ONE contemporary issue" and the top range is out of reach.</li></ul></div>
-  <div class="honest"><svg class="i"><use href="#i-info"/></svg><span>The responses in this tool are <b>teacher-written training samples</b>, not student work, and the marks are one marker's judgement. Markers can differ by a mark or two inside a range.</span></div></div>
+  <div class="honest"><svg class="i"><use href="#i-info"/></svg><span>Most responses in this tool are <b>teacher-written training samples</b>, not student work, and their marks are one marker's judgement. Real student responses are labelled, de-identified, and carry the mark their teacher gave. Markers can differ by a mark or two inside a range.</span></div></div>
 </section>
 </main>
 <div id="print"></div>
@@ -233,7 +233,7 @@ let S = { set: 0, cur: {}, order: {}, m: {}, full: 0 };
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 const BC = ["var(--b0)", "var(--b1)", "var(--b2)", "var(--b3)", "var(--b4)"];
-const strand = t => /judg/i.test(t) ? "Judgement" : /example|legislation, cases/i.test(t) ? "Examples" : /understanding|knowledge/i.test(t) ? "Knowledge and understanding" : /response|answer|terminology/i.test(t) ? "Response and legal terms" : "Criterion";
+const strand = t => /judg/i.test(t) ? "Judgement" : /example|legislation, cases|use of (?:relevant |some relevant )?legislation/i.test(t) ? "Examples" : /argument|communicat/i.test(t) ? "Argument and legal terms" : /understanding|knowledge/i.test(t) ? "Knowledge and understanding" : /response|answer|terminology/i.test(t) ? "Response and legal terms" : "Criterion";
 const M = id => S.m[id] = S.m[id] || { lv: [null, null, null, null], range: null, mark: "", why: "", done: false };
 const grade = (m, s) => m.range === s.band ? "hit" : Math.abs(m.range - s.band) === 1 ? "near" : "far";
 const rangeOf = (q, b) => q.bands[b] ? q.bands[b].m : "";
@@ -254,13 +254,17 @@ function annotateAll(s) {
     let o = "", c = 0; marks.forEach(m => { if (m.s < c) return; o += esc(p.slice(c, m.s)) + `<mark class="${m.k}">${esc(p.substr(m.s, m.l))}</mark><sup class="${m.k}">${m.n}</sup>`; c = m.s + m.l; }); h += `<p>${o + esc(p.slice(c))}</p>`; });
   return h;
 }
-const qCard = q => `<div class="qcard"><div class="meta">HSC ${q.y}, Question ${q.q}(${q.part}) · ${q.m} marks</div><div class="qt">${esc(q.t)}</div></div>`;
+const qLabel = q => q.label ? esc(q.label) : `HSC ${q.y}, Question ${q.q}(${q.part})`;
+const NS = q => q.bands[0].b.length, IDX = q => Array.from({ length: NS(q) }, (x, i) => i);
+const qCard = q => `<div class="qcard"><div class="meta">${qLabel(q)} · ${q.m} marks</div><div class="qt">${esc(q.t)}</div></div>`;
 
 function workHtml(s, q, id, isFull) {
-  const m = M(id), done = m.done, ready = m.lv.every(x => x !== null) && m.range !== null;
-  const crit = [0, 1, 2, 3].map(j => `<div class="crit"><h3><b>${j + 1}</b>${strand(q.bands[0].b[j])}</h3><div class="lv">${[0, 1, 2, 3].map(b => {
+  const m = M(id); if (m.lv.length !== NS(q)) m.lv = IDX(q).map(() => null);
+  const who = s.source === "student" ? "teacher" : "marker";
+  const done = m.done, ready = m.lv.every(x => x !== null) && m.range !== null;
+  const crit = IDX(q).map(j => `<div class="crit"><h3><b>${j + 1}</b>${strand(q.bands[0].b[j])}</h3><div class="lv">${[0, 1, 2, 3].map(b => {
     const you = m.lv[j] === b, mk = done && s.lv[j] === b;
-    return `<button data-lv="${j}:${b}" aria-pressed="${you}" class="${mk ? "mk" : ""} ${done && you ? "you" + (mk ? "" : " off") : ""}"${done ? " disabled" : ""}><i style="background:${BC[b]}">${esc(q.bands[b].m)}</i><span>${esc(q.bands[b].b[j])}</span>${done && (you || mk) ? `<span class="tg" style="color:${mk ? "var(--ok)" : "var(--bad)"}">${you && mk ? "You and the marker" : mk ? "The marker" : "You"}</span>` : ""}</button>`; }).join("")}</div></div>`).join("");
+    return `<button data-lv="${j}:${b}" aria-pressed="${you}" class="${mk ? "mk" : ""} ${done && you ? "you" + (mk ? "" : " off") : ""}"${done ? " disabled" : ""}><i style="background:${BC[b]}">${esc(q.bands[b].m)}</i><span>${esc(q.bands[b].b[j])}</span>${done && (you || mk) ? `<span class="tg" style="color:${mk ? "var(--ok)" : "var(--bad)"}">${you && mk ? "You and the " + who : mk ? "The " + who : "You"}</span>` : ""}</button>`; }).join("")}</div></div>`).join("");
   let right = "";
   if (!done) right = `<h3 style="margin-bottom:8px">Your marking</h3><p class="note" style="margin:0 0 10px">For each criterion, choose the description that fits best.</p>${crit}
     <label class="f">Overall, which range is ${isFull ? "this response" : "a response like this"} in?</label><div class="ranges">${q.bands.map((b, i) => `<button data-range="${i}" aria-pressed="${m.range === i}">${esc(b.m)}</button>`).join("")}</div>
@@ -269,11 +273,11 @@ function workHtml(s, q, id, isFull) {
     <div class="row" style="margin-top:10px"><button class="btn pri" id="reveal"${ready ? "" : " disabled"}>${ico("eye")}Show the marker's decision</button><button class="btn" id="psheet">${ico("print")}Marking sheet</button></div>`;
   else {
     const g = grade(m, s), agree = m.lv.filter((x, j) => x === s.lv[j]).length;
-    right = `<div class="res ${g}">${ico(g === "hit" ? "tick" : "info")}<div><b>${g === "hit" ? "Same range as the marker" : g === "near" ? "One range away from the marker" : "Two or more ranges away"}</b>You chose ${esc(rangeOf(q, m.range))}. The marker chose ${esc(rangeOf(q, s.band))}${s.mark ? " (" + s.mark + " out of " + q.m + (m.mark ? "; you gave " + esc(m.mark) : "") + ")" : ""}. You agreed on ${agree} of 4 criteria.</div></div>
-    <div class="box"><b>The marker's verdict.</b> ${esc(s.verdict)}</div>
+    right = `<div class="res ${g}">${ico(g === "hit" ? "tick" : "info")}<div><b>${g === "hit" ? "Same range as the " + (s.source === "student" ? "teacher" : "marker") : g === "near" ? "One range away from the " + (s.source === "student" ? "teacher" : "marker") : "Two or more ranges away"}</b>You chose ${esc(rangeOf(q, m.range))}. ${s.source === "student" ? "The teacher gave" : "The marker chose"} ${esc(rangeOf(q, s.band))}${s.mark ? " (" + s.mark + " out of " + q.m + (m.mark ? "; you gave " + esc(m.mark) : "") + ")" : ""}. You agreed on ${agree} of ${NS(q)} criteria.</div></div>
+    <div class="box"><b>${s.source === "student" ? "The result." : "The marker's verdict."}</b> ${esc(s.verdict)}</div>
     ${m.why.trim() ? `<div class="box"><b>Your reason.</b> ${esc(m.why)}</div>` : ""}
     <div class="box" style="background:var(--teal-t)"><b>To lift it.</b> ${esc(s.lift)}</div>
-    <h3 style="margin:14px 0 2px">The marker's notes</h3><ul class="nl">${s.notes.map((n, i) => `<li><span class="nn ${n[1][0]}">${i + 1}</span><span><b>\u201c${esc(n[0].length > 70 ? n[0].slice(0, 68) + "…" : n[0])}\u201d</b><br>${esc(n[2])}</span></li>`).join("")}</ul>
+    <h3 style="margin:14px 0 2px">${s.source === "student" ? "Notes on the response" : "The marker's notes"}</h3><ul class="nl">${s.notes.map((n, i) => `<li><span class="nn ${n[1][0]}">${i + 1}</span><span><b>\u201c${esc(n[0].length > 70 ? n[0].slice(0, 68) + "…" : n[0])}\u201d</b><br>${esc(n[2])}</span></li>`).join("")}</ul>
     <h3 style="margin:16px 0 8px">Criterion by criterion</h3>${crit}
     <div class="row"><button class="btn" id="again">Mark it again</button></div>`;
   }
@@ -296,14 +300,14 @@ function renderPara() {
     <p class="note" style="margin-top:12px">Same question and the same law each time. The difference is a judgement in the first sentence, evidence that is cited and used, a criterion, and a counterpoint. Try the next set, or practise those moves in the <a href="../paragraph-lab/">Paragraph Lab</a>.</p></div>`;
   $("#paraWork").innerHTML = h;
 }
-function bandTable(q) { return `<table class="bt"><tr>${q.bands.slice(0, 4).map((b, i) => `<th style="background:${BC[i]}">${esc(b.m)} marks</th>`).join("")}</tr>${[0, 1, 2, 3].map(j => `<tr>${q.bands.slice(0, 4).map(b => `<td>${esc(b.b[j] || "")}</td>`).join("")}</tr>`).join("")}</table>${q.bands[4] ? `<p class="note"><b>${esc(q.bands[4].m)} marks:</b> ${q.bands[4].b.map(esc).join("; ")}.</p>` : ""}`; }
+function bandTable(q) { return `<table class="bt"><tr>${q.bands.slice(0, 4).map((b, i) => `<th style="background:${BC[i]}">${esc(b.m)} marks</th>`).join("")}</tr>${IDX(q).map(j => `<tr>${q.bands.slice(0, 4).map(b => `<td>${esc(b.b[j] || "")}</td>`).join("")}</tr>`).join("")}</table>${q.bands[4] ? `<p class="note"><b>${esc(q.bands[4].m)} marks:</b> ${q.bands[4].b.map(esc).join("; ")}.</p>` : ""}`; }
 
 /* ---------- full ---------- */
 function renderFull() {
   const f = T.full[S.full] || T.full[0], q = T.questions[f.qid];
   $("#fullHead").innerHTML = `<div class="pills">${T.full.map((x, i) => `<button class="pill" data-full="${i}" aria-pressed="${i === S.full}">${(S.m[x.id] || {}).done ? "✓ " : ""}${esc(x.title)}</button>`).join("")}</div>` + qCard(q) +
     `<details class="more"><summary>The marking criteria for this question</summary><div style="overflow-x:auto;margin-top:8px">${bandTable(q)}</div></details>
-    <div class="honest">${ico("info")}<span>Both responses answer the same question and are <b>teacher-written training samples</b>. Read the whole response before you choose anything.</span></div>`;
+    <div class="honest">${ico("info")}<span>${f.source === "student" ? "This is a <b>real student response</b>, de-identified. The mark is the one the teacher gave. Its law is as it stood when it was written, so some of it has changed." : "This is a <b>teacher-written training sample</b>, not student work."} Read the whole response before you choose anything.</span></div>`;
   $("#fullWork").innerHTML = workHtml(f, q, f.id, true);
 }
 function current() { if (!$("#tab-full").hidden) { const f = T.full[S.full]; return { s: f, q: T.questions[f.qid], id: f.id, full: true }; } const set = T.sets[S.set], k = S.cur[set.id], s = set.samples.find(x => x.k === k); return s ? { s, q: T.questions[set.qid], id: set.id + ":" + k, full: false } : null; }
@@ -315,9 +319,9 @@ const rerender = () => $("#tab-full").hidden ? renderPara() : renderFull();
 $("#topicName").textContent = T.label;
 function printSheet() { const c = current(); if (!c) return; const { s, q } = c;
   $("#print").innerHTML = `<header><div><div class="sm">HSC Legal Studies · ${esc(T.label)} · Be the Marker</div><h1>Marking sheet</h1></div><div class="sm">Marker ____________________<br>Date ____________________</div></header>
-  <div class="q"><span class="sm">HSC ${q.y}, Question ${q.q}(${q.part}) · ${q.m} marks</span><br>${esc(q.t)}</div>
-  <h2>The response <span class="sm">(teacher-written training sample)</span></h2><div class="rp">${(s.paras || [s.text]).map(p => `<p>${esc(p)}</p>`).join("")}</div>
-  <div class="blk"><h2>1. Highlight the description that fits best in each row</h2><table><tr><th></th>${q.bands.slice(0, 4).map(b => `<th>${esc(b.m)}</th>`).join("")}</tr>${[0, 1, 2, 3].map(j => `<tr><td><b>${strand(q.bands[0].b[j])}</b></td>${q.bands.slice(0, 4).map(b => `<td>${esc(b.b[j] || "")}</td>`).join("")}</tr>`).join("")}</table></div>
+  <div class="q"><span class="sm">${qLabel(q)} · ${q.m} marks</span><br>${esc(q.t)}</div>
+  <h2>The response <span class="sm">(${s.source === "student" ? "real student response, de-identified" : "teacher-written training sample"})</span></h2><div class="rp">${(s.paras || [s.text]).map(p => `<p>${esc(p)}</p>`).join("")}</div>
+  <div class="blk"><h2>1. Highlight the description that fits best in each row</h2><table><tr><th></th>${q.bands.slice(0, 4).map(b => `<th>${esc(b.m)}</th>`).join("")}</tr>${IDX(q).map(j => `<tr><td><b>${strand(q.bands[0].b[j])}</b></td>${q.bands.slice(0, 4).map(b => `<td>${esc(b.b[j] || "")}</td>`).join("")}</tr>`).join("")}</table></div>
   <div class="blk"><h2>2. Range: &nbsp; ${q.bands.map(b => esc(b.m)).join(" &nbsp;·&nbsp; ")} ${c.full ? "&nbsp;&nbsp; Mark: ______ / " + q.m : ""}</h2>
   <h2>3. Why? Quote two phrases from the response as evidence for your decision</h2><div class="ln"></div><div class="ln"></div><div class="ln"></div>
   <h2>4. One change that would lift it a range</h2><div class="ln"></div><div class="ln"></div></div>`;
@@ -333,7 +337,7 @@ document.addEventListener("click", e => { const b = e.target.closest("button"); 
   else if (b.dataset.lv && c) { const [j, v] = b.dataset.lv.split(":").map(Number), m = M(c.id); keep(m); m.lv[j] = v; save(); rerender(); }
   else if (b.dataset.range !== undefined && c) { const m = M(c.id); keep(m); m.range = +b.dataset.range; save(); rerender(); }
   else if (b.id === "reveal" && c) { const m = M(c.id); keep(m); m.done = true; save(); rerender(); ($("#tab-full").hidden ? $("#paraWork") : $("#fullWork")).scrollIntoView({ behavior: "smooth", block: "start" }); }
-  else if (b.id === "again" && c) { S.m[c.id] = { lv: [null, null, null, null], range: null, mark: "", why: "", done: false }; save(); rerender(); }
+  else if (b.id === "again" && c) { S.m[c.id] = { lv: IDX(c.q).map(() => null), range: null, mark: "", why: "", done: false }; save(); rerender(); }
   else if (b.id === "psheet") printSheet(); });
 function keep(m) { const w = $("#why"), k = $("#mk"); if (w) m.why = w.value; if (k) m.mark = k.value; }
 document.addEventListener("input", e => { const c = current(); if (!c) return; if (e.target.id === "why") { M(c.id).why = e.target.value; save(); } else if (e.target.id === "mk") { M(c.id).mark = e.target.value; save(); } });
