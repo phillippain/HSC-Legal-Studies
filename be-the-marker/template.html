@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Be the Marker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f6f5f1; --surface: #ffffff; --surface2: #eef3f3; --ink: #1a1d2b; --ink2: #4b5165; --line: #d9dfe2;
+  --navy: #1b2559; --teal: #1B5E63; --teal-t: #E3EFEF; --gold: #ffd24a;
+  --ok: #17693a; --ok-t: #def3e5; --mid: #8a5a00; --mid-t: #fff1cf; --bad: #a3212b; --bad-t: #fde6e7;
+  --b0: #17693a; --b1: #1d87e4; --b2: #e07b00; --b3: #d81b60; --b4: #6b7280;
+  --shadow: 0 1px 2px rgba(27,37,89,.08), 0 6px 18px rgba(27,37,89,.07);
+  --display: "Poppins", "Segoe UI", system-ui, sans-serif; --body: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root {
+  --bg: #11151a; --surface: #1a2026; --surface2: #222b31; --ink: #eceff4; --ink2: #aab4bf; --line: #33404a;
+  --teal-t: #17343a; --ok-t: #143523; --mid-t: #3a2f10; --bad-t: #3d1a1d; --ok: #6fd596; --mid: #f0c060; --bad: #ff9aa2; --shadow: 0 1px 2px rgba(0,0,0,.4);
+} }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 var(--body); }
+h1, h2, h3 { font-family: var(--display); line-height: 1.2; margin: 0; }
+button, select, textarea, input { font: inherit; color: inherit; }
+svg.i { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; vertical-align: -0.2em; }
+.mast { background: linear-gradient(120deg, var(--navy), var(--teal)); color: #fff; position: relative; }
+.mast-in { max-width: 1120px; margin: 0 auto; padding: 26px 20px 0; }
+.mast small { display: inline-flex; gap: 8px; align-items: center; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; font-size: 12px; color: var(--gold); }
+.mast h1 { font-size: clamp(28px, 5vw, 40px); margin: 6px 0 4px; }
+.mast p { margin: 0; color: #dbe7ea; max-width: 720px; }
+.gl-link { display: none; }
+.tabs { display: flex; gap: 6px; margin-top: 20px; flex-wrap: wrap; }
+.tab { border: 0; background: rgba(255,255,255,.14); color: #fff; padding: 10px 16px; border-radius: 12px 12px 0 0; font-weight: 700; cursor: pointer; display: inline-flex; gap: 8px; align-items: center; }
+.tab[aria-selected="true"] { background: var(--bg); color: var(--ink); }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+main { max-width: 1120px; margin: 0 auto; padding: 22px 20px 60px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 18px; box-shadow: var(--shadow); margin-bottom: 16px; }
+.step { display: flex; gap: 10px; align-items: center; margin-bottom: 12px; }
+.step b { width: 30px; height: 30px; border-radius: 50%; background: var(--teal); color: #fff; display: grid; place-items: center; font-family: var(--display); flex: none; }
+.step h2 { font-size: 19px; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.btn { border: 1.5px solid var(--line); background: var(--surface); padding: 9px 14px; border-radius: 10px; font-weight: 600; cursor: pointer; display: inline-flex; gap: 7px; align-items: center; }
+.btn:hover { border-color: var(--teal); } .btn.pri { background: var(--teal); border-color: var(--teal); color: #fff; } .btn[disabled] { opacity: .5; cursor: default; }
+.note { font-size: 13.5px; color: var(--ink2); }
+.pills { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+.pill { border: 1.5px solid var(--line); background: var(--surface); border-radius: 999px; padding: 7px 15px; font-weight: 600; cursor: pointer; }
+.pill[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+.qcard { background: var(--teal-t); border-left: 5px solid var(--teal); border-radius: 10px; padding: 12px 14px; }
+.qcard .meta { font-size: 13px; color: var(--ink2); margin-bottom: 4px; } .qcard .qt { font-family: var(--display); font-weight: 600; font-size: 17px; }
+.honest { display: flex; gap: 10px; background: var(--mid-t); border-radius: 12px; padding: 11px 14px; font-size: 14px; margin: 12px 0; }
+.honest svg { color: var(--mid); margin-top: 3px; }
+.picks { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; margin-top: 14px; }
+.pick { text-align: left; border: 1.5px solid var(--line); border-top: 6px solid var(--b4); background: var(--surface); border-radius: 14px; padding: 12px 14px; cursor: pointer; display: flex; flex-direction: column; gap: 3px; }
+.pick[aria-pressed="true"] { box-shadow: var(--shadow); border-color: var(--teal); border-top-color: var(--teal); }
+.pick b { font-family: var(--display); font-size: 16px; } .pick span { font-size: 13px; color: var(--ink2); }
+.pick.done.hit { border-top-color: var(--ok); } .pick.done.near { border-top-color: var(--mid); } .pick.done.far { border-top-color: var(--bad); }
+.two { display: grid; grid-template-columns: 1fr 1.05fr; gap: 18px; align-items: start; } @media (max-width: 940px) { .two { grid-template-columns: 1fr; } }
+.resp { background: var(--surface2); border-radius: 12px; padding: 16px 18px; font-size: 15.5px; line-height: 1.85; }
+.resp p { margin: 0 0 12px; } .resp p:last-child { margin: 0; }
+@media (min-width: 941px) { .stick { position: sticky; top: 12px; max-height: calc(100vh - 24px); overflow: auto; } }
+.resp mark { color: inherit; padding: 1px 2px; border-radius: 4px; }
+.resp mark.g { background: var(--ok-t); border-bottom: 2.5px solid var(--ok); } .resp mark.i { background: var(--mid-t); border-bottom: 2.5px solid var(--mid); }
+.resp sup { font: 700 11px var(--display); color: #fff; border-radius: 50%; width: 17px; height: 17px; display: inline-grid; place-items: center; margin-left: 2px; vertical-align: 6px; }
+.resp sup.g, .nn.g { background: var(--ok); } .resp sup.i, .nn.i { background: var(--mid); }
+@media (prefers-color-scheme: dark) { .resp sup, .nn { color: #111 !important; } }
+.crit { border: 1.5px solid var(--line); border-radius: 12px; padding: 12px; margin-bottom: 10px; }
+.crit h3 { font-size: 15px; display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
+.crit h3 b { width: 22px; height: 22px; border-radius: 50%; background: var(--navy); color: #fff; display: grid; place-items: center; font-size: 12px; flex: none; }
+.lv { display: grid; gap: 6px; }
+.lv button { text-align: left; border: 1.5px solid var(--line); background: var(--surface); border-radius: 10px; padding: 7px 10px; cursor: pointer; font-size: 13.5px; display: grid; grid-template-columns: 58px 1fr; gap: 8px; align-items: start; }
+.lv button:hover { border-color: var(--teal); }
+.lv button i { font: 700 12px var(--display); font-style: normal; color: #fff; border-radius: 6px; padding: 2px 0; text-align: center; }
+.lv button[aria-pressed="true"] { border-color: var(--navy); background: var(--teal-t); box-shadow: inset 0 0 0 1px var(--navy); }
+.lv button.mk { border-color: var(--ok); background: var(--ok-t); } .lv button.you.off { border-color: var(--bad); background: var(--bad-t); }
+.lv button .tg { grid-column: 2; font-size: 12px; font-weight: 700; }
+.ranges { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.ranges button { border: 1.5px solid var(--line); background: var(--surface); border-radius: 10px; padding: 10px 2px; font: 700 15px var(--display); cursor: pointer; }
+.ranges button[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+.ranges button.mk { outline: 3px solid var(--ok); outline-offset: 1px; }
+textarea, input[type=number] { width: 100%; padding: 10px 12px; border-radius: 10px; border: 1.5px solid var(--line); background: var(--surface); }
+textarea { min-height: 70px; resize: vertical; line-height: 1.6; }
+label.f { font-size: 13.5px; font-weight: 600; display: block; margin: 12px 0 4px; }
+.res { border-radius: 14px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start; margin-bottom: 12px; color: #fff; }
+.res.hit { background: var(--b0); } .res.near { background: #8a5a00; } .res.far { background: var(--bad); }
+@media (prefers-color-scheme: dark) { .res.hit { background: #17693a; } .res.far { background: #a3212b; } }
+.res svg { font-size: 24px; margin-top: 2px; } .res b { font-family: var(--display); font-size: 17px; display: block; }
+.nl { list-style: none; padding: 0; margin: 10px 0 0; } .nl li { display: grid; grid-template-columns: 22px 1fr; gap: 8px; padding: 6px 0; border-bottom: 1px dashed var(--line); font-size: 14px; }
+.nn { font: 700 11px var(--display); color: #fff; border-radius: 50%; width: 19px; height: 19px; display: grid; place-items: center; margin-top: 2px; }
+.box { border-radius: 12px; padding: 11px 14px; font-size: 14.5px; margin-top: 10px; background: var(--surface2); } .box b { font-family: var(--display); }
+.ladder { display: grid; gap: 8px; margin-top: 6px; }
+.rung { display: grid; grid-template-columns: 84px 1fr; gap: 12px; border: 1.5px solid var(--line); border-radius: 12px; padding: 10px 12px; background: var(--surface); align-items: start; }
+.rung i { font: 700 14px var(--display); font-style: normal; color: #fff; border-radius: 8px; padding: 6px 0; text-align: center; }
+.rung small { color: var(--ink2); display: block; margin-top: 3px; }
+.flow { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+.fl { border-radius: 14px; padding: 12px 10px; background: var(--teal-t); text-align: center; font-size: 13.5px; position: relative; }
+.fl b { display: block; font-family: var(--display); font-size: 14.5px; } .fl span { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--teal); color: #fff; margin: 0 auto 6px; font: 700 15px var(--display); }
+.fl:not(:last-child)::after { content: "➜"; position: absolute; right: -11px; top: 40%; color: var(--ink2); z-index: 1; }
+@media (max-width: 860px) { .flow { grid-template-columns: 1fr 1fr; } .fl::after { display: none; } .ranges { grid-template-columns: repeat(3, 1fr); } }
+.bt { width: 100%; border-collapse: collapse; font-size: 13.5px; } .bt th, .bt td { border: 1px solid var(--line); padding: 7px 9px; vertical-align: top; text-align: left; }
+.bt th { font-family: var(--display); color: #fff; }
+details.more { margin-top: 10px; font-size: 14px; } details.more summary { cursor: pointer; font-weight: 600; }
+[hidden] { display: none !important; }
+#print { display: none; }
+@media print {
+  body { background: #fff; color: #000; font-size: 10.5pt; } .mast, main, .smw { display: none !important; } #print { display: block; }
+  #print header { display: flex; justify-content: space-between; border-bottom: 3px solid #1B5E63; padding-bottom: 6px; margin-bottom: 8px; }
+  #print h1 { font-size: 16pt; } #print h2 { font-size: 11.5pt; margin: 11px 0 4px; color: #1B5E63; }
+  #print .q { border: 1.5px solid #1B5E63; border-radius: 8px; padding: 7px 10px; font-weight: 600; }
+  #print .rp { line-height: 1.9; border: 1px solid #999; border-radius: 8px; padding: 8px 12px; } #print .rp p { margin: 0 0 8px; }
+  #print table { width: 100%; border-collapse: collapse; font-size: 8.8pt; } #print td, #print th { border: 1px solid #777; padding: 4px 5px; vertical-align: top; text-align: left; }
+  #print th { background: #E3EFEF; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  #print .ln { border-bottom: 1px solid #888; height: 9mm; } #print .sm { font-size: 9pt; color: #333; } #print .blk { break-inside: avoid; }
+  @page { size: A4; margin: 13mm; }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-house" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M9.5 12h6M9.5 16h6"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V4h10v5M7 17H5a1 1 0 01-1-1v-5a2 2 0 012-2h12a2 2 0 012 2v5a1 1 0 01-1 1h-2M7 14h10v6H7z"/></symbol>
+  <symbol id="i-tick" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></symbol>
+</svg>
+<header class="mast"><div class="mast-in">
+<!-- SITEMENU:START built by build/build_sitemenu.py; edit the list of sites there, not here -->
+<style>
+.smw{display:inline-flex;gap:8px;align-items:center;font-size:13px;line-height:1.3}
+.sm{position:relative;display:inline-block;text-align:left}
+.smw svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.sm-btn{list-style:none;cursor:pointer;display:inline-flex;gap:7px;align-items:center;background:#ffd24a;color:#1a1d2b;border-radius:999px;padding:6px 13px;font-weight:700;white-space:nowrap;text-decoration:none;user-select:none;-webkit-user-select:none}
+.sm-btn::-webkit-details-marker{display:none}
+.sm-btn:hover{background:#ffe07a}
+.sm-btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.sm[open] .sm-caret{transform:rotate(180deg)}
+.sm-list{position:fixed;top:0;left:0;z-index:1000;width:min(340px,calc(100vw - 16px));max-height:calc(100vh - 90px);overflow:auto;background:#fff;color:#1a1d2b;border:1px solid #dcdfea;border-radius:14px;box-shadow:0 12px 34px rgba(10,14,40,.3);padding:8px;display:flex;flex-direction:column;gap:1px;font-weight:400}
+.sm-h{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;color:#5a6072;padding:8px 10px 3px}
+.sm-a{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:center;padding:7px 10px;border-radius:9px;color:inherit;text-decoration:none}
+.sm-a svg{font-size:18px;color:#3730a3}
+.sm-a b{display:block;font-size:14px;font-weight:700;color:inherit}
+.sm-a em{display:block;font-style:normal;font-size:12px;color:#5a6072}
+a.sm-a:hover,a.sm-a:focus-visible{background:#eceeff;outline:none}
+.sm-cur{background:#fff3c9}
+.sm-cur em{color:#7d5f00;font-weight:700}
+.sm-ext{border-top:1px solid #dcdfea;margin-top:6px;padding-top:10px;border-radius:0 0 9px 9px}
+:root[data-theme="dark"] .sm-list{background:#1a1d2c;color:#eceefa;border-color:#313654}
+:root[data-theme="dark"] .sm-h,:root[data-theme="dark"] .sm-a em{color:#aab0c8}
+:root[data-theme="dark"] .sm-a svg{color:#9b9cf7}
+:root[data-theme="dark"] a.sm-a:hover,:root[data-theme="dark"] a.sm-a:focus-visible{background:#24264a}
+:root[data-theme="dark"] .sm-cur{background:#3a3010}
+:root[data-theme="dark"] .sm-cur em{color:#e6bd45}
+:root[data-theme="dark"] .sm-ext{border-color:#313654}
+@media (prefers-color-scheme:dark){
+:root:not([data-theme="light"]) .sm-list{background:#1a1d2c;color:#eceefa;border-color:#313654}
+:root:not([data-theme="light"]) .sm-h,:root:not([data-theme="light"]) .sm-a em{color:#aab0c8}
+:root:not([data-theme="light"]) .sm-a svg{color:#9b9cf7}
+:root:not([data-theme="light"]) a.sm-a:hover,:root:not([data-theme="light"]) a.sm-a:focus-visible{background:#24264a}
+:root:not([data-theme="light"]) .sm-cur{background:#3a3010}
+:root:not([data-theme="light"]) .sm-cur em{color:#e6bd45}
+:root:not([data-theme="light"]) .sm-ext{border-color:#313654}
+}
+.smw--corner{position:absolute;top:14px;right:20px}
+.smw--row{margin-left:auto}
+.smw--hub{margin-bottom:14px}
+@media (max-width:900px){.smw--corner{position:static;margin-bottom:10px}}
+@media print{.smw{display:none !important}}
+</style>
+<span class="smw smw--corner"><a class="sm-btn sm-home" href="https://sites.google.com/education.nsw.gov.au/hsc-legal-studies-at-sscbwb/home" aria-label="Home: back to the main HSC Legal Studies website"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg>Home</a>
+<details class="sm" id="sitemenu"><summary class="sm-btn" aria-label="Other tools: open the list of HSC Legal Studies sites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>Other tools<svg class="sm-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="sm-list">
+  <span class="sm-h">Finders</span>
+  <a class="sm-a" href="../index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M9.5 12h6M9.5 16h6"/></svg><span><b>Question Finder</b><em>Every HSC question, 2011 to 2025</em></span></a>
+  <a class="sm-a" href="../evidence.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg><span><b>Evidence Finder</b><em>Legislation, cases, media and reports</em></span></a>
+  <span class="sm-h">Crime tools</span>
+  <a class="sm-a" href="../court-process/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M7.5 20h9M5 7h14M5 7l-3 7a3 3 0 006 0zM19 7l-3 7a3 3 0 006 0z"/></svg><span><b>Court Process Explorer</b><em>From arrest to appeal, with real cases</em></span></a>
+  <a class="sm-a" href="../sentencing/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.5 4.5l6 6M9.5 7.5l6 6M11 9l-7.5 7.5 2 2L13 11M13 20.5h8"/></svg><span><b>Sentencing Simulator</b><em>You be the judge in six real cases</em></span></a>
+  <a class="sm-a" href="../essay-builder/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></svg><span><b>Extended Response Builder</b><em>Plan a 15-mark Crime response</em></span></a>
+  <a class="sm-a" href="../young-offenders/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6.5" r="3"/><path d="M12 9.5v6M8 12h8M12 15.5l-3 5M12 15.5l3 5"/></svg><span><b>Young Offenders Pathway</b><em>How the law deals with young people</em></span></a>
+  <span class="sm-h">Writing tools</span>
+  <a class="sm-a" href="../paragraph-lab/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 006 21h12a1.7 1.7 0 001.5-2.5L14 9V3M7.5 15h9"/></svg><span><b>Paragraph Lab</b><em>Check and upgrade a TEEACL paragraph</em></span></a>
+  <a class="sm-a" href="../question-lab/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8"/></svg><span><b>Question Lab</b><em>Unpack a question and write a thesis</em></span></a>
+  <span class="sm-a sm-cur" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg><span><b>Be the Marker</b><em>You are here</em></span></span>
+  <span class="sm-h">Reference</span>
+  <a class="sm-a" href="../glossary/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v13c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v13"/></svg><span><b>Crime Glossary</b><em>Key terms, flashcards and a quiz</em></span></a>
+  <a class="sm-a" href="../mind-map/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 000-6H9a3 3 0 010-6h6.5"/></svg><span><b>Topic Map</b><em>See how the course fits together</em></span></a>
+  <a class="sm-a sm-ext" href="https://sites.google.com/education.nsw.gov.au/hsc-legal-studies-at-sscbwb/home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg><span><b>HSC Legal Studies website</b><em>Back to the main class site</em></span></a>
+</div></details></span>
+<script>(function(){var d=document.getElementById('sitemenu');if(!d)return;var s=d.querySelector('summary'),l=d.querySelector('.sm-list');function place(){var b=s.getBoundingClientRect(),w=l.offsetWidth,x=Math.min(Math.max(8,b.right-w),window.innerWidth-w-8),y=b.bottom+8;l.style.left=x+'px';l.style.top=y+'px';l.style.maxHeight=Math.max(160,window.innerHeight-y-12)+'px'}function shut(){if(d.open)d.open=false}d.addEventListener('toggle',function(){if(d.open)place()});document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))shut()});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){shut();s.focus()}});window.addEventListener('scroll',shut,{passive:true});window.addEventListener('resize',shut)})();</script>
+<!-- SITEMENU:END -->
+  <small><svg class="i"><use href="#i-house"/></svg>HSC Legal Studies · <span id="topicName">Shelter</span></small>
+  <h1>Be the Marker</h1>
+  <p>Mark a response with the real HSC criteria, then compare your decision with the marker's.</p>
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" data-tab="para" aria-selected="true"><svg class="i"><use href="#i-pen"/></svg>Mark a paragraph</button>
+    <button class="tab" role="tab" data-tab="full" aria-selected="false"><svg class="i"><use href="#i-doc"/></svg>Mark a full response</button>
+    <button class="tab" role="tab" data-tab="how" aria-selected="false"><svg class="i"><use href="#i-eye"/></svg>How markers think</button>
+  </div>
+</div></header>
+<main>
+<section id="tab-para"><div class="card">
+  <div class="step"><b>1</b><h2>Four paragraphs, one question. Which range is each one in?</h2></div>
+  <div class="pills" id="sets"></div><div id="setHead"></div>
+</div><div id="paraWork"></div></section>
+<section id="tab-full" hidden><div class="card">
+  <div class="step"><b>1</b><h2>Mark a whole response out of 25</h2></div><div id="fullHead"></div>
+</div><div id="fullWork"></div></section>
+<section id="tab-how" hidden>
+  <div class="card"><h2>How a marker reaches a mark</h2><p class="note">Markers do not count points. They read the whole response, then find the range whose descriptions fit best.</p>
+    <div class="flow"><div class="fl"><span>1</span><b>Read the question</b>Directive, content and conditions</div><div class="fl"><span>2</span><b>Read it all</b>Once, without stopping to judge</div><div class="fl"><span>3</span><b>Best-fit range</b>Which descriptions match most of it?</div><div class="fl"><span>4</span><b>High or low?</b>Place it within the range</div><div class="fl"><span>5</span><b>Check conditions</b>Both sides? A contemporary issue?</div></div></div>
+  <div class="card"><h2>What separates the ranges</h2><p class="note">The same four criteria run through every range. Only one or two words change, and those words are the mark.</p><div style="overflow-x:auto"><table class="bt" id="words"></table></div></div>
+  <div class="card"><h2>Things markers say</h2><div class="two"><ul><li><b>Mark what is there.</b> A response is rewarded for what it does, not punished for what it leaves out.</li><li><b>Length is not quality.</b> A short response that judges beats a long one that describes.</li><li><b>Evidence must be used.</b> A list of Acts is "reference to examples". Evidence that proves a point is "integrated".</li></ul><ul><li><b>Judgement runs all the way through.</b> If it only appears in the conclusion, it is "some judgement".</li><li><b>Answer this question.</b> A prepared essay on a different question rarely fits the top two ranges.</li><li><b>Conditions count.</b> Ignore "seeking and providing" or "at least ONE contemporary issue" and the top range is out of reach.</li></ul></div>
+  <div class="honest"><svg class="i"><use href="#i-info"/></svg><span>The responses in this tool are <b>teacher-written training samples</b>, not student work, and the marks are one marker's judgement. Markers can differ by a mark or two inside a range.</span></div></div>
+</section>
+</main>
+<div id="print"></div>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const DATA = JSON.parse(document.getElementById("data").textContent);
+const TOPIC = "shelter", T = DATA.topics[TOPIC], KEY = "marker-v1";
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const ico = n => `<svg class="i"><use href="#i-${n}"/></svg>`;
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+let S = { set: 0, cur: {}, order: {}, m: {}, full: 0 };
+try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const BC = ["var(--b0)", "var(--b1)", "var(--b2)", "var(--b3)", "var(--b4)"];
+const strand = t => /judg/i.test(t) ? "Judgement" : /example|legislation, cases/i.test(t) ? "Examples" : /understanding|knowledge/i.test(t) ? "Knowledge and understanding" : /response|answer|terminology/i.test(t) ? "Response and legal terms" : "Criterion";
+const M = id => S.m[id] = S.m[id] || { lv: [null, null, null, null], range: null, mark: "", why: "", done: false };
+const grade = (m, s) => m.range === s.band ? "hit" : Math.abs(m.range - s.band) === 1 ? "near" : "far";
+const rangeOf = (q, b) => q.bands[b] ? q.bands[b].m : "";
+
+function annotate(text, notes) {
+  const marks = notes.map((n, i) => ({ s: text.indexOf(n[0]), l: n[0].length, k: n[1], n: i + 1 })).filter(m => m.s >= 0).sort((a, b) => a.s - b.s);
+  let h = "", p = 0; marks.forEach(m => { if (m.s < p) return; h += esc(text.slice(p, m.s)) + `<mark class="${m.k[0]}">${esc(text.substr(m.s, m.l))}</mark><sup class="${m.k[0]}">${m.n}</sup>`; p = m.s + m.l; });
+  return h + esc(text.slice(p));
+}
+function respHtml(s, reveal) {
+  const paras = s.paras || [s.text];
+  if (!reveal) return paras.map(p => `<p>${esc(p)}</p>`).join("");
+  return paras.map(p => `<p>${annotate(p, s.notes.map(n => p.includes(n[0]) ? n : ["\u0000", n[1], n[2]]))}</p>`).join("").replace(/<sup class="(.)">(\d+)<\/sup>/g, (m, k, n) => m);
+}
+function annotateAll(s) {
+  const paras = s.paras || [s.text]; let h = "";
+  paras.forEach(p => { const marks = []; s.notes.forEach((n, i) => { const at = p.indexOf(n[0]); if (at >= 0) marks.push({ s: at, l: n[0].length, k: n[1][0], n: i + 1 }); }); marks.sort((a, b) => a.s - b.s);
+    let o = "", c = 0; marks.forEach(m => { if (m.s < c) return; o += esc(p.slice(c, m.s)) + `<mark class="${m.k}">${esc(p.substr(m.s, m.l))}</mark><sup class="${m.k}">${m.n}</sup>`; c = m.s + m.l; }); h += `<p>${o + esc(p.slice(c))}</p>`; });
+  return h;
+}
+const qCard = q => `<div class="qcard"><div class="meta">HSC ${q.y}, Question ${q.q}(${q.part}) · ${q.m} marks</div><div class="qt">${esc(q.t)}</div></div>`;
+
+function workHtml(s, q, id, isFull) {
+  const m = M(id), done = m.done, ready = m.lv.every(x => x !== null) && m.range !== null;
+  const crit = [0, 1, 2, 3].map(j => `<div class="crit"><h3><b>${j + 1}</b>${strand(q.bands[0].b[j])}</h3><div class="lv">${[0, 1, 2, 3].map(b => {
+    const you = m.lv[j] === b, mk = done && s.lv[j] === b;
+    return `<button data-lv="${j}:${b}" aria-pressed="${you}" class="${mk ? "mk" : ""} ${done && you ? "you" + (mk ? "" : " off") : ""}"${done ? " disabled" : ""}><i style="background:${BC[b]}">${esc(q.bands[b].m)}</i><span>${esc(q.bands[b].b[j])}</span>${done && (you || mk) ? `<span class="tg" style="color:${mk ? "var(--ok)" : "var(--bad)"}">${you && mk ? "You and the marker" : mk ? "The marker" : "You"}</span>` : ""}</button>`; }).join("")}</div></div>`).join("");
+  let right = "";
+  if (!done) right = `<h3 style="margin-bottom:8px">Your marking</h3><p class="note" style="margin:0 0 10px">For each criterion, choose the description that fits best.</p>${crit}
+    <label class="f">Overall, which range is ${isFull ? "this response" : "a response like this"} in?</label><div class="ranges">${q.bands.map((b, i) => `<button data-range="${i}" aria-pressed="${m.range === i}">${esc(b.m)}</button>`).join("")}</div>
+    ${isFull ? `<label class="f" for="mk">Your mark out of ${q.m} (optional)</label><input type="number" id="mk" min="1" max="${q.m}" value="${esc(m.mark)}" style="max-width:120px">` : ""}
+    <label class="f" for="why">In one sentence, why that range?</label><textarea id="why" placeholder="It is in this range because…">${esc(m.why)}</textarea>
+    <div class="row" style="margin-top:10px"><button class="btn pri" id="reveal"${ready ? "" : " disabled"}>${ico("eye")}Show the marker's decision</button><button class="btn" id="psheet">${ico("print")}Marking sheet</button></div>`;
+  else {
+    const g = grade(m, s), agree = m.lv.filter((x, j) => x === s.lv[j]).length;
+    right = `<div class="res ${g}">${ico(g === "hit" ? "tick" : "info")}<div><b>${g === "hit" ? "Same range as the marker" : g === "near" ? "One range away from the marker" : "Two or more ranges away"}</b>You chose ${esc(rangeOf(q, m.range))}. The marker chose ${esc(rangeOf(q, s.band))}${s.mark ? " (" + s.mark + " out of " + q.m + (m.mark ? "; you gave " + esc(m.mark) : "") + ")" : ""}. You agreed on ${agree} of 4 criteria.</div></div>
+    <div class="box"><b>The marker's verdict.</b> ${esc(s.verdict)}</div>
+    ${m.why.trim() ? `<div class="box"><b>Your reason.</b> ${esc(m.why)}</div>` : ""}
+    <div class="box" style="background:var(--teal-t)"><b>To lift it.</b> ${esc(s.lift)}</div>
+    <h3 style="margin:14px 0 2px">The marker's notes</h3><ul class="nl">${s.notes.map((n, i) => `<li><span class="nn ${n[1][0]}">${i + 1}</span><span><b>\u201c${esc(n[0].length > 70 ? n[0].slice(0, 68) + "…" : n[0])}\u201d</b><br>${esc(n[2])}</span></li>`).join("")}</ul>
+    <h3 style="margin:16px 0 8px">Criterion by criterion</h3>${crit}
+    <div class="row"><button class="btn" id="again">Mark it again</button></div>`;
+  }
+  return `<div class="card"><div class="two"><div class="stick"><h3 style="margin-bottom:8px">${isFull ? esc(s.title) : "Response " + (S.order[T.sets[S.set].id].indexOf(s.k) + 1)}${s.words_note ? ` <span class="note" style="font-weight:400">${esc(s.words_note)}</span>` : ""}</h3><div class="resp">${done ? annotateAll(s) : respHtml(s)}</div>${done ? `<p class="note"><mark style="background:var(--ok-t);border-bottom:2.5px solid var(--ok);color:inherit">Green</mark> earns marks. <mark style="background:var(--mid-t);border-bottom:2.5px solid var(--mid);color:inherit">Amber</mark> holds it back.</p>` : ""}</div><div>${right}</div></div></div>`;
+}
+
+/* ---------- paragraphs ---------- */
+function renderPara() {
+  const set = T.sets[S.set] || T.sets[0], q = T.questions[set.qid];
+  if (!S.order[set.id] || S.order[set.id].length !== set.samples.length) { S.order[set.id] = shuffle(set.samples.map(s => s.k)); save(); }
+  const ord = S.order[set.id], cur = S.cur[set.id];
+  $("#sets").innerHTML = T.sets.map((s, i) => `<button class="pill" data-set="${i}" aria-pressed="${i === S.set}">${s.samples.every(x => (S.m[s.id + ":" + x.k] || {}).done) ? "✓ " : ""}${esc(s.title)}</button>`).join("");
+  const allDone = set.samples.every(x => M(set.id + ":" + x.k).done);
+  $("#setHead").innerHTML = qCard(q) + `<details class="more"><summary>The marking criteria for this question</summary><div style="overflow-x:auto;margin-top:8px">${bandTable(q)}</div></details>
+    <div class="honest">${ico("info")}<span>These four paragraphs are <b>teacher-written training samples</b> on the same content at four different levels. A paragraph cannot earn a mark out of 25, so decide which range a whole response written like this would reach.</span></div>
+    <div class="picks">${ord.map((k, i) => { const s = set.samples.find(x => x.k === k), m = M(set.id + ":" + k); return `<button class="pick ${m.done ? "done " + grade(m, s) : ""}" data-pick="${k}" aria-pressed="${cur === k}"><b>Response ${i + 1}</b><span>${m.done ? "You " + esc(rangeOf(q, m.range)) + " · marker " + esc(rangeOf(q, s.band)) : s.text.split(/\s+/).length + " words · not marked yet"}</span></button>`; }).join("")}</div>`;
+  let h = "";
+  if (cur) { const s = set.samples.find(x => x.k === cur); h += workHtml(s, q, set.id + ":" + cur, false); }
+  if (allDone) h += `<div class="card"><div class="step"><b>${ico("check")}</b><h2>The ladder: what changed from range to range</h2></div><div class="ladder">${set.samples.slice().sort((a, b) => a.band - b.band).map(s => `<div class="rung"><i style="background:${BC[s.band]}">${esc(rangeOf(q, s.band))}</i><div><b>Response ${ord.indexOf(s.k) + 1}.</b> ${esc(s.verdict)}<small>To lift it: ${esc(s.lift)}</small></div></div>`).join("")}</div>
+    <p class="note" style="margin-top:12px">Same question and the same law each time. The difference is a judgement in the first sentence, evidence that is cited and used, a criterion, and a counterpoint. Try the next set, or practise those moves in the <a href="../paragraph-lab/">Paragraph Lab</a>.</p></div>`;
+  $("#paraWork").innerHTML = h;
+}
+function bandTable(q) { return `<table class="bt"><tr>${q.bands.slice(0, 4).map((b, i) => `<th style="background:${BC[i]}">${esc(b.m)} marks</th>`).join("")}</tr>${[0, 1, 2, 3].map(j => `<tr>${q.bands.slice(0, 4).map(b => `<td>${esc(b.b[j] || "")}</td>`).join("")}</tr>`).join("")}</table>${q.bands[4] ? `<p class="note"><b>${esc(q.bands[4].m)} marks:</b> ${q.bands[4].b.map(esc).join("; ")}.</p>` : ""}`; }
+
+/* ---------- full ---------- */
+function renderFull() {
+  const f = T.full[S.full] || T.full[0], q = T.questions[f.qid];
+  $("#fullHead").innerHTML = `<div class="pills">${T.full.map((x, i) => `<button class="pill" data-full="${i}" aria-pressed="${i === S.full}">${(S.m[x.id] || {}).done ? "✓ " : ""}${esc(x.title)}</button>`).join("")}</div>` + qCard(q) +
+    `<details class="more"><summary>The marking criteria for this question</summary><div style="overflow-x:auto;margin-top:8px">${bandTable(q)}</div></details>
+    <div class="honest">${ico("info")}<span>Both responses answer the same question and are <b>teacher-written training samples</b>. Read the whole response before you choose anything.</span></div>`;
+  $("#fullWork").innerHTML = workHtml(f, q, f.id, true);
+}
+function current() { if (!$("#tab-full").hidden) { const f = T.full[S.full]; return { s: f, q: T.questions[f.qid], id: f.id, full: true }; } const set = T.sets[S.set], k = S.cur[set.id], s = set.samples.find(x => x.k === k); return s ? { s, q: T.questions[set.qid], id: set.id + ":" + k, full: false } : null; }
+const rerender = () => $("#tab-full").hidden ? renderPara() : renderFull();
+
+/* ---------- how + print ---------- */
+(function () { const q = T.questions[T.full[0].qid], pick = [/extensive|substantial|some|limited|\ban understanding/i, /informed|sound|some judgement|general statements|statements/i, /Integrates|Uses|some reference|limited reference/i, /sustained, logical and cohesive|logical and cohesive|structured|some relevant/i];
+  $("#words").innerHTML = `<tr><th style="background:var(--navy)">Criterion</th>${q.bands.slice(0, 4).map((b, i) => `<th style="background:${BC[i]}">${esc(b.m)}</th>`).join("")}</tr>` + [0, 1, 2, 3].map(j => `<tr><td><b>${strand(q.bands[0].b[j])}</b></td>${q.bands.slice(0, 4).map(b => { const t = b.b[j] || "", mm = t.match(pick[j]); return `<td>${mm ? esc(t.slice(0, mm.index)) + `<b style="background:var(--mid-t);padding:0 3px;border-radius:4px">${esc(mm[0])}</b>` + esc(t.slice(mm.index + mm[0].length)) : esc(t)}</td>`; }).join("")}</tr>`).join(""); })();
+$("#topicName").textContent = T.label;
+function printSheet() { const c = current(); if (!c) return; const { s, q } = c;
+  $("#print").innerHTML = `<header><div><div class="sm">HSC Legal Studies · ${esc(T.label)} · Be the Marker</div><h1>Marking sheet</h1></div><div class="sm">Marker ____________________<br>Date ____________________</div></header>
+  <div class="q"><span class="sm">HSC ${q.y}, Question ${q.q}(${q.part}) · ${q.m} marks</span><br>${esc(q.t)}</div>
+  <h2>The response <span class="sm">(teacher-written training sample)</span></h2><div class="rp">${(s.paras || [s.text]).map(p => `<p>${esc(p)}</p>`).join("")}</div>
+  <div class="blk"><h2>1. Highlight the description that fits best in each row</h2><table><tr><th></th>${q.bands.slice(0, 4).map(b => `<th>${esc(b.m)}</th>`).join("")}</tr>${[0, 1, 2, 3].map(j => `<tr><td><b>${strand(q.bands[0].b[j])}</b></td>${q.bands.slice(0, 4).map(b => `<td>${esc(b.b[j] || "")}</td>`).join("")}</tr>`).join("")}</table></div>
+  <div class="blk"><h2>2. Range: &nbsp; ${q.bands.map(b => esc(b.m)).join(" &nbsp;·&nbsp; ")} ${c.full ? "&nbsp;&nbsp; Mark: ______ / " + q.m : ""}</h2>
+  <h2>3. Why? Quote two phrases from the response as evidence for your decision</h2><div class="ln"></div><div class="ln"></div><div class="ln"></div>
+  <h2>4. One change that would lift it a range</h2><div class="ln"></div><div class="ln"></div></div>`;
+  window.print(); }
+
+/* ---------- events ---------- */
+function showTab(t) { document.querySelectorAll(".tab").forEach(x => x.setAttribute("aria-selected", x.dataset.tab === t)); ["para", "full", "how"].forEach(k => $("#tab-" + k).hidden = k !== t); if (t === "para") { $("#fullWork").innerHTML = ""; renderPara(); } if (t === "full") { $("#paraWork").innerHTML = ""; renderFull(); } }
+document.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => showTab(b.dataset.tab)));
+document.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; const c = current();
+  if (b.dataset.set !== undefined) { S.set = +b.dataset.set; save(); renderPara(); }
+  else if (b.dataset.pick) { S.cur[T.sets[S.set].id] = b.dataset.pick; save(); renderPara(); $("#paraWork").scrollIntoView({ behavior: "smooth", block: "start" }); }
+  else if (b.dataset.full !== undefined) { S.full = +b.dataset.full; save(); renderFull(); }
+  else if (b.dataset.lv && c) { const [j, v] = b.dataset.lv.split(":").map(Number), m = M(c.id); keep(m); m.lv[j] = v; save(); rerender(); }
+  else if (b.dataset.range !== undefined && c) { const m = M(c.id); keep(m); m.range = +b.dataset.range; save(); rerender(); }
+  else if (b.id === "reveal" && c) { const m = M(c.id); keep(m); m.done = true; save(); rerender(); ($("#tab-full").hidden ? $("#paraWork") : $("#fullWork")).scrollIntoView({ behavior: "smooth", block: "start" }); }
+  else if (b.id === "again" && c) { S.m[c.id] = { lv: [null, null, null, null], range: null, mark: "", why: "", done: false }; save(); rerender(); }
+  else if (b.id === "psheet") printSheet(); });
+function keep(m) { const w = $("#why"), k = $("#mk"); if (w) m.why = w.value; if (k) m.mark = k.value; }
+document.addEventListener("input", e => { const c = current(); if (!c) return; if (e.target.id === "why") { M(c.id).why = e.target.value; save(); } else if (e.target.id === "mk") { M(c.id).mark = e.target.value; save(); } });
+renderPara();
+window.__marker = { T, S };
+</script>
+</body>
+</html>
