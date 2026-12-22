@@ -459,3 +459,121 @@ FULL.append({
  "verdict": "The teacher awarded this response 25 out of 25 and wrote “Strong analysis, well-supported judgments throughout, well done!” Notice how short it is. Every paragraph makes a judgement, proves it with evidence of different types, tests it with a counterpoint and judges again. The notes on the text were added for this tool.",
  "lift": "More on people providing shelter would make it safer against the wording of the question. It was written in 2022, so its law and figures are as they stood then and are the student's own."
 })
+
+
+#   student-trial-2020: 'Sheleter A 22 Sound.pdf' (handwritten scan, pages 4 to 9 transcribed by Claude; the cover with the
+#   student's name and number was not used; 22 and the comments are on its criteria sheet). Not fact-checked.
+EXTRA_QUESTIONS["trial-2020"] = {
+ "label": "Trial HSC 2020, Question 29(b)",
+ "m": 25,
+ "t": "Evaluate issues of compliance and non-compliance in relation to those seeking and providing shelter.",
+ "bands": [
+  {
+   "m": "21–25",
+   "b": [
+    "Demonstrates extensive understanding of compliance and non-compliance in relation to those seeking and providing shelter",
+    "Makes an informed judgment, using criteria, about issues of compliance and non-compliance in relation to those seeking and providing shelter",
+    "Integrates relevant examples such as legislation, cases, media reports and treaties into the response",
+    "Presents a sustained, logical and cohesive answer to the question using relevant legal terminology and concepts"
+   ]
+  },
+  {
+   "m": "16–20",
+   "b": [
+    "Demonstrates substantial understanding of compliance and non-compliance in relation to those seeking and providing shelter",
+    "Makes a sound judgment, using explicit or implicit criteria, about issues of compliance and non-compliance in relation to those seeking and providing shelter",
+    "Uses relevant examples such as legislation, cases, media, international instruments and documents in the response",
+    "Presents a logical and cohesive answer to the question using relevant legal terminology and concepts"
+   ]
+  },
+  {
+   "m": "11–15",
+   "b": [
+    "Demonstrates understanding of compliance and non-compliance in relation to those seeking and providing shelter",
+    "Makes some judgment about issues of compliance and non-compliance in relation to those seeking and providing shelter",
+    "Makes reference to examples such as legislation, cases, media, international instruments and documents in the response",
+    "Presents a structured answer to the question using relevant legal terminology and concepts"
+   ]
+  },
+  {
+   "m": "6–10",
+   "b": [
+    "Demonstrates limited understanding of compliance and non-compliance in relation to those seeking and providing shelter",
+    "Makes some statements about issues of compliance and non-compliance in relation to those seeking and providing shelter",
+    "Makes limited reference to examples such as legislation, cases, media, international instruments and/or documents in the response",
+    "Uses some relevant legal terminology"
+   ]
+  },
+  {
+   "m": "1–5",
+   "b": [
+    "Writes in general terms about compliance/non-compliance/shelter",
+    "May include reference to examples such as legislation, cases, media reports and treaties in the response",
+    "May refer to general legal terms"
+   ]
+  }
+ ]
+}
+FULL.append({
+ "id": "student-trial-2020",
+ "topic": "shelter",
+ "qid": "trial-2020",
+ "title": "Student response (Trial 2020)",
+ "source": "student",
+ "band": 0,
+ "mark": 22,
+ "lv": [
+  0,
+  0,
+  0,
+  0
+ ],
+ "words_note": "A real student response, handwritten in a Trial HSC exam, typed up and de-identified. About 850 words.",
+ "paras": [
+  "Shelter law is essential in ensuring that individuals and parties seeking and providing shelter are appropriately protected. However, issues of compliance and non-compliance, as seen in legislation relating to real estate agents, strata by-laws, residential tenancies agreements and gazumping, demonstrate the only moderate effectivity of shelter law in ensuring compliance, and convey areas which require future amendments to improve rates of compliance.",
+  "When purchasing shelter, it is crucial that real estate agents comply with regulations and legislation in order to ensure fairness and justice. Following many reports over several decades of inappropriate conduct which made purchasing through auctions unfair by exploiting issues of affordability and fairness, the Property Stock and Business Agent Act 2002 (NSW) was established. This legislation explicitly prohibited practices of dummy bidding and underquoting – the use of fake bidders to drive up auction prices and purposeful underquoting to deceive potential purchasers respectively – and imposed penalties of $5,500 fines and loss of commission for agents found to be endorsing or using these practices. This issue of non-compliance with these prohibitations still occurs today – “Underquoted properties continue to prevent fair auctions”, Sydney Morning Herald, 2017 – however these penalties and the introduction of compulsory bidder registry before auction significantly promote compliance and reduce non-compliance, thus protecting rights and ensuring just outcomes.",
+  "Strata properties, in which several parties live and reside on one block of land with both private and common spaces, require the use of by-laws to ensure all residents comply with regulations and agreements. These by-laws are governed by the Strata Scheme Management Act 2015 (NSW). The use of model by-laws, such as smoke drift, are implemented to reflect expectations and values of society. In relation to smoke drift, residents can be issued notices of breaches if other residents report smoke drift on their private spaces. If the issue continues however, offending residents can be taken to the NSW Civil Administrative Tribunal (NCAT), where they are subject to penalties. Smoke drift offences can be fined up to $1,100 – double old penalties to reflect changing values of smoking. By using penalties for breaching of model by-laws, offenders are appropriately deterred and encouraged to comply, therefore notably promoting compliance and reducing non-compliance.",
+  "The Residential Tenancies Amendment Act 2018 (NSW), amended bond and lease-breaking fees for tenants. A bond of 4 weeks rent is usually held to deter tenants from damaging property and ensure payment of rent, therefore promoting compliance with terms of the Residential Tenancies Agreement. This reform altered the break fee for tenants terminating their lease early, dependent on the time left of the agreed period of rent. Tenants are encouraged to make payments and meet agreed terms by the use of a bond, which will be returned if no breaches are reported. Tenants that do breach their RTA can be given a termination of lease notice and can be evicted, thus promoting compliance. However, the Residential Tenancies Amendment (COVID-19) Regulation 2020 placed a 60 day moratorium on evictions due to financial hardship, and requires tenants and landlords to undertake fair negotiations in good faith before applying to NCAT for an eviction notice. This increases rates of non-compliance with rent-payments, as many tenants were able to claim financial hardship despite being able to make payments. Overall, the Residential Tenancies Act does promote and ensure compliance effectively through bonds and eviction notices for breaches, however new COVID regulations do partially undermine this compliance.",
+  "Another issue of compliance and non-compliance relating to real estate agents is gazumping – the action of going back on a verbal agreement to sell a property to a particular party in order to sell to another higher bidder. While gazumping isn’t illegal, it is extremely unethical and unjust, which has led to outcry over the years for it to be made illegal. This outcry and inability of shelter law to reflect expectations led to the prohibitation of gazumping in 1987 by amending the Conveyancing Act 1919. Due to the verbal nature of gazumping, in conjunction with inadequate penalties for gazumping, compliance was not common, and the reform was repealed. Gazumping is still a prominent issue today that receives notable media attention and lobbying for change – “Gazumping denies home-owners fair outcomes”, ABC News, 2015. Although gazumping is not illegal, many agents still fail to comply with the ethical standards of society. Legislative reform is essential, however it has proven difficult in the past to ensure compliance, therefore making it ineffective in promoting or ensuring just outcomes and fairness.",
+  "Ultimately, the issues of compliance and non-compliance have proven to be extremely prominent in influencing how legislation is implemented day-to-day. While shelter law succeeds in encouraging and ensuring compliance relating to real estate agents and by-laws through deterring penalties, it has been only moderately effective in relation to residential tenancies agreements and has completely failed pertaining to gazumping. Legislative reform is crucial to ensure that these laws ensuring compliance remain effective, and to improve the encouragement of compliance to overcome non-compliance. In doing this, shelter law will better reflect the expectations of society and promote just outcomes."
+ ],
+ "notes": [
+  [
+   "demonstrate the only moderate effectivity of shelter law in ensuring compliance",
+   "good",
+   "A judgement of extent in the introduction, with the four areas the response will cover."
+  ],
+  [
+   "Property Stock and Business Agent Act 2002 (NSW)",
+   "good",
+   "Legislation with what it prohibits and the penalty, so compliance can be judged."
+  ],
+  [
+   "Sydney Morning Herald, 2017",
+   "good",
+   "Media evidence that non-compliance continues, weighed against the penalties."
+  ],
+  [
+   "Strata properties, in which several parties live and reside on one block of land",
+   "issue",
+   "This topic sentence describes. The teacher wrote beside it, “Include judgement in topic sentences”."
+  ],
+  [
+   "However, the Residential Tenancies Amendment (COVID-19) Regulation 2020",
+   "good",
+   "A counterpoint from an issue that was current when the response was written."
+  ],
+  [
+   "as many tenants were able to claim financial hardship despite being able to make payments",
+   "issue",
+   "A claim with no evidence. The teacher's comment asks that all judgements be well evidenced."
+  ],
+  [
+   "has completely failed pertaining to gazumping",
+   "good",
+   "The conclusion gives a different judgement for each area, which is what 'evaluate' asks for."
+  ]
+ ],
+ "verdict": "The teacher awarded this response 22 out of 25 and wrote “Clear judgement throughout”, “Sustained response” and “Ensure all judgements are well evidenced”. It is in the top range because every area is judged and the conclusion weighs them against each other. It sits at the lower end because some topic sentences describe and some claims have no evidence. The notes on the text were added for this tool.",
+ "lift": "Put the judgement in every topic sentence and support each claim with a source. There is no case law, and people seeking shelter get more attention than people providing it. It was written in 2020, so its law is as it stood then and is the student's own."
+})
