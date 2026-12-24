@@ -38,6 +38,8 @@ SITES = [
      '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8"/>'),
     ("Writing tools", "marker", "Be the Marker", "Mark a response with the real criteria", "be-the-marker/",
      '<circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/>'),
+    ("Writing tools", "rb", "Response Builder", "Plan and time a 25-mark response", "response-builder/",
+     '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/>'),
     ("Reference", "gloss", "Crime Glossary", "Key terms, flashcards and a quiz", "glossary/",
      '<path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v13c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v13"/>'),
     ("Reference", "map", "Topic Map", "See how the course fits together", "mind-map/",
@@ -58,6 +60,7 @@ PAGES = {
     "plab":  dict(files=["paragraph-lab/template.html"], up="../", place="corner"),
     "qlab":  dict(files=["question-lab/template.html"], up="../", place="corner"),
     "marker": dict(files=["be-the-marker/template.html"], up="../", place="corner"),
+    "rb":    dict(files=["response-builder/template.html"], up="../", place="corner"),
 }
 
 # Where the menu goes the first time a page is patched. After that the markers are used.
