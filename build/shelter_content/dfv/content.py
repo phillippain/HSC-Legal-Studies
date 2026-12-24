@@ -20,7 +20,7 @@ BOOK = dict(n=5, code="DFV", series="Shelter · contemporary issue", header="SHE
 PARTS = []
 
 PARTS.append(dict(
-    n=1, key="p1", title="Ending a tenancy: s 105B and the 2025 reform", colour="#1B5E63", tint="#E3EFEF", icon="key",
+    n=1, key="p1", title="Ending a tenancy", colour="#1B5E63", tint="#E3EFEF", icon="key",
     strap="A lease should never be the reason someone stays in a violent home.",
     syl="protection for tenants; law reform",
     learnto="explain how a tenant can leave or stay safely, and evaluate the 2025 reform",

@@ -67,7 +67,7 @@ HUBS = {
                      ['homelessness-services-turning-people-away-2026', 'right-help-right-time-homelessness-2026', 'housing-act-2001',
                       'shelter-homelessness-evidence-sheet', 'homelessness-nsw-place-to-call-home-2025']],
                 dir='dfv', slug='domestic-and-family-violence', name='Domestic and family violence',
-                lessons='Runs through 2B and 4B', col='#2F4858', tint='#E3E9EC', single=True, drive=None,
+                lessons='Runs through 2B and 4B', col='#2F4858', tint='#E3E9EC', drive=None,
                 prev=('4b-homelessness-and-discrimination', '4B Homelessness and discrimination'), next=None,
                 hsc=['2018a', '2019b', '2025b', '2026b'],
                 more=[('News on domestic and family violence and renting', 'shelter/contemporary-issues/dfv'),
@@ -367,6 +367,8 @@ class Hub:
         self.single = self.H.get('single')
         self.terms = [tuple(t) for p in self.c.PARTS for t in p['terms']]
         self.style = f'--h:{self.H["col"]};--ht:#F2F2EE'
+        self.src = 'built from the 2027 booklet' if self.H['drive'] else 'written for the 2027 course'
+        self.help = f'<div class="help">{self.c.HELP}</div>' if getattr(self.c, 'HELP', None) else ''
 
     def purl(self, i):
         return self.url + ('#p%d' % (i + 1) if self.single else '/' + slug(self.parts[i]['title']))
@@ -462,9 +464,10 @@ class Hub:
         b = self.crumb(p['title']) + self.pills(i)
         b += (f'<div class="head"><div class="plate"><span>{p["n"]}</span></div><div><h1>{esc(p["title"])}</h1><p>{esc(p["strap"])}</p>'
               f'<div class="syl">Syllabus: {esc(p["syl"])}</div></div></div>')
+        b += self.help
         b += self.bit_body() if last else self.part_body(i)
         b += self.navb(i)
-        b += f'<div class="foot">Shelter {esc(self.code)}, part {i + 1} · built from the 2027 booklet. {esc(getattr(self.c, "LAWDATE", ""))}</div>'
+        b += f'<div class="foot">Shelter {esc(self.code)}, part {i + 1} · {self.src}. {esc(getattr(self.c, "LAWDATE", ""))}</div>'
         return page(p['title'], f'--c:{p["colour"]};--t:{p["tint"]};{self.style}', b)
 
     def head(self):
@@ -479,7 +482,7 @@ class Hub:
 
     def hub_page(self):
         H, B = self.H, self.B
-        b = self.crumb() + self.pills(-1) + self.head()
+        b = self.crumb() + self.pills(-1) + self.head() + self.help
         b += (f'<div class="box" style="--c:{H["col"]}"><h2>{len(self.parts)} questions to answer</h2><ol class="qs">'
               + ''.join(f'<li>{A(self.purl(i), esc(q))}&nbsp;<span style="color:#6B777D;font-size:13px">– {esc(p["title"])}</span></li>'
                         for i, (q, p) in enumerate(zip(B['questions'], self.parts))) + '</ol></div>')
@@ -492,15 +495,14 @@ class Hub:
         b += f'<div style="--c:{H["col"]};--t:{H["tint"]}">{more_box(H)}</div>'
         b += (f'<div class="navb">{A(SITE + "/shelter/" + H["prev"][0], "← " + esc(H["prev"][1]))}{A(SITE + "/shelter/shelter-overview", "Shelter overview")}'
               f'{A(self.purl(0), "Start: " + esc(self.parts[0]["title"]) + " →")}</div>')
-        b += f'<div class="foot">Shelter {esc(self.code)} · built from the 2027 booklet. Evidence links open the Evidence Finder. {esc(getattr(self.c, "LAWDATE", ""))}</div>'
+        b += f'<div class="foot">Shelter {esc(self.code)} · {self.src}. Evidence links open the Evidence Finder. {esc(getattr(self.c, "LAWDATE", ""))}</div>'
         return page(f'{self.code} {B["title"]}', f'--c:{H["col"]};--t:#F2F2EE;{self.style}', b)
 
     def single_page(self):
         """Everything on one page: used where a topic has no booklet of its own."""
         H, B = self.H, self.B
         b = self.crumb() + self.head()
-        if getattr(self.c, 'HELP', None):
-            b += f'<div class="help">{self.c.HELP}</div>'
+        b += self.help
         b += (f'<div class="box" style="--c:{H["col"]}"><h2>{len(self.parts)} questions to answer</h2><ol class="qs">'
               + ''.join(f'<li><a target="_self" href="#p{i + 1}">{esc(q)}</a>&nbsp;<span style="color:#6B777D;font-size:13px">– {esc(p["title"])}</span></li>'
                         for i, (q, p) in enumerate(zip(B['questions'], self.parts))) + '</ol></div>')
