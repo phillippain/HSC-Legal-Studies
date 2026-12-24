@@ -105,12 +105,12 @@ async function icon(Comp, hex = "FFFFFF") {
       T(s, String(i + 1), { x: 0.8, y: y + (rowH - 0.15 - 0.55) / 2, w: 0.55, h: 0.55, fontSize: 18, bold: true, color: C.background1, align: "center", valign: "middle" });
       T(s, t, { x: 1.55, y, w: 6.4, h: rowH - 0.15, fontSize: 16, valign: "middle" });
     });
-    card(s, 8.4, 1.5, 4.3, 2.75, "accent5");
+    card(s, 8.4, 1.5, 4.3, 2.55, "accent5");
     T(s, "Key terms", { x: 8.65, y: 1.62, w: 3.8, h: 0.4, fontFace: THEME.headFontFace, fontSize: 18, bold: true, color: C.accent5 });
-    T(s, terms.flatMap((t, i) => [{ text: t[0] + ": ", options: { bold: true, fontSize: 14 } }, { text: t[1], options: { fontSize: 14, breakLine: i < terms.length - 1, paraSpaceAfter: 6 } }]), { x: 8.65, y: 2.05, w: 3.8, h: 2.1 });
-    card(s, 8.4, 4.45, 4.3, 1.85, "accent3");
-    T(s, "Law and evidence to name", { x: 8.65, y: 4.57, w: 3.8, h: 0.4, fontFace: THEME.headFontFace, fontSize: 18, bold: true, color: C.accent3 });
-    T(s, bullets(law, 14), { x: 8.65, y: 5.0, w: 3.8, h: 1.25 });
+    T(s, terms.flatMap((t, i) => [{ text: t[0] + ": ", options: { bold: true, fontSize: 14 } }, { text: t[1], options: { fontSize: 14, breakLine: i < terms.length - 1, paraSpaceAfter: 6 } }]), { x: 8.65, y: 2.05, w: 3.8, h: 1.9 });
+    card(s, 8.4, 4.25, 4.3, 2.05, "accent3");
+    T(s, "Law and evidence to name", { x: 8.65, y: 4.37, w: 3.8, h: 0.4, fontFace: THEME.headFontFace, fontSize: 18, bold: true, color: C.accent3 });
+    T(s, bullets(law, 14), { x: 8.65, y: 4.8, w: 3.8, h: 1.45 });
     source(s, "Copy these notes first. The slides that follow in this section give the examples and figures that prove each one.");
     return s;
   };

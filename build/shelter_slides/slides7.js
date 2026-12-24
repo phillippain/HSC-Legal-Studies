@@ -1,0 +1,104 @@
+  section("Start here");
+  await titleSlide("Slide Set 7: Social Housing", "Option: Shelter · Contemporary issues\n2027 edition, rebuilt December 2026. Law current at 12 November 2026; waiting list figures to December 2026.", fa.FaBuilding);
+  {
+    const s = content("What the syllabus asks");
+    await col(s, 0.6, 1.5, 5.9, 4.9, "accent1", "Students learn about", ["Contemporary issues concerning shelter: social housing", "Legal and non-legal responses to the issue", "How effective those responses are in achieving justice"], fa.FaBook);
+    await col(s, 6.8, 1.5, 5.9, 4.9, "accent2", "The big idea for this set", ["The law says how a home is allocated", "It does not say how many homes there must be", "So ask of every response: does it add a home, or only decide who waits longest?"], fa.FaLightbulb);
+    source(s, "NESA, Legal Studies Stage 6 Syllabus (2009), Option 5: Shelter, Part III.");
+  }
+  { const s = content("Where this set goes"); roadmap(s, [["What it is", "Public, community and Aboriginal housing"], ["Getting and keeping a home", "The register, priority and tenancy rules"], ["Supply and the queue", "Targets, funds and results"], ["Quality and voice", "Conditions, redevelopment and being heard"], ["Judging it", "Non-legal responses and your verdict"]]); }
+
+  /* ---------------------------------------------------------------- 1 */
+  section("1 What social housing is");
+  await divider("What social housing is", "A safety net for people the private market does not house", fa.FaHome);
+  await notes("What social housing is", ["Social housing is rental housing provided by government or a regulated non-profit", "Rent is set below market, entry is limited by income, and places are given by need", "There are three kinds in NSW: public housing, community housing and Aboriginal housing", "It has shrunk to about 4% of Australian homes, from about 6% in 1996", "The Housing Act has objects, not rights: eligibility, priority and rent are set by policy"], [["Public housing", "owned by the State (Homes NSW)"], ["Community housing", "run by registered non-profits"], ["Objects", "the aims of an Act, which no one can sue on"]], ["Housing Act 2001 (NSW)", "Community Housing Providers (Adoption of National Law) Act 2012 (NSW)", "Aboriginal Housing Act 1998 (NSW)"], "accent1");
+  {
+    const s = content("Social housing in four figures");
+    stats(s, [["4%", "of Australian homes are social housing, down from about 6% in 1996", "accent2"], ["155,000", "social housing dwellings in NSW", "accent1"], ["250", "registered community housing providers in NSW, in three tiers", "accent3"], ["6,000", "homes owned by the Aboriginal Housing Office", "accent4"]], 1.5, 2.3, 2);
+    source(s, "Pawson, UNSW City Futures (2023); Housing Act 2001 (NSW); booklet 4A, law current at 12 November 2026.");
+  }
+  {
+    const s = content("Three kinds of social housing");
+    await col(s, 0.6, 1.5, 3.85, 4.9, "accent1", "Public housing", ["Owned by the State and run by Homes NSW", "Housing Act 2001 (NSW)", "About 100,000 homes", "Ageing stock and a large repair backlog"], fa.FaLandmark, 16);
+    await col(s, 4.73, 1.5, 3.85, 4.9, "accent3", "Community housing", ["Run by registered non-profit providers", "National Law, adopted in NSW in 2012", "Providers can borrow, and tenants can receive Commonwealth Rent Assistance", "The growing half of the system"], fa.FaHandsHelping, 16);
+    await col(s, 8.85, 1.5, 3.85, 4.9, "accent4", "Aboriginal housing", ["Aboriginal Housing Act 1998 (NSW)", "The Aboriginal Housing Office has an all-Aboriginal board", "The only housing statute for one group: the group with the highest rates of homelessness"], fa.FaUsers, 16);
+    source(s, "Affordable housing is different: homes for low to moderate income households, such as the 10–15% required for a height bonus under the Housing SEPP.");
+  }
+  {
+    const s = content("Objects, not rights");
+    await iconRows(s, [["What the Act says", "The Housing Act 2001 (NSW) aims to maximise opportunities for people on low incomes", "accent1", fa.FaBook], ["What it does not say", "It gives no one a right to a home, and sets no number of homes that must exist", "accent2", fa.FaTimes], ["International law", "ICESCR art 11(1) recognises a right to adequate housing. Australia ratified it in 1975", "accent4", fa.FaGlobe], ["In an Australian court", "That right is not enforceable. No one can sue the State for a home", "accent5", fa.FaGavel], ["Who decides, then?", "Eligibility, priority and rent are set by policy, which a Minister can change", "accent3", fa.FaUserTie], ["Why it matters", "Every response in this set is a spending choice, so it competes with every other Budget item", "accent6", fa.FaCoins]]);
+  }
+
+  /* ---------------------------------------------------------------- 2 */
+  section("2 Getting and keeping a home");
+  await divider("Getting and keeping a home", "The register, priority approval and the rules of a social housing tenancy", fa.FaKey);
+  await notes("Getting and keeping a home", ["An applicant must meet income, assets and residency tests, then joins the NSW Housing Register", "People in urgent need can be approved for priority housing", "A social housing tenancy is covered by the Residential Tenancies Act 2010 (NSW) Part 7, with disputes heard at NCAT", "A rent subsidy can be cancelled. The tenant is then charged market rent and can fall into arrears", "Courts and tribunals enforce fair treatment in housing that exists. They will not allocate a home"], [["Housing Register", "the NSW waiting list"], ["Priority approval", "a faster place for urgent need"], ["Rent subsidy", "the discount that makes the rent affordable"]], ["Residential Tenancies Act 2010 (NSW) Part 7", "Kelly v NSW LAHC [2026] NSWCATAP 214", "CPX26 v NSW [2026] FCA 352"], "accent2");
+  {
+    const s = content("From application to tenancy");
+    flow(s, ["Apply to Homes NSW or a community housing provider", "Eligibility is tested: income, assets and residency", "Join the NSW Housing Register (the general list)", "Priority approval if in urgent need", "An offer, then a tenancy under Part 7"], "accent2");
+    card(s, 0.6, 4.3, 12.1, 2.1, "accent5");
+    T(s, "The queue", { x: 0.9, y: 4.45, w: 3, h: 0.5, fontFace: THEME.headFontFace, fontSize: 20, bold: true, color: C.accent5 });
+    T(s, "A record 73,121 households were waiting in late 2026, and 14,321 had priority approval. The register counts only people who have applied and been accepted, so real need is larger.", { x: 0.9, y: 5.0, w: 11.5, h: 1.3, fontSize: 17 });
+    source(s, "Housing Act 2001 (NSW); Residential Tenancies Act 2010 (NSW) Part 7; ABC News (5 December 2026).");
+  }
+  {
+    const s = content("The rules of a social housing tenancy");
+    await col(s, 0.6, 1.5, 5.9, 4.9, "accent1", "What the law provides", ["Residential Tenancies Act 2010 (NSW) Part 7: special rules for social housing tenancies", "Disputes go to NCAT: a group list where the parties are asked to agree first, then a formal hearing", "Disability Discrimination Act 1992 (Cth) s 25: no discrimination in accommodation"], fa.FaBalanceScale, 16);
+    await col(s, 6.8, 1.5, 5.9, 4.9, "accent2", "Where it stops", ["Housing Act 2001 (NSW) s 57: a rent subsidy can be cancelled", "The landlord is also the State, which writes the policy", "Tenancy law gives procedural fairness in how a tenancy is run and ended. It cannot make a suitable home exist"], fa.FaExclamation, 16);
+    source(s, "NCAT Consumer and Commercial Division fact sheet (May 2025); Housing Act 2001 (NSW).");
+  }
+  await (async () => { const s = content("Case: Kelly v NSW Land and Housing Corp"); await caseCard(s, "22 years", "in her home. An 87-year-old tenant lost her rent subsidy, was charged market rent and fell into arrears", "What happened", ["Her subsidy was cancelled, so the rent rose to market rate", "She fell into arrears and agreed to orders ending her tenancy", "On appeal she could not undo the consent termination", "Her age and 22 years in the home won her more time to leave", "Lesson: the Tribunal applies the rules fairly, but the rules allowed the tenancy to end"], "accent3", fa.FaGavel, "Kelly v NSW Land and Housing Corporation [2026] NSWCATAP 214; Housing Act 2001 (NSW) s 57."); })();
+  await (async () => { const s = content("Case: CPX26 v New South Wales"); await caseCard(s, "Arguable", "but urgent housing orders refused. A right to fair treatment, not to a house", "What happened", ["A mother, representing herself, and her child lived in social housing that did not suit their disabilities: steep access, flooding and mould", "An occupational therapist recommended a prompt move; Homes NSW filed no evidence in reply", "The Federal Court held the discrimination claim was arguable", "It refused urgent rehousing orders and sent the parties to mediation", "The Court will not give one household a home ahead of others, because housing is finite"], "accent4", fa.FaGavel, "CPX26 v State of New South Wales [2026] FCA 352; Disability Discrimination Act 1992 (Cth) ss 5, 6, 25."); })();
+
+  /* ---------------------------------------------------------------- 3 */
+  section("3 Supply and the queue");
+  await divider("Supply and the queue", "A fund, a target and an audit. Then the queue, which is longer than ever", fa.FaChartLine);
+  await notes("Supply and the queue", ["The register shows who has applied. Unmet need shows who needs a home. Both far exceed the homes being added", "The NSW waiting list is at a record of more than 73,000 households", "NSW promised 8,400 public homes under Building Homes for NSW ($6.6 billion)", "The Commonwealth owns no public housing. Its lever is money: the Housing Australia Future Fund", "By May 2026 the Fund had delivered 1,432 of 40,000 homes, under 4% of its target"], [["Unmet need", "households that need social housing, applied or not"], ["Future Fund", "a $10 billion fund whose earnings pay for housing"], ["Audit", "an independent check of a result against a target"]], ["Housing Australia Future Fund Act 2023 (Cth)", "ANAO 2026: 1,432 of 40,000", "ABC News 2026: 73,121 waiting"], "accent3");
+  {
+    const s = content("The queue in six figures");
+    stats(s, [["73,121", "households waiting for social housing in NSW, a record (December 2026)", "accent2", 32], ["14,321", "of them approved for priority housing", "accent4", 32], ["143,900", "NSW households with unmet need (Pawson, UNSW)", "accent3", 32], ["206,000", "households waiting across Australia (Senate inquiry, 2026)", "accent5", 32], ["4.8% to 4.0%", "social housing's share of households, 2011 to 2025", "accent1", 28], ["Almost 6,400", "households waiting in the Hunter alone", "accent6", 28]], 1.5, 2.3, 3);
+    source(s, "ABC News (5 December 2026); Newcastle Herald (9 November 2026); Senate Economics References Committee (November 2026); Pawson, UNSW City Futures.");
+  }
+  {
+    const s = content("Promised and delivered");
+    barChart(s, "Building Homes for NSW: public homes", ["Promised", "Delivered in 2025–26"], [8400, 1757], { chartColors: [HEX.accent3], valAxisMaxVal: 10000 });
+    sidePanel(s, "Read the chart", ["The promise is 8,400 public homes for $6.6 billion", "1,757 homes were delivered in 2025–26", "Meanwhile the waiting list grew to a record", "There is no statutory target for social housing as a share of all homes"], "accent2");
+    source(s, "ABC News (5 December 2026); Housing Act 2001 (NSW).");
+  }
+  { const s = content("Commonwealth money: one scheme ends"); timeline(s, [["2008", "NRAS begins", "Incentives for rentals 20% below market, for ten years"], ["2014", "NRAS axed", "No new rounds; homes leave as their terms expire"], ["2023", "Future Fund Act", "Passed 14 September after seven months in the Senate"], ["June 2026", "NRAS ends", "The final 4,591 homes leave, more than 2,000 in NSW"], ["July 2026", "Audit", "1,432 of 40,000 Future Fund homes delivered"]], "accent4", 3, "About 36,000 NRAS rentals expired while the new Fund took years to produce homes."); source(s, "National Rental Affordability Scheme; Housing Australia Future Fund Act 2023 (Cth); Australian National Audit Office (July 2026)."); }
+  await (async () => { const s = content("The Future Fund, audited"); await caseCard(s, "Under 4%", "of the target delivered in the first three years: 1,432 of 40,000 homes by May 2026", "How the Fund works", ["A $10 billion fund; at least $500 million of earnings is paid out each year", "Blocked in the Senate from February to September 2023; passed after $3 billion more was added for housing", "February 2025: about 800 homes contracted and none built", "Strength: lasting money that does not depend on each Budget, with a public target and an independent audit", "Limit: the Commonwealth depends on providers and builders, so the promise runs years ahead of the result"], "accent2", fa.FaPiggyBank, "Housing Australia Future Fund Act 2023 (Cth); Australian National Audit Office (July 2026); Daily Telegraph (February 2025)."); })();
+
+  /* ---------------------------------------------------------------- 4 */
+  section("4 Quality and voice");
+  await divider("Quality and voice", "Living conditions, redevelopment and whether tenants are heard", fa.FaComments);
+  await notes("Quality and voice", ["In social housing the landlord is the State or a provider it funds, so the tenant has little bargaining power", "Almost one in five social housing tenants rate their home as less than adequate, and the share is rising", "Redeveloping estates sets more and newer homes against the communities of the tenants who live there", "A court can find that tenants should have been consulted and still let the decision stand", "Recognition without a remedy is a limit on the effectiveness of the law"], [["Procedural fairness", "the right to be heard before a decision"], ["Remedy", "what a court orders to fix a wrong"], ["Redevelopment", "demolishing and rebuilding an estate"]], ["HILDA 2026: 18.7% less than adequate", "Saleh v Homes Victoria (High Court, 2026)", "CPX26 v NSW [2026] FCA 352"], "accent4");
+  {
+    const s = content("How good is the housing?");
+    barChart(s, "Social housing tenants rating their home less than adequate (%)", ["2002", "2024"], [13.6, 18.7], { chartColors: [HEX.accent4], valAxisMaxVal: 25, dataLabelFormatCode: "0.0", valAxisLabelFormatCode: "0" });
+    sidePanel(s, "What it shows", ["The share has risen by about five percentage points in two decades", "CPX26: steep access, flooding, mould and defects in a home for a family with disabilities", "A tenant can ask NCAT for repair orders, but cannot choose another landlord"], "accent4");
+    source(s, "Melbourne Institute, HILDA Statistical Report 2026 (data to 2024); CPX26 v State of New South Wales [2026] FCA 352.");
+  }
+  await (async () => { const s = content("Redevelopment: the Melbourne towers"); await caseCard(s, "5 to 1", "A High Court majority found Homes Victoria breached its duty to involve tenants before deciding to demolish their towers", "Why it matters in NSW too", ["Saleh v Homes Victoria (2026) concerned the duty in s 6(2) of the Housing Act 1983 (Vic)", "The tenants won on the law: they should have been involved", "The decision to demolish still stood", "It shows recognition without an effective remedy", "Use it to judge any estate renewal: who is consulted, and can they change the outcome?"], "accent2", fa.FaCity, "Saleh v Homes Victoria (High Court, M56/2026), reported by ABC News, 10 December 2026."); })();
+
+  /* ---------------------------------------------------------------- 5 */
+  section("5 Judging it");
+  await divider("Judging it", "Non-legal responses, your verdict and the evidence to prove it", fa.FaBalanceScale);
+  await notes("Judging it", ["Non-legal responses keep the gap on the agenda. They can propose; only Parliament can fund", "Allocation law is clear and enforceable. Supply depends on Budgets, builders and time", "Courts protect fair treatment in housing that exists. They will not order a home to be provided", "Targets and audits make governments accountable, even when the result is poor", "Judge each response against a criterion, then give a law, a figure and a counterpoint"], [["Peak body", "an organisation that speaks for a whole sector"], ["Accountability", "being made to answer for a result"], ["Criterion", "the test you judge effectiveness by"]], ["CHIA NSW: 7.5% levy, $26 billion fund", "Senate inquiry 2026: 'social housing deserts'", "ANAO 2026: 1,432 of 40,000"], "accent6");
+  {
+    const s = content("Non-legal responses");
+    await iconRows(s, [["CHIA NSW", "The community housing peak body proposes a $26 billion fund for 50,000 homes by 2050", "accent1", fa.FaBullhorn], ["A short-stay levy", "It also proposes a 7.5% levy on short-stay rentals, as Victoria has, to raise $135 million a year", "accent3", fa.FaPercent], ["Researchers", "Professor Hal Pawson (UNSW) put NSW unmet need at about 144,000 households", "accent4", fa.FaUniversity], ["The media", "ABC News and the Newcastle Herald reported the record waiting list and the delivery gap", "accent2", fa.FaTv], ["A Senate inquiry", "Heard evidence of 'social housing deserts' and 206,000 households waiting", "accent5", fa.FaLandmark], ["The limit", "They can measure, propose and pressure. Only Parliament can tax and fund", "accent6", fa.FaExclamation]]);
+  }
+  {
+    const s = content("How effective is the response?");
+    s.addTable([[th("Criterion"), th("Strength"), th("Limit")],
+      [{ text: "Accessibility", options: { bold: true } }, "Priority approval puts urgent need first", "A record 73,121 households are waiting"],
+      [{ text: "Protection of rights", options: { bold: true } }, "Part 7 and NCAT give tenants a hearing", "No right to a home: Housing Act objects only"],
+      [{ text: "Enforceability", options: { bold: true } }, "Discrimination law reaches the State as landlord (CPX26)", "Courts will not order a home to be allocated"],
+      [{ text: "Resource efficiency", options: { bold: true } }, "The Future Fund is lasting money outside the Budget", "Under 4% of its target delivered in three years"],
+      [{ text: "Responsiveness", options: { bold: true } }, "$6.6 billion promised for 8,400 public homes", "1,757 delivered in 2025–26"]],
+      tableOpts({ y: 1.5, colW: [2.9, 4.6, 4.6], rowH: 0.72 }));
+    source(s, "Write your verdict in one sentence: to what extent does the law achieve justice for people who need social housing?");
+  }
+  { const s = content("Activities"); await iconRows(s, [[null, "Define social housing and name its three kinds, with the Act behind each", "accent1"], [null, "Put the five steps from application to tenancy in order, then explain why the register undercounts need", "accent2"], [null, "Compare Kelly and CPX26: what did each tenant win, and what could the tribunal or court not give?", "accent3"], [null, "Use a target and a result to judge Building Homes for NSW or the Future Fund in one sentence", "accent4"], [null, "Should NSW adopt a short-stay levy to fund community housing? Give one argument each way", "accent5"], [null, "Evaluate the effectiveness of legal and non-legal responses to social housing (one TEEACL paragraph)", "accent6"]]); }
+  { const s = content("Evidence bank for social housing"); evidenceBank(s, [["Legislation", ["Housing Act 2001 (NSW)", "Community Housing Providers (Adoption of National Law) Act 2012 (NSW)", "Aboriginal Housing Act 1998 (NSW)", "Housing Australia Future Fund Act 2023 (Cth)"], "accent1"], ["Cases", ["CPX26 v NSW [2026] FCA 352", "Kelly v NSW LAHC [2026] NSWCATAP 214", "Saleh v Homes Victoria (High Court, 2026)"], "accent2"], ["Media", ["ABC News, record waiting list (5 December 2026)", "Newcastle Herald, Hunter waitlist (9 November 2026)"], "accent3"], ["International", ["ICESCR art 11(1)", "CESCR General Comment No 4"], "accent4"], ["Documents and reports", ["ANAO 2026: 1,432 of 40,000 Future Fund homes", "Pawson: 4% of stock; unmet need about 144,000", "HILDA 2026: 18.7% rate housing less than adequate"], "accent5"]]); }
+  sourcesSlide(["ABC News, NSW social housing waiting list (5 December 2026)", "Newcastle Herald, Hunter social housing waitlist (9 November 2026)", "Australian National Audit Office (July 2026), Housing Australia Future Fund", "Senate Economics References Committee, inquiry into social housing (November 2026)", "CHIA NSW and McKell Institute (November 2026)", "Pawson, UNSW City Futures, 'Social housing in Australia' (2023)", "Melbourne Institute, HILDA Statistical Report 2026", "NCAT Consumer and Commercial Division fact sheet (May 2025)", "SSC Blackwattle Bay, Shelter booklet 4A: Affordability and social housing (2027 edition)"], "Waiting list and delivery figures are published every quarter. This set states the position in late 2026. Use the Evidence Finder for anything newer.");
