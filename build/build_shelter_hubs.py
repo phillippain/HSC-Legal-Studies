@@ -31,16 +31,14 @@ HUBS = {
                drive=('19uh8PawZ6mwbfANwSq8P_5lFqWYlE4Cr', '1NZYH-z2jr3flVojbUjKfIJUDWxZyYV1H', '1v40qcYb4Jprq7wVKDmu7l_ZvxV3z9GIM'),
                prev=('2b-leasing', '2B Leasing'), next=('3-resolving-disputes', '3 Resolving disputes'),
                hsc=['2018b', '2019b', '2025b', '2026b'],
-               more=[('News and cases on other types of shelter', 'shelter/protections-remedies/other-types-of-shelter'),
-                     ('Video explainers', 'shelter/video-explainers')]),
+               more=[('News and cases on other types of shelter', 'shelter/protections-remedies/other-types-of-shelter')]),
     '3': dict(dots=[['shel.2.5'],['shel.2.6'],['shel.2.7'],['shel.2.8'],['shel.2.9','shel.2.10']], dir='sh5', slug='3-resolving-disputes', name='3 Resolving disputes',
               lessons='Lessons 12–14', col='#2E6B3A', tint='#E4EFE6',
               drive=('1Uzg9ID3gGzn3Zx9SV0EeJYQIHuaHXwG5', '1QnHUi97UfyhflKiK8zUgdn6OBXRghxKt', '16RH1lfwwXKHf1nHG_NJrXuNzkroc-LGC'),
               prev=('2c-other-types-of-shelter', '2C Other types of shelter'),
               next=('4a-affordability-and-social-housing', '4A Affordability and social housing'),
               hsc=['2016a', '2021a', '2022a', '2023b', '2025a', '2026a'],
-              more=[('News on legal and non-legal organisations', 'shelter/protections-remedies/roles-of-legalnon-legal-organisations'),
-                    ('Video explainers', 'shelter/video-explainers')]),
+              more=[('News on legal and non-legal organisations', 'shelter/protections-remedies/roles-of-legalnon-legal-organisations')]),
     '4A': dict(dots=[['shel.3.1']]*3+[['shel.3.4']]*2, dir='sh6', slug='4a-affordability-and-social-housing', name='4A Affordability and social housing',
                lessons='Lessons 16–18', col='#6A3D6E', tint='#EFE4F0',
                drive=('1xb5JAZL8A3L3bCR9DQ_LcnnCkwwOpkWN', '1VvOG72drgFpSA-qYdF3J30fwvOEokNUD', '1IZFkml_SNxhDNgPLQdS7QqeBUCwNoNu-'),
@@ -340,8 +338,8 @@ def hsc_box(H, items, title, intro=''):
 
 
 def more_box(H):
-    return ('<div class="box"><h2>News, videos and extra reading</h2><p style="margin:0 0 8px;font-size:13.5px;color:#5A666C">'
-            'Older pages on this site with articles, slides and videos. Check dates: the explainer above has the current law.</p><div class="more">'
+    return ('<div class="box"><h2>News and extra reading</h2><p style="margin:0 0 8px;font-size:13.5px;color:#5A666C">'
+            'Older pages on this site with articles and slides. Check dates: the explainer above has the current law.</p><div class="more">'
             + ''.join(A(f'{SITE}/{p}', esc(t) + ' ↗') for t, p in H['more']) + '</div></div>')
 
 
