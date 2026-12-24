@@ -25,6 +25,7 @@ sys.path.insert(0, str(HERE / "build"))
 sys.path.insert(0, str(REPO / "build"))
 import bank as BANK            # noqa: E402  the bank parser (worksheet-maker/build/bank.py)
 import evidence_lib as EVLIB   # noqa: E402  the Evidence Finder's record reader (build/evidence_lib.py)
+from analytics import inject as TagGA   # noqa: E402  the Google Analytics tag (build/analytics.py)
 
 QF = REPO / "index.html"
 SYL = REPO / "data" / "syllabus.json"
@@ -252,7 +253,7 @@ def main():
     data_txt = body[:-1].replace('"built":""', f'"built":"{digest}"') + ',"items":[\n' + lines + "\n]}\n"
 
     page = (HERE / "template.html").read_text(encoding="utf8").replace("__DATAVER__", digest)
-    review = BANK.review_page(bank_items, bank_tf + bank_terms, label)
+    review = TagGA(BANK.review_page(bank_items, bank_tf + bank_terms, label))
     rdata = json.dumps(BANK.review_data(bank_items, bank_tf + bank_terms, label, None, files), ensure_ascii=False, separators=(",", ":")) + "\n"
 
     outs = {HERE / "data.json": data_txt, HERE / "index.html": page, HERE / "review.html": review, HERE / "review-data.json": rdata}
