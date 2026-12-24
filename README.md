@@ -305,10 +305,10 @@ and a printable term list, in the same look as the other Crime tools.
 ## The Home button and "Other tools" menu — `build/build_sitemenu.py`
 
 Every sub-site carries the same two gold buttons. **Home** goes back to the main HSC Legal
-Studies website. **Other tools** opens a list of the eight
-sub-sites (Question Finder, Evidence Finder, the four Crime tools, the Crime Glossary and the
-Topic Map), marks the page you are on, and ends with a link back to the main HSC Legal
-Studies website.
+Studies website. **Other tools** opens a list of sub menus (Finders, Crime tools, Writing tools,
+Games and Reference), the same design as the HSC Economics menu. Each shows how many tools it
+holds. The sub menu with the page you are on starts open, opening one closes the others, and the
+list ends with a link back to the main HSC Legal Studies website.
 
 The list lives in one place, `SITES` in `build/build_sitemenu.py`. To add, rename or reorder
 a sub-site, edit it there and run:
@@ -318,8 +318,8 @@ python3 build/build_sitemenu.py           # write the menu into every page and t
 python3 build/build_sitemenu.py --check   # change nothing; fail if a page is out of date
 ```
 
-The menu sits between `SITEMENU:START` and `SITEMENU:END` markers in the four templates and
-in all eight built pages, so rebuilding a finder, the map or the glossary keeps it. A new
+The menu sits between `SITEMENU:START` and `SITEMENU:END` markers in the templates and in the
+built pages, so rebuilding a finder, the map, the glossary or a writing tool keeps it. A new
 sub-site also needs an entry in `PAGES` and, the first time, a place for the button.
 
 ## Publishing — GitHub Pages for the page, Google Drive for the documents

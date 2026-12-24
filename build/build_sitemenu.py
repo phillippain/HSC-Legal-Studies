@@ -9,7 +9,7 @@ One list, SITES below, feeds every menu. To add, rename or reorder a sub-site, e
 
 The menu is written between the SITEMENU:START and SITEMENU:END markers. Templates and the
 pages built from them both carry it, so a rebuild of the Question Finder, Evidence Finder,
-Topic Map or Crime Glossary keeps the menu without running this again.
+Topic Map, Crime Glossary or a writing tool keeps the menu without running this again.
 """
 import re, sys
 from pathlib import Path
@@ -19,8 +19,10 @@ CHECK = "--check" in sys.argv
 HOME = "https://sites.google.com/education.nsw.gov.au/hsc-legal-studies-at-sscbwb/home"
 
 # group, key, label, one-line description, path from the repo root, icon (24 x 24 stroke paths)
+# A group is a run of rows with the same first value. Each group is a sub menu that opens and closes,
+# as in the HSC Economics menu.
 SITES = [
-    ("Finders", "qf", "Question Finder", "Every HSC question, 2011 to 2025", "index.html",
+    ("Finders", "qf", "Question Finder", "Every HSC question, 2011 to 2026", "index.html",
      '<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M9.5 12h6M9.5 16h6"/>'),
     ("Finders", "ef", "Evidence Finder", "Legislation, cases, media and reports", "evidence.html",
      '<path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/>'),
@@ -63,10 +65,10 @@ PAGES = {
     "sent":  dict(files=["sentencing/index.html"], up="../", place="corner", gloss="#t=4"),
     "essay": dict(files=["essay-builder/index.html"], up="../", place="corner"),
     "yo":    dict(files=["young-offenders/index.html"], up="../", place="corner", gloss="#t=5"),
-    "plab":  dict(files=["paragraph-lab/template.html"], up="../", place="corner"),
-    "qlab":  dict(files=["question-lab/template.html"], up="../", place="corner"),
-    "marker": dict(files=["be-the-marker/template.html"], up="../", place="corner"),
-    "rb":    dict(files=["response-builder/template.html"], up="../", place="corner"),
+    "plab":  dict(files=["paragraph-lab/template.html", "paragraph-lab/index.html"], up="../", place="corner"),
+    "qlab":  dict(files=["question-lab/template.html", "question-lab/index.html"], up="../", place="corner"),
+    "marker": dict(files=["be-the-marker/template.html", "be-the-marker/index.html"], up="../", place="corner"),
+    "rb":    dict(files=["response-builder/template.html", "response-builder/index.html"], up="../", place="corner"),
     "bench":  dict(files=["games/court-in-session/index.html"], up="../../", place="bar"),
     "family": dict(files=["games/family-matters/index.html"], up="../../", place="bar"),
     "home":   dict(files=["games/a-place-to-call-home/index.html"], up="../../", place="bar"),
@@ -91,9 +93,17 @@ CSS = """
 .sm-btn::-webkit-details-marker{display:none}
 .sm-btn:hover{background:#ffe07a}
 .sm-btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
-.sm[open] .sm-caret{transform:rotate(180deg)}
+.sm[open]>summary .sm-caret{transform:rotate(180deg)}
 .sm-list{position:fixed;top:0;left:0;z-index:1000;width:min(340px,calc(100vw - 16px));max-height:calc(100vh - 90px);overflow:auto;background:#fff;color:#1a1d2b;border:1px solid #dcdfea;border-radius:14px;box-shadow:0 12px 34px rgba(10,14,40,.3);padding:8px;display:flex;flex-direction:column;gap:1px;font-weight:400}
-.sm-h{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;color:#5a6072;padding:8px 10px 3px}
+.sm:not([open]) .sm-list{display:none}
+.sm-g>summary{list-style:none;cursor:pointer;display:flex;gap:8px;align-items:center;padding:9px 10px;border-radius:9px;font-size:14px;font-weight:800;user-select:none;-webkit-user-select:none}
+.sm-g>summary::-webkit-details-marker{display:none}
+.sm-g>summary:hover,.sm-g>summary:focus-visible{background:#eceeff;outline:none}
+.sm-g>summary i{font-style:normal;font-size:11px;font-weight:700;color:#5a6072;background:#eef0f6;border-radius:999px;padding:1px 7px}
+.sm-g>summary .sm-gc{margin-left:auto;font-size:16px;color:#5a6072}
+.sm-g[open]>summary .sm-gc{transform:rotate(180deg)}
+.sm-g[open]{padding-bottom:4px}
+.sm-g.sm-here>summary b{color:#7d5f00}
 .sm-a{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:center;padding:7px 10px;border-radius:9px;color:inherit;text-decoration:none}
 .sm-a svg{font-size:18px;color:#3730a3}
 .sm-a b{display:block;font-size:14px;font-weight:700;color:inherit}
@@ -103,7 +113,9 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eceeff;outline:none}
 .sm-cur em{color:#7d5f00;font-weight:700}
 .sm-ext{border-top:1px solid #dcdfea;margin-top:6px;padding-top:10px;border-radius:0 0 9px 9px}
 :root[data-theme="dark"] .sm-list{background:#1a1d2c;color:#eceefa;border-color:#313654}
-:root[data-theme="dark"] .sm-h,:root[data-theme="dark"] .sm-a em{color:#aab0c8}
+:root[data-theme="dark"] .sm-a em,:root[data-theme="dark"] .sm-g>summary i,:root[data-theme="dark"] .sm-g>summary .sm-gc{color:#aab0c8}
+:root[data-theme="dark"] .sm-g>summary i,:root[data-theme="dark"] .sm-g>summary:hover,:root[data-theme="dark"] .sm-g>summary:focus-visible{background:#24264a}
+:root[data-theme="dark"] .sm-g.sm-here>summary b{color:#e6bd45}
 :root[data-theme="dark"] .sm-a svg{color:#9b9cf7}
 :root[data-theme="dark"] a.sm-a:hover,:root[data-theme="dark"] a.sm-a:focus-visible{background:#24264a}
 :root[data-theme="dark"] .sm-cur{background:#3a3010}
@@ -111,7 +123,9 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eceeff;outline:none}
 :root[data-theme="dark"] .sm-ext{border-color:#313654}
 @media (prefers-color-scheme:dark){
 :root:not([data-theme="light"]) .sm-list{background:#1a1d2c;color:#eceefa;border-color:#313654}
-:root:not([data-theme="light"]) .sm-h,:root:not([data-theme="light"]) .sm-a em{color:#aab0c8}
+:root:not([data-theme="light"]) .sm-a em,:root:not([data-theme="light"]) .sm-g>summary i,:root:not([data-theme="light"]) .sm-g>summary .sm-gc{color:#aab0c8}
+:root:not([data-theme="light"]) .sm-g>summary i,:root:not([data-theme="light"]) .sm-g>summary:hover,:root:not([data-theme="light"]) .sm-g>summary:focus-visible{background:#24264a}
+:root:not([data-theme="light"]) .sm-g.sm-here>summary b{color:#e6bd45}
 :root:not([data-theme="light"]) .sm-a svg{color:#9b9cf7}
 :root:not([data-theme="light"]) a.sm-a:hover,:root:not([data-theme="light"]) a.sm-a:focus-visible{background:#24264a}
 :root:not([data-theme="light"]) .sm-cur{background:#3a3010}
@@ -132,13 +146,15 @@ BAR_CSS = """
 """.strip()
 
 # The list is position:fixed and placed under the button by script, so a masthead with
-# overflow:hidden (the two finders) cannot clip it. It closes on Escape, an outside click,
+# overflow:hidden (the two finders) cannot clip it. It opens upwards when the button is near
+# the bottom of the screen. It closes on Escape, an outside click,
 # a page scroll or a resize.
 JS = ("(function(){var d=document.getElementById('sitemenu');if(!d)return;var s=d.querySelector('summary'),l=d.querySelector('.sm-list');"
-      "function place(){var b=s.getBoundingClientRect(),w=l.offsetWidth,x=Math.min(Math.max(8,b.right-w),window.innerWidth-w-8),y=b.bottom+8;"
-      "l.style.left=x+'px';l.style.top=y+'px';l.style.maxHeight=Math.max(160,window.innerHeight-y-12)+'px'}"
+      "function place(){var b=s.getBoundingClientRect(),w=l.offsetWidth,x=Math.min(Math.max(8,b.right-w),window.innerWidth-w-8),y=b.bottom+8,H=window.innerHeight,up=H-y<300&&b.top>H-y;"
+      "l.style.left=x+'px';l.style.top=up?'auto':y+'px';l.style.bottom=up?(H-b.top+8)+'px':'auto';l.style.maxHeight=Math.max(160,(up?b.top-8:H-y)-12)+'px'}"
       "function shut(){if(d.open)d.open=false}"
       "d.addEventListener('toggle',function(){if(d.open)place()});"
+      "var gs=l.querySelectorAll('details');gs.forEach(function(g){g.addEventListener('toggle',function(){if(g.open)gs.forEach(function(o){if(o!==g)o.open=false})})});"
       "document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))shut()});"
       "document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){shut();s.focus()}});"
       "window.addEventListener('scroll',shut,{passive:true});window.addEventListener('resize',shut)})();")
@@ -152,16 +168,22 @@ def menu(key):
     pg = PAGES[key]
     grid = '<path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/>'
     house = '<path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/>'
-    rows, group = [], None
+    groups = []
     for g, k, label, desc, path, icon in SITES:
-        if g != group:
-            rows.append(f'  <span class="sm-h">{g}</span>')
-            group = g
+        if not groups or groups[-1][0] != g:
+            groups.append([g, [], False])
         if k == key:
-            rows.append(f'  <span class="sm-a sm-cur" aria-current="page">{svg(icon)}<span><b>{label}</b><em>You are here</em></span></span>')
+            groups[-1][1].append(f'    <span class="sm-a sm-cur" aria-current="page">{svg(icon)}<span><b>{label}</b><em>You are here</em></span></span>')
+            groups[-1][2] = True
         else:
             href = pg["up"] + path + (pg.get("gloss", "") if k == "gloss" else "")
-            rows.append(f'  <a class="sm-a" href="{href}">{svg(icon)}<span><b>{label}</b><em>{desc}</em></span></a>')
+            groups[-1][1].append(f'    <a class="sm-a" href="{href}">{svg(icon)}<span><b>{label}</b><em>{desc}</em></span></a>')
+    down = '<path d="M6 9l6 6 6-6"/>'
+    rows = []
+    for g, items, here in groups:   # the group that holds this page starts open; opening one closes the others
+        rows.append(f'  <details class="sm-g{" sm-here" if here else ""}" name="sm-g"{" open" if here else ""}><summary><b>{g}</b><i>{len(items)}</i>{svg(down, "sm-gc")}</summary>')
+        rows += items
+        rows.append("  </details>")
     rows.append(f'  <a class="sm-a sm-ext" href="{HOME}">{svg(house)}'
                 '<span><b>HSC Legal Studies website</b><em>Back to the main class site</em></span></a>')
     return ("<!-- SITEMENU:START built by build/build_sitemenu.py; edit the list of sites there, not here -->\n"
@@ -169,7 +191,7 @@ def menu(key):
             f'<span class="smw smw--{pg["place"]}">'
             f'<a class="sm-btn sm-home" href="{HOME}" aria-label="Home: back to the main HSC Legal Studies website">{svg(house)}Home</a>\n'
             '<details class="sm" id="sitemenu"><summary class="sm-btn" aria-label="Other tools: open the list of HSC Legal Studies sites">'
-            f'{svg(grid)}Other tools{svg(chr(60) + "path d=" + chr(34) + "M6 9l6 6 6-6" + chr(34) + "/>", "sm-caret")}</summary>\n'
+            f'{svg(grid)}Other tools{svg(down, "sm-caret")}</summary>\n'
             '<div class="sm-list">\n' + "\n".join(rows) + "\n</div></details></span>\n"
             f"<script>{JS}</script>\n"
             "<!-- SITEMENU:END -->\n")
@@ -202,7 +224,7 @@ def main():
                 stale.append(f)
                 if not CHECK:
                     p.write_text(new, encoding="utf-8")
-    print(f"site menu: Home button and Other tools list of {len(SITES)} sites plus the class website, on {sum(len(p['files']) for p in PAGES.values())} files")
+    print(f"site menu: Home button and Other tools list of {len(SITES)} sites in {len({g[0] for g in SITES})} sub menus plus the class website, on {sum(len(p['files']) for p in PAGES.values())} files")
     if CHECK:
         if stale:
             print("OUT OF DATE: " + ", ".join(stale) + ". Run python3 build/build_sitemenu.py"); sys.exit(1)
