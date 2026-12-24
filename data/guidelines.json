@@ -5606,5 +5606,418 @@
    "• Contemporary issues concerning shelter",
    "• Role of law reform."
   ]
+ },
+ "2026|II-A|Q21": {
+  "criteria": [
+   {
+    "m": "3",
+    "b": [
+     "Describes how the United Nations promotes human rights"
+    ]
+   },
+   {
+    "m": "2",
+    "b": [
+     "Outlines how the United Nations promotes human rights"
+    ]
+   },
+   {
+    "m": "1",
+    "b": [
+     "Provides some relevant information"
+    ]
+   }
+  ],
+  "sample": [
+   "The United Nations was established in 1945 following the end of World War II. It promotes",
+   "human rights through the creation of international documents such as the Universal",
+   "Declaration of Human Rights (UDHR) 1948 which set out fundamental human rights. Another",
+   "way in which the United Nations promotes human rights is through establishing specialised",
+   "agencies such as the United Nations Children’s Fund (UNICEF) which provides medical aid",
+   "to children worldwide."
+  ]
+ },
+ "2026|II-A|Q22": {
+  "criteria": [
+   {
+    "m": "5",
+    "b": [
+     "Provides a thorough explanation of how the division of powers outlined in the Australian Constitution protects human rights",
+     "Integrates relevant examples"
+    ]
+   },
+   {
+    "m": "4",
+    "b": [
+     "Provides a sound explanation of how the division of powers outlined in the Australian Constitution protects human rights",
+     "Refers to relevant examples"
+    ]
+   },
+   {
+    "m": "3",
+    "b": [
+     "Provides some explanation of how the division of powers outlined in the Australian Constitution protects human rights",
+     "Refers to an example"
+    ]
+   },
+   {
+    "m": "2",
+    "b": [
+     "Makes general statements about how the division of powers protects human rights"
+    ]
+   },
+   {
+    "m": "1",
+    "b": [
+     "Provides some relevant information about human rights"
+    ]
+   }
+  ],
+  "sample": [
+   "The division of powers outlined in the Australian Constitution allocates law making powers",
+   "between Federal or State/Territory parliaments. This results in different rights being protected",
+   "by different levels of parliament through legislation. For example, the Federal Parliament has",
+   "exclusive responsibility for immigration by way of s51xxvii of the Australian Constitution.",
+   "It has achieved this by enacting the Migration Act 1958 (Cth) which protects the right to",
+   "asylum in Australia through protection visas. States can use residual powers to enact",
+   "legislation that protects human rights, such as Anti-Discrimination Act 1977 (NSW)."
+  ]
+ },
+ "2026|II-A|Q23": {
+  "criteria": [
+   {
+    "m": "7",
+    "b": [
+     "Demonstrates a thorough understanding of courts in protecting human rights",
+     "Provides an informed judgement about the effectiveness of courts in protecting human rights",
+     "Integrates a relevant contemporary issue"
+    ]
+   },
+   {
+    "m": "5–6",
+    "b": [
+     "Demonstrates a sound understanding of courts in protecting human rights",
+     "Provides a judgement about the effectiveness of courts in protecting human rights",
+     "Uses a relevant contemporary issue"
+    ]
+   },
+   {
+    "m": "3–4",
+    "b": [
+     "Demonstrates an understanding of courts in protecting human rights",
+     "Attempts to make a judgement about the effectiveness of courts in protecting human rights",
+     "Refers to a contemporary issue"
+    ]
+   },
+   {
+    "m": "2",
+    "b": [
+     "Makes general statements about courts and human rights",
+     "May refer to a contemporary issue"
+    ]
+   },
+   {
+    "m": "1",
+    "b": [
+     "Provides some relevant information about human rights"
+    ]
+   }
+  ],
+  "sample": [
+   "Courts have been shown to be effective at protecting some rights; however, this can be",
+   "limited by the legislative powers of parliament so long as the Australian Constitution is not",
+   "breached. Courts are also limited in that they can only act on matters for which a",
+   "complainant must have standing. One issue is slavery-like conditions in the workplace,",
+   "including forcing someone to work through coercion, threats or lies and can include",
+   "under-payment, contravening UDHR Article 23. Australia’s responses include laws such as",
+   "the Criminal Code 1995 (Cth) and the Modern Slavery Act 2018 (Cth) with penalties of up to",
+   "25 years imprisonment. Anti-slavery Australia reports over 1500 cases referred to the federal",
+   "police with only 30 convictions. For example, in the 2016 case CDPP v Shaik, the restaurant",
+   "was found to have breached the Fair Work Act 2009 (Cth) by the Federal Circuit Court which",
+   "imposed a fine over $50 000. The owner was found guilty of breaching the Criminal Code",
+   "1995 (Cth) and handed a sentence of 18 months in prison."
+  ]
+ },
+ "2026|II-B|Q24": {
+  "criteria": [
+   {
+    "m": "13–15",
+    "b": [
+     "Demonstrates a comprehensive understanding of the criminal justice system",
+     "Provides an informed judgement about the extent to which the statement is true",
+     "Integrates relevant examples such as legislation, cases, media, international instruments and documents",
+     "Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "10–12",
+    "b": [
+     "Demonstrates a substantial understanding of the criminal justice system",
+     "Provides a sound judgement about the extent to which the statement is true",
+     "Uses relevant examples such as legislation, cases, media, international instruments and documents",
+     "Presents a logical and cohesive response to the question using relevant legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "7–9",
+    "b": [
+     "Demonstrates an understanding of the criminal justice system",
+     "Provides some judgement about the extent to which the statement is true",
+     "Makes some reference to examples such as legislation, cases, media, international instruments and documents",
+     "Presents a structured response to the question using relevant legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "4–6",
+    "b": [
+     "Demonstrates a limited understanding of the criminal justice system",
+     "Makes statements about the rights of victims AND/OR young offenders AND/OR society",
+     "Makes limited reference to examples such as legislation, cases, media, international instruments and documents",
+     "Uses some relevant legal terminology"
+    ]
+   },
+   {
+    "m": "1–3",
+    "b": [
+     "Writes in general terms about the criminal justice system",
+     "May include reference to examples such as legislation, cases, media, international instruments and documents",
+     "May refer to general legal terms"
+    ]
+   }
+  ],
+  "could": [
+   "• Rights of children when questioned or arrested",
+   "• Role of the victim in sentencing such as victim impact statements",
+   "• Penalties for young offenders such as warnings and cautions",
+   "• Court jurisdiction such as Children’s Court – procedures and operation, Youth Koori Court",
+   "• Alternatives to court such as youth justice conferences",
+   "• Age of criminal responsibility such as meeting obligations in international instruments",
+   "• Legal representation, including legal aid for young offenders",
+   "• Purposes of punishment such as general deterrence, rehabilitation",
+   "• Crime prevention: situational and social crime prevention such as the use of technology",
+   "• Bail or remand such as ‘show cause’ offences."
+  ]
+ },
+ "2026|III|Q27(a)": {
+  "criteria": [
+   {
+    "m": "21–25",
+    "b": [
+     "Demonstrates extensive understanding of family law",
+     "Provides an informed analysis of the challenges facing the law in achieving justice for family members",
+     "Integrates relevant examples such as legislation, cases, media, international instruments and documents",
+     "Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "16–20",
+    "b": [
+     "Demonstrates substantial understanding of family law",
+     "Provides a sound analysis of the challenges facing the law in achieving justice for family members",
+     "Uses relevant examples such as legislation, cases, media, international instruments and documents",
+     "Presents a logical and cohesive response to the question using relevant legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "11–15",
+    "b": [
+     "Demonstrates an understanding of family law",
+     "Provides some analysis of the challenges facing the law in achieving justice for family members",
+     "Makes some reference to examples such as legislation, cases, media, international instruments and documents",
+     "Presents a structured response to the question using relevant legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "6–10",
+    "b": [
+     "Demonstrates limited understanding of family law",
+     "Makes statements about the challenges facing the law in achieving justice for family members",
+     "Makes limited reference to examples such as legislation, cases, media, international instruments and documents",
+     "Uses some relevant legal terminology"
+    ]
+   },
+   {
+    "m": "1–5",
+    "b": [
+     "Writes in general terms about family law",
+     "May include reference to legislation, cases, media, international instruments and documents",
+     "May refer to general legal terms"
+    ]
+   }
+  ],
+  "could": [
+   "• The nature of family law such as alternative family relationships",
+   "• Responses to problems in family relationships such as domestic violence",
+   "• Contemporary issues concerning family law such as surrogacy and birth technology; care",
+   "and protection of children",
+   "• Issues of compliance and non-compliance",
+   "• Challenges could include responding to changing values in the community; the role of the",
+   "law in encouraging cooperation and resolving conflict."
+  ]
+ },
+ "2026|III|Q27(b)": {
+  "criteria": [
+   {
+    "m": "21–25",
+    "b": [
+     "Demonstrates extensive understanding of law relating to family",
+     "Provides an informed judgement about the role of law reform in achieving just outcomes for family members",
+     "Integrates relevant examples such as legislation, cases, media, international instruments and documents",
+     "Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "16–20",
+    "b": [
+     "Demonstrates substantial understanding of law relating to family",
+     "Provides a sound judgement about the role of law reform in achieving just outcomes for family members",
+     "Uses relevant examples such as legislation, cases, media, international instruments and documents",
+     "Presents a logical and cohesive response to the question using relevant legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "11–15",
+    "b": [
+     "Demonstrates some understanding of law relating to family",
+     "Provides some judgement about the role of law reform in achieving just outcomes for family members",
+     "Makes some reference to examples such as legislation, cases, media, international instruments and documents",
+     "Presents a structured response to the question using relevant legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "6–10",
+    "b": [
+     "Demonstrates limited understanding of law relating to family",
+     "Makes statements about the role of law reform in achieving just outcomes for family members",
+     "Makes limited reference to examples such as legislation, cases, media, international instruments and documents",
+     "Uses some relevant legal terminology"
+    ]
+   },
+   {
+    "m": "1–5",
+    "b": [
+     "Writes in general terms about laws relating to family",
+     "May include reference to legislation, cases, media, international instruments and documents",
+     "May refer to general legal terms"
+    ]
+   }
+  ],
+  "could": [
+   "Law reform relating to:",
+   "• Recognition of alternative family relationships",
+   "• Legal rights and obligations of parents to children",
+   "• Responses to domestic violence."
+  ]
+ },
+ "2026|III|Q29(a)": {
+  "criteria": [
+   {
+    "m": "21–25",
+    "b": [
+     "Demonstrates extensive understanding of the law concerning shelter",
+     "Provides an informed analysis of the challenges facing the law in achieving justice for people seeking and providing shelter",
+     "Integrates relevant examples such as legislation, cases, media, international instruments and documents",
+     "Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "16–20",
+    "b": [
+     "Demonstrates substantial understanding of the law concerning shelter",
+     "Provides a sound analysis of the challenges facing the law in achieving justice for people seeking and providing shelter",
+     "Uses relevant examples such as legislation, cases, media, international instruments and documents",
+     "Presents a logical and cohesive response to the question using relevant legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "11–15",
+    "b": [
+     "Demonstrates an understanding of the law concerning shelter",
+     "Provides some analysis of the challenges facing the law in achieving justice for people seeking and providing shelter",
+     "Makes some reference to examples such as legislation, cases, media, international instruments and documents",
+     "Presents a structured response to the question using relevant legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "6–10",
+    "b": [
+     "Demonstrates limited understanding of the law concerning shelter",
+     "Makes statements about the challenges facing the law in achieving justice for people seeking and providing shelter",
+     "Makes limited reference to examples such as legislation, cases, media, international instruments and documents",
+     "Uses some relevant legal terminology"
+    ]
+   },
+   {
+    "m": "1–5",
+    "b": [
+     "Writes in general terms about the law concerning shelter",
+     "May include reference to legislation, cases, media, international instruments and documents",
+     "May refer to general legal terms"
+    ]
+   }
+  ],
+  "could": [
+   "• The nature of shelter such as the obligation to provide shelter",
+   "• Legal protection and remedies associated with securing shelter such as courts and",
+   "tribunals",
+   "• Contemporary issues concerning shelter such as homelessness; affordability",
+   "• Issues of compliance and non-compliance",
+   "• Challenges could include the role of law reform in protecting the rights of those seeking",
+   "shelter; rights and obligations of landlords and tenants."
+  ]
+ },
+ "2026|III|Q29(b)": {
+  "criteria": [
+   {
+    "m": "21–25",
+    "b": [
+     "Demonstrates extensive understanding of law relating to shelter",
+     "Provides an informed judgement about the role of law reform in protecting the rights of those seeking shelter",
+     "Integrates relevant examples such as legislation, cases, media, international instruments and documents",
+     "Presents a sustained, logical and cohesive response to the question using relevant legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "16–20",
+    "b": [
+     "Demonstrates substantial understanding of law relating to shelter",
+     "Provides a sound judgement about the role of law reform in protecting the rights of those seeking shelter",
+     "Uses relevant examples such as legislation, cases, media, international instruments and documents",
+     "Presents a logical and cohesive response to the question using relevant legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "11–15",
+    "b": [
+     "Demonstrates some understanding of law relating to shelter",
+     "Provides some judgement about the role of law reform in protecting the rights of those seeking shelter",
+     "Makes some reference to examples such as legislation, cases, media, international instruments and documents",
+     "Presents a structured response to the question using relevant legal terminology and concepts"
+    ]
+   },
+   {
+    "m": "6–10",
+    "b": [
+     "Demonstrates limited understanding of law relating to shelter",
+     "Makes statements about the role of law reform in protecting the rights of those seeking shelter",
+     "Makes limited reference to examples such as legislation, cases, media, international instruments and documents",
+     "Uses some relevant legal terminology"
+    ]
+   },
+   {
+    "m": "1–5",
+    "b": [
+     "Writes in general terms about laws relating to shelter",
+     "May include reference to legislation, cases, media, international instruments and documents",
+     "May refer to general legal terms"
+    ]
+   }
+  ],
+  "could": [
+   "Law reform relating to:",
+   "• Securing shelter",
+   "• Rights and obligations of landlords and tenants",
+   "• Affordability."
+  ]
  }
 }

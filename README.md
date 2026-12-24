@@ -4,7 +4,7 @@ Two sites, one syllabus tree.
 
 | Open | What it is |
 |---|---|
-| **`index.html`** | The **Question Finder** — every HSC examination question from 2011 to 2025, with NESA's marking criteria |
+| **`index.html`** | The **Question Finder** — every HSC examination question from 2011 to 2026, with NESA's marking criteria |
 | **`evidence.html`** | The **Evidence Finder** — the legislation, cases, media, international instruments and reports you have collected, filed against the same syllabus tags, for Preliminary as well as HSC |
 
 Both are single self-contained files. Both read `data/syllabus.json`, so `crime.4.8` means
@@ -20,7 +20,7 @@ HSC Economics finder. Questions are organised by syllabus content point, by them
 challenges, and by directive verb and demand band.
 
 Open `index.html`. It is a single self-contained file — no build step needed to use it.
-The examination papers and NESA marking guidelines for 2015–2025 sit beside it, so a year link
+The examination papers and NESA marking guidelines for 2015–2026 sit beside it, so a year link
 opens the paper itself and the guidelines are one click from each question. For 2011–2014 the
 papers and guidelines live on the Board of Studies archive and the links go there — but their
 question text and marking criteria were read from that archive and are held here, so the site
@@ -33,17 +33,17 @@ the welcome panel, from the hint under each level of the tree, and from the foot
 
 ## What is in it
 
-Every question from 2011 to 2025, the life of the 2009 syllabus — **426 in all**:
+Every question from 2011 to 2026, the life of the 2009 syllabus so far — **454 in all**:
 
 | Section | Topic | Questions |
 |---|---|---|
-| I | Crime and Human Rights | 300 — 20 a year, with options and NESA's answer key |
-| II Part A | Human Rights | 51 short answers — 15 marks a year |
-| II Part B | Crime | 15 — one per year, no (a)/(b) alternative |
-| III | Family (Option 3) | 30 — fifteen years × parts (a) and (b) |
-| III | Shelter (Option 5) | 30 — fifteen years × parts (a) and (b) |
+| I | Crime and Human Rights | 320 — 20 a year, with options and NESA's answer key |
+| II Part A | Human Rights | 54 short answers — 15 marks a year |
+| II Part B | Crime | 16 — one per year, no (a)/(b) alternative |
+| III | Family (Option 3) | 32 — sixteen years × parts (a) and (b) |
+| III | Shelter (Option 5) | 32 — sixteen years × parts (a) and (b) |
 
-Band criteria are held for **all 126 written questions**, with NESA's sample answers where they
+Band criteria are held for **all 134 written questions**, with NESA's sample answers where they
 were published and the "answers could include" notes where NESA gave them. They unfold in stages —
 criteria first, then the sample answer — so a question can be attempted before the marking is
 read. Three gaps are NESA's own rather than this repo's: **2020 published no sample answers at
@@ -392,7 +392,7 @@ data/ingest-log.jsonl       every file moved out of the inbox, and when
 _superseded/                papers and guidelines kept but no longer linked (git-ignored)
 
 index.html                  the question finder — open this
-*.pdf                       examination papers and marking guidelines, 2015-2025
+*.pdf                       examination papers and marking guidelines, 2015-2026
 data/syllabus.json          tag taxonomy: topics, themes, sections, dot points, directives
 data/items-extended.json    extended responses, with core[]/support[] tag arrays
 data/items-papers.json      Section I and Section II Part A, as extracted from the papers

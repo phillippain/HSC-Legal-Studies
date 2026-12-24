@@ -3,7 +3,7 @@
 response and Section II Part A short answer, plus the multiple-choice answer key
 from the marking guidelines.
 
-Only 2015-2025 are held here. 2011-2014 remain on the Board of Studies archive.
+Only 2015-2026 are held here. 2011-2014 remain on the Board of Studies archive.
 """
 
 import json, os, re
@@ -23,6 +23,7 @@ PAPERS = {
     2023: "2023-hsc-legal-studies.pdf",
     2024: "2024-hsc-legal-studies.pdf",
     2025: "2025-hsc-legal-studies.pdf",
+    2026: "2026-hsc-legal-studies.pdf",
 }
 # 2011-2014 are not on NESA's current site and no PDF is held here. Their text was
 # read from the Board of Studies archive through pdf.js in the browser pane and
@@ -52,6 +53,7 @@ GUIDES = {
     2023: "2023-hsc-legal-studies-mg.pdf",
     2024: "2024-hsc-legal-studies-mg.pdf",
     2025: "2025-hsc-legal-studies-mg.pdf",
+    2026: "2026-hsc-legal-studies-mg.pdf",
 }
 
 # Page furniture. NESA answer booklets carry barcodes, "Office Use Only" rules and
@@ -101,6 +103,11 @@ def section_one(text, year):
     if not cands:
         return []
     lines = clean_lines(max(cands, key=len))
+    # The Section II answer booklet opens with the year on a line of its own, and in
+    # 2026 nothing sits between Question 20 and that page, so the year ran on into
+    # the last option. A trailing line that is just the paper's own year is dropped.
+    while lines and lines[-1].strip() == str(year):
+        lines.pop()
 
     # Walk the lines picking up question boundaries in order: a line beginning
     # with the next expected number. Numbering is strictly 1..20, so an in-order
@@ -201,8 +208,9 @@ def answer_key(text):
     key = {}
     # Most rows are "7 C". A disputed question is recorded as NESA printed it —
     # 2018 has "9 No best answer*" and "19 B and D*", both of which are answers
-    # a student should see rather than gaps in the key.
-    for qn, ans in re.findall(r"^\s*(\d{1,2})\s+([A-D]|[A-D] and [A-D]\*?|No best answer\*?)\s*$",
+    # a student should see rather than gaps in the key. 2026 has "16 All options
+    # accepted*" (information was left out of the scenario).
+    for qn, ans in re.findall(r"^\s*(\d{1,2})\s+([A-D]|[A-D] and [A-D]\*?|No best answer\*?|All options accepted\*?)\s*$",
                               block, re.M):
         key[int(qn)] = ans.rstrip("*").strip()
     return key

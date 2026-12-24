@@ -28,3 +28,5 @@
 2024|b|To what extent are legal responses effective in addressing the issues of affordability and social housing?
 2025|a|'Non-compliance challenges the effectiveness of the law.' To what extent is this statement accurate in relation to shelter?
 2025|b|Assess the interrelationship between changing community values and the achievement of just outcomes for people seeking and providing shelter. In your answer, you must refer to at least ONE contemporary issue.
+2026|a|Analyse the challenges facing the law in achieving justice for people seeking and providing shelter.
+2026|b|Evaluate the role of law reform in protecting the rights of those seeking shelter.

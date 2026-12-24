@@ -277,6 +277,19 @@ for rec in records:
             "quoted": stem.lstrip().startswith(("'", "\u2018", '"')),
         })
 
+# Papers set after the three surveys were written (2026 onwards) are not in the survey
+# matrices. They are tagged by hand in data/items-extended-additions.json, on the same
+# reading, and joined here so a re-run of this script keeps them.
+ADD = os.path.join(ROOT, "data", "items-extended-additions.json")
+ADDED = set()
+if os.path.exists(ADD):
+    have = {(i["topic"], i["y"], i["l"]) for i in items}
+    for it in json.load(open(ADD, encoding="utf-8")):
+        if (it["topic"], it["y"], it["l"]) in have:
+            sys.exit(f'{it["topic"]} {it["y"]} {it["l"]} is in a survey and in items-extended-additions.json')
+        ADDED.add((it["topic"], it["y"], it["l"]))
+        items.append(it)
+
 for it in items:
     it["cg"] = groups_for(it["topic"], set(it["core"]))
     it["sg"] = [g for g in groups_for(it["topic"], set(it["support"])) if g not in it["cg"]]
@@ -312,7 +325,7 @@ for topic, doc_cols, published in (
 ):
     got = Counter()
     for it in items:
-        if it["topic"] != topic:
+        if it["topic"] != topic or (it["topic"], it["y"], it["l"]) in ADDED:   # the published tallies cover the surveyed papers only
             continue
         for lbl in {INV[topic][c] for c in it["core"] if c in INV[topic]}:
             got[lbl] += 1
@@ -344,4 +357,5 @@ if os.path.exists(exp_path):
         if norm(got.get((int(y), part), "")) != norm(exp):
             bad += 1
             print(f"  STEM MISMATCH {y}({part}): {got.get((int(y), part), '(missing)')!r}")
-    print(f"shelter stems: {30 - bad}/30 match the verified transcription")
+    n = sum(1 for line in open(exp_path) if line.strip())
+    print(f"shelter stems: {n - bad}/{n} match the verified transcription")

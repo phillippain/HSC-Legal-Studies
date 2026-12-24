@@ -32,7 +32,7 @@ import themes as TH  # noqa: E402
 
 SRC = os.path.join(ROOT, "mind-map", "src")
 OUT = os.path.join(ROOT, "mind-map")
-YEARS = list(range(2011, 2026))
+YEARS = list(range(2011, 2027))
 SLOT = {"investigating": 5, "disputes": 5, "changing": 5, "experiences": 5,
         "crime": 1, "humanrights": 2, "family": 3, "shelter": 4}
 ICON = {"investigating": "g-book", "disputes": "g-gavel", "changing": "g-route", "experiences": "g-group",

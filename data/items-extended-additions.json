@@ -1,0 +1,137 @@
+[
+ {
+  "s": "II-B",
+  "topic": "crime",
+  "y": 2026,
+  "q": 24,
+  "part": null,
+  "l": "Q24",
+  "m": 15,
+  "t": "‘The criminal justice system attempts to balance the rights of victims, young offenders and society.’ To what extent is this statement true?",
+  "core": [
+   "crime.t.balance",
+   "crime.5"
+  ],
+  "support": [
+   "crime.t.effectiveness",
+   "crime.1",
+   "crime.2",
+   "crime.3",
+   "crime.4"
+  ],
+  "dir": "to what extent",
+  "band": "evaluate",
+  "st": null,
+  "quoted": true
+ },
+ {
+  "s": "III",
+  "topic": "family",
+  "y": 2026,
+  "q": 27,
+  "part": "a",
+  "l": "Q27(a)",
+  "m": 25,
+  "t": "Analyse the challenges facing the law in achieving justice for family members.",
+  "core": [
+   "fam.t.effectiveness"
+  ],
+  "support": [
+   "fam.t.cooperation",
+   "fam.t.compliance",
+   "fam.t.values",
+   "fam.1.3",
+   "fam.1.4",
+   "fam.2.4",
+   "fam.3.3",
+   "fam.3.4"
+  ],
+  "dir": "analyse",
+  "band": "analyse",
+  "st": null,
+  "quoted": false
+ },
+ {
+  "s": "III",
+  "topic": "family",
+  "y": 2026,
+  "q": 27,
+  "part": "b",
+  "l": "Q27(b)",
+  "m": 25,
+  "t": "Evaluate the role of law reform in achieving just outcomes for family members.",
+  "core": [
+   "fam.t.reform"
+  ],
+  "support": [
+   "fam.t.values",
+   "fam.t.effectiveness",
+   "fam.1.3",
+   "fam.1.4",
+   "fam.1.5",
+   "fam.1.6",
+   "fam.2.4"
+  ],
+  "dir": "evaluate",
+  "band": "evaluate",
+  "st": null,
+  "quoted": false
+ },
+ {
+  "s": "III",
+  "topic": "shelter",
+  "y": 2026,
+  "q": 29,
+  "part": "a",
+  "l": "Q29(a)",
+  "m": 25,
+  "t": "Analyse the challenges facing the law in achieving justice for people seeking and providing shelter.",
+  "core": [
+   "shel.t.effectiveness"
+  ],
+  "support": [
+   "shel.t.compliance",
+   "shel.t.reform",
+   "shel.1",
+   "shel.2.2",
+   "shel.2.3",
+   "shel.2.5",
+   "shel.2.6",
+   "shel.2.7",
+   "shel.2.8",
+   "shel.2.9",
+   "shel.2.10",
+   "shel.3.1",
+   "shel.3.3"
+  ],
+  "dir": "analyse",
+  "band": "analyse",
+  "st": null,
+  "quoted": false
+ },
+ {
+  "s": "III",
+  "topic": "shelter",
+  "y": 2026,
+  "q": 29,
+  "part": "b",
+  "l": "Q29(b)",
+  "m": 25,
+  "t": "Evaluate the role of law reform in protecting the rights of those seeking shelter.",
+  "core": [
+   "shel.t.reform"
+  ],
+  "support": [
+   "shel.t.effectiveness",
+   "shel.2.1",
+   "shel.2.2",
+   "shel.2.3",
+   "shel.2.4",
+   "shel.3.1"
+  ],
+  "dir": "evaluate",
+  "band": "evaluate",
+  "st": null,
+  "quoted": false
+ }
+]

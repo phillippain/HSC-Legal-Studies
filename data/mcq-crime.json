@@ -1,6 +1,6 @@
 [
  {
-  "id": "n1-11",
+  "id": "n1-13",
   "tp": 1,
   "src": "Practice question",
   "q": "Which statement best defines a crime?",
@@ -20,7 +20,7 @@
   ]
  },
  {
-  "id": "n1-12",
+  "id": "n1-14",
   "tp": 1,
   "src": "Practice question",
   "q": "Sam punches Lee in a pub fight. Lee falls, hits his head and dies. To convict Sam of homicide, the prosecution must prove Sam's act was",
@@ -40,7 +40,7 @@
   ]
  },
  {
-  "id": "n1-13",
+  "id": "n1-15",
   "tp": 1,
   "src": "Practice question",
   "q": "Which of the following is an offence against the person?",
@@ -60,7 +60,7 @@
   ]
  },
  {
-  "id": "n1-14",
+  "id": "n1-16",
   "tp": 1,
   "src": "Practice question",
   "q": "Which of the following is a preliminary crime?",
@@ -80,7 +80,7 @@
   ]
  },
  {
-  "id": "n1-15",
+  "id": "n1-17",
   "tp": 1,
   "src": "Practice question",
   "q": "Which of the following is a form of mens rea for murder in NSW?",
@@ -100,7 +100,7 @@
   ]
  },
  {
-  "id": "n1-16",
+  "id": "n1-18",
   "tp": 1,
   "src": "Practice question",
   "q": "A person who uses offensive language in a public place has most likely committed a",
@@ -120,7 +120,7 @@
   ]
  },
  {
-  "id": "n1-17",
+  "id": "n1-19",
   "tp": 1,
   "src": "Practice question",
   "q": "A rise in petrol drive-offs when fuel prices climb is best explained by which factor in crime?",
@@ -140,7 +140,7 @@
   ]
  },
  {
-  "id": "n1-18",
+  "id": "n1-20",
   "tp": 1,
   "src": "Practice question",
   "q": "Community-led programs in Bourke that aim to address the causes of offending are best described as",
@@ -160,7 +160,7 @@
   ]
  },
  {
-  "id": "n1-19",
+  "id": "n1-21",
   "tp": 1,
   "src": "Practice question",
   "q": "Which person is a principal in the first degree?",
@@ -180,7 +180,7 @@
   ]
  },
  {
-  "id": "n1-20",
+  "id": "n1-22",
   "tp": 1,
   "src": "Practice question",
   "q": "Which statement about summary offences is correct?",
@@ -400,7 +400,47 @@
   ]
  },
  {
-  "id": "n2-11",
+  "id": "p2026q4",
+  "tp": 1,
+  "src": "Past HSC 2026 Q4",
+  "q": "Which of the following would be considered preliminary crimes?",
+  "o": [
+   "Assault and murder",
+   "Drug possession and speeding",
+   "Attempted robbery and conspiracy",
+   "Accessory before the fact and manslaughter"
+  ],
+  "a": 2,
+  "x": "<b>Preliminary crimes</b> are offences committed on the way to another crime: attempt and conspiracy. Assault, murder, manslaughter, drug possession and speeding are completed offences, and an accessory is a party to a crime, not a preliminary offender.",
+  "ev": [
+   {
+    "id": "crime-nature-and-classification",
+    "t": "Nature of crime — classification"
+   }
+  ]
+ },
+ {
+  "id": "p2026q8",
+  "tp": 1,
+  "src": "Past HSC 2026 Q8",
+  "q": "Under which category of crime would treason be classified?",
+  "o": [
+   "Economic offences",
+   "Public order offences",
+   "Offences against the person",
+   "Offences against the sovereign"
+  ],
+  "a": 3,
+  "x": "Treason is an attack on the State itself, so it is an <b>offence against the sovereign</b>, alongside sedition. It is not about money (economic), public behaviour (public order) or harm to one individual (against the person).",
+  "ev": [
+   {
+    "id": "crime-nature-and-classification",
+    "t": "Nature of crime — classification"
+   }
+  ]
+ },
+ {
+  "id": "n2-13",
   "tp": 2,
   "src": "Practice question",
   "q": "Under LEPRA, police may stop and search a person without a warrant if they have",
@@ -420,7 +460,7 @@
   ]
  },
  {
-  "id": "n2-12",
+  "id": "n2-14",
   "tp": 2,
   "src": "Practice question",
   "q": "Under the Bail Act 2013 (NSW), the main question for a bail decision maker is whether there is",
@@ -440,7 +480,7 @@
   ]
  },
  {
-  "id": "n2-13",
+  "id": "n2-15",
   "tp": 2,
   "src": "Practice question",
   "q": "When an Aboriginal or Torres Strait Islander person is taken into custody in NSW, police must notify",
@@ -460,7 +500,7 @@
   ]
  },
  {
-  "id": "n2-14",
+  "id": "n2-16",
   "tp": 2,
   "src": "Practice question",
   "q": "Which Act regulates how police may take DNA samples and other forensic procedures from suspects in NSW?",
@@ -480,7 +520,7 @@
   ]
  },
  {
-  "id": "n2-15",
+  "id": "n2-17",
   "tp": 2,
   "src": "Practice question",
   "q": "What is true when a suspect is questioned by NSW police?",
@@ -500,7 +540,7 @@
   ]
  },
  {
-  "id": "n2-16",
+  "id": "n2-18",
   "tp": 2,
   "src": "Practice question",
   "q": "How can a member of the public assist the investigation of crime?",
@@ -520,7 +560,7 @@
   ]
  },
  {
-  "id": "n2-17",
+  "id": "n2-19",
   "tp": 2,
   "src": "Practice question",
   "q": "Police can give a 'move on' direction to a person in a public place when their behaviour is",
@@ -540,7 +580,7 @@
   ]
  },
  {
-  "id": "n2-18",
+  "id": "n2-20",
   "tp": 2,
   "src": "Practice question",
   "q": "To detain a suspect for questioning beyond the initial investigation period, police need",
@@ -560,7 +600,7 @@
   ]
  },
  {
-  "id": "n2-19",
+  "id": "n2-21",
   "tp": 2,
   "src": "Practice question",
   "q": "Which is a purpose of attaching conditions to bail?",
@@ -580,7 +620,7 @@
   ]
  },
  {
-  "id": "n2-20",
+  "id": "n2-22",
   "tp": 2,
   "src": "Practice question",
   "q": "The Farah Jama case (2009) demonstrates the importance of",
@@ -800,7 +840,51 @@
   ]
  },
  {
-  "id": "n3-11",
+  "id": "p2026q1",
+  "tp": 2,
+  "src": "Past HSC 2026 Q1",
+  "q": "A person charged with an offence makes an application to be released while awaiting their trial. What are they applying for?",
+  "o": [
+   "Appeal",
+   "Bail",
+   "Parole",
+   "Remand"
+  ],
+  "a": 1,
+  "x": "<b>Bail</b> is conditional release while a person waits for their trial. Remand is being held in custody because bail was refused, parole is release near the end of a prison sentence, and an appeal challenges a decision already made.",
+  "ev": [
+   {
+    "id": "bail-act-2013",
+    "t": "Bail Act 2013 (NSW)"
+   }
+  ]
+ },
+ {
+  "id": "p2026q11",
+  "tp": 2,
+  "src": "Past HSC 2026 Q11",
+  "q": "An adult arrested by police for a summary offence provides their name and address. Which of the following statements is correct?",
+  "o": [
+   "They are required to answer further questions.",
+   "Legal representation must be provided to them.",
+   "They will be released if they answer all questions.",
+   "There is no requirement to answer further questions."
+  ],
+  "a": 3,
+  "x": "Apart from details such as name and address, an arrested person has the <b>right to silence</b>, so there is no requirement to answer further questions. Police must give them the chance to contact a lawyer but do not have to provide one, and answering questions does not earn release.",
+  "ev": [
+   {
+    "id": "detention-and-interrogation-rights",
+    "t": "Detention and interrogation"
+   },
+   {
+    "id": "lepra-2002",
+    "t": "LEPRA 2002 (NSW)"
+   }
+  ]
+ },
+ {
+  "id": "n3-14",
   "tp": 3,
   "src": "Practice question",
   "q": "Which court usually hears the most serious indictable offences such as murder in NSW?",
@@ -820,7 +904,7 @@
   ]
  },
  {
-  "id": "n3-12",
+  "id": "n3-15",
   "tp": 3,
   "src": "Practice question",
   "q": "The 'golden thread' in Woolmington v DPP (1935) refers to the principle that",
@@ -840,7 +924,7 @@
   ]
  },
  {
-  "id": "n3-13",
+  "id": "n3-16",
   "tp": 3,
   "src": "Practice question",
   "q": "In Dietrich v The Queen (1992) the High Court held that",
@@ -860,7 +944,7 @@
   ]
  },
  {
-  "id": "n3-14",
+  "id": "n3-17",
   "tp": 3,
   "src": "Practice question",
   "q": "Which of the following is a role of the Public Defender?",
@@ -880,7 +964,7 @@
   ]
  },
  {
-  "id": "n3-15",
+  "id": "n3-18",
   "tp": 3,
   "src": "Practice question",
   "q": "Which statement about hearsay evidence is correct?",
@@ -900,7 +984,7 @@
   ]
  },
  {
-  "id": "n3-16",
+  "id": "n3-19",
   "tp": 3,
   "src": "Practice question",
   "q": "Evidence obtained illegally or improperly by police may be",
@@ -920,7 +1004,7 @@
   ]
  },
  {
-  "id": "n3-17",
+  "id": "n3-20",
   "tp": 3,
   "src": "Practice question",
   "q": "For self-defence to succeed, the accused must have believed their conduct was necessary and it must have been",
@@ -940,7 +1024,7 @@
   ]
  },
  {
-  "id": "n3-18",
+  "id": "n3-21",
   "tp": 3,
   "src": "Practice question",
   "q": "In NSW, jury panels are selected by the Sheriff",
@@ -960,7 +1044,7 @@
   ]
  },
  {
-  "id": "n3-19",
+  "id": "n3-22",
   "tp": 3,
   "src": "Practice question",
   "q": "Which reason might lead an accused to choose a judge-alone trial?",
@@ -980,7 +1064,7 @@
   ]
  },
  {
-  "id": "n3-20",
+  "id": "n3-23",
   "tp": 3,
   "src": "Practice question",
   "q": "After an accused is acquitted, which statement is generally correct?",
@@ -1200,7 +1284,67 @@
   ]
  },
  {
-  "id": "n4-11",
+  "id": "p2026q10",
+  "tp": 3,
+  "src": "Past HSC 2026 Q10",
+  "q": "Which of the following is used to determine eligibility for access to legal aid?",
+  "o": [
+   "Means, merit and jurisdiction tests",
+   "Success, jurisdiction and legal tests",
+   "Income, merit and commission tests",
+   "Means, commission and success tests"
+  ],
+  "a": 0,
+  "x": "Legal Aid NSW applies three tests: the <b>means</b> test (income and assets), the <b>merit</b> test (whether the case has reasonable prospects) and the <b>jurisdiction</b> test (whether it is a type of matter legal aid covers).",
+  "ev": [
+   {
+    "id": "legal-representation-and-legal-aid",
+    "t": "Legal representation and legal aid"
+   }
+  ]
+ },
+ {
+  "id": "p2026q5",
+  "tp": 3,
+  "src": "Past HSC 2026 Q5",
+  "q": "In a criminal trial, what type of evidence is allowed?",
+  "o": [
+   "A juror presenting their own findings",
+   "A witness providing an oral statement",
+   "A politician commenting on the progress of the trial",
+   "A judge presenting findings from their own investigation"
+  ],
+  "a": 1,
+  "x": "Courts decide a case on evidence given in court and tested by cross-examination, such as a <b>witness’s oral testimony</b>. Jurors and judges may not make their own investigations in an adversarial trial, and a politician’s comment is not evidence.",
+  "ev": [
+   {
+    "id": "evidence-act-1995",
+    "t": "Evidence Act 1995 (NSW)"
+   }
+  ]
+ },
+ {
+  "id": "p2026q7",
+  "tp": 3,
+  "src": "Past HSC 2026 Q7",
+  "q": "In which court is a summary offence first heard?",
+  "o": [
+   "District",
+   "High",
+   "Local",
+   "Supreme"
+  ],
+  "a": 2,
+  "x": "Summary offences are the less serious offences and are heard and decided by a magistrate in the <b>Local Court</b>. The District and Supreme Courts hear indictable offences, and the High Court hears appeals and constitutional matters.",
+  "ev": [
+   {
+    "id": "the-adversary-system-and-court-jurisdiction",
+    "t": "Jurisdiction and the adversary system"
+   }
+  ]
+ },
+ {
+  "id": "n4-16",
   "tp": 4,
   "src": "Practice question",
   "q": "Which of the following is NOT a purpose of sentencing under section 3A of the Crimes (Sentencing Procedure) Act 1999?",
@@ -1220,7 +1364,7 @@
   ]
  },
  {
-  "id": "n4-12",
+  "id": "n4-17",
   "tp": 4,
   "src": "Practice question",
   "q": "In Muldrock v The Queen (2011) the High Court held that the standard non-parole period is",
@@ -1240,7 +1384,7 @@
   ]
  },
  {
-  "id": "n4-13",
+  "id": "n4-18",
   "tp": 4,
   "src": "Practice question",
   "q": "Bugmy v The Queen (2013) confirmed that",
@@ -1260,7 +1404,7 @@
   ]
  },
  {
-  "id": "n4-14",
+  "id": "n4-19",
   "tp": 4,
   "src": "Practice question",
   "q": "An early guilty plea can reduce a sentence by up to about",
@@ -1280,7 +1424,7 @@
   ]
  },
  {
-  "id": "n4-15",
+  "id": "n4-20",
   "tp": 4,
   "src": "Practice question",
   "q": "Circle sentencing in NSW is mainly designed to",
@@ -1300,7 +1444,7 @@
   ]
  },
  {
-  "id": "n4-16",
+  "id": "n4-21",
   "tp": 4,
   "src": "Practice question",
   "q": "Which sentence allows an offender to serve a prison sentence of up to two years in the community under supervision?",
@@ -1320,7 +1464,7 @@
   ]
  },
  {
-  "id": "n4-17",
+  "id": "n4-22",
   "tp": 4,
   "src": "Practice question",
   "q": "Which body can order continued detention or extended supervision of a high-risk offender after their sentence ends?",
@@ -1340,7 +1484,7 @@
   ]
  },
  {
-  "id": "n4-18",
+  "id": "n4-23",
   "tp": 4,
   "src": "Practice question",
   "q": "The Victims Rights and Support Act 2013 provides victims of crime with",
@@ -1360,7 +1504,7 @@
   ]
  },
  {
-  "id": "n4-19",
+  "id": "n4-24",
   "tp": 4,
   "src": "Practice question",
   "q": "The DPP may appeal a sentence on the ground that it is",
@@ -1380,7 +1524,7 @@
   ]
  },
  {
-  "id": "n4-20",
+  "id": "n4-25",
   "tp": 4,
   "src": "Practice question",
   "q": "Mandatory minimum sentences such as those in the one-punch laws reduce",
@@ -1596,6 +1740,114 @@
    {
     "id": "summary-offences-act-1988",
     "t": "Summary Offences Act 1988 (NSW)"
+   }
+  ]
+ },
+ {
+  "id": "p2026q13",
+  "tp": 4,
+  "src": "Past HSC 2026 Q13",
+  "q": "When sentencing, the Crimes Act 1900 (NSW) guides judges by",
+  "o": [
+   "referencing similar cases.",
+   "providing maximum penalties.",
+   "outlining how verdicts are written.",
+   "listing security classification guidelines."
+  ],
+  "a": 1,
+  "x": "The Crimes Act 1900 (NSW) creates offences and sets the <b>maximum penalty</b> for each, which is the upper limit of the judge’s sentencing discretion. Similar cases come from precedent and guideline judgments, not from the Act.",
+  "ev": [
+   {
+    "id": "crimes-act-1900-key-offences",
+    "t": "Crimes Act 1900 (NSW): key offences"
+   },
+   {
+    "id": "crimes-sentencing-procedure-act-1999",
+    "t": "CSPA 1999 (NSW)"
+   }
+  ]
+ },
+ {
+  "id": "p2026q17",
+  "tp": 4,
+  "src": "Past HSC 2026 Q17",
+  "q": "A victim impact statement is used in a court to",
+  "o": [
+   "assist the prosecution when considering mitigating circumstances.",
+   "assist the judge when considering aggravating circumstances.",
+   "support evidence presented by the defence.",
+   "guide a jury when determining the verdict."
+  ],
+  "a": 1,
+  "x": "A victim impact statement is read <b>after</b> a finding of guilt, so it cannot guide a jury’s verdict. It tells the <b>judge</b> about the harm done, which bears on how serious the offence was and on any aggravating circumstances.",
+  "ev": [
+   {
+    "id": "victims-rights-and-support-act-2013",
+    "t": "Victims Rights and Support Act 2013"
+   },
+   {
+    "id": "crimes-sentencing-procedure-act-1999",
+    "t": "CSPA 1999 (NSW)"
+   }
+  ]
+ },
+ {
+  "id": "p2026q19",
+  "tp": 4,
+  "src": "Past HSC 2026 Q19",
+  "q": "The Director of Public Prosecutions has decided to appeal the outcome of a criminal matter. Which of the following is correct?",
+  "o": [
+   "Appeals are not allowed.",
+   "Only the verdict can be appealed.",
+   "Both the verdict and sentence can be appealed.",
+   "The security classification of the offender can be appealed."
+  ],
+  "a": 2,
+  "x": "NESA’s answer is that the DPP can appeal <b>both</b>. The DPP commonly appeals a sentence as manifestly inadequate. Challenging an acquittal is much narrower, for example on a question of law or where there is fresh and compelling evidence of a very serious offence.",
+  "ev": [
+   {
+    "id": "crimes-appeal-and-review-act-2001",
+    "t": "Appeals legislation (NSW)"
+   }
+  ]
+ },
+ {
+  "id": "p2026q20",
+  "tp": 4,
+  "src": "Past HSC 2026 Q20",
+  "q": "A prisoner convicted for violent offences is at the end of their sentence. The State believes they are likely to re-offend when released. What is the most likely course of action by the State?",
+  "o": [
+   "Protective custody will be considered.",
+   "The prisoner will be held in preventative detention.",
+   "The prisoner is released and a request will be made for a retrial.",
+   "An application will be made to the Supreme Court for continued detention."
+  ],
+  "a": 3,
+  "x": "Under the Crimes (High Risk Offenders) Act 2006 (NSW) the State can apply to the <b>Supreme Court</b> for a <b>continuing detention order</b> to keep a serious violent or sex offender in custody after the sentence ends. The decision is the court’s, not the government’s.",
+  "ev": [
+   {
+    "id": "crimes-high-risk-offenders-act-2006",
+    "t": "Crimes (High Risk Offenders) Act 2006"
+   }
+  ]
+ },
+ {
+  "id": "p2026q3",
+  "tp": 4,
+  "src": "Past HSC 2026 Q3",
+  "q": "A court has determined that the punishment for a crime committed is incapacitation. Which of the following reflects this decision?",
+  "o": [
+   "Bond",
+   "Penalty units",
+   "Imprisonment",
+   "Forfeiture of assets"
+  ],
+  "a": 2,
+  "x": "<b>Incapacitation</b> means removing the offender’s ability to reoffend, which is done most directly by <b>imprisonment</b>. A bond, penalty units (a fine) and forfeiture of assets all leave the offender in the community.",
+  "ev": [
+   {
+    "id": "crimes-sentencing-procedure-act-1999",
+    "t": "CSPA 1999 (NSW)"
    }
   ]
  },
@@ -2000,7 +2252,7 @@
   ]
  },
  {
-  "id": "n6-11",
+  "id": "n6-13",
   "tp": 6,
   "src": "Practice question",
   "q": "The ICC has jurisdiction over which crimes?",
@@ -2020,7 +2272,7 @@
   ]
  },
  {
-  "id": "n6-12",
+  "id": "n6-14",
   "tp": 6,
   "src": "Practice question",
   "q": "The principle of complementarity means the ICC acts only when",
@@ -2040,7 +2292,7 @@
   ]
  },
  {
-  "id": "n6-13",
+  "id": "n6-15",
   "tp": 6,
   "src": "Practice question",
   "q": "A major limitation on the ICC when seeking to enforce the Putin warrant is that it",
@@ -2060,7 +2312,7 @@
   ]
  },
  {
-  "id": "n6-14",
+  "id": "n6-16",
   "tp": 6,
   "src": "Practice question",
   "q": "In South Africa v Israel the International Court of Justice resolves",
@@ -2080,7 +2332,7 @@
   ]
  },
  {
-  "id": "n6-15",
+  "id": "n6-17",
   "tp": 6,
   "src": "Practice question",
   "q": "The UN Convention against Transnational Organised Crime (UNTOC) encourages states to",
@@ -2100,7 +2352,7 @@
   ]
  },
  {
-  "id": "n6-16",
+  "id": "n6-18",
   "tp": 6,
   "src": "Practice question",
   "q": "Extradition from Australia to another country is regulated by",
@@ -2120,7 +2372,7 @@
   ]
  },
  {
-  "id": "n6-17",
+  "id": "n6-19",
   "tp": 6,
   "src": "Practice question",
   "q": "Which Australian laws address human trafficking and slavery offences?",
@@ -2140,7 +2392,7 @@
   ]
  },
  {
-  "id": "n6-18",
+  "id": "n6-20",
   "tp": 6,
   "src": "Practice question",
   "q": "The ICTY was",
@@ -2160,7 +2412,7 @@
   ]
  },
  {
-  "id": "n6-19",
+  "id": "n6-21",
   "tp": 6,
   "src": "Practice question",
   "q": "A key difficulty in investigating transnational crime is that",
@@ -2180,7 +2432,7 @@
   ]
  },
  {
-  "id": "n6-20",
+  "id": "n6-22",
   "tp": 6,
   "src": "Practice question",
   "q": "Australia's use of targeted cyber sanctions after the Medibank hack is an example of",
@@ -2396,6 +2648,46 @@
    {
     "id": "international-crime-evidence-summary-2026",
     "t": "International crime evidence summary"
+   }
+  ]
+ },
+ {
+  "id": "p2026q14",
+  "tp": 6,
+  "src": "Past HSC 2026 Q14",
+  "q": "Sam left Australia before the police could charge Sam with committing a serious offence. Which legal process could the police use to have Sam face court in Australia?",
+  "o": [
+   "Extradition",
+   "Deportation",
+   "International arrest warrant",
+   "Transnational criminal investigation"
+  ],
+  "a": 0,
+  "x": "<b>Extradition</b> is the legal process of asking another country to hand over a person so they can be charged or tried here. Deportation is a country removing a non-citizen, which Australia cannot order another country to do.",
+  "ev": [
+   {
+    "id": "extradition-act-1988",
+    "t": "Extradition Act 1988 (Cth)"
+   }
+  ]
+ },
+ {
+  "id": "p2026q9",
+  "tp": 6,
+  "src": "Past HSC 2026 Q9",
+  "q": "An Australian citizen has been arrested for joining a banned international organisation. Which of the following measures would Australia take against the accused?",
+  "o": [
+   "Charge them under foreign laws.",
+   "Charge them under domestic laws.",
+   "Refer the matter to international police.",
+   "Refer the matter to the International Criminal Court."
+  ],
+  "a": 1,
+  "x": "Australia prosecutes its own citizens under its <b>domestic law</b>, here the Commonwealth Criminal Code. The International Criminal Court only hears genocide, war crimes, crimes against humanity and aggression, and Australia cannot apply another country’s law.",
+  "ev": [
+   {
+    "id": "criminal-code-cth-transnational-offences",
+    "t": "Criminal Code (Cth): transnational offences"
    }
   ]
  }

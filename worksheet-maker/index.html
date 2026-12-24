@@ -466,7 +466,7 @@ function defaultLayout(style) {
 }
 const newSheet = () => ({ id: 'ws' + Date.now().toString(36), title: 'Practice worksheet', items: [], layout: defaultLayout('exam'), seed: Math.floor(Math.random() * 1e9), created: Date.now() });
 const S = { view: 'build', fw: 'h09', topic: 'T1', q: '', sel09: new Set(), sel25: new Set(), sel11: new Set(), skills: new Set(),
-  counts: { mc: 8, sa: 3 }, src: { hsc: true, hsc11: false, bank: true, ev: true, auto: true }, from: 2011, to: 2025, lv: 0, whole: false, ws: newSheet() };
+  counts: { mc: 8, sa: 3 }, src: { hsc: true, hsc11: false, bank: true, ev: true, auto: true }, from: 2011, to: 2026, lv: 0, whole: false, ws: newSheet() };
 let SAMPLE = null, DOWNLOADS = null, CLAUDE = null, APIKEY = null;
 function persist() {
   store.set(KEY + ':cur', { fw: S.fw, topic: S.topic, sel09: [...S.sel09], sel25: [...S.sel25], sel11: [...S.sel11], skills: [...S.skills], counts: S.counts, src: S.src,
@@ -475,7 +475,7 @@ function persist() {
 function restore() {
   const c = store.get(KEY + ':cur', null); if (!c) return;
   Object.assign(S, { fw: c.fw || 'h09', topic: c.topic || 'T1', counts: c.counts || S.counts, src: Object.assign(S.src, c.src || {}),
-    from: c.from || 2011, to: c.to || 2025, lv: c.lv || 0, whole: !!c.whole });
+    from: c.from || 2011, to: c.to || 2026, lv: c.lv || 0, whole: !!c.whole });
   S.sel09 = new Set(c.sel09 || []); S.sel25 = new Set(c.sel25 || []); S.sel11 = new Set(c.sel11 || []); S.skills = new Set(c.skills || []);
   if (c.ws && Array.isArray(c.ws.items)) { S.ws = c.ws; S.ws.layout = Object.assign(defaultLayout(c.ws.layout && c.ws.layout.style || 'exam'), c.ws.layout || {}); }
 }
@@ -828,7 +828,7 @@ function renderFormats() {
   renderClaudeBox();
 }
 function renderSources() {
-  const yrs = []; for (let y = 2011; y <= 2025; y++) yrs.push(y);
+  const yrs = []; for (let y = 2011; y <= 2026; y++) yrs.push(y);
   const opt = (v, cur) => yrs.map(y => `<option ${y === cur ? 'selected' : ''}>${y}</option>`).join('');
   $('#sources').innerHTML = `
     <label class="opt"><input type="checkbox" data-src="${S.fw === 'y11' ? 'hsc11' : 'hsc'}" ${(S.fw === 'y11' ? S.src.hsc11 : S.src.hsc) ? 'checked' : ''}><span><b>Past HSC questions</b>${S.fw === 'y11' ? ' (Year 12 level, for stretch: those the class crosswalk links to the Year 11 content)' : S.fw === 'y12' ? ' (set on the 2009 syllabus, matched through the class crosswalk)' : ''} from the Question Finder, from <select id="from" aria-label="From">${opt(0, S.from)}</select> to <select id="to" aria-label="To">${opt(0, S.to)}</select>, with NESA’s marking criteria</span></label>
@@ -2088,7 +2088,7 @@ function renderHelp() {
   const n = D.items.length, by = s => D.items.filter(x => x.src === s).length, y11 = x => (x.c || []).some(isY11), y12 = x => (x.c || []).some(isY12);
   const bank = D.items.filter(x => x.src === 'bank');
   $('#v-help').innerHTML = `<h2>What it does</h2>
-  <p>The Worksheet Maker builds a printable PDF practice sheet, and a matching answer copy, from ${n.toLocaleString('en-AU')} questions and tasks: ${by('hsc')} past HSC questions (2011 to 2025, with NESA’s marking criteria), ${by('bank')} new practice questions written for it, ${by('ev')} sources from the class Evidence Finder and ${by('auto')} Crime practice multiple-choice questions. Key-term tasks, evidence tasks and TEEACL paragraph tasks are made fresh each time from ${D.gloss.length} key terms, ${D.tf.length} true-or-false statements, the Evidence Finder and the essay questions.</p>
+  <p>The Worksheet Maker builds a printable PDF practice sheet, and a matching answer copy, from ${n.toLocaleString('en-AU')} questions and tasks: ${by('hsc')} past HSC questions (2011 to 2026, with NESA’s marking criteria), ${by('bank')} new practice questions written for it, ${by('ev')} sources from the class Evidence Finder and ${by('auto')} Crime practice multiple-choice questions. Key-term tasks, evidence tasks and TEEACL paragraph tasks are made fresh each time from ${D.gloss.length} key terms, ${D.tf.length} true-or-false statements, the Evidence Finder and the essay questions.</p>
   <p><b>This page is for teachers.</b> It is not linked from the class website. Anyone who has its address can open it, so do not post the address where students will see it.</p>
   <h2>Three steps</h2>
   <ol><li><b>Choose questions.</b> Choose the course at the top: <b>2009 HSC</b> (tick dot points, or themes and challenges), or the 2025 syllabus for <b>Year 11</b> or <b>Year 12</b> (tick sections). Optionally narrow to skills, set how many of each type you want, then press <b>Make the worksheet</b>. Swap, edit, reorder or remove any question. <b>Look-alike</b> adds a new question of the same kind as a past HSC question, when the bank has one.</li>
@@ -2107,7 +2107,7 @@ function renderHelp() {
   <p>Questions you tick in the <a href="../">Question Finder</a> on this computer can be added with <b>Add my Question Finder ticks</b>, when the Question Finder was opened at its own address (not inside the Google Site).</p>
   <h2>Good to know</h2>
   <ul><li>New questions are marked <i>not yet reviewed</i> until you have checked them on the Question review page (staff Tools site); questions flagged there for a fix, or removed, are left out of new worksheets. Check the law in a new question before you print it: legislation changes.</li>
-  <li>Three past multiple-choice questions built on a table the collection has no text for are left out (2024 Q7, 2025 Q12 and Q16).</li>
+  <li>Five past multiple-choice questions built on a table the collection has no text for are left out (2024 Q7, 2025 Q12 and Q16, 2026 Q2 and Q16).</li>
   <li>Claude can write new questions for any content, including <b>More like my worksheet</b>, look-alikes of any question and plain-English wording. ${INSIDE_CLAUDE ? 'This copy runs inside Claude, so it is ready to use.' : 'A teacher sets it up once on each computer with their own Anthropic API key (<button type="button" class="linkish" data-keydlg>Claude settings</button>); a key already set up for the Economics Worksheet Maker on this computer is used here too. The key stays in that browser, and each batch of questions is charged to the key’s account.'} Claude’s questions are marked <i>check before printing</i>.</li></ul>`;
 }
 
@@ -2115,7 +2115,7 @@ function renderHelp() {
 async function init() {
   try {
     // The version in the address stops browsers keeping an old copy; plain data.json is the fallback
-    let r = await fetch('data.json?v=9fdd6735b4').catch(() => null);
+    let r = await fetch('data.json?v=ada82f913d').catch(() => null);
     if (!r || !r.ok) r = await fetch('data.json');
     if (!r.ok) throw new Error(r.status);
     D = await r.json();

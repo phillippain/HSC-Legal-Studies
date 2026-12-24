@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Pull band criteria, sample answers and 'answers could include' out of the NESA
-marking guidelines held in this repo (2015-2025).
+marking guidelines held in this repo (2015-2026).
 
 The criteria are real two-column tables (Criteria | Marks), which is what makes
 this reliable: the mark value is vertically centred on its band, so in plain text
@@ -25,6 +25,7 @@ GUIDES = {
     2023: "2023-hsc-legal-studies-mg.pdf",
     2024: "2024-hsc-legal-studies-mg.pdf",
     2025: "2025-hsc-legal-studies-mg.pdf",
+    2026: "2026-hsc-legal-studies-mg.pdf",
 }
 
 # Only the options this course teaches are carried into the site.

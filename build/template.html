@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Every HSC Legal Studies exam question from 2011 to 2025, searchable by syllabus content point, theme and challenge, or directive.">
+<meta name="description" content="Every HSC Legal Studies exam question from 2011 to 2026, searchable by syllabus content point, theme and challenge, or directive.">
 <meta name="theme-color" content="#0F2A4D">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1034,10 +1034,10 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eceeff;outline:none}
 <footer class="foot">
   <p><b>Lost?</b> <a href="#" id="footguide">Open the guide</a> — how to search, how to move in and out of a
   topic, what the numbers mean, and how to build a worksheet.</p>
-  <p><b>What is in here.</b> Every question from 2011 to 2025, the life of the 2009 syllabus: 300 Section I
-  objective-response questions with their options and NESA's answer key, 51 Human Rights short answers,
-  the 15 Crime extended responses, and both alternatives of the Family and Shelter option questions —
-  426 in all.</p>
+  <p><b>What is in here.</b> Every question from 2011 to 2026, the life of the 2009 syllabus so far: 320 Section I
+  objective-response questions with their options and NESA's answer key, 54 Human Rights short answers,
+  the 16 Crime extended responses, and both alternatives of the Family and Shelter option questions —
+  454 in all.</p>
   <p><b>Two levels of tagging.</b> Section I and Section II Part A are tagged to a single syllabus dot
   point, because a one- or two-mark question turns on one. The extended responses are tagged to whole
   syllabus sections, because a 15- or 25-mark answer draws on a section rather than a dot point.</p>
@@ -1045,18 +1045,18 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eceeff;outline:none}
   which you cannot answer without — and <b>supporting</b> elements, expected as evidence or context. Selecting a
   content point or theme shows both, and “Core focus only” narrows to the questions genuinely about it.
   This is a reading of the questions, not an official NESA mapping.</p>
-  <p><b>Section III sets two alternatives.</b> Candidates answer part (a) <i>or</i> part (b), so the thirty
-  alternatives in each option are thirty separate questions for revision but only fifteen papers.</p>
+  <p><b>Section III sets two alternatives.</b> Candidates answer part (a) <i>or</i> part (b), so the thirty-two
+  alternatives in each option are thirty-two separate questions for revision but only sixteen papers.</p>
   <p><b>Ticks are private to this device.</b> They are kept in your own browser and are not sent anywhere.
   Ticking is also how the worksheet is built — tick the questions you want, then print.</p>
   <p><b>Marking criteria.</b> Band criteria are shown for <b>every</b> short answer and extended
-  response, 2011 to 2025, with NESA's sample answers where they were published and the
+  response, 2011 to 2026, with NESA's sample answers where they were published and the
   “answers could include” notes where NESA gave them — a recent practice, and much
   fuller from 2024. They unfold in stages, so a question can be attempted before the marking is
   read. Two gaps are NESA's own rather than ours: <b>2020 published no sample answers at all</b>,
   and the 2013 guidelines set out their “answers could include” notes in a way that
   cannot be reproduced faithfully here — use the link to that year's guidelines instead.</p>
-  <p><b>Papers and marking guidelines.</b> The examination papers and NESA marking guidelines for 2015 to 2025
+  <p><b>Papers and marking guidelines.</b> The examination papers and NESA marking guidelines for 2015 to 2026
   sit beside this page, so a year link opens the paper itself and the guidelines are one click away. The
   2011 to 2014 papers and guidelines are not held here; those links go to the Board of Studies archive,
   which still serves them.</p>
@@ -1088,7 +1088,7 @@ const minutes = it => it.s === 'I' ? 2 : Math.round(it.m * (it.s === 'II-A' ? 2 
 const SECORD = ['I','II-A','II-B','III'];
 const TV = {crime:['--navy-2','--navy-soft'], humanrights:['--navy-2','--navy-soft'], family:['--navy-2','--navy-soft'], shelter:['--navy-2','--navy-soft']};
 
-/* 2015–2025 ship beside the page, so a link opens the paper itself rather than
+/* 2015–2026 ship beside the page, so a link opens the paper itself rather than
    a NESA landing page. 2011–2014 are not held here and fall back to the Board
    of Studies archive, which still serves them. */
 const PAPER = {
@@ -1106,7 +1106,8 @@ const PAPER = {
  2022:'2022-hsc-legal-studies.pdf',
  2023:'2023-hsc-legal-studies.pdf',
  2024:'2024-hsc-legal-studies.pdf',
- 2025:'2025-hsc-legal-studies.pdf'
+ 2025:'2025-hsc-legal-studies.pdf',
+ 2026:'2026-hsc-legal-studies.pdf'
 };
 const MG = {
  2011:'https://www.boardofstudies.nsw.edu.au/hsc_exams/hsc2011exams/pdf_doc/legal-studies-marking-guide-11.pdf',
@@ -1123,7 +1124,8 @@ const MG = {
  2022:'2022-hsc-legal-studies-mg.pdf',
  2023:'2023-hsc-legal-studies-mg.pdf',
  2024:'2024-hsc-legal-studies-mg.pdf',
- 2025:'2025-hsc-legal-studies-mg.pdf'
+ 2025:'2025-hsc-legal-studies-mg.pdf',
+ 2026:'2026-hsc-legal-studies-mg.pdf'
 };
 const href = f => /^https?:/.test(f) ? f : encodeURI(f);
 const nesa = y => PAPER[y] ? href(PAPER[y])
@@ -1392,8 +1394,8 @@ function answerBlock(it) {
   if (it.s === 'I') {
     if (!it.ans) return '';
     if (!st) return `<div class="crit"><button class="reveal" data-reveal="1" data-id="${it.id}">${icon('g-eye')}Show the answer</button></div>`;
-    // 2018 had two disputed questions; NESA's key is reproduced as published
-    // rather than forced into a single letter.
+    // 2018 had two disputed questions and 2026 one (Q16, all options accepted); NESA's
+    // key is reproduced as published rather than forced into a single letter.
     const plain = /^[A-D]$/.test(it.ans);
     return `<div class="crit"><button class="reveal" data-reveal="0" data-id="${it.id}">${icon('g-eye')}Hide the answer</button>
       <div class="answer">${icon('g-check')}Correct answer: <b>${esc(it.ans)}</b>${plain ? '' :
@@ -1576,7 +1578,7 @@ function welcome() {
     ['g-book', 'By content point', 'Pick a topic, then a syllabus section or dot point — every question that has turned on it.'],
     ['g-tag',  'By theme',         'The themes and challenges each topic must weave through, like discretion or law reform.'],
     ['g-bolt', 'By directive',     'Group by the verb the question sets — assess, evaluate, to what extent — and by how much it demands.'],
-    ['g-cal',  'By year',          'Open one whole paper, 2011 to 2025, in the order it was set — or narrow any list to a single year.'],
+    ['g-cal',  'By year',          'Open one whole paper, 2011 to 2026, in the order it was set — or narrow any list to a single year.'],
   ];
   // Three numbered steps, because "where do I start" was the first thing asked.
   const steps = [
@@ -1585,7 +1587,7 @@ function welcome() {
     ['Attempt, then reveal', 'Answers and marking criteria stay hidden until you ask for them. Tick as you go to build a worksheet.'],
   ];
   return `<section class="welcome">
-    <h2>Every HSC Legal Studies question, 2011&ndash;2025</h2>
+    <h2>Every HSC Legal Studies question, 2011&ndash;2026</h2>
     <p class="lede">${total} questions from fifteen papers, each tagged to the syllabus, with NESA's
     answer key and marking criteria behind a reveal so you can attempt first and mark after.
     ${ticked ? `You have ticked <b>${ticked}</b> so far.` : 'Tick questions as you go to build a printable worksheet.'}</p>

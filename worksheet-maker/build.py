@@ -7,7 +7,7 @@ review.html and review-data.json (what the Question review page on the staff Too
     python3 worksheet-maker/build.py --report  # also print how many questions each section has, by group
 
 Where the questions come from (nothing is copied by hand, so a rebuild picks up every change):
-  * Past HSC questions 2011 to 2025, NESA marking criteria and answer keys: index.html (the Question Finder)
+  * Past HSC questions 2011 to 2026, NESA marking criteria and answer keys: index.html (the Question Finder)
   * The syllabus: data/syllabus.json (2009 HSC and 2025 Year 11) and worksheet-maker/syllabus25.json (2025 Year 12
     and the class crosswalk from the 2009 HSC course)
   * Cases, legislation, media, international instruments, documents and reports: evidence/ (the Evidence Finder)

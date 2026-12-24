@@ -1,4 +1,4 @@
-# Content-point tags for Section I and Section II Part A, 2011-2025.
+# Content-point tags for Section I and Section II Part A, 2011-2026.
 # One line per question:  <year>|<section>|<label>  <core ids> [> <supporting ids>]
 # Core is what the question turns on; supporting is what a full answer draws in.
 # Unlike the extended responses, these are tagged at dot-point level, because a
@@ -369,3 +369,29 @@
 2025|II-A|Q21  hr.1.2
 2025|II-A|Q22  hr.2.6 > hr.t.values
 2025|II-A|Q23  hr.t.effectiveness,hr.2.9 > hr.2.7
+
+# 2026: tagged from the paper and NESA's mapping grid (Human Rights: Q2, 6, 12, 15, 18).
+# Q16 was withdrawn by NESA ("All options accepted": information was omitted from the scenario).
+2026|I|Q1   crime.2.5
+2026|I|Q2   hr.1.1
+2026|I|Q3   crime.4.2 > crime.4.6
+2026|I|Q4   crime.1.5
+2026|I|Q5   crime.3.7
+2026|I|Q6   hr.1.2
+2026|I|Q7   crime.3.1 > crime.1.6
+2026|I|Q8   crime.1.5
+2026|I|Q9   crime.6.2 > crime.6.1
+2026|I|Q10  crime.3.5
+2026|I|Q11  crime.2.6 > crime.2.4
+2026|I|Q12  hr.2.5
+2026|I|Q13  crime.4.1
+2026|I|Q14  crime.6.2
+2026|I|Q15  hr.2.7 > hr.t.reform
+2026|I|Q16  crime.1.2 > crime.3.6,crime.1.4,crime.1.3
+2026|I|Q17  crime.4.4 > crime.4.3
+2026|I|Q18  hr.2.4
+2026|I|Q19  crime.4.5
+2026|I|Q20  crime.4.8
+2026|II-A|Q21  hr.2.2
+2026|II-A|Q22  hr.2.8 > hr.2.9
+2026|II-A|Q23  hr.t.effectiveness,hr.2.11 > hr.2.4,hr.3.1

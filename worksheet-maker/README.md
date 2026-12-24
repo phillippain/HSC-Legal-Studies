@@ -20,7 +20,7 @@ First built 28 November 2026.
 
 | Switch | What you tick | Where questions come from |
 |---|---|---|
-| **2009 HSC** | Dot points (`crime.2.5`), or themes and challenges (`crime.t.discretion`) | Past HSC 2011 to 2025, the HSC bank, the Evidence Finder, the Crime Glossary and the Crime practice multiple choice |
+| **2009 HSC** | Dot points (`crime.2.5`), or themes and challenges (`crime.t.discretion`) | Past HSC 2011 to 2026, the HSC bank, the Evidence Finder, the Crime Glossary and the Crime practice multiple choice |
 | **2025 Year 11** | Sections (`inv.3`, `dis.1`, `chg.5`, `exp.2`) | Only material tagged to Year 11: the Year 11 bank and the Evidence Finder's Year 11 records. Past HSC questions are an optional extra (step 3), through the crosswalk |
 | **2025 Year 12** | Sections (`cj.3`, `ir.4`, `fl.2`, `hl.5`) | `bank/y12-2025.txt` directly; everything else through the crosswalk from the 2009 course |
 
@@ -33,7 +33,7 @@ Things to know:
 
 - Young offenders (`crime.5`) maps to Year 11 *Experiences with the law*, not to Year 12.
 - International crime (`crime.6.1`) maps to nothing; `crime.6.2` maps to `ir.3` (international courts).
-- The 2028 HSC examination may not look like the 2011 to 2025 papers.
+- The 2028 HSC examination may not look like the 2011 to 2026 papers.
 
 ## The 17 question types
 
@@ -85,7 +85,7 @@ scenarios hypothetical.
 - Saved worksheets: `localStorage`, key `legal-worksheet-maker-v1:saved`.
 - **Add my Question Finder ticks** reads `hsc-ls-done` when the Question Finder was opened at its own address
   in the same browser. `?qf=crime2019Q7,family2016Q27(a)` adds those questions.
-- Three multiple-choice questions flagged `needsPaper` are left out (2024 Q7, 2025 Q12, Q16).
+- Five multiple-choice questions flagged `needsPaper` are left out (2024 Q7, 2025 Q12, Q16, 2026 Q2, Q16).
 - `?embed=1`, `?theme=light|dark` work as in Economics.
 - How this was ported: `template.html` began as a copy of `HSC-Economics/worksheet-maker/template.html`.
   The calculation and diagram types were taken out of the menus (their code is still in the file, unused).

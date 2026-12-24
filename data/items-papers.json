@@ -4658,7 +4658,7 @@
     ],
     [
      "D",
-     "Yes, as the judge can use discretion to order deportation as part of the sentence. 2018"
+     "Yes, as the judge can use discretion to order deportation as part of the sentence."
     ]
    ],
    "st": null,
@@ -5250,7 +5250,7 @@
     ],
     [
      "D",
-     "No. The separation of powers does not permit this. 2019"
+     "No. The separation of powers does not permit this."
     ]
    ],
    "st": null,
@@ -5834,7 +5834,7 @@
     ],
     [
      "D",
-     "Trying a president in the International Criminal Court is expensive. 2020"
+     "Trying a president in the International Criminal Court is expensive."
     ]
    ],
    "st": null,
@@ -6418,7 +6418,7 @@
     ],
     [
      "D",
-     "It places pressure on the Australian government to abide by the decision. 2021"
+     "It places pressure on the Australian government to abide by the decision."
     ]
    ],
    "st": null,
@@ -7010,7 +7010,7 @@
     ],
     [
      "D",
-     "Separation of powers 2022"
+     "Separation of powers"
     ]
    ],
    "st": null,
@@ -7602,7 +7602,7 @@
     ],
     [
      "D",
-     "The police can finalise the matter by issuing a caution. 2023"
+     "The police can finalise the matter by issuing a caution."
     ]
    ],
    "st": null,
@@ -8194,7 +8194,7 @@
     ],
     [
      "D",
-     "It is a right at the police station but not during court proceedings. 2024"
+     "It is a right at the police station but not during court proceedings."
     ]
    ],
    "st": null,
@@ -8778,7 +8778,7 @@
     ],
     [
      "D",
-     "The NSW Court of Criminal Appeal accepted the trial was procedurally unfair. 2025"
+     "The NSW Court of Criminal Appeal accepted the trial was procedurally unfair."
     ]
    ],
    "st": null,
@@ -8807,6 +8807,590 @@
    "l": "Q23",
    "m": 7,
    "t": "How do legal measures protect human rights? Support your answer with an example."
+  },
+  {
+   "y": 2026,
+   "s": "I",
+   "q": 1,
+   "l": "Q1",
+   "m": 1,
+   "t": "A person charged with an offence makes an application to be released while awaiting their trial. What are they applying for?",
+   "opts": [
+    [
+     "A",
+     "Appeal"
+    ],
+    [
+     "B",
+     "Bail"
+    ],
+    [
+     "C",
+     "Parole"
+    ],
+    [
+     "D",
+     "Remand"
+    ]
+   ],
+   "st": null,
+   "needsPaper": false
+  },
+  {
+   "y": 2026,
+   "s": "I",
+   "q": 2,
+   "l": "Q2",
+   "m": 1,
+   "t": "Which row of the table correctly identifies a type of individual right and an example of this right? Type Example",
+   "opts": [
+    [
+     "A",
+     "Cultural Right to work"
+    ],
+    [
+     "B",
+     "Political Right to work"
+    ],
+    [
+     "C",
+     "Cultural Right to vote"
+    ],
+    [
+     "D",
+     "Political Right to vote"
+    ]
+   ],
+   "st": null,
+   "needsPaper": true
+  },
+  {
+   "y": 2026,
+   "s": "I",
+   "q": 3,
+   "l": "Q3",
+   "m": 1,
+   "t": "A court has determined that the punishment for a crime committed is incapacitation. Which of the following reflects this decision?",
+   "opts": [
+    [
+     "A",
+     "Bond"
+    ],
+    [
+     "B",
+     "Penalty units"
+    ],
+    [
+     "C",
+     "Imprisonment"
+    ],
+    [
+     "D",
+     "Forfeiture of assets"
+    ]
+   ],
+   "st": null,
+   "needsPaper": false
+  },
+  {
+   "y": 2026,
+   "s": "I",
+   "q": 4,
+   "l": "Q4",
+   "m": 1,
+   "t": "Which of the following would be considered preliminary crimes?",
+   "opts": [
+    [
+     "A",
+     "Assault and murder"
+    ],
+    [
+     "B",
+     "Drug possession and speeding"
+    ],
+    [
+     "C",
+     "Attempted robbery and conspiracy"
+    ],
+    [
+     "D",
+     "Accessory before the fact and manslaughter"
+    ]
+   ],
+   "st": null,
+   "needsPaper": false
+  },
+  {
+   "y": 2026,
+   "s": "I",
+   "q": 5,
+   "l": "Q5",
+   "m": 1,
+   "t": "In a criminal trial, what type of evidence is allowed?",
+   "opts": [
+    [
+     "A",
+     "A juror presenting their own findings"
+    ],
+    [
+     "B",
+     "A witness providing an oral statement"
+    ],
+    [
+     "C",
+     "A politician commenting on the progress of the trial"
+    ],
+    [
+     "D",
+     "A judge presenting findings from their own investigation"
+    ]
+   ],
+   "st": null,
+   "needsPaper": false
+  },
+  {
+   "y": 2026,
+   "s": "I",
+   "q": 6,
+   "l": "Q6",
+   "m": 1,
+   "t": "Which of the following groups is most likely to seek the right to self-determination?",
+   "opts": [
+    [
+     "A",
+     "Asylum seekers"
+    ],
+    [
+     "B",
+     "Indigenous peoples"
+    ],
+    [
+     "C",
+     "Trade union members"
+    ],
+    [
+     "D",
+     "Independent statutory authorities"
+    ]
+   ],
+   "st": null,
+   "needsPaper": false
+  },
+  {
+   "y": 2026,
+   "s": "I",
+   "q": 7,
+   "l": "Q7",
+   "m": 1,
+   "t": "In which court is a summary offence first heard?",
+   "opts": [
+    [
+     "A",
+     "District"
+    ],
+    [
+     "B",
+     "High"
+    ],
+    [
+     "C",
+     "Local"
+    ],
+    [
+     "D",
+     "Supreme"
+    ]
+   ],
+   "st": null,
+   "needsPaper": false
+  },
+  {
+   "y": 2026,
+   "s": "I",
+   "q": 8,
+   "l": "Q8",
+   "m": 1,
+   "t": "Under which category of crime would treason be classified?",
+   "opts": [
+    [
+     "A",
+     "Economic offences"
+    ],
+    [
+     "B",
+     "Public order offences"
+    ],
+    [
+     "C",
+     "Offences against the person"
+    ],
+    [
+     "D",
+     "Offences against the sovereign"
+    ]
+   ],
+   "st": null,
+   "needsPaper": false
+  },
+  {
+   "y": 2026,
+   "s": "I",
+   "q": 9,
+   "l": "Q9",
+   "m": 1,
+   "t": "An Australian citizen has been arrested for joining a banned international organisation. Which of the following measures would Australia take against the accused?",
+   "opts": [
+    [
+     "A",
+     "Charge them under foreign laws."
+    ],
+    [
+     "B",
+     "Charge them under domestic laws."
+    ],
+    [
+     "C",
+     "Refer the matter to international police."
+    ],
+    [
+     "D",
+     "Refer the matter to the International Criminal Court."
+    ]
+   ],
+   "st": null,
+   "needsPaper": false
+  },
+  {
+   "y": 2026,
+   "s": "I",
+   "q": 10,
+   "l": "Q10",
+   "m": 1,
+   "t": "Which of the following is used to determine eligibility for access to legal aid?",
+   "opts": [
+    [
+     "A",
+     "Means, merit and jurisdiction tests"
+    ],
+    [
+     "B",
+     "Success, jurisdiction and legal tests"
+    ],
+    [
+     "C",
+     "Income, merit and commission tests"
+    ],
+    [
+     "D",
+     "Means, commission and success tests"
+    ]
+   ],
+   "st": null,
+   "needsPaper": false
+  },
+  {
+   "y": 2026,
+   "s": "I",
+   "q": 11,
+   "l": "Q11",
+   "m": 1,
+   "t": "An adult arrested by police for a summary offence provides their name and address. Which of the following statements is correct?",
+   "opts": [
+    [
+     "A",
+     "They are required to answer further questions."
+    ],
+    [
+     "B",
+     "Legal representation must be provided to them."
+    ],
+    [
+     "C",
+     "They will be released if they answer all questions."
+    ],
+    [
+     "D",
+     "There is no requirement to answer further questions."
+    ]
+   ],
+   "st": null,
+   "needsPaper": false
+  },
+  {
+   "y": 2026,
+   "s": "I",
+   "q": 12,
+   "l": "Q12",
+   "m": 1,
+   "t": "Non-government organisations play a role in promoting human rights by",
+   "opts": [
+    [
+     "A",
+     "enacting new laws as values shift."
+    ],
+    [
+     "B",
+     "enforcing compliance within countries."
+    ],
+    [
+     "C",
+     "working with courts to develop reforms."
+    ],
+    [
+     "D",
+     "advocating for policy change in the community."
+    ]
+   ],
+   "st": null,
+   "needsPaper": false
+  },
+  {
+   "y": 2026,
+   "s": "I",
+   "q": 13,
+   "l": "Q13",
+   "m": 1,
+   "t": "When sentencing, the Crimes Act 1900 (NSW) guides judges by",
+   "opts": [
+    [
+     "A",
+     "referencing similar cases."
+    ],
+    [
+     "B",
+     "providing maximum penalties."
+    ],
+    [
+     "C",
+     "outlining how verdicts are written."
+    ],
+    [
+     "D",
+     "listing security classification guidelines."
+    ]
+   ],
+   "st": null,
+   "needsPaper": false
+  },
+  {
+   "y": 2026,
+   "s": "I",
+   "q": 14,
+   "l": "Q14",
+   "m": 1,
+   "t": "Sam left Australia before the police could charge Sam with committing a serious offence. Which legal process could the police use to have Sam face court in Australia?",
+   "opts": [
+    [
+     "A",
+     "Extradition"
+    ],
+    [
+     "B",
+     "Deportation"
+    ],
+    [
+     "C",
+     "International arrest warrant"
+    ],
+    [
+     "D",
+     "Transnational criminal investigation"
+    ]
+   ],
+   "st": null,
+   "needsPaper": false
+  },
+  {
+   "y": 2026,
+   "s": "I",
+   "q": 15,
+   "l": "Q15",
+   "m": 1,
+   "t": "International legal measures created to protect human rights can influence domestic law reform by",
+   "opts": [
+    [
+     "A",
+     "forcing countries to enact legislation."
+    ],
+    [
+     "B",
+     "eliminating the need for national courts to interpret laws."
+    ],
+    [
+     "C",
+     "encouraging countries to align their laws with international standards."
+    ],
+    [
+     "D",
+     "enforcing penalties on individual citizens without government approval."
+    ]
+   ],
+   "st": null,
+   "needsPaper": false
+  },
+  {
+   "y": 2026,
+   "s": "I",
+   "q": 16,
+   "l": "Q16",
+   "m": 1,
+   "t": "A person was charged with dangerous driving causing serious injury. Which row of the table correctly identifies the standard of proof and elements of crime that the prosecution must prove? Standard of proof Elements of crime",
+   "opts": [
+    [
+     "A",
+     "Beyond reasonable doubt Actus reus, mens rea and causation"
+    ],
+    [
+     "B",
+     "Beyond reasonable doubt Strict liability, mens rea and causation"
+    ],
+    [
+     "C",
+     "On the balance of probabilities Actus reus, mens rea and causation"
+    ],
+    [
+     "D",
+     "On the balance of probabilities Strict liability, mens rea and causation"
+    ]
+   ],
+   "st": null,
+   "needsPaper": true
+  },
+  {
+   "y": 2026,
+   "s": "I",
+   "q": 17,
+   "l": "Q17",
+   "m": 1,
+   "t": "A victim impact statement is used in a court to",
+   "opts": [
+    [
+     "A",
+     "assist the prosecution when considering mitigating circumstances."
+    ],
+    [
+     "B",
+     "assist the judge when considering aggravating circumstances."
+    ],
+    [
+     "C",
+     "support evidence presented by the defence."
+    ],
+    [
+     "D",
+     "guide a jury when determining the verdict."
+    ]
+   ],
+   "st": null,
+   "needsPaper": false
+  },
+  {
+   "y": 2026,
+   "s": "I",
+   "q": 18,
+   "l": "Q18",
+   "m": 1,
+   "t": "Which of the following is true of an international tribunal responding to human rights breaches?",
+   "opts": [
+    [
+     "A",
+     "An investigation is carried out as part of their role."
+    ],
+    [
+     "B",
+     "Disputes between countries are resolved quickly."
+    ],
+    [
+     "C",
+     "It is established by the government of a country."
+    ],
+    [
+     "D",
+     "Humanitarian aid is provided."
+    ]
+   ],
+   "st": null,
+   "needsPaper": false
+  },
+  {
+   "y": 2026,
+   "s": "I",
+   "q": 19,
+   "l": "Q19",
+   "m": 1,
+   "t": "The Director of Public Prosecutions has decided to appeal the outcome of a criminal matter. Which of the following is correct?",
+   "opts": [
+    [
+     "A",
+     "Appeals are not allowed."
+    ],
+    [
+     "B",
+     "Only the verdict can be appealed."
+    ],
+    [
+     "C",
+     "Both the verdict and sentence can be appealed."
+    ],
+    [
+     "D",
+     "The security classification of the offender can be appealed."
+    ]
+   ],
+   "st": null,
+   "needsPaper": false
+  },
+  {
+   "y": 2026,
+   "s": "I",
+   "q": 20,
+   "l": "Q20",
+   "m": 1,
+   "t": "A prisoner convicted for violent offences is at the end of their sentence. The State believes they are likely to re-offend when released. What is the most likely course of action by the State?",
+   "opts": [
+    [
+     "A",
+     "Protective custody will be considered."
+    ],
+    [
+     "B",
+     "The prisoner will be held in preventative detention."
+    ],
+    [
+     "C",
+     "The prisoner is released and a request will be made for a retrial."
+    ],
+    [
+     "D",
+     "An application will be made to the Supreme Court for continued detention."
+    ]
+   ],
+   "st": null,
+   "needsPaper": false
+  },
+  {
+   "y": 2026,
+   "s": "II-A",
+   "q": 21,
+   "l": "Q21",
+   "m": 3,
+   "t": "Describe how the United Nations promotes human rights."
+  },
+  {
+   "y": 2026,
+   "s": "II-A",
+   "q": 22,
+   "l": "Q22",
+   "m": 5,
+   "t": "Explain how the division of powers outlined in the Australian Constitution protects human rights. Include examples in your answer."
+  },
+  {
+   "y": 2026,
+   "s": "II-A",
+   "q": 23,
+   "l": "Q23",
+   "m": 7,
+   "t": "Assess the effectiveness of courts in protecting human rights. In your answer, refer to ONE contemporary issue."
   }
  ],
  "key": {
@@ -9138,6 +9722,28 @@
    "17": "C",
    "18": "C",
    "19": "D",
+   "20": "D"
+  },
+  "2026": {
+   "1": "B",
+   "2": "D",
+   "3": "C",
+   "4": "C",
+   "5": "B",
+   "6": "B",
+   "7": "C",
+   "8": "D",
+   "9": "B",
+   "10": "A",
+   "11": "D",
+   "12": "D",
+   "13": "B",
+   "14": "A",
+   "15": "C",
+   "16": "All options accepted",
+   "17": "B",
+   "18": "A",
+   "19": "C",
    "20": "D"
   }
  }
