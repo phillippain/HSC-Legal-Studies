@@ -336,7 +336,7 @@ EXTRA_QUESTIONS = {
 }
 
 # Real student work, de-identified. Sources in the shared drive, 2. Shelter/Example:exemplars/
-#   student-lawreform: 'Shelter Example 1.pdf' (typed; mark 24 given by Phillip on 22 Dec 2026; teacher comment from the file)
+#   student-lawreform: 'Shelter Example 1.pdf' (typed; mark 22 from the handwritten original, confirmed by Phillip on 25 Dec 2026; teacher comment from the file)
 #   student-trial-2022: 'shelter 4.pdf' (handwritten scan, transcribed by Claude; 25 and the comment are on its criteria sheet)
 # Text is verbatim apart from PDF ligature repairs in the first. Not fact-checked.
 FULL.append({
@@ -346,7 +346,7 @@ FULL.append({
  "title": "Student response (law reform)",
  "source": "student",
  "band": 0,
- "mark": 24,
+ "mark": 22,
  "lv": [
   0,
   0,
@@ -394,7 +394,7 @@ FULL.append({
    "The conclusion says mostly ineffective, but the introduction said mostly effective. Decide on one judgement and keep it from start to finish."
   ]
  ],
- "verdict": "This response would have received 24 out of 25. The teacher's comment was “Sound introduction, which was too long reduce it, just answer questions. Great in use of legislation and explaining these. Need to go to the next step only available to a limited number of people. A solid response combining legislation and judgements.” The notes on the text were added for this tool.",
+ "verdict": "The teacher awarded this response 22 out of 25. The teacher's comment was “Sound introduction, which was too long reduce it, just answer questions. Great in use of legislation and explaining these. Need to go to the next step only available to a limited number of people. A solid response combining legislation and judgements.” The notes on the text were added for this tool.",
  "lift": "A shorter introduction that only answers the question, and a conclusion that matches it. The figures and the details of the reforms are the student's own and should be checked before you reuse them."
 })
 FULL.append({
