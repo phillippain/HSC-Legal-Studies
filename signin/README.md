@@ -22,13 +22,14 @@ To turn it off again, empty the two IDs. Work saved in browsers is not affected.
 
 ## What is saved, and where
 One JSON file for each tool, in the app's own folder in the student's OneDrive (`Apps/<app name>/`):
-`paragraph-lab.json`, `question-lab.json`, `be-the-marker.json`, `response-builder.json`.
+`paragraph-lab.json`, `question-lab.json`, `be-the-marker.json`, `response-builder.json`, `evidence-recall.json`.
 Each holds everything that tool keeps in the browser: activities done, self-marks, plans, **and the writing itself**
 (paragraphs, theses, reasons and any typed timed response). If a student chooses between two versions, the one they
 did not keep may be saved beside it as `<tool>-replaced.json`.
 
 The teacher cannot see any of it. A class view would need a separate, approved permission.
-Fonts come from Google Fonts, as they do on every page of the site. The four tools carry no analytics tag.
+Fonts come from Google Fonts, as they do on every page of the site. Since 25 December 2026 the tools also carry the
+site's Google Analytics tag. It is separate from the sign-in, and the tools do not pass student writing or account details to it.
 
 ## Shared computers
 - Work done under one account is never sent to another. It is set aside on the device for its owner.

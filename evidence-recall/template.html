@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evidence Recall</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f6f5f1; --surface: #ffffff; --surface2: #eef3f3; --ink: #1a1d2b; --ink2: #4b5165; --line: #d9dfe2;
+  --navy: #1b2559; --teal: #1B5E63; --teal-t: #E3EFEF; --gold: #ffd24a;
+  --ok: #17693a; --ok-t: #def3e5; --mid: #8a5a00; --mid-t: #fff1cf; --bad: #a3212b; --bad-t: #fde6e7;
+  --cD: #e43834; --cJ: #e07b00; --cC: #1d87e4; --cK: #8e3fb5;
+  --tD: #fdeceb; --tJ: #fff0db; --tC: #e6f1fc; --tK: #f3e8fa;
+  --v1: #1d87e4; --v2: #2e8b3a; --v3: #e07b00; --v4: #d81b60;
+  --shadow: 0 1px 2px rgba(27,37,89,.08), 0 6px 18px rgba(27,37,89,.07);
+  --display: "Poppins", "Segoe UI", system-ui, sans-serif; --body: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root {
+  --bg: #11151a; --surface: #1a2026; --surface2: #222b31; --ink: #eceff4; --ink2: #aab4bf; --line: #33404a;
+  --teal-t: #17343a; --ok-t: #143523; --mid-t: #3a2f10; --bad-t: #3d1a1d; --ok: #6fd596; --mid: #f0c060; --bad: #ff9aa2;
+  --tD: #3a1c1b; --tJ: #3a2a10; --tC: #16304a; --tK: #2e1c3a; --shadow: 0 1px 2px rgba(0,0,0,.4);
+} }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 var(--body); }
+h1, h2, h3 { font-family: var(--display); line-height: 1.2; margin: 0; }
+button, select, textarea, input { font: inherit; color: inherit; }
+svg.i { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; vertical-align: -0.2em; }
+.mast { background: linear-gradient(120deg, var(--navy), var(--teal)); color: #fff; position: relative; }
+.mast-in { max-width: 1120px; margin: 0 auto; padding: 26px 20px 0; }
+.mast small { display: inline-flex; gap: 8px; align-items: center; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; font-size: 12px; color: var(--gold); }
+.mast h1 { font-size: clamp(28px, 5vw, 40px); margin: 6px 0 4px; }
+.mast p { margin: 0; color: #dbe7ea; max-width: 720px; }
+.gl-link { display: none; }
+.tabs { display: flex; gap: 6px; margin-top: 20px; flex-wrap: wrap; }
+.tab { border: 0; background: rgba(255,255,255,.14); color: #fff; padding: 10px 16px; border-radius: 12px 12px 0 0; font-weight: 700; cursor: pointer; display: inline-flex; gap: 8px; align-items: center; }
+.tab[aria-selected="true"] { background: var(--bg); color: var(--ink); }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+main { max-width: 1120px; margin: 0 auto; padding: 22px 20px 60px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 18px; box-shadow: var(--shadow); margin-bottom: 16px; }
+.step { display: flex; gap: 10px; align-items: center; margin-bottom: 12px; }
+.step b { width: 30px; height: 30px; border-radius: 50%; background: var(--teal); color: #fff; display: grid; place-items: center; font-family: var(--display); flex: none; }
+.step h2 { font-size: 19px; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+select { padding: 10px 12px; border-radius: 10px; border: 1.5px solid var(--line); background: var(--surface); max-width: 100%; min-width: 0; }
+select.wide { flex: 1 1 320px; }
+.btn { border: 1.5px solid var(--line); background: var(--surface); padding: 9px 14px; border-radius: 10px; font-weight: 600; cursor: pointer; display: inline-flex; gap: 7px; align-items: center; }
+.btn:hover { border-color: var(--teal); }
+.btn.pri { background: var(--teal); border-color: var(--teal); color: #fff; }
+.btn[disabled] { opacity: .5; cursor: default; }
+.note { font-size: 13.5px; color: var(--ink2); }
+.qcard { background: var(--teal-t); border-left: 5px solid var(--teal); border-radius: 10px; padding: 12px 14px; }
+.qcard .meta { font-size: 13px; color: var(--ink2); margin-bottom: 4px; }
+.qcard .qt { font-family: var(--display); font-weight: 600; font-size: 18px; line-height: 1.9; }
+.qt .w { border: 0; background: none; padding: 2px 3px; border-radius: 6px; cursor: pointer; font: inherit; color: inherit; border-bottom: 2px dotted transparent; }
+.qt.pick .w:hover { background: var(--surface); border-bottom-color: var(--teal); }
+.qt .w.hit { background: var(--cD); color: #fff; } .qt .w.no { background: var(--bad-t); text-decoration: line-through; }
+.hl { padding: 2px 5px; border-radius: 6px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.hl.D { background: var(--tD); border-bottom: 3px solid var(--cD); } .hl.J { background: var(--tJ); border-bottom: 3px solid var(--cJ); }
+.hl.K { background: var(--tK); border-bottom: 3px solid var(--cK); } .hl.C { background: var(--tC); border-bottom: 3px solid var(--cC); }
+.key { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; margin-top: 10px; }
+.key i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+.opts { display: grid; gap: 8px; margin-top: 10px; }
+.opt { text-align: left; border: 1.5px solid var(--line); background: var(--surface); border-radius: 12px; padding: 10px 14px; cursor: pointer; display: flex; gap: 10px; align-items: flex-start; }
+.opt:hover { border-color: var(--teal); }
+.opt.sel { border-color: var(--teal); background: var(--teal-t); }
+.opt.right { border-color: var(--ok); background: var(--ok-t); } .opt.wrong { border-color: var(--bad); background: var(--bad-t); }
+.opt input { margin-top: 4px; accent-color: var(--teal); width: 17px; height: 17px; flex: none; }
+.fb { border-radius: 12px; padding: 11px 14px; margin-top: 12px; font-size: 14.5px; display: flex; gap: 10px; }
+.fb.ok { background: var(--ok-t); } .fb.ok svg { color: var(--ok); } .fb.no { background: var(--bad-t); } .fb.no svg { color: var(--bad); } .fb.mid { background: var(--mid-t); } .fb.mid svg { color: var(--mid); }
+.fb svg { margin-top: 3px; }
+.sub { margin-top: 18px; padding-top: 16px; border-top: 1px dashed var(--line); }
+.sub > h3 { font-size: 16px; margin-bottom: 4px; display: flex; gap: 8px; align-items: center; }
+.sub > h3 b { width: 24px; height: 24px; border-radius: 50%; background: var(--navy); color: #fff; display: grid; place-items: center; font-size: 13px; flex: none; }
+textarea, input[type=text] { width: 100%; padding: 11px 13px; border-radius: 11px; border: 1.5px solid var(--line); background: var(--surface); line-height: 1.55; }
+textarea { min-height: 78px; resize: vertical; }
+.pills { display: flex; gap: 8px; flex-wrap: wrap; }
+.pill { border: 1.5px solid var(--line); background: var(--surface); border-radius: 999px; padding: 7px 15px; font-weight: 600; cursor: pointer; text-align: left; }
+.pill[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+label.f { font-size: 14px; font-weight: 700; display: block; margin: 14px 0 5px; }
+.honest { display: flex; gap: 10px; background: var(--mid-t); border-radius: 12px; padding: 11px 14px; font-size: 14px; margin-top: 14px; }
+.honest svg { color: var(--mid); margin-top: 3px; }
+.model { border: 1.5px dashed var(--teal); border-radius: 12px; padding: 12px 14px; margin-top: 12px; font-size: 15px; }
+[hidden] { display: none !important; }
+/* the four moves */
+.flow { list-style: none; padding: 0; margin: 0 0 16px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.flow li { background: var(--surface); border: 1px solid var(--line); border-top: 5px solid var(--c); border-radius: 14px; padding: 11px 13px; position: relative; font-size: 13.5px; color: var(--ink2); }
+.flow li b { display: flex; gap: 7px; align-items: center; font-family: var(--display); font-size: 15.5px; color: var(--ink); } .flow li b svg { color: var(--c); }
+.flow li:not(:last-child)::after { content: ""; position: absolute; right: -15px; top: 50%; width: 9px; height: 9px; border-top: 3px solid var(--ink2); border-right: 3px solid var(--ink2); transform: translateY(-50%) rotate(45deg); }
+@media (max-width: 760px) { .flow { grid-template-columns: 1fr 1fr; gap: 10px; } .flow li::after { display: none; } }
+/* memory ladder */
+.mem { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; align-items: end; }
+.mem div { border-radius: 12px; padding: 9px 11px; color: #fff; background: var(--c); min-height: var(--h); display: flex; flex-direction: column; justify-content: flex-end; }
+.mem b { font: 800 25px/1 var(--display); } .mem span { font-weight: 700; font-size: 13px; }
+/* evidence kinds */
+.k { display: inline-flex; gap: 6px; align-items: center; color: #fff; background: var(--kc); border-radius: 999px; padding: 3px 11px 3px 4px; font-size: 12.5px; font-weight: 700; white-space: nowrap; }
+.k i { font: 800 12px/20px var(--display); width: 20px; height: 20px; border-radius: 50%; background: #fff; color: var(--kc); text-align: center; }
+.kL { --kc: #1b68ad; } .kC { --kc: #7a3aa0; } .kM { --kc: #ad4a08; } .kI { --kc: #27762c; } .kD { --kc: #a3195b; }
+.top3 { font-size: 13px; color: var(--ink2); }
+.clue { border-radius: 14px; background: var(--surface2); border-left: 7px solid var(--kc); padding: 14px 16px; margin-top: 12px; }
+.clue p { margin: 8px 0 0; font: 600 20px/1.4 var(--display); }
+.dots { display: flex; gap: 6px; margin-left: auto; } .dots i { width: 13px; height: 13px; border-radius: 50%; background: var(--line); } .dots i.now { outline: 3px solid var(--gold); background: var(--navy); } .dots i.g2 { background: #17693a; } .dots i.g1 { background: #e07b00; } .dots i.g0 { background: #d0303a; }
+.parts { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0; }
+.part { border-radius: 10px; padding: 7px 12px; font-size: 14px; font-weight: 600; display: inline-flex; gap: 7px; align-items: center; }
+.part.y { background: var(--ok-t); color: var(--ok); } .part.n { background: var(--bad-t); color: var(--bad); }
+.ans { border: 1.5px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-top: 12px; }
+.ans h3 { font-size: 15px; margin-bottom: 6px; } .ans .big { font: 700 18px/1.4 var(--display); }
+.ans .mine { font-size: 14px; color: var(--ink2); margin: 6px 0 0; }
+.rate { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
+.rate button { border: 2px solid var(--line); background: var(--surface); border-radius: 11px; padding: 10px 6px; font-weight: 700; cursor: pointer; }
+.rate button[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: #fff; }
+.study dl { margin: 12px 0 0; display: grid; grid-template-columns: 120px 1fr; gap: 9px 14px; } .study dt { font-weight: 700; color: var(--ink2); font-size: 14px; } .study dd { margin: 0; }
+@media (max-width: 560px) { .study dl { grid-template-columns: 1fr; gap: 2px; } .study dd { margin-bottom: 9px; } }
+.chk { border: 1.5px solid var(--line); border-left-width: 6px; border-radius: 12px; padding: 9px 14px; margin-top: 8px; background: var(--surface); display: flex; gap: 10px; font-size: 14.5px; }
+.chk b { flex: 1; } .chk.pass { border-left-color: var(--ok); } .chk.miss { border-left-color: var(--bad); } .chk.pass em { color: var(--ok); } .chk.miss em { color: var(--bad); } .chk em { font-style: normal; font-weight: 700; }
+.list { list-style: none; margin: 8px 0 0; padding: 0; } .list > li { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.list .nm { flex: 1 1 260px; font-weight: 600; min-width: 0; overflow-wrap: anywhere; } .list .nm small { display: block; font-weight: 400; color: var(--ink2); font-size: 13.5px; }
+.clock { font: 800 34px/1 var(--display); font-variant-numeric: tabular-nums; color: var(--teal); margin-left: auto; } .clock.low { color: var(--bad); }
+@media (prefers-color-scheme: dark) { .clock { color: #7fd0d6; } }
+.bars { display: grid; gap: 7px; margin-top: 10px; } .bar { display: grid; grid-template-columns: 170px 1fr 52px; gap: 10px; align-items: center; font-size: 14px; } .bar .tr { background: var(--surface2); border-radius: 999px; height: 13px; overflow: hidden; } .bar .tr i { display: block; height: 100%; background: var(--kc); border-radius: 999px; }
+@media (max-width: 560px) { .bar { grid-template-columns: 1fr 44px; } .bar .tr { grid-column: 1 / -1; } }
+.cite { text-align: center; padding: 24px 16px; border: 3px double var(--line); border-radius: 14px; background: var(--surface2); font: 700 clamp(18px, 3.4vw, 25px)/1.4 var(--display); }
+.tgroup { border: 1px solid var(--line); border-radius: 14px; margin-top: 10px; background: var(--surface); } .tgroup > summary { cursor: pointer; padding: 13px 16px; font: 700 16px var(--display); } .tgroup > summary span { font: 400 13.5px var(--body); color: var(--ink2); } .tgroup > div { padding: 0 16px 12px; }
+.ev { border-bottom: 1px solid var(--line); padding: 10px 0; } .ev:last-child { border: 0; } .ev .hd { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; } .ev label { display: flex; gap: 10px; align-items: center; flex: 1 1 280px; font-weight: 600; cursor: pointer; min-width: 0; overflow-wrap: anywhere; } .ev input { width: 19px; height: 19px; accent-color: var(--teal); flex: none; }
+.lvl { font-size: 12px; font-weight: 700; border-radius: 999px; padding: 2px 10px; color: #fff; background: var(--c); }
+.ev details { font-size: 14.5px; margin: 5px 0 0 29px; } .ev summary { cursor: pointer; color: var(--ink2); font-weight: 600; } .ev details p { margin: 6px 0; }
+a.src { color: inherit; font-weight: 600; }
+#print { display: none; }
+@media print {
+  body { background: #fff; color: #000; font-size: 10.5pt; } .mast, main, .smw { display: none !important; } #print { display: block; }
+  #print header { border-bottom: 3px solid #1B5E63; padding-bottom: 5px; margin-bottom: 9px; display: flex; justify-content: space-between; align-items: end; } #print h1 { font-size: 16pt; } #print .sm2 { font-size: 9.5pt; color: #333; }
+  #print .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; } #print .bx { border: 1.3px solid #1B5E63; border-radius: 8px; padding: 7px 9px; break-inside: avoid; } #print .bx b { font-size: 10.5pt; }
+  #print .ln { border-bottom: 1px solid #888; height: 8mm; } #print .lb { font-size: 8.5pt; color: #333; margin-top: 4px; } #print .pb { break-before: page; } #print p { margin: 3px 0; }
+  @page { size: A4; margin: 12mm; }
+}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-11YGV11ZES"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-11YGV11ZES");</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-house" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v13c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v13"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V4h10v5M7 17H5a1 1 0 01-1-1v-5a2 2 0 012-2h12a2 2 0 012 2v5a1 1 0 01-1 1h-2M7 14h10v6H7z"/></symbol>
+  <symbol id="i-brain" viewBox="0 0 24 24"><path d="M12 5.5A3 3 0 006.500 6 3.200 3.200 0 004.500 11.500 3.300 3.300 0 006 17a3 3 0 006 1.500zM12 5.500A3 3 0 0117.500 6a3.200 3.200 0 012 5.500A3.300 3.300 0 0118 17a3 3 0 01-6 1.500M8.500 11H12M15.500 13H12"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></symbol>
+  <symbol id="i-page" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM15 3v4h4"/></symbol>
+  <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.500 6.500a4 4 0 015-3l-2.500 2.500 1 2 2 1L22.500 6.500a4 4 0 01-5.500 4.500L9 19a2.100 2.100 0 01-3-3l8-8z" transform="translate(-1.500 1)"/></symbol>
+  <symbol id="i-set" viewBox="0 0 24 24"><path d="M4 7l8-4 8 4-8 4zM4 12l8 4 8-4M4 16.500l8 4 8-4"/></symbol>
+</svg>
+<header class="mast"><div class="mast-in">
+<!-- SITEMENU:START built by build/build_sitemenu.py; edit the list of sites there, not here -->
+<style>
+.smw{display:inline-flex;gap:8px;align-items:center;font-size:13px;line-height:1.3}
+.sm{position:relative;display:inline-block;text-align:left}
+.smw svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.sm-btn{list-style:none;cursor:pointer;display:inline-flex;gap:7px;align-items:center;background:#ffd24a;color:#1a1d2b;border-radius:999px;padding:6px 13px;font-weight:700;white-space:nowrap;text-decoration:none;user-select:none;-webkit-user-select:none}
+.sm-btn::-webkit-details-marker{display:none}
+.sm-btn:hover{background:#ffe07a}
+.sm-btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.sm[open]>summary .sm-caret{transform:rotate(180deg)}
+.sm-list{position:fixed;top:0;left:0;z-index:1000;width:min(340px,calc(100vw - 16px));max-height:calc(100vh - 90px);overflow:auto;background:#fff;color:#1a1d2b;border:1px solid #dcdfea;border-radius:14px;box-shadow:0 12px 34px rgba(10,14,40,.3);padding:8px;display:flex;flex-direction:column;gap:1px;font-weight:400}
+.sm:not([open]) .sm-list{display:none}
+.sm-g>summary{list-style:none;cursor:pointer;display:flex;gap:8px;align-items:center;padding:9px 10px;border-radius:9px;font-size:14px;font-weight:800;user-select:none;-webkit-user-select:none}
+.sm-g>summary::-webkit-details-marker{display:none}
+.sm-g>summary:hover,.sm-g>summary:focus-visible{background:#eceeff;outline:none}
+.sm-g>summary i{font-style:normal;font-size:11px;font-weight:700;color:#5a6072;background:#eef0f6;border-radius:999px;padding:1px 7px}
+.sm-g>summary .sm-gc{margin-left:auto;font-size:16px;color:#5a6072}
+.sm-g[open]>summary .sm-gc{transform:rotate(180deg)}
+.sm-g[open]{padding-bottom:4px}
+.sm-g.sm-here>summary b{color:#7d5f00}
+.sm-a{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:center;padding:7px 10px;border-radius:9px;color:inherit;text-decoration:none}
+.sm-a svg{font-size:18px;color:#3730a3}
+.sm-a b{display:block;font-size:14px;font-weight:700;color:inherit}
+.sm-a em{display:block;font-style:normal;font-size:12px;color:#5a6072}
+a.sm-a:hover,a.sm-a:focus-visible{background:#eceeff;outline:none}
+.sm-cur{background:#fff3c9}
+.sm-cur em{color:#7d5f00;font-weight:700}
+.sm-ext{border-top:1px solid #dcdfea;margin-top:6px;padding-top:10px;border-radius:0 0 9px 9px}
+:root[data-theme="dark"] .sm-list{background:#1a1d2c;color:#eceefa;border-color:#313654}
+:root[data-theme="dark"] .sm-a em,:root[data-theme="dark"] .sm-g>summary i,:root[data-theme="dark"] .sm-g>summary .sm-gc{color:#aab0c8}
+:root[data-theme="dark"] .sm-g>summary i,:root[data-theme="dark"] .sm-g>summary:hover,:root[data-theme="dark"] .sm-g>summary:focus-visible{background:#24264a}
+:root[data-theme="dark"] .sm-g.sm-here>summary b{color:#e6bd45}
+:root[data-theme="dark"] .sm-a svg{color:#9b9cf7}
+:root[data-theme="dark"] a.sm-a:hover,:root[data-theme="dark"] a.sm-a:focus-visible{background:#24264a}
+:root[data-theme="dark"] .sm-cur{background:#3a3010}
+:root[data-theme="dark"] .sm-cur em{color:#e6bd45}
+:root[data-theme="dark"] .sm-ext{border-color:#313654}
+@media (prefers-color-scheme:dark){
+:root:not([data-theme="light"]) .sm-list{background:#1a1d2c;color:#eceefa;border-color:#313654}
+:root:not([data-theme="light"]) .sm-a em,:root:not([data-theme="light"]) .sm-g>summary i,:root:not([data-theme="light"]) .sm-g>summary .sm-gc{color:#aab0c8}
+:root:not([data-theme="light"]) .sm-g>summary i,:root:not([data-theme="light"]) .sm-g>summary:hover,:root:not([data-theme="light"]) .sm-g>summary:focus-visible{background:#24264a}
+:root:not([data-theme="light"]) .sm-g.sm-here>summary b{color:#e6bd45}
+:root:not([data-theme="light"]) .sm-a svg{color:#9b9cf7}
+:root:not([data-theme="light"]) a.sm-a:hover,:root:not([data-theme="light"]) a.sm-a:focus-visible{background:#24264a}
+:root:not([data-theme="light"]) .sm-cur{background:#3a3010}
+:root:not([data-theme="light"]) .sm-cur em{color:#e6bd45}
+:root:not([data-theme="light"]) .sm-ext{border-color:#313654}
+}
+.smw--corner{position:absolute;top:14px;right:20px}
+.smw--row{margin-left:auto}
+.smw--hub{margin-bottom:14px}
+@media (max-width:900px){.smw--corner{position:static;margin-bottom:10px}}
+@media print{.smw{display:none !important}}
+</style>
+<span class="smw smw--corner"><a class="sm-btn sm-home" href="https://sites.google.com/education.nsw.gov.au/hsc-legal-studies-at-sscbwb/home" aria-label="Home: back to the main HSC Legal Studies website"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg>Home</a>
+<details class="sm" id="sitemenu"><summary class="sm-btn" aria-label="Other tools: open the list of HSC Legal Studies sites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>Other tools<svg class="sm-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="sm-list">
+  <details class="sm-g" name="sm-g"><summary><b>Finders</b><i>2</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <a class="sm-a" href="../index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M9.5 12h6M9.5 16h6"/></svg><span><b>Question Finder</b><em>Every HSC question, 2011 to 2026</em></span></a>
+    <a class="sm-a" href="../evidence.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg><span><b>Evidence Finder</b><em>Legislation, cases, media and reports</em></span></a>
+  </details>
+  <details class="sm-g" name="sm-g"><summary><b>Crime tools</b><i>4</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <a class="sm-a" href="../court-process/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M7.5 20h9M5 7h14M5 7l-3 7a3 3 0 006 0zM19 7l-3 7a3 3 0 006 0z"/></svg><span><b>Court Process Explorer</b><em>From arrest to appeal, with real cases</em></span></a>
+    <a class="sm-a" href="../sentencing/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.5 4.5l6 6M9.5 7.5l6 6M11 9l-7.5 7.5 2 2L13 11M13 20.5h8"/></svg><span><b>Sentencing Simulator</b><em>You be the judge in six real cases</em></span></a>
+    <a class="sm-a" href="../essay-builder/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></svg><span><b>Extended Response Builder</b><em>Plan a 15-mark Crime response</em></span></a>
+    <a class="sm-a" href="../young-offenders/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6.5" r="3"/><path d="M12 9.5v6M8 12h8M12 15.5l-3 5M12 15.5l3 5"/></svg><span><b>Young Offenders Pathway</b><em>How the law deals with young people</em></span></a>
+  </details>
+  <details class="sm-g sm-here" name="sm-g" open><summary><b>Writing tools</b><i>5</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <a class="sm-a" href="../paragraph-lab/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 006 21h12a1.7 1.7 0 001.5-2.5L14 9V3M7.5 15h9"/></svg><span><b>Paragraph Lab</b><em>Check and upgrade a TEEACL paragraph</em></span></a>
+    <a class="sm-a" href="../question-lab/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8"/></svg><span><b>Question Lab</b><em>Unpack a question and write a thesis</em></span></a>
+    <a class="sm-a" href="../be-the-marker/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg><span><b>Be the Marker</b><em>Mark a response with the real criteria</em></span></a>
+    <a class="sm-a" href="../response-builder/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg><span><b>Response Builder</b><em>Plan and time a 25-mark response</em></span></a>
+    <span class="sm-a sm-cur" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5A3 3 0 006.5 6a3.2 3.2 0 00-2 5.5A3.3 3.3 0 006 17a3 3 0 006 1.500zM12 5.500A3 3 0 0117.500 6a3.200 3.200 0 012 5.500A3.300 3.300 0 0118 17a3 3 0 01-6 1.500M8.500 11H12M15.500 13H12"/></svg><span><b>Evidence Recall</b><em>You are here</em></span></span>
+  </details>
+  <details class="sm-g" name="sm-g"><summary><b>Games</b><i>3</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <a class="sm-a" href="../games/court-in-session/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 20v-7h12v7M9 13V9h6v4"/><circle cx="12" cy="5.5" r="2"/></svg><span><b>Court in session</b><em>Crime: sit on the bench in five cases</em></span></a>
+    <a class="sm-a" href="../games/family-matters/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9.5" r="2.2"/><path d="M2.5 20c0-4 2-6.5 5.5-6.5s5.5 2.5 5.5 6.5M14.5 14.5c4-.8 6.5 1.5 6.5 5.5"/></svg><span><b>Family matters</b><em>Family: decide seven family law cases</em></span></a>
+    <a class="sm-a" href="../games/a-place-to-call-home/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg><span><b>A place to call home</b><em>Shelter: seven cases on a place to live</em></span></a>
+  </details>
+  <details class="sm-g" name="sm-g"><summary><b>Reference</b><i>2</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <a class="sm-a" href="../glossary/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v13c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v13"/></svg><span><b>Crime Glossary</b><em>Key terms, flashcards and a quiz</em></span></a>
+    <a class="sm-a" href="../mind-map/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 000-6H9a3 3 0 010-6h6.5"/></svg><span><b>Topic Map</b><em>See how the course fits together</em></span></a>
+  </details>
+  <a class="sm-a sm-ext" href="https://sites.google.com/education.nsw.gov.au/hsc-legal-studies-at-sscbwb/home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg><span><b>HSC Legal Studies website</b><em>Back to the main class site</em></span></a>
+</div></details></span>
+<script>(function(){var d=document.getElementById('sitemenu');if(!d)return;var s=d.querySelector('summary'),l=d.querySelector('.sm-list');function place(){var b=s.getBoundingClientRect(),w=l.offsetWidth,x=Math.min(Math.max(8,b.right-w),window.innerWidth-w-8),y=b.bottom+8,H=window.innerHeight,up=H-y<300&&b.top>H-y;l.style.left=x+'px';l.style.top=up?'auto':y+'px';l.style.bottom=up?(H-b.top+8)+'px':'auto';l.style.maxHeight=Math.max(160,(up?b.top-8:H-y)-12)+'px'}function shut(){if(d.open)d.open=false}d.addEventListener('toggle',function(){if(d.open)place()});var gs=l.querySelectorAll('details');gs.forEach(function(g){g.addEventListener('toggle',function(){if(g.open)gs.forEach(function(o){if(o!==g)o.open=false})})});document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))shut()});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){shut();s.focus()}});window.addEventListener('scroll',shut,{passive:true});window.addEventListener('resize',shut)})();</script>
+<!-- SITEMENU:END -->
+  <small><svg class="i"><use href="#i-house"/></svg>HSC Legal Studies &middot; Shelter</small>
+  <h1>Evidence Recall</h1>
+  <p>In the exam there is no Evidence Finder. Learn a core set by heart, cite it correctly, and turn it into a judgement.</p>
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" data-tab="five" aria-selected="true"><svg class="i"><use href="#i-brain"/></svg>Today's five</button>
+    <button class="tab" role="tab" data-tab="blank" aria-selected="false"><svg class="i"><use href="#i-page"/></svg>Blank page</button>
+    <button class="tab" role="tab" data-tab="fix" aria-selected="false"><svg class="i"><use href="#i-tool"/></svg>Fix the citation</button>
+    <button class="tab" role="tab" data-tab="set" aria-selected="false"><svg class="i"><use href="#i-set"/></svg>My evidence set</button>
+  </div>
+</div></header>
+<main>
+<section id="tab-five"></section>
+<section id="tab-blank" hidden></section>
+<section id="tab-fix" hidden></section>
+<section id="tab-set" hidden></section>
+</main>
+<div id="print"></div>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const DATA = JSON.parse(document.getElementById("data").textContent), KEY = "recall-v1";
+const CARDS = DATA.cards, BY = Object.fromEntries(CARDS.map(c => [c.id, c])), TOPIC = Object.fromEntries(DATA.topics.map(t => [t[0], t]));
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const ico = n => `<svg class="i" aria-hidden="true"><use href="#i-${n}"/></svg>`;
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const CORE = CARDS.filter(c => c.core).map(c => c.id);
+let S = { set: CORE.slice(), box: {}, use: {}, fix: {}, fi: 0, best: {}, rounds: 0, bt: "all", bm: 3 };
+try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
+S.set = S.set.filter(id => BY[id]);
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const today = () => { const d = new Date(); return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); };
+
+/* ---------- memory levels: streak 0 = learning, 1 = nearly, 2 or more = secure ---------- */
+const LEVELS = [["Not started", "#5b6478", 58], ["Learning", "#c2352f", 74], ["Nearly there", "#b45f00", 92], ["Secure", "#17693a", 112]];
+const GAPS = [1, 3, 7, 16, 30];
+const level = id => { const b = S.box[id]; return !b ? 0 : b.s === 0 ? 1 : b.s === 1 ? 2 : 3; };
+const isDue = id => S.box[id] && S.box[id].d <= today();
+function record(id, g) { // g: 2 all, 1 some, 0 none. A streak only grows when the card was due, so repeats on one day do not count.
+  const b = S.box[id], fresh = !b || isDue(id); let s = b ? b.s : 0;
+  if (g === 2) { if (fresh) s++; } else if (g === 1) s = Math.min(s, 1); else s = 0;
+  S.box[id] = { s, d: g === 2 ? (fresh ? today() + GAPS[Math.min(s, GAPS.length - 1)] : b.d) : today() + 1, g }; save();
+}
+const whenDue = id => { const n = S.box[id].d - today(); return n <= 0 ? "today" : n === 1 ? "tomorrow" : "in " + n + " days"; };
+const memHtml = ids => { const n = [0, 0, 0, 0]; ids.forEach(i => n[level(i)]++); return `<div class="mem">${LEVELS.map((l, i) => `<div style="--c:${l[1]};--h:${l[2]}px"><b>${n[i]}</b><span>${l[0]}</span></div>`).join("")}</div>`; };
+const kind = c => `<span class="k k${c.k}"><i>${c.k}</i>${esc(DATA.kinds[c.k])}</span>`;
+
+/* ---------- checking what was typed ---------- */
+const norm = t => " " + String(t).toLowerCase().replace(/[\u2018\u2019']/g, "").replace(/[^a-z0-9]+/g, " ").trim() + " ";
+function lev(a, b) { const m = a.length, n = b.length; if (Math.abs(m - n) > 2) return 9; let p = Array.from({ length: n + 1 }, (x, i) => i); for (let i = 1; i <= m; i++) { const q = [i]; for (let j = 1; j <= n; j++) q[j] = Math.min(p[j] + 1, q[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = q; } return p[n]; }
+function hasWord(words, w, strict) { if (words.includes(w)) return 1; if (strict || w.length < 6) return 0; const tol = w.length > 9 ? 2 : 1; const near = words.find(x => x.length > 4 && x[0] === w[0] && lev(x, w) <= tol); return near ? 2 : 0; }
+function nameHit(c, text, strict) { // 0 no, 1 yes, 2 yes but check the spelling
+  const w = norm(text).trim().split(" "); if ((c.no || []).some(x => w.includes(x))) return 0;
+  if ((c.alts || []).some(a => a.every(x => w.includes(x)))) return 1;
+  const r = c.need.map(g => { const h = g.map(x => hasWord(w, x, strict)); return h.includes(1) ? 1 : h.includes(2) ? 2 : 0; });
+  return r.includes(0) ? 0 : Math.max(...r);
+}
+const yearsIn = t => (String(t).match(/\b(?:1[89]|20)\d\d\b/g) || []);
+const JUR = { NSW: /\bnsw\b|new south wales/i, Cth: /\bcth\b|commonwealth|\bfederal\b/i };
+function checkCite(c, text, strict) {
+  const n = nameHit(c, text, strict), ys = yearsIn(text), y = ys.some(v => c.yr.includes(v));
+  const parts = [{ l: "Name", ok: !!n, m: n === 2 ? "Right name, but check the spelling" : "" }, { l: "Year", ok: y, m: y ? "" : ys.length ? "You wrote " + ys[0] : "No year given" }];
+  if (c.jur) { const own = JUR[c.jur].test(text), other = JUR[c.jur === "NSW" ? "Cth" : "NSW"].test(text) && !own; parts.push({ l: "Jurisdiction", ok: own, m: own ? "" : other ? "Wrong level of government" : "Add (" + c.jur + ") or (" + (c.jur === "NSW" ? "Cth" : "NSW") + ")" }); }
+  return { parts, name: n, g: !n ? 0 : parts.every(p => p.ok) ? 2 : 1 };
+}
+const factHits = (c, t) => c.keys.filter(k => new RegExp(k, "i").test(t)).length;
+const partHtml = r => `<div class="parts">${r.parts.map(p => `<span class="part ${p.ok ? "y" : "n"}">${ico(p.ok ? "check" : "x")}${p.l}${p.m ? ": " + esc(p.m) : ""}</span>`).join("")}</div>`;
+const mask = c => c.name.replace(/\([^)]*\)$/, m => /\d/.test(m) ? "(____)" : "(___)").replace(/\d+/g, "__").replace(/[A-Za-z][A-Za-z\u2019']*/g, w => /^(and|of|on|the|v)$/.test(w) ? w : w[0] + "_".repeat(Math.min(w.length - 1, 6)));
+const link = c => `<a class="src" href="../evidence.html#ev-${c.id}" target="_blank" rel="noopener">Open in the Evidence Finder</a>`;
+
+/* ---------- today's five ---------- */
+let R = null;
+function start(ids) {
+  let early = false;
+  if (!ids) {
+    const due = shuffle(S.set.filter(isDue)), fresh = shuffle(S.set.filter(i => !S.box[i]));
+    ids = due.slice(0, 5); ids = ids.concat(fresh.slice(0, 5 - ids.length));
+    if (!ids.length) { early = true; ids = shuffle(S.set).slice(0, 5); }
+  }
+  const study = ids.filter(i => !S.box[i]);
+  R = { ids: shuffle(ids), study, si: 0, phase: study.length ? "study" : "ask", i: 0, a: "", f: "", hint: false, g: {}, res: null, fr: null, early, u: null, ut: "", uc: false };
+  renderFive(true);
+}
+const dots = () => `<div class="dots" role="img" aria-label="Question ${R.i + 1} of ${R.ids.length}">${R.ids.map((id, i) => `<i class="${R.g[id] !== undefined ? "g" + R.g[id] : ""} ${i === R.i && R.phase !== "use" ? "now" : ""}"></i>`).join("")}</div>`;
+function renderFive(focus) {
+  const box = $("#tab-five"); let h = "";
+  if (!R) {
+    const due = S.set.filter(isDue).length, fresh = S.set.filter(i => !S.box[i]).length, none = S.set.length && !due && !fresh;
+    h = `<ol class="flow"><li style="--c:#1b68ad"><b>${ico("book")}Learn</b>Read any new evidence once.</li><li style="--c:#7a3aa0"><b>${ico("brain")}Recall</b>Name it, cite it and give the key fact from memory.</li><li style="--c:#b45f00"><b>${ico("check")}Check</b>Compare it with the real thing. Be honest.</li><li style="--c:#17693a"><b>${ico("pen")}Use</b>Write one sentence that judges the law.</li></ol>
+    <div class="card"><div class="step"><b>1</b><h2>Five pieces of evidence, about five minutes</h2></div>
+    ${S.set.length ? `<p style="margin-top:0">${none ? "Nothing in your set is due today. You can still practise early, but it will not move evidence up a level." : `<b>${due}</b> due for review and <b>${fresh}</b> not started, out of ${S.set.length} in your set.`}</p>${memHtml(S.set)}
+    <div class="row" style="margin-top:16px"><button class="btn pri" id="go">${ico("arrow")}${none ? "Practise early" : "Start"}</button></div>` : `<p>Your set is empty. Choose some evidence in <b>My evidence set</b> first.</p>`}
+    <p class="note" style="margin-bottom:0">Evidence you know comes back after 3 days, then 7, 16 and 30. Evidence you miss comes back tomorrow. Spacing it out like this helps it last until the exam.</p></div>`;
+  } else if (R.phase === "study") {
+    const c = BY[R.study[R.si]];
+    h = `<div class="card study"><div class="row"><span class="top3">New evidence ${R.si + 1} of ${R.study.length}</span></div>
+    <div class="clue k${c.k}" style="background:var(--surface2)">${kind(c)} <span class="top3">${esc(TOPIC[c.t][1])}</span><p tabindex="-1" id="foc">${esc(c.name)}</p></div>
+    <dl><dt>What it is</dt><dd>${esc(c.clue)}</dd><dt>Key fact</dt><dd>${esc(c.a)}</dd><dt>As a judgement</dt><dd>${esc(c.use)}</dd>${c.note ? `<dt>Careful</dt><dd>${esc(c.note)}</dd>` : ""}</dl>
+    <div class="row" style="margin-top:16px"><button class="btn pri" id="stNext">${ico("arrow")}${R.si + 1 < R.study.length ? "Next" : "Cover it and test me"}</button><button class="btn" id="stSkip">Skip and test me now</button></div>
+    <p class="note" style="margin-bottom:0">Say the full citation out loud once before you move on.</p></div>`;
+  } else if (R.phase === "ask") {
+    const c = BY[R.ids[R.i]];
+    h = `<div class="card"><div class="row"><span class="top3">Question ${R.i + 1} of ${R.ids.length}${R.early ? " \u00b7 early practice" : ""}</span>${dots()}</div>
+    <div class="clue k${c.k}" style="background:var(--surface2)">${kind(c)} <span class="top3">${esc(TOPIC[c.t][1])}</span><p>${esc(c.clue)}</p></div>
+    <label class="f" for="an">1. Name it and cite it</label><input type="text" id="an" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(R.a)}" placeholder="${c.jur ? "Name, year and jurisdiction" : c.k === "C" ? "Parties and year" : "Who published it, and the year"}">
+    ${R.hint ? `<p class="note" style="margin:6px 0 0">Hint: <b style="letter-spacing:.5px">${esc(mask(c))}</b></p>` : ""}
+    <label class="f" for="af">2. ${esc(c.q)}</label><textarea id="af">${esc(R.f)}</textarea>
+    <div class="row" style="margin-top:12px"><button class="btn pri" id="chk">${ico("check")}Check</button>${R.hint ? "" : `<button class="btn" id="hint">Give me a hint</button>`}<button class="btn" id="idk">I don't know this one</button></div></div>`;
+  } else if (R.phase === "checked") {
+    const c = BY[R.ids[R.i]], k = factHits(c, R.f);
+    h = `<div class="card"><div class="row"><span class="top3">Question ${R.i + 1} of ${R.ids.length}</span>${dots()}</div>
+    <div class="ans"><h3>1. The citation</h3><div class="big" id="foc" tabindex="-1">${esc(c.name)}</div>${partHtml(R.res)}<p class="mine">You wrote: ${R.a.trim() ? esc(R.a) : "nothing"}${R.hint && R.res.g ? " (with a hint)" : ""}</p>
+    ${R.res.g < 2 && !R.hint && R.a.trim() ? `<button class="btn" id="over" style="margin-top:8px">Count my answer as right</button> <span class="note">Only if it says the same thing in another way.</span>` : ""}</div>
+    <div class="ans"><h3>2. ${esc(c.q)}</h3><div class="big">${esc(c.a)}</div><p class="mine">You wrote: ${R.f.trim() ? esc(R.f) : "nothing"}</p>
+    <p class="note" style="margin:10px 0 0">The page found ${k} of ${c.keys.length} key ${c.keys.length === 1 ? "part" : "parts"}. It only looks for words and numbers, so you decide. Did you have it?</p>
+    <div class="rate" role="group" aria-label="Did you have the key fact?">${[["Yes", 2], ["Partly", 1], ["No", 0]].map(x => `<button data-rate="${x[1]}" aria-pressed="${R.fr === x[1]}">${x[0]}</button>`).join("")}</div></div>
+    ${c.note ? `<div class="honest">${ico("info")}<span>${esc(c.note)}</span></div>` : ""}
+    <div class="row" style="margin-top:14px"><button class="btn pri" id="next">${ico("arrow")}${R.i + 1 < R.ids.length ? "Next" : "Now use one"}</button>${link(c)}</div></div>`;
+  } else if (R.phase === "use") {
+    const c = R.u && BY[R.u];
+    h = `<div class="card"><div class="step"><b>${ico("pen")}</b><h2 id="foc" tabindex="-1">Now use one: write a sentence that judges the law</h2></div>
+    <p style="margin-top:0">Choose one, then write one sentence that names the evidence and says <b>how well</b> the law works and <b>why</b>.</p>
+    <div class="pills">${R.ids.map(id => `<button class="pill" data-u="${id}" aria-pressed="${id === R.u}">${esc(BY[id].name)}</button>`).join("")}</div>
+    ${c ? `<label class="f" for="ut">Your sentence, using the criterion <em>${esc(c.crit.toLowerCase())}</em> or one of your own</label><textarea id="ut">${esc(R.ut)}</textarea>
+    <div class="row" style="margin-top:10px"><button class="btn pri" id="uchk">${ico("check")}Check my sentence</button><button class="btn" id="uend">Finish the round</button></div><div id="ures" aria-live="polite">${R.uc ? useHtml(c, R.ut) : ""}</div>` : `<div class="row" style="margin-top:14px"><button class="btn" id="uend">Skip and finish</button></div>`}</div>`;
+  } else {
+    const miss = R.ids.filter(i => R.g[i] < 2);
+    h = `<div class="card"><div class="step"><b>${ico("check")}</b><h2 id="foc" tabindex="-1">Round finished: ${R.ids.length - miss.length} of ${R.ids.length} fully remembered</h2></div>
+    <ul class="list">${R.ids.map(id => { const c = BY[id], l = level(id); return `<li>${kind(c)}<span class="nm">${esc(c.name)}<small>${["Missed", "Partly remembered", "Fully remembered"][R.g[id]]} \u00b7 back ${whenDue(id)}</small></span><span class="lvl" style="--c:${LEVELS[l][1]}">${LEVELS[l][0]}</span></li>`; }).join("")}</ul>
+    <div class="row" style="margin:16px 0">${miss.length ? `<button class="btn pri" id="again">Try the ${miss.length === 1 ? "one" : miss.length} I missed again</button>` : ""}<button class="btn ${miss.length ? "" : "pri"}" id="more">Another five</button><button class="btn" id="home">Back to the start</button></div>
+    <h3 style="font-size:16px;margin-bottom:8px">Your set so far</h3>${memHtml(S.set)}</div>`;
+  }
+  box.innerHTML = h;
+  if (focus) { const f = R && R.phase === "ask" ? $("#an") : $("#foc"); if (f) f.focus({ preventScroll: true }); if (box.getBoundingClientRect().top < 0) window.scrollTo({ top: box.offsetTop - 10 }); }
+}
+const U_J = /\b(?:in?effective(?:ly|ness)?|effective(?:ly|ness)?|limit(?:s|ed)?|fail(?:s|ed|ure|ing)?|succe(?:ss|ssful|eds?|eded)|undermin\w+|inadequate|adequate(?:ly)?|strong(?:ly)?|strengthen\w*|weak(?:ly|ens?|ness)?|part(?:ly|ially)|significant(?:ly)?|largely|improv\w+|reduc\w+|restrict\w*|poor(?:ly)?|slow(?:ly)?|uneven|hard to|only|well|little|protects?)\b/i;
+const U_R = /\b(?:because|since|as|due to|given that|which (?:shows|means|suggests|demonstrates)|by \w+ing|so)\b/i;
+const U_C = [["protection of individual rights", /individual rights|rights of|protect/i], ["enforceability", /enforc/i], ["accessibility", /accessib|access to/i], ["resource efficiency", /resourc|efficien/i], ["responsiveness", /responsive|respond|law reform|keep(?:s|ing)? pace/i], ["justice", /\bjust(?:ice|ly)?\b|\bfair/i], ["the rule of law", /rule of law|equal(?:ity)? before/i], ["meeting society's needs", /society|community (?:need|value|standard)|\bneeds\b/i]];
+function useCheck(c, t) { const crit = U_C.filter(x => x[1].test(t)).map(x => x[0]), n = nameHit(c, t, false), y = yearsIn(t).some(v => c.yr.includes(v)); return [["Names the evidence", !!n], ["Gives the year", y], ["Makes a judgement (how well?)", U_J.test(t)], ["Gives a reason (because, since)", U_R.test(t)], ["Uses a criterion" + (crit.length ? ": " + crit[0] : ""), crit.length > 0]]; }
+function useHtml(c, t) { const r = useCheck(c, t), all = r.every(x => x[1]); return r.map(x => `<div class="chk ${x[1] ? "pass" : "miss"}"><b>${esc(x[0])}</b><em>${x[1] ? "Yes" : "Not yet"}</em></div>`).join("") + `<div class="model"><b>One model.</b> ${esc(c.use)}</div><p class="note">${all ? "Every move is there. " : ""}These checks look for the moves only. They cannot tell whether your law is right or your judgement is convincing.</p>`; }
+function finishCard() { const id = R.ids[R.i], g = Math.min(R.hint ? Math.min(R.res.g, 1) : R.res.g, R.fr); R.g[id] = g; record(id, g); if (R.i + 1 < R.ids.length) { R.i++; R.a = R.f = ""; R.hint = false; R.phase = "ask"; } else { R.phase = "use"; } renderFive(true); }
+
+/* ---------- blank page ---------- */
+let B = null, tick = null;
+const pool = () => CARDS.filter(c => S.bt === "all" || (S.bt === "mine" ? S.set.includes(c.id) : c.t === S.bt));
+function matchLines(text, cards) {
+  const found = {}, other = [];
+  text.split(/[\n;]+/).map(x => x.trim()).filter(Boolean).forEach(line => {
+    const hits = CARDS.map(c => { const r = checkCite(c, line); return { c, r, sc: r.name ? c.need.length + (r.parts[1].ok ? 3 : 0) + (r.name === 1 ? 1 : 0) : 0 }; }).filter(x => x.sc).sort((a, b) => b.sc - a.sc);
+    if (!hits.length) other.push(line); else { const h = hits[0], f = found[h.c.id]; if (!f || h.r.g > f.r.g) found[h.c.id] = { line, r: h.r, out: !cards.includes(h.c) }; }
+  });
+  return { found, other };
+}
+function renderBlank(focus) {
+  const box = $("#tab-blank"), opts = [["all", "All of Shelter (36)"], ["mine", `My set (${S.set.length})`]].concat(DATA.topics.map(t => [t[0], t[1]])); let h;
+  if (!B) h = `<div class="card"><div class="step"><b>1</b><h2>Write down everything you can remember</h2></div><p style="margin-top:0">This is what the first minutes of an exam feel like. List your evidence, one per line, with the year and jurisdiction. Then see what you had and what you missed.</p>
+    <div class="row"><label class="f" for="bt" style="margin:0">Topic</label><select id="bt">${opts.map(o => `<option value="${o[0]}"${o[0] === S.bt ? " selected" : ""}>${esc(o[1])}</option>`).join("")}</select>
+    <label class="f" for="bm" style="margin:0">Time</label><select id="bm">${[[2, "2 minutes"], [3, "3 minutes"], [5, "5 minutes"], [0, "No timer"]].map(o => `<option value="${o[0]}"${o[0] === S.bm ? " selected" : ""}>${o[1]}</option>`).join("")}</select>
+    <button class="btn pri" id="bgo"${pool().length ? "" : " disabled"}>${ico("arrow")}Start</button></div>
+    ${S.best[S.bt] ? `<p class="note">Your best on this topic so far: ${S.best[S.bt]} of ${pool().length}.</p>` : ""}</div>`;
+  else if (!B.done) h = `<div class="card"><div class="row"><h2 style="font-size:19px">${esc(opts.find(o => o[0] === S.bt)[1])}</h2>${B.end ? `<span class="clock" id="clock" role="timer"></span>` : ""}</div>
+    <label class="f" for="bx">One piece of evidence per line</label><textarea id="bx" style="min-height:260px" autocapitalize="off" spellcheck="false" placeholder="Name, year and jurisdiction">${esc(B.text)}</textarea>
+    <div class="row" style="margin-top:12px"><button class="btn pri" id="bend">${ico("check")}Finish and check</button><button class="btn" id="breset">Cancel</button></div></div>`;
+  else {
+    const p = pool(), ids = Object.keys(B.res.found), inP = p.filter(c => B.res.found[c.id]), extra = ids.filter(i => B.res.found[i].out), miss = p.filter(c => !B.res.found[c.id]);
+    const full = inP.filter(c => B.res.found[c.id].r.g === 2).length;
+    const row = c => { const f = B.res.found[c.id]; return `<li>${kind(c)}<span class="nm">${esc(c.name)}${f.r.g < 2 ? `<small>You wrote: ${esc(f.line)}</small>` : ""}</span>${f.r.g < 2 ? partHtml({ parts: f.r.parts.filter(x => !x.ok || x.m) }) : `<span class="part y">${ico("check")}Fully cited</span>`}</li>`; };
+    h = `<div class="card"><div class="step"><b>${inP.length}</b><h2 id="foc2" tabindex="-1">${B.up ? "Time. " : ""}You remembered ${inP.length} of ${p.length}, ${full} with a full citation</h2></div>
+    <div class="bars">${Object.keys(DATA.kinds).map(k => { const t = p.filter(c => c.k === k).length, n = inP.filter(c => c.k === k).length; return t ? `<div class="bar k${k}" style="background:none;color:inherit"><span>${kind({ k })}</span><div class="tr"><i style="width:${100 * n / t}%"></i></div><b>${n} of ${t}</b></div>` : ""; }).join("")}</div>
+    <p class="note">${(() => { const none = Object.keys(DATA.kinds).filter(k => p.some(c => c.k === k) && !inP.some(c => c.k === k)).map(k => DATA.kinds[k].toLowerCase()); return none.length ? "Nothing yet from " + none.join(", ") + ". Markers reward a range of evidence, so learn one of those next." : "You have a full LCMID mix."; })()}</p></div>
+    ${ids.length ? `<div class="card"><h2 style="font-size:18px">What you had</h2><ul class="list">${inP.concat(extra.map(i => BY[i])).map(row).join("")}</ul></div>` : ""}
+    ${B.res.other.length ? `<div class="card"><h2 style="font-size:18px">Not in the core set</h2><p class="note">These may still be good evidence. Check them in the <a class="src" href="../evidence.html" target="_blank" rel="noopener">Evidence Finder</a>, or check the spelling.</p><ul class="list">${B.res.other.map(x => `<li><span class="nm">${esc(x)}</span></li>`).join("")}</ul></div>` : ""}
+    ${miss.length ? `<div class="card"><h2 style="font-size:18px">What you missed</h2><p class="note">Try again from the clue before you open the answer.</p><ul class="list">${miss.map(c => `<li>${kind(c)}<span class="nm">${esc(c.clue)}<details class="more" style="margin-top:4px"><summary>Show it</summary>${esc(c.name)}</details></span></li>`).join("")}</ul></div>` : ""}
+    <div class="row">${miss.length ? `<button class="btn pri" id="bfive">Practise ${Math.min(5, miss.length) === 1 ? "the one" : Math.min(5, miss.length) + " of the ones"} I missed</button>` : ""}<button class="btn" id="breset">Do it again</button></div>`;
+  }
+  box.innerHTML = h; if (B && !B.done) { paintClock(); } if (focus) { const f = B ? (B.done ? $("#foc2") : $("#bx")) : null; if (f) f.focus({ preventScroll: true }); if (box.getBoundingClientRect().top < 0) window.scrollTo({ top: box.offsetTop - 10 }); }
+}
+function paintClock() { const c = $("#clock"); if (!c || !B || !B.end) return; const s = Math.max(0, Math.ceil((B.end - Date.now()) / 1000)); c.textContent = Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); c.classList.toggle("low", s <= 20); if (s === 0) endBlank(true); }
+function endBlank(up) { clearInterval(tick); if (!B || B.done) return; if ($("#bx")) B.text = $("#bx").value; B.done = true; B.up = up; B.res = matchLines(B.text, pool()); const n = pool().filter(c => B.res.found[c.id]).length; if (n > (S.best[S.bt] || 0)) { S.best[S.bt] = n; save(); } renderBlank(true); }
+
+/* ---------- fix the citation ---------- */
+let F = { t: "", r: null };
+function renderFix(focus) {
+  const n = DATA.fix.length, i = S.fi % n, f = DATA.fix[i], c = BY[f.card], done = Object.keys(S.fix).length, ok = Object.values(S.fix).filter(Boolean).length; let h;
+  h = `<div class="card"><div class="step"><b>${i + 1}</b><h2>Is this citation right?</h2><span class="prog">${ok} right, ${done} of ${n} done</span></div>
+  <p style="margin-top:0">Check the <b>name</b>, the <b>year</b> and the <b>jurisdiction</b>. Some of these are already correct.</p><div class="cite">${esc(f.bad)}</div>`;
+  if (!F.r) h += `<label class="f" for="fx">If something is wrong, write the citation correctly</label><input type="text" id="fx" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(F.t)}"><div class="row" style="margin-top:12px"><button class="btn pri" id="fchk">${ico("check")}Check my correction</button><button class="btn" id="fok">It is already right</button></div>`;
+  else h += `<div class="fb ${F.r.ok ? "ok" : "no"}" id="foc3" tabindex="-1">${ico(F.r.ok ? "check" : "x")}<div><b>${F.r.ok ? "Yes. " : "Not quite. "}${esc(f.ok ? "It was already right." : c.name)}</b><br>${esc(f.why)}${F.r.part ? partHtml(F.r.part) : ""}</div></div><div class="row" style="margin-top:14px"><button class="btn pri" id="fnext">${ico("arrow")}Next</button>${link(c)}</div>`;
+  $("#tab-fix").innerHTML = h + "</div>" + `<div class="card"><h2 style="font-size:18px">How to cite it</h2><ul class="list"><li>${kind({ k: "L" })}<span class="nm">Residential Tenancies Act 2010 (NSW)<small>Name, year, then (NSW) or (Cth)</small></span></li><li>${kind({ k: "C" })}<span class="nm">Burns v Corbett [2018] HCA 15<small>Parties and year. The court and number are a bonus in an exam</small></span></li><li>${kind({ k: "M" })}<span class="nm">Sydney Morning Herald, October 2026<small>Who published it, and when</small></span></li><li>${kind({ k: "D" })}<span class="nm">NCAT Annual Report 2024\u201325<small>The organisation, the report and the year</small></span></li></ul></div>`;
+  if (focus) { const x = F.r ? $("#foc3") : $("#fx"); if (x) x.focus({ preventScroll: true }); }
+}
+function fixCheck(already) { const i = S.fi % DATA.fix.length, f = DATA.fix[i], c = BY[f.card]; let ok, part = null;
+  if (already) ok = !!f.ok; else { const r = checkCite(c, F.t, true); ok = !f.ok && r.g === 2; if (!ok && !f.ok) part = r; }
+  F.r = { ok, part }; if (S.fix[i] !== true) S.fix[i] = ok; save(); renderFix(true); }
+
+/* ---------- my set ---------- */
+let openT = {};
+function renderSet() {
+  $("#tab-set").innerHTML = `<div class="card"><div class="step"><b>${S.set.length}</b><h2>Evidence you are learning</h2></div><p style="margin-top:0">Tick the evidence you want to know by heart. The starter set has ${CORE.length} pieces with every LCMID type. Add a topic at a time as we cover it in class.</p>
+  ${memHtml(S.set)}<div class="row" style="margin-top:14px"><button class="btn" id="sCore">Use the starter set</button><button class="btn" id="sAll">Add all ${CARDS.length}</button></div></div>
+  <div class="card"><div class="step"><b>${ico("print")}</b><h2>Print a retrieval sheet</h2></div><p class="note" style="margin-top:0">Eight clues with space to write, and an answer page. Good for the first five minutes of a lesson.</p><div class="row"><select id="pt" aria-label="Evidence for the sheet"><option value="mine">My set</option><option value="all">All of Shelter</option>${DATA.topics.map(t => `<option value="${t[0]}">${esc(t[1])}</option>`).join("")}</select><button class="btn" id="prt">${ico("print")}Print</button></div></div>
+  ${DATA.topics.map(t => { const cs = CARDS.filter(c => c.t === t[0]), n = cs.filter(c => S.set.includes(c.id)).length; return `<details class="tgroup" data-tg="${t[0]}"${openT[t[0]] ? " open" : ""}><summary>${esc(t[1])} <span>${n} of ${cs.length} in your set \u00b7 ${esc(t[2])}</span></summary><div>${n < cs.length ? `<button class="btn" data-addt="${t[0]}">Add this topic</button>` : ""}
+  ${cs.map(c => { const l = level(c.id); return `<div class="ev"><div class="hd"><label><input type="checkbox" data-ev="${c.id}"${S.set.includes(c.id) ? " checked" : ""}>${esc(c.name)}</label>${kind(c)}<span class="lvl" style="--c:${LEVELS[l][1]}">${LEVELS[l][0]}</span></div><details><summary>Study it</summary><p>${esc(c.clue)}</p><p><b>${esc(c.q)}</b> ${esc(c.a)}</p><p><b>As a judgement.</b> ${esc(c.use)}</p>${c.note ? `<p><b>Careful.</b> ${esc(c.note)}</p>` : ""}<p>${link(c)}</p></details></div>`; }).join("")}</div></details>`; }).join("")}
+  <div class="honest">${ico("info")}<span>Every fact here comes from a record in the Evidence Finder. Law and figures change, so open the record and check the date before the exam.</span></div>`;
+}
+function printSheet(which) {
+  const cs = shuffle(CARDS.filter(c => which === "all" || (which === "mine" ? S.set.includes(c.id) : c.t === which))).slice(0, 8), name = which === "all" ? "All of Shelter" : which === "mine" ? "My evidence set" : TOPIC[which][1]; if (!cs.length) return;
+  const head = (h, r) => `<header><div><div class="sm2">HSC Legal Studies \u00b7 Shelter \u00b7 Evidence Recall</div><h1>${h}</h1></div><div class="sm2">${r}</div></header>`;
+  $("#print").innerHTML = head("What can you remember? " + esc(name), "Name ____________________") + `<div class="grid">${cs.map((c, i) => `<div class="bx"><b>${i + 1}. ${esc(c.clue)}</b><div class="lb">${esc(DATA.kinds[c.k])}. Cite it in full.</div><div class="ln"></div><div class="lb">${esc(c.q)}</div><div class="ln"></div><div class="ln"></div></div>`).join("")}</div><p><b>Now use one.</b> Write a sentence that judges how well the law works, and why.</p><div class="ln"></div><div class="ln"></div>
+  <div class="pb">${head("Answers: " + esc(name), "")}<div class="grid">${cs.map((c, i) => `<div class="bx"><b>${i + 1}. ${esc(c.name)}</b><p>${esc(c.a)}</p><p class="sm2">${esc(c.use)}</p></div>`).join("")}</div></div>`;
+  window.print();
+}
+
+/* ---------- wiring ---------- */
+const keep = () => { if (!R) return; if ($("#an")) R.a = $("#an").value; if ($("#af")) R.f = $("#af").value; if ($("#ut")) R.ut = $("#ut").value; };
+function showTab(t) { keep(); if (B && !B.done && $("#bx")) B.text = $("#bx").value; document.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-selected", String(b.dataset.tab === t))); ["five", "blank", "fix", "set"].forEach(x => { $("#tab-" + x).hidden = x !== t; }); ({ five: renderFive, blank: renderBlank, fix: renderFix, set: renderSet })[t](); }
+function check() { keep(); const c = BY[R.ids[R.i]]; R.res = checkCite(c, R.a); const k = factHits(c, R.f); R.fr = !R.f.trim() || !k ? 0 : k === c.keys.length ? 2 : 1; R.phase = "checked"; renderFive(true); }
+document.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => showTab(b.dataset.tab)));
+document.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return; const id = b.id, d = b.dataset;
+  if (id === "go" || id === "more") start(); else if (id === "home") { R = null; renderFive(); }
+  else if (id === "stNext") { if (R.si + 1 < R.study.length) R.si++; else R.phase = "ask"; renderFive(true); } else if (id === "stSkip") { R.phase = "ask"; renderFive(true); }
+  else if (id === "hint") { keep(); R.hint = true; renderFive(true); } else if (id === "chk") check(); else if (id === "idk") { $("#an").value = ""; $("#af").value = ""; check(); }
+  else if (id === "over") { R.res = { g: 2, name: 1, parts: [{ l: "You counted this as right", ok: true, m: "" }] }; renderFive(); }
+  else if (d.rate !== undefined) { R.fr = +d.rate; b.parentNode.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x === b))); }
+  else if (id === "next") finishCard();
+  else if (d.u) { keep(); if (R.u !== d.u) { R.ut = S.use[d.u] || ""; R.uc = false; } R.u = d.u; renderFive(); $("#ut").focus(); }
+  else if (id === "uchk") { keep(); if (R.ut.trim()) { S.use[R.u] = R.ut; save(); R.uc = true; $("#ures").innerHTML = useHtml(BY[R.u], R.ut); } else $("#ut").focus(); }
+  else if (id === "uend") { keep(); if (R.u && R.ut.trim()) S.use[R.u] = R.ut; S.rounds++; save(); R.phase = "end"; renderFive(true); }
+  else if (id === "again") start(R.ids.filter(i => R.g[i] < 2));
+  else if (id === "bgo") { B = { text: "", end: S.bm ? Date.now() + S.bm * 6e4 : 0, done: false }; clearInterval(tick); if (B.end) tick = setInterval(paintClock, 250); renderBlank(true); }
+  else if (id === "bend") endBlank(false); else if (id === "breset") { clearInterval(tick); B = null; renderBlank(); }
+  else if (id === "bfive") { const m = shuffle(pool().filter(c => !B.res.found[c.id])).slice(0, 5).map(c => c.id); m.forEach(x => { if (!S.set.includes(x)) S.set.push(x); }); save(); start(m); showTab("five"); }
+  else if (id === "fchk") { F.t = $("#fx").value; if (F.t.trim()) fixCheck(false); else $("#fx").focus(); } else if (id === "fok") fixCheck(true); else if (id === "fnext") { S.fi = (S.fi + 1) % DATA.fix.length; save(); F = { t: "", r: null }; renderFix(true); }
+  else if (id === "sCore") { S.set = CORE.slice(); save(); renderSet(); } else if (id === "sAll") { S.set = CARDS.map(c => c.id); save(); renderSet(); }
+  else if (d.addt) { CARDS.filter(c => c.t === d.addt && !S.set.includes(c.id)).forEach(c => S.set.push(c.id)); save(); renderSet(); } else if (id === "prt") printSheet($("#pt").value);
+});
+document.addEventListener("change", e => { const t = e.target; if (t.id === "bt") { S.bt = t.value; save(); renderBlank(); } else if (t.id === "bm") { S.bm = +t.value; save(); } else if (t.dataset.ev) { S.set = t.checked ? S.set.concat(t.dataset.ev) : S.set.filter(x => x !== t.dataset.ev); save(); renderSet(); const n = document.querySelector(`[data-ev="${t.dataset.ev}"]`); if (n) n.focus({ preventScroll: true }); } });
+document.addEventListener("toggle", e => { if (e.target.dataset && e.target.dataset.tg) openT[e.target.dataset.tg] = e.target.open; }, true);
+document.addEventListener("keydown", e => { if (e.key !== "Enter") return; if (e.target.id === "an") { e.preventDefault(); $("#af").focus(); } else if (e.target.id === "fx") { e.preventDefault(); $("#fchk").click(); } });
+
+renderFive();
+window.__recall = { CARDS, FIX: DATA.fix, checkCite, matchLines, factHits, useCheck, mask, get S() { return S; }, get R() { return R; } };
+</script>
+<!-- Microsoft sign-in: off until signin/config.js holds both IDs -->
+<script src="../signin/config.js"></script>
+<script src="../signin/sync.js" data-tool="evidence-recall"></script>
+</body>
+</html>
