@@ -67,6 +67,9 @@ PAGES = {
     "qlab":  dict(files=["question-lab/template.html"], up="../", place="corner"),
     "marker": dict(files=["be-the-marker/template.html"], up="../", place="corner"),
     "rb":    dict(files=["response-builder/template.html"], up="../", place="corner"),
+    "bench":  dict(files=["games/court-in-session/index.html"], up="../../", place="bar"),
+    "family": dict(files=["games/family-matters/index.html"], up="../../", place="bar"),
+    "home":   dict(files=["games/a-place-to-call-home/index.html"], up="../../", place="bar"),
 }
 
 # Where the menu goes the first time a page is patched. After that the markers are used.
@@ -77,6 +80,7 @@ FIRST = {
     "tool":  r'[ \t]*<a class="gl-link" href="[^"]*">.*?</a>\n',
 }
 MM_AFTER = re.compile(r'(<button class="btn" id="btnTheme"[^\n]*</button>\n)')
+BODY = re.compile(r"<body[^>]*>\n")   # the games: a bar of its own above the game's header
 MARKED = re.compile(r"[ \t]*<!-- SITEMENU:START.*?<!-- SITEMENU:END -->\n", re.S)
 
 CSS = """
@@ -121,6 +125,12 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eceeff;outline:none}
 @media print{.smw{display:none !important}}
 """.strip()
 
+# Used only on the games, where the menu is a bar above the game's own header.
+BAR_CSS = """
+.smw--bar{display:flex;justify-content:flex-end;padding:10px 20px}
+.smw--bar .sm-btn:focus-visible{outline-color:light-dark(#3730a3,#fff)}
+""".strip()
+
 # The list is position:fixed and placed under the button by script, so a masthead with
 # overflow:hidden (the two finders) cannot clip it. It closes on Escape, an outside click,
 # a page scroll or a resize.
@@ -155,7 +165,7 @@ def menu(key):
     rows.append(f'  <a class="sm-a sm-ext" href="{HOME}">{svg(house)}'
                 '<span><b>HSC Legal Studies website</b><em>Back to the main class site</em></span></a>')
     return ("<!-- SITEMENU:START built by build/build_sitemenu.py; edit the list of sites there, not here -->\n"
-            f"<style>\n{CSS}\n</style>\n"
+            f"<style>\n{CSS}\n{BAR_CSS + chr(10) if pg['place'] == 'bar' else ''}</style>\n"
             f'<span class="smw smw--{pg["place"]}">'
             f'<a class="sm-btn sm-home" href="{HOME}" aria-label="Home: back to the main HSC Legal Studies website">{svg(house)}Home</a>\n'
             '<details class="sm" id="sitemenu"><summary class="sm-btn" aria-label="Other tools: open the list of HSC Legal Studies sites">'
@@ -170,6 +180,9 @@ def patch(key, path):
     block = menu(key)
     if MARKED.search(src):
         return src, MARKED.sub(lambda m: block, src, count=1)
+    if PAGES[key]["place"] == "bar":            # the games: straight after <body>
+        assert len(BODY.findall(src)) == 1, f"{path}: cannot find <body>"
+        return src, BODY.sub(lambda m: m.group(0) + block, src, count=1)
     if PAGES[key]["place"] == "row":            # Topic Map: after the last button in the toolbar
         assert len(MM_AFTER.findall(src)) == 1, f"{path}: cannot find the toolbar"
         return src, MM_AFTER.sub(lambda m: m.group(1) + block, src, count=1)
