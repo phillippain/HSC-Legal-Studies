@@ -15,7 +15,8 @@
     "question-lab": { key: "qlab-v1", name: "Question Lab", work: function (s) { var own = Object.keys(s.own || {}).filter(function (k) { var o = s.own[k]; return o.text || o.r1 || o.r2 || o.ext !== null; }).length; return own + ["un", "vdone", "trDone", "tfText", "tfDone"].reduce(function (a, k) { return a + Object.keys(s[k] || {}).length; }, 0); }, unit: "activity", units: "activities" },
     "be-the-marker": { key: "marker-v1", name: "Be the Marker", work: function (s) { return Object.keys(s.m || {}).filter(function (k) { var m = s.m[k]; return m.done || m.range !== null || m.why || (m.lv || []).some(function (x) { return x !== null; }); }).length; }, unit: "response" },
     "response-builder": { key: "rb-shelter-v1", name: "Response Builder", work: function (s) { return (s.hist || []).length + Object.keys(s.plans || {}).filter(function (k) { var p = s.plans[k]; return p.thesis || p.typed || p.ext !== null || p.timer || (p.paras || []).some(function (x) { return x.point || x.area || x.crit || x.counter || x.link || (x.ev || []).length; }); }).length; }, unit: "plan or timed response", units: "plans and timed responses" },
-    "evidence-recall": { key: "recall-v1", name: "Evidence Recall", work: function (s) { return Object.keys(s.box || {}).length + Object.keys(s.use || {}).length + Object.keys(s.fix || {}).length; }, unit: "answer" }
+    "evidence-recall": { key: "recall-v1", name: "Evidence Recall", work: function (s) { return Object.keys(s.box || {}).length + Object.keys(s.use || {}).length + Object.keys(s.fix || {}).length; }, unit: "answer" },
+    "rewrite-lab": { key: "rewrite-v1", name: "Rewrite Lab", work: function (s) { return (s.done || []).length + Object.keys(s.tried || {}).length + ((s.before || s.after || "").trim() ? 1 : 0); }, unit: "rewrite" }
   };
   var HERE = me.getAttribute("data-tool");
   if (!TOOLS[HERE]) return;

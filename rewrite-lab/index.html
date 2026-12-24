@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rewrite Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f6f5f1; --surface: #ffffff; --surface2: #eef3f3; --ink: #1a1d2b; --ink2: #4b5165; --line: #d9dfe2;
+  --navy: #1b2559; --teal: #1B5E63; --teal-t: #E3EFEF; --gold: #ffd24a;
+  --ok: #17693a; --ok-t: #def3e5; --mid: #8a5a00; --mid-t: #fff1cf; --bad: #a3212b; --bad-t: #fde6e7;
+  --cD: #e43834; --cJ: #e07b00; --cC: #1d87e4; --cK: #8e3fb5;
+  --tD: #fdeceb; --tJ: #fff0db; --tC: #e6f1fc; --tK: #f3e8fa;
+  --v1: #1d87e4; --v2: #2e8b3a; --v3: #e07b00; --v4: #d81b60;
+  --shadow: 0 1px 2px rgba(27,37,89,.08), 0 6px 18px rgba(27,37,89,.07);
+  --display: "Poppins", "Segoe UI", system-ui, sans-serif; --body: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root {
+  --bg: #11151a; --surface: #1a2026; --surface2: #222b31; --ink: #eceff4; --ink2: #aab4bf; --line: #33404a;
+  --teal-t: #17343a; --ok-t: #143523; --mid-t: #3a2f10; --bad-t: #3d1a1d; --ok: #6fd596; --mid: #f0c060; --bad: #ff9aa2;
+  --tD: #3a1c1b; --tJ: #3a2a10; --tC: #16304a; --tK: #2e1c3a; --shadow: 0 1px 2px rgba(0,0,0,.4);
+} }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 var(--body); }
+h1, h2, h3 { font-family: var(--display); line-height: 1.2; margin: 0; }
+button, select, textarea, input { font: inherit; color: inherit; }
+svg.i { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; vertical-align: -0.2em; }
+.mast { background: linear-gradient(120deg, var(--navy), var(--teal)); color: #fff; position: relative; }
+.mast-in { max-width: 1120px; margin: 0 auto; padding: 26px 20px 0; }
+.mast small { display: inline-flex; gap: 8px; align-items: center; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; font-size: 12px; color: var(--gold); }
+.mast h1 { font-size: clamp(28px, 5vw, 40px); margin: 6px 0 4px; }
+.mast p { margin: 0; color: #dbe7ea; max-width: 720px; }
+.gl-link { display: none; }
+.tabs { display: flex; gap: 6px; margin-top: 20px; flex-wrap: wrap; }
+.tab { border: 0; background: rgba(255,255,255,.14); color: #fff; padding: 10px 16px; border-radius: 12px 12px 0 0; font-weight: 700; cursor: pointer; display: inline-flex; gap: 8px; align-items: center; }
+.tab[aria-selected="true"] { background: var(--bg); color: var(--ink); }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+main { max-width: 1120px; margin: 0 auto; padding: 22px 20px 60px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 18px; box-shadow: var(--shadow); margin-bottom: 16px; }
+.step { display: flex; gap: 10px; align-items: center; margin-bottom: 12px; }
+.step b { width: 30px; height: 30px; border-radius: 50%; background: var(--teal); color: #fff; display: grid; place-items: center; font-family: var(--display); flex: none; }
+.step h2 { font-size: 19px; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+select { padding: 10px 12px; border-radius: 10px; border: 1.5px solid var(--line); background: var(--surface); max-width: 100%; min-width: 0; }
+select.wide { flex: 1 1 320px; }
+.btn { border: 1.5px solid var(--line); background: var(--surface); padding: 9px 14px; border-radius: 10px; font-weight: 600; cursor: pointer; display: inline-flex; gap: 7px; align-items: center; }
+.btn:hover { border-color: var(--teal); }
+.btn.pri { background: var(--teal); border-color: var(--teal); color: #fff; }
+.btn[disabled] { opacity: .5; cursor: default; }
+.note { font-size: 13.5px; color: var(--ink2); }
+.qcard { background: var(--teal-t); border-left: 5px solid var(--teal); border-radius: 10px; padding: 12px 14px; }
+.qcard .meta { font-size: 13px; color: var(--ink2); margin-bottom: 4px; }
+.qcard .qt { font-family: var(--display); font-weight: 600; font-size: 18px; line-height: 1.9; }
+.qt .w { border: 0; background: none; padding: 2px 3px; border-radius: 6px; cursor: pointer; font: inherit; color: inherit; border-bottom: 2px dotted transparent; }
+.qt.pick .w:hover { background: var(--surface); border-bottom-color: var(--teal); }
+.qt .w.hit { background: var(--cD); color: #fff; } .qt .w.no { background: var(--bad-t); text-decoration: line-through; }
+.hl { padding: 2px 5px; border-radius: 6px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.hl.D { background: var(--tD); border-bottom: 3px solid var(--cD); } .hl.J { background: var(--tJ); border-bottom: 3px solid var(--cJ); }
+.hl.K { background: var(--tK); border-bottom: 3px solid var(--cK); } .hl.C { background: var(--tC); border-bottom: 3px solid var(--cC); }
+.key { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; margin-top: 10px; }
+.key i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+.opts { display: grid; gap: 8px; margin-top: 10px; }
+.opt { text-align: left; border: 1.5px solid var(--line); background: var(--surface); border-radius: 12px; padding: 10px 14px; cursor: pointer; display: flex; gap: 10px; align-items: flex-start; }
+.opt:hover { border-color: var(--teal); }
+.opt.sel { border-color: var(--teal); background: var(--teal-t); }
+.opt.right { border-color: var(--ok); background: var(--ok-t); } .opt.wrong { border-color: var(--bad); background: var(--bad-t); }
+.opt input { margin-top: 4px; accent-color: var(--teal); width: 17px; height: 17px; flex: none; }
+.fb { border-radius: 12px; padding: 11px 14px; margin-top: 12px; font-size: 14.5px; display: flex; gap: 10px; }
+.fb.ok { background: var(--ok-t); } .fb.ok svg { color: var(--ok); } .fb.no { background: var(--bad-t); } .fb.no svg { color: var(--bad); } .fb.mid { background: var(--mid-t); } .fb.mid svg { color: var(--mid); }
+.fb svg { margin-top: 3px; }
+.sub { margin-top: 18px; padding-top: 16px; border-top: 1px dashed var(--line); }
+.sub > h3 { font-size: 16px; margin-bottom: 4px; display: flex; gap: 8px; align-items: center; }
+.sub > h3 b { width: 24px; height: 24px; border-radius: 50%; background: var(--navy); color: #fff; display: grid; place-items: center; font-size: 13px; flex: none; }
+textarea, input[type=text] { width: 100%; padding: 11px 13px; border-radius: 11px; border: 1.5px solid var(--line); background: var(--surface); line-height: 1.55; }
+textarea { min-height: 78px; resize: vertical; }
+.pills { display: flex; gap: 8px; flex-wrap: wrap; }
+.pill { border: 1.5px solid var(--line); background: var(--surface); border-radius: 999px; padding: 7px 15px; font-weight: 600; cursor: pointer; text-align: left; }
+.pill[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+label.f { font-size: 14px; font-weight: 700; display: block; margin: 14px 0 5px; }
+.honest { display: flex; gap: 10px; background: var(--mid-t); border-radius: 12px; padding: 11px 14px; font-size: 14px; margin-top: 14px; }
+.honest svg { color: var(--mid); margin-top: 3px; }
+.model { border: 1.5px dashed var(--teal); border-radius: 12px; padding: 12px 14px; margin-top: 12px; font-size: 15px; }
+[hidden] { display: none !important; }
+/* the four moves */
+.flow { list-style: none; padding: 0; margin: 0 0 16px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.flow li { background: var(--surface); border: 1px solid var(--line); border-top: 5px solid var(--c); border-radius: 14px; padding: 11px 13px; position: relative; font-size: 13.5px; color: var(--ink2); }
+.flow li b { display: flex; gap: 7px; align-items: center; font-family: var(--display); font-size: 15.5px; color: var(--ink); } .flow li b svg { color: var(--c); }
+.flow li:not(:last-child)::after { content: ""; position: absolute; right: -15px; top: 50%; width: 9px; height: 9px; border-top: 3px solid var(--ink2); border-right: 3px solid var(--ink2); transform: translateY(-50%) rotate(45deg); }
+@media (max-width: 760px) { .flow { grid-template-columns: 1fr 1fr; gap: 10px; } .flow li::after { display: none; } }
+
+.cd { display: inline-grid; place-items: center; width: 27px; height: 27px; border-radius: 8px; background: var(--c); color: #fff; font: 800 15px/1 var(--display); flex: none; } .cd.big { width: 46px; height: 46px; border-radius: 13px; font-size: 25px; }
+.cgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(245px, 1fr)); gap: 8px; margin-top: 12px; }
+.cc { display: flex; gap: 10px; align-items: flex-start; text-align: left; border: 2px solid var(--line); background: var(--surface); border-radius: 12px; padding: 10px 12px; cursor: pointer; } .cc:hover { border-color: var(--c); } .cc[aria-pressed="true"] { border-color: var(--c); background: var(--surface2); box-shadow: inset 0 0 0 1px var(--c); }
+.cc b { display: block; font-size: 14.5px; } .cc small { display: block; color: var(--ink2); font-size: 13px; line-height: 1.4; }
+.bars { display: grid; gap: 8px; margin-top: 8px; } .bar { display: grid; grid-template-columns: minmax(150px, 210px) 1fr 30px; gap: 10px; align-items: center; font-size: 14px; } .bar > span:first-child { display: flex; gap: 8px; align-items: center; } .bar .tr { background: var(--surface2); border-radius: 999px; height: 13px; overflow: hidden; } .bar .tr i { display: block; height: 100%; border-radius: 999px; }
+a.src { color: inherit; font-weight: 600; }
+
+.f5 { grid-template-columns: repeat(4, 1fr); }
+.chk { border: 1.5px solid var(--line); border-left-width: 6px; border-radius: 12px; padding: 9px 14px; margin-top: 8px; background: var(--surface); display: flex; gap: 10px; font-size: 14.5px; } .chk b { flex: 1; } .chk em { font-style: normal; font-weight: 700; white-space: nowrap; } .chk.pass { border-left-color: var(--ok); } .chk.miss { border-left-color: var(--bad); } .chk.pass em { color: var(--ok); } .chk.miss em { color: var(--bad); }
+.les { border: 1px solid var(--line); border-left: 7px solid var(--c); border-radius: 14px; padding: 14px 16px; margin-top: 12px; } .lh { display: flex; gap: 13px; align-items: flex-start; } .lh h3 { font-size: 18px; } .lh p { margin: 4px 0 0; }
+.do { margin: 12px 0; padding: 0; list-style: none; counter-reset: d; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; } .do li { counter-increment: d; background: var(--surface2); border-radius: 10px; padding: 9px 12px 9px 40px; position: relative; font-size: 14.5px; } .do li::before { content: counter(d); position: absolute; left: 10px; top: 9px; width: 21px; height: 21px; border-radius: 50%; background: var(--c); color: #fff; font: 700 12.5px/21px var(--display); text-align: center; }
+.ba { display: grid; grid-template-columns: 1fr 26px 1.25fr; gap: 8px; align-items: center; } .ba > div { border-radius: 12px; padding: 10px 13px; align-self: stretch; } .ba .b { background: var(--bad-t); } .ba .a { background: var(--ok-t); } .ba b { font: 700 12px var(--body); text-transform: uppercase; letter-spacing: .5px; } .ba .b b { color: var(--bad); } .ba .a b { color: var(--ok); } .ba p { margin: 3px 0 0; font-size: 15px; } .ba .ar { text-align: center; color: var(--ink2); }
+@media (max-width: 760px) { .do { grid-template-columns: 1fr; } .ba { grid-template-columns: 1fr; } .ba .ar { transform: rotate(90deg); } .f5 { grid-template-columns: 1fr 1fr; } }
+.two2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; } @media (max-width: 800px) { .two2 { grid-template-columns: 1fr; gap: 0; } } textarea.tall { min-height: 230px; } .two2 .note { margin: 4px 0 10px; }
+.cres { margin-top: 12px; } .dif { border: 1.5px solid var(--line); border-radius: 12px; padding: 12px 15px; line-height: 1.8; overflow-wrap: anywhere; } ins { background: var(--ok-t); color: var(--ok); text-decoration: none; border-bottom: 2px solid var(--ok); border-radius: 3px; padding: 1px 3px; } del { background: var(--bad-t); color: var(--bad); border-radius: 3px; padding: 1px 3px; }
+.weak { border: 2px dashed var(--bad); border-radius: 12px; padding: 12px 15px; margin-top: 10px; font-weight: 600; } .lk { border: 0; background: none; padding: 0; color: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
+.qcard { font-weight: 600; } .tgroup { border: 1px solid var(--line); border-radius: 14px; margin-top: 10px; background: var(--surface); } .tgroup > summary { cursor: pointer; padding: 12px 16px; } .tgroup > summary span:not(.cd) { color: var(--ink2); font-size: 14px; } .tgroup > div { padding: 0 16px 14px; }
+#print { display: none; }
+@media print { body { background: #fff; color: #000; font-size: 11pt; } .mast, main, .smw { display: none !important; } #print { display: block; } #print header { border-bottom: 3px solid #1B5E63; padding-bottom: 5px; margin-bottom: 9px; display: flex; justify-content: space-between; align-items: end; } #print h1 { font-size: 17pt; } #print h2 { font-size: 12.5pt; color: #1B5E63; margin: 12px 0 5px; } #print .sm2 { font-size: 9.5pt; color: #333; } #print .bx { border: 1.3px solid #1B5E63; border-radius: 8px; padding: 8px 11px; white-space: pre-wrap; } #print .ln { border-bottom: 1px solid #888; height: 9mm; } #print ul { margin: 3px 0; } @page { size: A4; margin: 14mm; } }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-11YGV11ZES"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-11YGV11ZES");</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-house" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V4h10v5M7 17H5a1 1 0 01-1-1v-5a2 2 0 012-2h12a2 2 0 012 2v5a1 1 0 01-1 1h-2M7 14h10v6H7z"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M4 5h16v11H10l-4 4v-4H4zM8 9h8M8 12h5"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.500 12 5.500 21.500 12 21.500 12 18 18.500 12 18.500 2.500 12 2.500 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h14l-3-3M20 16H6l3 3"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20h16M7 17v-5M12 17V6M17 17v-8"/></symbol>
+</svg>
+<header class="mast"><div class="mast-in">
+<!-- SITEMENU:START built by build/build_sitemenu.py; edit the list of sites there, not here -->
+<style>
+.smw{display:inline-flex;gap:8px;align-items:center;font-size:13px;line-height:1.3}
+.sm{position:relative;display:inline-block;text-align:left}
+.smw svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.sm-btn{list-style:none;cursor:pointer;display:inline-flex;gap:7px;align-items:center;background:#ffd24a;color:#1a1d2b;border-radius:999px;padding:6px 13px;font-weight:700;white-space:nowrap;text-decoration:none;user-select:none;-webkit-user-select:none}
+.sm-btn::-webkit-details-marker{display:none}
+.sm-btn:hover{background:#ffe07a}
+.sm-btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.sm[open]>summary .sm-caret{transform:rotate(180deg)}
+.sm-list{position:fixed;top:0;left:0;z-index:1000;width:min(340px,calc(100vw - 16px));max-height:calc(100vh - 90px);overflow:auto;background:#fff;color:#1a1d2b;border:1px solid #dcdfea;border-radius:14px;box-shadow:0 12px 34px rgba(10,14,40,.3);padding:8px;display:flex;flex-direction:column;gap:1px;font-weight:400}
+.sm:not([open]) .sm-list{display:none}
+.sm-g>summary{list-style:none;cursor:pointer;display:flex;gap:8px;align-items:center;padding:9px 10px;border-radius:9px;font-size:14px;font-weight:800;user-select:none;-webkit-user-select:none}
+.sm-g>summary::-webkit-details-marker{display:none}
+.sm-g>summary:hover,.sm-g>summary:focus-visible{background:#eceeff;outline:none}
+.sm-g>summary i{font-style:normal;font-size:11px;font-weight:700;color:#5a6072;background:#eef0f6;border-radius:999px;padding:1px 7px}
+.sm-g>summary .sm-gc{margin-left:auto;font-size:16px;color:#5a6072}
+.sm-g[open]>summary .sm-gc{transform:rotate(180deg)}
+.sm-g[open]{padding-bottom:4px}
+.sm-g.sm-here>summary b{color:#7d5f00}
+.sm-a{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:center;padding:7px 10px;border-radius:9px;color:inherit;text-decoration:none}
+.sm-a svg{font-size:18px;color:#3730a3}
+.sm-a b{display:block;font-size:14px;font-weight:700;color:inherit}
+.sm-a em{display:block;font-style:normal;font-size:12px;color:#5a6072}
+a.sm-a:hover,a.sm-a:focus-visible{background:#eceeff;outline:none}
+.sm-cur{background:#fff3c9}
+.sm-cur em{color:#7d5f00;font-weight:700}
+.sm-ext{border-top:1px solid #dcdfea;margin-top:6px;padding-top:10px;border-radius:0 0 9px 9px}
+:root[data-theme="dark"] .sm-list{background:#1a1d2c;color:#eceefa;border-color:#313654}
+:root[data-theme="dark"] .sm-a em,:root[data-theme="dark"] .sm-g>summary i,:root[data-theme="dark"] .sm-g>summary .sm-gc{color:#aab0c8}
+:root[data-theme="dark"] .sm-g>summary i,:root[data-theme="dark"] .sm-g>summary:hover,:root[data-theme="dark"] .sm-g>summary:focus-visible{background:#24264a}
+:root[data-theme="dark"] .sm-g.sm-here>summary b{color:#e6bd45}
+:root[data-theme="dark"] .sm-a svg{color:#9b9cf7}
+:root[data-theme="dark"] a.sm-a:hover,:root[data-theme="dark"] a.sm-a:focus-visible{background:#24264a}
+:root[data-theme="dark"] .sm-cur{background:#3a3010}
+:root[data-theme="dark"] .sm-cur em{color:#e6bd45}
+:root[data-theme="dark"] .sm-ext{border-color:#313654}
+@media (prefers-color-scheme:dark){
+:root:not([data-theme="light"]) .sm-list{background:#1a1d2c;color:#eceefa;border-color:#313654}
+:root:not([data-theme="light"]) .sm-a em,:root:not([data-theme="light"]) .sm-g>summary i,:root:not([data-theme="light"]) .sm-g>summary .sm-gc{color:#aab0c8}
+:root:not([data-theme="light"]) .sm-g>summary i,:root:not([data-theme="light"]) .sm-g>summary:hover,:root:not([data-theme="light"]) .sm-g>summary:focus-visible{background:#24264a}
+:root:not([data-theme="light"]) .sm-g.sm-here>summary b{color:#e6bd45}
+:root:not([data-theme="light"]) .sm-a svg{color:#9b9cf7}
+:root:not([data-theme="light"]) a.sm-a:hover,:root:not([data-theme="light"]) a.sm-a:focus-visible{background:#24264a}
+:root:not([data-theme="light"]) .sm-cur{background:#3a3010}
+:root:not([data-theme="light"]) .sm-cur em{color:#e6bd45}
+:root:not([data-theme="light"]) .sm-ext{border-color:#313654}
+}
+.smw--corner{position:absolute;top:14px;right:20px}
+.smw--row{margin-left:auto}
+.smw--hub{margin-bottom:14px}
+@media (max-width:900px){.smw--corner{position:static;margin-bottom:10px}}
+@media print{.smw{display:none !important}}
+</style>
+<span class="smw smw--corner"><a class="sm-btn sm-home" href="https://sites.google.com/education.nsw.gov.au/hsc-legal-studies-at-sscbwb/home" aria-label="Home: back to the main HSC Legal Studies website"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg>Home</a>
+<details class="sm" id="sitemenu"><summary class="sm-btn" aria-label="Other tools: open the list of HSC Legal Studies sites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>Other tools<svg class="sm-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="sm-list">
+  <details class="sm-g" name="sm-g"><summary><b>Finders</b><i>2</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <a class="sm-a" href="../index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M9.5 12h6M9.5 16h6"/></svg><span><b>Question Finder</b><em>Every HSC question, 2011 to 2026</em></span></a>
+    <a class="sm-a" href="../evidence.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg><span><b>Evidence Finder</b><em>Legislation, cases, media and reports</em></span></a>
+  </details>
+  <details class="sm-g" name="sm-g"><summary><b>Crime tools</b><i>4</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <a class="sm-a" href="../court-process/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M7.5 20h9M5 7h14M5 7l-3 7a3 3 0 006 0zM19 7l-3 7a3 3 0 006 0z"/></svg><span><b>Court Process Explorer</b><em>From arrest to appeal, with real cases</em></span></a>
+    <a class="sm-a" href="../sentencing/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.5 4.5l6 6M9.5 7.5l6 6M11 9l-7.5 7.5 2 2L13 11M13 20.5h8"/></svg><span><b>Sentencing Simulator</b><em>You be the judge in six real cases</em></span></a>
+    <a class="sm-a" href="../essay-builder/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></svg><span><b>Extended Response Builder</b><em>Plan a 15-mark Crime response</em></span></a>
+    <a class="sm-a" href="../young-offenders/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6.5" r="3"/><path d="M12 9.5v6M8 12h8M12 15.5l-3 5M12 15.5l3 5"/></svg><span><b>Young Offenders Pathway</b><em>How the law deals with young people</em></span></a>
+  </details>
+  <details class="sm-g sm-here" name="sm-g" open><summary><b>Writing tools</b><i>6</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <a class="sm-a" href="../paragraph-lab/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 006 21h12a1.7 1.7 0 001.5-2.5L14 9V3M7.5 15h9"/></svg><span><b>Paragraph Lab</b><em>Check and upgrade a TEEACL paragraph</em></span></a>
+    <a class="sm-a" href="../question-lab/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8"/></svg><span><b>Question Lab</b><em>Unpack a question and write a thesis</em></span></a>
+    <a class="sm-a" href="../be-the-marker/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg><span><b>Be the Marker</b><em>Mark a response with the real criteria</em></span></a>
+    <a class="sm-a" href="../response-builder/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg><span><b>Response Builder</b><em>Plan and time a 25-mark response</em></span></a>
+    <a class="sm-a" href="../evidence-recall/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5A3 3 0 006.5 6a3.2 3.2 0 00-2 5.5A3.3 3.3 0 006 17a3 3 0 006 1.500zM12 5.500A3 3 0 0117.500 6a3.200 3.200 0 012 5.500A3.300 3.300 0 0118 17a3 3 0 01-6 1.500M8.500 11H12M15.500 13H12"/></svg><span><b>Evidence Recall</b><em>Learn, cite and use evidence from memory</em></span></a>
+    <span class="sm-a sm-cur" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14l-3-3M20 16H6l3 3"/></svg><span><b>Rewrite Lab</b><em>You are here</em></span></span>
+  </details>
+  <details class="sm-g" name="sm-g"><summary><b>Games</b><i>3</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <a class="sm-a" href="../games/court-in-session/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 20v-7h12v7M9 13V9h6v4"/><circle cx="12" cy="5.5" r="2"/></svg><span><b>Court in session</b><em>Crime: sit on the bench in five cases</em></span></a>
+    <a class="sm-a" href="../games/family-matters/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9.5" r="2.2"/><path d="M2.5 20c0-4 2-6.5 5.5-6.5s5.5 2.5 5.5 6.5M14.5 14.5c4-.8 6.5 1.5 6.5 5.5"/></svg><span><b>Family matters</b><em>Family: decide seven family law cases</em></span></a>
+    <a class="sm-a" href="../games/a-place-to-call-home/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg><span><b>A place to call home</b><em>Shelter: seven cases on a place to live</em></span></a>
+  </details>
+  <details class="sm-g" name="sm-g"><summary><b>Reference</b><i>2</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <a class="sm-a" href="../glossary/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v13c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v13"/></svg><span><b>Crime Glossary</b><em>Key terms, flashcards and a quiz</em></span></a>
+    <a class="sm-a" href="../mind-map/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 000-6H9a3 3 0 010-6h6.5"/></svg><span><b>Topic Map</b><em>See how the course fits together</em></span></a>
+  </details>
+  <a class="sm-a sm-ext" href="https://sites.google.com/education.nsw.gov.au/hsc-legal-studies-at-sscbwb/home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg><span><b>HSC Legal Studies website</b><em>Back to the main class site</em></span></a>
+</div></details></span>
+<script>(function(){var d=document.getElementById('sitemenu');if(!d)return;var s=d.querySelector('summary'),l=d.querySelector('.sm-list');function place(){var b=s.getBoundingClientRect(),w=l.offsetWidth,x=Math.min(Math.max(8,b.right-w),window.innerWidth-w-8),y=b.bottom+8,H=window.innerHeight,up=H-y<300&&b.top>H-y;l.style.left=x+'px';l.style.top=up?'auto':y+'px';l.style.bottom=up?(H-b.top+8)+'px':'auto';l.style.maxHeight=Math.max(160,(up?b.top-8:H-y)-12)+'px'}function shut(){if(d.open)d.open=false}d.addEventListener('toggle',function(){if(d.open)place()});var gs=l.querySelectorAll('details');gs.forEach(function(g){g.addEventListener('toggle',function(){if(g.open)gs.forEach(function(o){if(o!==g)o.open=false})})});document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))shut()});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){shut();s.focus()}});window.addEventListener('scroll',shut,{passive:true});window.addEventListener('resize',shut)})();</script>
+<!-- SITEMENU:END -->
+  <small><svg class="i"><use href="#i-house"/></svg>HSC Legal Studies &middot; Shelter examples</small>
+  <h1>Rewrite Lab</h1>
+  <p>Turn your teacher's comments into a better paragraph. See the fix, practise it, then use it on your own writing.</p>
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" data-tab="fix" aria-selected="true"><svg class="i"><use href="#i-pen"/></svg>Rewrite my paragraph</button>
+    <button class="tab" role="tab" data-tab="prac" aria-selected="false"><svg class="i"><use href="#i-eye"/></svg>Practise a fix</button>
+    <button class="tab" role="tab" data-tab="prog" aria-selected="false"><svg class="i"><use href="#i-chart"/></svg>My progress</button>
+  </div>
+</div></header>
+<main><section id="tab-fix"></section><section id="tab-prac" hidden></section><section id="tab-prog" hidden></section></main>
+<div id="print"></div>
+<script id="data" type="application/json">{"comments":[{"c":"J","s":"Judge first","t":"Include your judgement in the topic sentence.","src":"script","col":"#c2352f","m":"Your paragraph opens by describing something. The marker has to wait to find out what you think.","why":"A judgement in the first sentence tells the marker you are answering the question, not just writing about the topic.","do":["Name the law or issue.","Say how well it works (largely effective, only partly effective, limited).","Add 'because' and one reason."],"ex":{"b":"NCAT is a tribunal that deals with disputes between landlords and tenants.","a":"NCAT is largely effective in resolving disputes between landlords and tenants, because it is quicker and cheaper than going to court.","n":"Same topic, but now there is a verdict (largely effective) and a reason."},"tr":{"q":"Evaluate the effectiveness of the law in protecting people who live in boarding houses.","w":"The Boarding Houses Act 2012 (NSW) is a law about boarding houses.","h":"Boarders can now go to NCAT, but they are still outside the Residential Tenancies Act 2010 (NSW).","a":"The Boarding Houses Act 2012 (NSW) is only partly effective in protecting boarders, because it lets them apply to NCAT but leaves them outside the Residential Tenancies Act 2010 (NSW)."}},{"c":"E","s":"Prove it","t":"Evidence? Make sure every judgement is well evidenced.","src":"script","col":"#1b68ad","m":"You made a claim but did not back it up with an Act, a case, a report or a news story.","why":"Without evidence a claim is only an opinion. Evidence that shows a result is the strongest kind.","do":["Find the claim the marker questioned.","Add one named source with its year.","Use a detail from it, such as a number, a section or what a court decided."],"ex":{"b":"Many people on low incomes cannot afford to rent.","a":"Renting is out of reach for people on low incomes, since Anglicare Australia (2026) found only one affordable listing in about 49,000 for a single person on JobSeeker.","n":"The claim is the same. Now a named source and a number prove it."},"tr":{"q":"How effective is the law in providing social housing?","w":"There is not enough social housing in NSW.","h":"ABC News reported a record waiting list of 73,121 households in 2026.","a":"There is not enough social housing in NSW, since ABC News (2026) reported a record 73,121 households on the waiting list."}},{"c":"Q","s":"Link back","t":"Link back to the question.","src":"script","col":"#7a3aa0","m":"Your paragraph stops, or drifts off the theme, without returning to what the question asked.","why":"The last sentence is your chance to show that the whole paragraph was an answer.","do":["Underline the key words in the question.","Start your last sentence with 'Therefore' or 'This shows'.","Use those key words and say how far."],"ex":{"q":"How effective is the law in protecting people who rent?","b":"In conclusion, the reform started in 2025.","a":"Therefore the law has become more effective in protecting people who rent, because a landlord must now give a valid reason to end a tenancy.","n":"It uses the question's words (effective, protecting people who rent) and gives a verdict."},"tr":{"q":"How effective is the law in protecting people who buy a home?","w":"So that is how the Home Building Act 1989 (NSW) works.","h":"Warranties last six years for major defects but only two years for other defects.","a":"Therefore the Home Building Act 1989 (NSW) is only partly effective in protecting people who buy a home, because the warranty for defects that are not major lasts just two years."}},{"c":"D","s":"Explain, do not describe","t":"Too descriptive. Explain what it leads to.","src":"script","col":"#b45f00","m":"You told the marker what the law says or does, but not what happens because of it.","why":"Description shows you know the law. Explaining its effect shows you can analyse it, which is where the marks are.","do":["Find a sentence that only says what the law is.","Add 'which means', 'so' or 'as a result'.","Finish with the effect on real people, and say whether that is good enough."],"ex":{"b":"The Sydney Public Reserves (Public Safety) Act 2017 (NSW) lets police move people on and remove their property.","a":"The Sydney Public Reserves (Public Safety) Act 2017 (NSW) lets police move people on with no obligation to offer accommodation, which means it cleared a homeless camp but failed to deal with homelessness.","n":"'Which means' turns a fact about the Act into a point about its effect."},"tr":{"q":"How effective are legal responses to housing affordability?","w":"The Housing Australia Future Fund Act 2023 (Cth) set up a $10 billion fund for social and affordable housing.","h":"By May 2026 only 1,432 homes had been delivered.","a":"The Housing Australia Future Fund Act 2023 (Cth) set up a $10 billion fund for social and affordable housing, but only 1,432 homes had been delivered by May 2026, which means its effect so far has been limited."}},{"c":"C","s":"Use criteria","t":"Further development with criteria required.","src":"script","col":"#17693a","m":"You said the law is good or bad without saying what you are measuring it against.","why":"Naming a criterion makes your judgement informed. PEARRJAM gives you eight to choose from.","do":["Find a vague word such as good, bad or works.","Swap it for a PEARRJAM criterion, such as accessibility or enforceability.","Give the evidence that shows how the law measures up."],"ex":{"b":"Tenancy advice is good but it needs more money.","a":"Tenancy advice improves access to justice, but limited resources hold it back, since the Tenants' Union of NSW (2024) reported that 39% of demand is not met.","n":"'Good' became access to justice, and 'more money' became limited resources."},"tr":{"q":"Evaluate the effectiveness of dispute resolution for shelter.","w":"NCAT works well for most people.","h":"Try resource efficiency. The Division that hears housing disputes had a clearance ratio of 96.9% in 2024–25.","a":"NCAT shows strong resource efficiency, since the Division that hears housing disputes had a clearance ratio of 96.9% in 2024–25."}},{"c":"P","s":"Both sides of the door","t":"Need both providing and seeking shelter.","src":"script","col":"#00695c","m":"The question asked about people seeking shelter and people providing it. You wrote about one side.","why":"If a question names two groups, a response about one of them has answered only half of it.","do":["Work out which side is missing.","Seeking means tenants, buyers and people who are homeless. Providing means landlords, sellers, builders and governments.","Add how the same law affects the other side."],"ex":{"b":"The 2024 tenancy reforms protect tenants from being evicted without a reason.","a":"The 2024 tenancy reforms protect tenants from being evicted without a reason, while landlords can still end a tenancy on grounds such as a breach or a sale.","n":"The second half shows what the reform means for people providing shelter."},"tr":{"q":"How effective is the law in achieving justice for those seeking and providing shelter?","w":"The cooling-off period protects people who are buying a home.","h":"A buyer has five business days, but forfeits 0.25% of the price to the seller.","a":"The cooling-off period protects buyers, who have five business days to change their mind, and it gives some protection to the seller, because a buyer who withdraws forfeits 0.25% of the price."}},{"c":"W","s":"Why did it change?","t":"Why did the law change?","src":"script","col":"#5b4bb5","m":"You said the law was reformed but not what caused it.","why":"Questions about law reform want the cause as well as the change. The cause shows whether the law responded well.","do":["Name the reform and its year.","Add what pushed it, such as a court case, a royal commission or public pressure.","Join them with 'because' or 'in response to'."],"ex":{"b":"The law on building defects changed in 2020.","a":"The law on building defects changed in 2020 in response to Brookfield Multiplex (2014), where the High Court had held that a builder owed no duty of care to a later owners corporation.","n":"Now the marker can see the cause (a court decision) and the response (a new Act)."},"tr":{"q":"Evaluate the role of law reform in protecting people seeking shelter.","w":"The Aged Care Act 2024 (Cth) replaced the old aged care law.","h":"The Royal Commission into Aged Care Quality and Safety recommended a new Act.","a":"The Aged Care Act 2024 (Cth) replaced the old law because the Royal Commission into Aged Care Quality and Safety recommended a new Act built on the rights of older people."}},{"c":"S","s":"Go deeper","t":"Good structure. Needs further depth.","src":"script","col":"#0f5f87","m":"Your point is right but it is over too quickly. This also covers 'a little short'.","why":"Depth means staying with one point long enough to prove it and explain it. It is not the same as adding more points.","do":["Pick your shortest point.","Ask 'how do I know?' and add evidence.","Ask 'so what?' and add the result."],"ex":{"b":"Boarders do not have many rights.","a":"Boarders have few rights, because s 8(c) of the Residential Tenancies Act 2010 (NSW) excludes them, which means protection depends on the kind of tenure a person has and not on what they need.","n":"How do I know? Section 8(c). So what? Protection depends on tenure."},"tr":{"q":"How effective are courts and tribunals in resolving shelter disputes?","w":"Burns v Corbett (2018) changed what NCAT can do.","h":"NCAT can no longer hear disputes between residents of different states. Those people must use a court.","a":"Burns v Corbett (2018) stopped NCAT hearing disputes between residents of different states, which means those people must go to a court, so justice is less accessible for a reason that has nothing to do with their dispute."}},{"c":"L","s":"Widen your evidence","t":"Use a wider range of LCMID, such as an international instrument.","src":"script","col":"#a3195b","m":"Most of your evidence is the same type. Often it is all legislation.","why":"The top range asks for legislation, cases, media, international instruments and documents working together.","do":["Label each piece of evidence L, C, M, I or D.","Find the letters you have not used.","Add one, and make it do a different job, such as showing the result of the law."],"ex":{"b":"The Housing Act 2001 (NSW) sets up public housing but gives no one a right to a home.","a":"The Housing Act 2001 (NSW) gives no one a right to a home, although Australia has ratified the ICESCR (1966), and ABC News (2026) reported a record 73,121 households on the waiting list.","n":"One type of evidence became three. The treaty sets the standard and the news report shows the result."},"tr":{"q":"How effective is the law in dealing with discrimination in housing?","w":"The Anti-Discrimination Act 1977 (NSW) makes discrimination in accommodation unlawful.","h":"Add a case. In CPX26 v State of New South Wales (2026) the claim was arguable, but urgent housing orders were refused.","a":"The Anti-Discrimination Act 1977 (NSW) makes discrimination in accommodation unlawful, yet having a right does not bring a quick remedy, since urgent housing orders were refused in CPX26 v State of New South Wales (2026) under the Commonwealth law even though the claim was arguable."}},{"c":"T","s":"Bring it up to date","t":"What about the law today?","src":"script","col":"#7a5200","m":"Some of your law or examples have been replaced or overtaken.","why":"Out-of-date law can make a correct argument wrong. Recent evidence also shows you know the topic.","do":["Check the Act or figure in the Evidence Finder.","Replace it, or say what has changed since.","Give the date the new law began."],"ex":{"b":"Aged care is governed by the Aged Care Act 1997 (Cth).","a":"Aged care is now governed by the Aged Care Act 2024 (Cth), which began on 1 November 2025 and gives older people a Statement of Rights.","n":"The current Act, its start date and what is new about it."},"tr":{"q":"How effective is the law in protecting people who rent?","w":"In NSW a landlord can end a tenancy without giving a reason.","h":"No-grounds evictions ended on 19 May 2025.","a":"Since 19 May 2025 a landlord in NSW must give a valid reason to end a tenancy, which gives people who rent greater security."}},{"c":"I","s":"Shorter introduction","t":"Introduction is too long. Just answer the question.","src":"script","col":"#46505f","m":"You spent your first lines on definitions, background or a plan of the essay.","why":"Time spent there is lost from your body paragraphs, and it earns very little.","do":["Cut definitions and 'this essay will'.","Write your answer to the question in one sentence.","Add the issues you will use, then stop. Aim for under 80 words."],"ex":{"q":"How effective is the law in achieving justice for people seeking shelter?","b":"Shelter is something that everybody needs. It is a place to live and it protects people from the weather. There are many types of shelter, such as houses, units, boarding houses and caravan parks. This essay will talk about renting, homelessness and social housing, and it will look at whether the law is effective or not effective.","a":"The law is only partly effective in achieving justice for people seeking shelter, because it protects people who rent far better than people who are homeless or waiting for social housing.","n":"The answer comes first, the three issues are still there, and it is half the length."},"tr":{"q":"Evaluate the role of law reform in protecting people seeking shelter.","w":"In this essay I will be discussing law reform. Law reform is when the law changes over time. The law about shelter has changed many times, and I will look at some of these changes and say if they were good.","h":"Cut everything before your answer. Say how well law reform has worked, and for whom.","a":"Law reform has been largely effective in protecting people who rent, yet it has done far less for people who are homeless or waiting for social housing."}},{"c":"X","s":"Weigh the other side","t":"Weigh the other side before you decide.","src":"added","col":"#8a3b12","m":"Your paragraph gives only one side, so the judgement looks too easy.","why":"A counterpoint shows you have thought about the limits. It makes your judgement stronger, not weaker.","do":["Ask who the law does not help, or where it fails.","Add 'however' or 'although' and that point.","Return to your judgement and say how far it still holds."],"ex":{"b":"The end of no-grounds evictions has been a success, because 84% of tenancies ended at the renter's choice a year later.","a":"The end of no-grounds evictions appears largely successful, because 84% of tenancies ended at the renter's choice a year later, although that figure comes from the government that made the reform.","n":"'Although' tests the evidence, and 'largely' shows how sure you are."},"tr":{"q":"How effective are courts and tribunals in resolving shelter disputes?","w":"NCAT is accessible, because 83.3% of applications are lodged online.","h":"Tenants at NCAT are usually unrepresented.","a":"NCAT is accessible in some ways, because 83.3% of applications are lodged online, however tenants are usually unrepresented, so access to justice is only partly achieved."}},{"c":"K","s":"Cite it correctly","t":"Cite the law in full.","src":"added","col":"#2d5d2f","m":"An Act is missing its year or jurisdiction, or a case is missing its year.","why":"A full citation proves you know the law. A wrong one can suggest that you do not.","do":["Acts need the name, the year, then (NSW) or (Cth).","Cases need the parties and the year.","Practise the ones you miss in Evidence Recall."],"ex":{"b":"The Conveyancing Act gives buyers a cooling-off period.","a":"The Conveyancing Act 1919 (NSW) gives buyers a cooling-off period of five business days.","n":"Name, year and jurisdiction."},"tr":{"q":"How effective is the law in protecting people who live in boarding houses?","w":"The Residential Tenancies Act says that boarders and lodgers are not covered.","h":"The year is 2010 and it is a state Act. The section is s 8(c).","a":"Under s 8(c) of the Residential Tenancies Act 2010 (NSW), boarders and lodgers are not covered."}},{"c":"O","s":"One judgement","t":"Keep one judgement from start to finish.","src":"added","col":"#3d4f9f","m":"Your introduction and conclusion do not agree. One says moderate and the other says mostly.","why":"If your judgement moves, the marker cannot tell what you have argued.","do":["Underline the judgement in your introduction.","Underline the judgement in your conclusion.","Make them match, then add the main reason to the conclusion."],"ex":{"b":"Law reform is highly effective in protecting renters. In conclusion, law reform has mostly failed to protect renters.","a":"Law reform is only partly effective in protecting renters. In conclusion, law reform is only partly effective, because it gives tenants more security but leaves boarders out.","n":"The same extent at both ends, with a reason at the finish."},"tr":{"q":"To what extent has law reform kept pace with changing values?","w":"Law reform has kept pace with changing values to a moderate extent. In conclusion, law reform has been highly effective.","h":"Choose one extent. Use it in both sentences.","a":"Law reform has kept pace with changing values to a moderate extent. In conclusion, law reform has kept pace to a moderate extent, because it has done more for people who rent than for people who are homeless."}}],"questions":[{"id":"2026a","y":2026,"q":29,"part":"a","m":25,"t":"Analyse the challenges facing the law in achieving justice for people seeking and providing shelter."},{"id":"2026b","y":2026,"q":29,"part":"b","m":25,"t":"Evaluate the role of law reform in protecting the rights of those seeking shelter."},{"id":"2025a","y":2025,"q":29,"part":"a","m":25,"t":"‘Non-compliance challenges the effectiveness of the law.’ To what extent is this statement accurate in relation to shelter?"},{"id":"2025b","y":2025,"q":29,"part":"b","m":25,"t":"Assess the interrelationship between changing community values and the achievement of just outcomes for people seeking and providing shelter. In your answer, you must refer to at least ONE contemporary issue."},{"id":"2024a","y":2024,"q":29,"part":"a","m":25,"t":"Analyse the role of state and federal governments in responding to the rights of individuals accessing shelter."},{"id":"2024b","y":2024,"q":29,"part":"b","m":25,"t":"To what extent are legal responses effective in addressing the issues of affordability and social housing?"},{"id":"2023a","y":2023,"q":30,"part":"a","m":25,"t":"To what extent do legal responses relating to shelter address discrimination and homelessness?"},{"id":"2023b","y":2023,"q":30,"part":"b","m":25,"t":"Assess the role of dispute resolution mechanisms in achieving justice for people seeking and providing shelter."},{"id":"2022a","y":2022,"q":30,"part":"a","m":25,"t":"‘Legal responses are more effective than non-legal responses in achieving justice.’ To what extent is this statement true in relation to shelter?"},{"id":"2022b","y":2022,"q":30,"part":"b","m":25,"t":"Evaluate the effectiveness of the law in encouraging cooperation to resolve issues concerning shelter. Support your response with reference to at least ONE issue."},{"id":"2021a","y":2021,"q":30,"part":"a","m":25,"t":"To what extent do courts and tribunals achieve justice for people seeking shelter?"},{"id":"2021b","y":2021,"q":30,"part":"b","m":25,"t":"‘Legal measures often fail to respond to change.’ Assess this statement with reference to the provision of shelter."},{"id":"2020a","y":2020,"q":29,"part":"a","m":25,"t":"Evaluate the effectiveness of the legal system in addressing issues relating to the affordability of shelter."},{"id":"2020b","y":2020,"q":29,"part":"b","m":25,"t":"Compliance with the law can be difficult to achieve. To what extent is this statement true in relation to laws governing shelter?"},{"id":"2019a","y":2019,"q":29,"part":"a","m":25,"t":"Evaluate the effectiveness of legal protection and remedies in achieving justice for those securing shelter."},{"id":"2019b","y":2019,"q":29,"part":"b","m":25,"t":"Assess the role of law reform in protecting the rights of those seeking shelter. In your response, refer to at least ONE contemporary issue."},{"id":"2018a","y":2018,"q":30,"part":"a","m":25,"t":"Evaluate how effective changes to laws relating to shelter have been in reflecting changing values and ethical standards."},{"id":"2018b","y":2018,"q":30,"part":"b","m":25,"t":"To what extent does the legal system protect those securing and providing shelter?"},{"id":"2017a","y":2017,"q":29,"part":"a","m":25,"t":"‘The legal system is constantly changing as it seeks to achieve justice.’ Evaluate this statement with respect to at least one contemporary issue concerning shelter."},{"id":"2017b","y":2017,"q":29,"part":"b","m":25,"t":"Assess the effectiveness of both legal and non-legal measures in achieving just outcomes in regard to the provision of shelter."},{"id":"2016a","y":2016,"q":29,"part":"a","m":25,"t":"To what extent does the law encourage cooperation to resolve conflict in regard to shelter?"},{"id":"2016b","y":2016,"q":29,"part":"b","m":25,"t":"Evaluate the effectiveness of the law in dealing with issues related to social housing."},{"id":"2015a","y":2015,"q":29,"part":"a","m":25,"t":"To what extent have dispute resolution mechanisms been effective in resolving conflict with regard to shelter?"},{"id":"2015b","y":2015,"q":29,"part":"b","m":25,"t":"To what extent does the law provide justice for those purchasing and selling shelter?"},{"id":"2014a","y":2014,"q":29,"part":"a","m":25,"t":"Compare the effectiveness of legal and non-legal measures in responding to homelessness and issues of discrimination relating to shelter."},{"id":"2014b","y":2014,"q":29,"part":"b","m":25,"t":"Discuss how compliance with the law promotes justice both for those seeking and those providing shelter."},{"id":"2013a","y":2013,"q":30,"part":"a","m":25,"t":"To what extent does the law reflect changing values and ethical standards in society for those securing shelter?"},{"id":"2013b","y":2013,"q":30,"part":"b","m":25,"t":"Explain how contemporary issues affecting those seeking shelter demonstrate the need for law reform."},{"id":"2012a","y":2012,"q":29,"part":"a","m":25,"t":"Assess the role of government in providing and securing shelter for individuals."},{"id":"2012b","y":2012,"q":29,"part":"b","m":25,"t":"Compare the effectiveness of legal and non-legal measures in protecting the rights of those seeking shelter."},{"id":"2011a","y":2011,"q":30,"part":"a","m":25,"t":"To what extent is the law effective in achieving just outcomes in regard to the provision of shelter?"},{"id":"2011b","y":2011,"q":30,"part":"b","m":25,"t":"How effective are legal measures in resolving conflicts in regard to shelter?"}],"builtAt":"2026-12-24"}</script>
+<script>
+"use strict";
+const DATA = JSON.parse(document.getElementById("data").textContent), KEY = "rewrite-v1";
+const CS = DATA.comments, BY = Object.fromEntries(CS.map(c => [c.c, c])), QS = DATA.questions;
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const ico = n => `<svg class="i" aria-hidden="true"><use href="#i-${n}"/></svg>`;
+let S = { codes: [], q: "", before: "", after: "", plan: "", tried: {}, done: [], pc: "J" };
+try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
+S.codes = S.codes.filter(c => BY[c]);
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const readCodes = t => [...new Set(String(t).toUpperCase().replace(/[^A-Z]/g, "").split(""))].filter(c => BY[c]).slice(0, 3);
+{ const h = decodeURIComponent(location.hash.replace(/^#/, "")), k = readCodes(h); if (k.length && /^[A-Z\- ,.]{1,12}$/i.test(h)) { S.codes = k; save(); } }
+
+/* ---------- what each comment asks for: patterns only, never whether the law is right ---------- */
+const JUD = /\b(?:(?:in)?effective(?:ly|ness)?|limited|fail(?:s|ed|ure|ing)?|succe(?:ss|ssful(?:ly)?|eds?|eded)|inadequate(?:ly)?|adequate(?:ly)?|strong(?:er|ly)?|strengthen\w*|weak(?:er|ly|ens?|ness)?|partly|partially|significant(?:ly)?|largely|mostly|moderate(?:ly)?|improv\w+|undermin\w+|restrict\w*|poor(?:ly)?|slow|uneven|insufficient|unfair|unjust|well|better|far less|too (?:little|slow|narrow)|only)\b/i;
+const REA = /\b(?:because|since|as it|as they|due to|given that|as a result of)\b/i;
+const CAU = /\b(?:which means|this means|meaning that|which shows|this shows|which gives|which leaves|as a result|so|because|since|therefore|consequently|leads? to|led to|leaving)\b/i;
+const OTH = /\b(?:however|although|though|yet|but|despite|while|whereas|even so|on the other hand)\b/i;
+const CRI = /individual rights|protect\w* (?:the |their )?rights|enforc\w+|accessib\w+|access to|resourc\w+|efficien\w+|responsive\w*|justice|rule of law|society['\u2019]?s? needs|needs of society|meet\w* (?:the )?needs/i;
+const SRC = /\b(?:19|20)\d\d\b/;
+const DET = /\d[\d,.]*\s?(?:%|per cent)|\b\d{1,3}(?:,\d{3})+\b|\bss? \d+|\bone\b.{0,40}\bin\b|\b(?:held|found|reported|recommended|decided|refused|ordered|estimated)\b|\$\s?\d/i;
+const SEEK = /\b(?:tenants?|renters?|rent(?:ing)?|buyers?|purchasers?|homeless\w*|boarders?|lodgers?|residents?|seeking)\b/i, PROV = /\b(?:landlords?|sellers?|vendors?|builders?|developers?|operators?|owners?|investors?|lenders?|governments?|providers?|providing)\b/i;
+const EVENT = /\b(?:court|royal commission|inquiry|report|campaign|crisis|collapse|case|pressure|recommend\w*|in response|responded|v [A-Z]\w+|after|following)\b/;
+const TYPES = [["L", /\bAct\b/], ["C", /\b[A-Z][\w.]+ v [A-Z]/], ["I", /ICESCR|UDHR|Covenant|Universal Declaration|Convention|treaty/i], ["M", /ABC|Herald|SMH|Guardian|Four Corners|Financial Review|Telegraph|news\b/i], ["D", /\breport\b|Census|Bureau|Anglicare|Tenants['\u2019]? Union|Grattan|Audit|ANAO|AHURI|AIHW|submission/i]];
+const EXT = [["high", /\b(?:highly|largely|mostly|very) (?:effective|successful)|(?:great|significant|large|high) extent|\blargely\b/i], ["mid", /only partly|\bpartly\b|partially|moderate|some extent|uneven/i], ["low", /ineffective|limited|mostly failed|\bfail(?:s|ed)?\b|little|small extent/i]];
+const extent = t => { const x = EXT.map(e => [e[0], t.search(e[1])]).filter(e => e[1] >= 0).sort((a, b) => a[1] - b[1]); return x.length ? x[0][0] : ""; };
+const sents = t => t.replace(/\b(v|ss?|No|para)\. /g, "$1 ").split(/(?<=[.!?])\s+(?=[A-Z\u2018\u201c"'])/).map(x => x.trim()).filter(Boolean);
+const words = t => (t.trim().match(/\S+/g) || []).length;
+const STOP = new Set("a an the of to in for and or is are was were be do does did how what which that this these those with by on at as it its they them have has had more than one least you your must refer response evaluate assess extent support reference relation concerning regard question analyse discuss explain compare following statement accurate both".split(" "));
+const kws = q => [...new Set(q.toLowerCase().replace(/[^a-z\s-]/g, " ").split(/\s+/).filter(w => w.length > 3 && !STOP.has(w)))];
+const kwHit = (t, q) => { const low = t.toLowerCase(); return kws(q).filter(w => low.includes(w.slice(0, w.length > 6 ? 5 : 4))); };
+function acts(t) { const out = []; const rx = /\bAct\b(?:\s+((?:18|19|20)\d\d))?(?:\s*\((NSW|Cth)\))?/g; let m; while ((m = rx.exec(t))) { const pre = t.slice(0, m.index).trimEnd().split(" ").pop().toLowerCase(); if (!m[1] && /^(the|this|that|an?|new|old|same|parent|each|current)$/.test(pre)) continue; out.push({ y: !!m[1], j: !!m[2] }); } return out; }
+function checks(c, t, orig, q) {
+  const s = sents(t), first = s[0] || "", last = s[s.length - 1] || "", w = words(t), w0 = orig ? words(orig) : 0;
+  const judge = x => JUD.test(x);
+  switch (c) {
+    case "J": return [["Your first sentence makes a judgement", judge(first)], ["Your first sentence gives a reason", REA.test(first) || /\bby \w+ing\b/.test(first)]];
+    case "E": return [["Names a source with its year", SRC.test(t)], ["Uses a detail from it (a number, a section or a finding)", DET.test(t)]];
+    case "Q": { const k = q ? kwHit(last, q) : []; return [[q ? "Your last sentence uses the question's words" + (k.length ? " (" + k.slice(0, 3).join(", ") + ")" : "") : "Your last sentence returns to the question (choose the question above for a better check)", q ? k.length > 1 : /effective|justice|extent|protect/i.test(last)], ["Your last sentence makes a judgement", judge(last)]]; }
+    case "D": return [["Says what the law leads to (which means, so, as a result)", CAU.test(t)], ["Says whether that is good enough", judge(t)]];
+    case "C": return [["Names a PEARRJAM criterion", CRI.test(t)], ["Gives a reason or evidence for it", REA.test(t) || DET.test(t)]];
+    case "P": return [["Mentions people seeking shelter", SEEK.test(t)], ["Mentions people providing shelter", PROV.test(t)]];
+    case "W": return [["Names what pushed the change (a case, an inquiry, public pressure)", EVENT.test(t)], ["Joins cause and change (because, in response to, after)", /\b(?:because|in response to|after|following|led to|prompted|as a result of|responded)\b/i.test(t)]];
+    case "S": return [["Answers 'how do I know?' with evidence", SRC.test(t) || DET.test(t)], ["Answers 'so what?' with a result", CAU.test(t)]].concat(w0 ? [["Says more than your first version", w > w0]] : []);
+    case "L": { const n = TYPES.filter(x => x[1].test(t)).map(x => x[0]); return [["Uses at least two types of evidence" + (n.length ? " (found " + n.join(", ") + ")" : ""), n.length > 1]]; }
+    case "T": return [["Includes something from 2024 or later", /\b202[4-9]\b/.test(t)], ["Says what is different now (now, since, replaced, must)", /\b(?:now|since|replaced|must|began|from|no longer|current|recent\w*)\b/i.test(t)]];
+    case "I": return [["Under 80 words (yours is " + w + ")", w > 0 && w <= 80], ["No 'this essay will' or 'I will'", !/\b(?:this essay|in this essay|I will|I am going to)\b/i.test(t)], ["Answers the question with a judgement", judge(t)]];
+    case "X": return [["Gives the other side (however, although, yet)", OTH.test(t)], ["Still makes a judgement", judge(t)]];
+    case "K": { const a = acts(t), k = /\b[A-Z][\w.]+ v [A-Z][^.]*?\d{4}/.test(t); return [["Every Act has its year", a.length ? a.every(x => x.y) : k], ["Every Act has (NSW) or (Cth)", a.length ? a.every(x => x.j) : k]]; }
+    case "O": { const a = extent(first), b = extent(last); return [["Your first sentence says how far", !!a], ["Your last sentence says the same", s.length > 1 && !!a && a === b]]; }
+  }
+  return [];
+}
+const chkHtml = r => r.map(x => `<div class="chk ${x[1] ? "pass" : "miss"}"><b>${esc(x[0])}</b><em>${x[1] ? "Yes" : "Not yet"}</em></div>`).join("");
+const badge = (c, big) => `<span class="cd${big ? " big" : ""}" style="--c:${c.col}">${c.c}</span>`;
+
+/* ---------- what changed ---------- */
+function diff(a, b) { const A = a.trim().split(/\s+/).slice(0, 600), B = b.trim().split(/\s+/).slice(0, 600), n = A.length, m = B.length, L = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1)); for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) L[i][j] = A[i] === B[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]); let i = 0, j = 0; const o = []; const add = (k, w) => { const l = o[o.length - 1]; if (l && l[0] === k) l[1].push(w); else o.push([k, [w]]); }; while (i < n || j < m) { if (i < n && j < m && A[i] === B[j]) { add("=", A[i]); i++; j++; } else if (j < m && (i === n || L[i][j + 1] >= L[i + 1][j])) add("+", B[j++]); else add("-", A[i++]); } return o; }
+const diffHtml = (a, b) => diff(a, b).map(x => { const t = esc(x[1].join(" ")); return x[0] === "=" ? t : x[0] === "+" ? `<ins>${t}</ins>` : `<del>${t}</del>`; }).join(" ");
+
+/* ---------- rewrite my paragraph ---------- */
+let checked = false;
+const lesson = c => `<div class="les" style="--c:${c.col}"><div class="lh">${badge(c, 1)}<div><h3>${esc(c.t)}</h3><p>${esc(c.m)}</p></div></div>
+  <ol class="do">${c.do.map(d => `<li>${esc(d)}</li>`).join("")}</ol>
+  ${c.ex.q ? `<p class="note">Question: ${esc(c.ex.q)}</p>` : ""}<div class="ba"><div class="b"><b>Before</b><p>${esc(c.ex.b)}</p></div><span class="ar" aria-hidden="true">${ico("arrow")}</span><div class="a"><b>After</b><p>${esc(c.ex.a)}</p></div></div><p class="note"><b>What changed.</b> ${esc(c.ex.n)}</p></div>`;
+const pick = (sel, attr) => `<div class="cgrid">${CS.map(c => `<button class="cc" data-${attr}="${c.c}" aria-pressed="${sel.includes(c.c)}" style="--c:${c.col}">${badge(c)}<span><b>${esc(c.s)}</b><small>${esc(c.t)}</small></span></button>`).join("")}</div>`;
+function renderFix() {
+  const cs = S.codes.map(c => BY[c]);
+  $("#tab-fix").innerHTML = `<ol class="flow f5"><li style="--c:#1b68ad"><b>${ico("tag")}Comment</b>Choose the comments you were given.</li><li style="--c:#7a3aa0"><b>${ico("eye")}See it</b>See the same problem fixed.</li><li style="--c:#b45f00"><b>${ico("pen")}Rewrite</b>Fix your own paragraph.</li><li style="--c:#17693a"><b>${ico("swap")}Compare</b>See what you changed.</li></ol>
+  <div class="card"><div class="step"><b>1</b><h2>Which comments did you get?</h2></div><div class="row"><label class="f" for="codes" style="margin:0">Type the letters from your feedback sheet</label><input type="text" id="codes" maxlength="12" autocomplete="off" spellcheck="false" style="width:130px;text-transform:uppercase;font-weight:700;letter-spacing:3px" value="${S.codes.join("")}"><span class="note">or choose up to three below.</span></div>${pick(S.codes, "code")}</div>
+  ${cs.length ? `<div class="card"><div class="step"><b>2</b><h2>See ${cs.length === 1 ? "it" : "them"} fixed</h2></div>${cs.map(lesson).join("")}<p class="note" style="margin-bottom:0">Not sure yet? Try a ready-made sentence in <button class="lk" data-go="prac">Practise a fix</button> first.</p></div>
+  <div class="card"><div class="step"><b>3</b><h2>Rewrite your own</h2></div>
+    <label class="f" for="q" style="margin-top:0">The question you answered</label><select id="q" class="wide" style="width:100%"><option value="">Not in this list, or not Shelter</option>${QS.map(q => `<option value="${q.id}"${q.id === S.q ? " selected" : ""}>${q.y} Q${q.q}(${q.part}): ${esc(q.t.length > 110 ? q.t.slice(0, 108) + "\u2026" : q.t)}</option>`).join("")}</select>
+    <div class="two2"><div><label class="f" for="bf">Before: type the paragraph the comment was about</label><textarea id="bf" class="tall">${esc(S.before)}</textarea><p class="note" id="wb"></p></div>
+    <div><label class="f" for="af">After: rewrite it here</label><textarea id="af" class="tall">${esc(S.after)}</textarea><p class="note" id="wa"></p></div></div>
+    <div class="row"><button class="btn" id="copy">${ico("arrow")}Start from my old version</button><button class="btn pri" id="chk">${ico("check")}Check my rewrite</button></div></div><div id="res" aria-live="polite"></div>` : ""}`;
+  if (cs.length) { count(); if (checked) renderRes(); }
+}
+function count() { const n = (t, e) => { if ($(e)) $(e).textContent = words(t) + " words"; }; n(S.before, "#wb"); n(S.after, "#wa"); }
+const Q = () => (QS.find(q => q.id === S.q) || {}).t || "";
+function renderRes() {
+  const cs = S.codes.map(c => BY[c]), same = S.before.trim() === S.after.trim(); let all = true;
+  const blocks = cs.map(c => { const r = checks(c.c, S.after, S.before, Q()); if (!r.every(x => x[1])) all = false; return `<div class="cres"><div class="row">${badge(c)}<b>${esc(c.t)}</b></div>${chkHtml(r)}</div>`; }).join("");
+  $("#res").innerHTML = `<div class="card"><div class="step"><b>4</b><h2 id="foc" tabindex="-1">${same ? "You have not changed anything yet" : all ? "All the moves are there" : "Nearly. Look at what is missing"}</h2></div>${blocks}
+  <h3 style="font-size:16px;margin:16px 0 6px">What you changed</h3><div class="dif">${S.before.trim() ? diffHtml(S.before, S.after) : esc(S.after)}</div><p class="note"><ins>Green</ins> is new. <del>Red</del> was taken out.</p>
+  <label class="f" for="plan">In one sentence, what did you change and why is it better?</label><input type="text" id="plan" value="${esc(S.plan)}">
+  <div class="row" style="margin-top:12px"><button class="btn pri" id="keep">${ico("check")}Save to my progress</button><button class="btn" id="prt">${ico("print")}Print to hand in</button></div><p id="kept" class="note" role="status"></p>
+  <div class="honest">${ico("info")}<span>These checks look for the move, using words and patterns. They cannot tell whether your law is right or your argument is convincing, so read it aloud and ask a classmate or your teacher.</span></div></div>`;
+}
+
+/* ---------- practise ---------- */
+let P = null;
+function renderPrac() {
+  const c = BY[S.pc] || CS[0];
+  $("#tab-prac").innerHTML = `<div class="card"><div class="step"><b>1</b><h2>Choose a comment to practise</h2><span class="prog">${Object.keys(S.tried).length} of ${CS.length} practised</span></div>${pick([c.c], "prac")}</div>
+  <div class="card"><div class="step"><b>2</b><h2>Learn the fix</h2></div>${lesson(c)}<p class="note" style="margin-bottom:0"><b>Why it matters.</b> ${esc(c.why)}</p></div>
+  <div class="card"><div class="step"><b>3</b><h2>Now fix this one</h2></div><div class="qcard"><div class="meta">Question</div>${esc(c.tr.q)}</div><div class="weak">${esc(c.tr.w)}</div>
+  ${P && P.hint ? `<p class="note"><b>Something you can use.</b> ${esc(c.tr.h)}</p>` : ""}<label class="f" for="tr">Your version</label><textarea id="tr">${esc(P ? P.t : S.tried[c.c] || c.tr.w)}</textarea>
+  <div class="row" style="margin-top:10px"><button class="btn pri" id="trc">${ico("check")}Check</button>${P && P.hint ? "" : `<button class="btn" id="trh">Give me something to use</button>`}</div>
+  <div aria-live="polite">${P && P.r ? chkHtml(P.r) + `<div class="model"><b>One good answer.</b> ${esc(c.tr.a)}</div><div class="row" style="margin-top:12px"><button class="btn" id="use1">Use this fix on my own paragraph</button></div>` : ""}</div></div>`;
+}
+
+/* ---------- progress ---------- */
+function renderProg() {
+  const n = {}; S.done.forEach(d => d.codes.forEach(c => n[c] = (n[c] || 0) + 1)); const top = Object.entries(n).sort((a, b) => b[1] - a[1]), mx = top.length ? top[0][1] : 1;
+  $("#tab-prog").innerHTML = `<div class="card"><div class="step"><b>${S.done.length}</b><h2>Rewrites saved</h2></div>${top.length ? `<p style="margin-top:0">The comments you get most often are the ones to check <b>before</b> you hand in your next piece.</p><div class="bars">${top.map(([c, k]) => `<div class="bar"><span>${badge(BY[c])} ${esc(BY[c].s)}</span><div class="tr"><i style="width:${100 * k / mx}%;background:${BY[c].col}"></i></div><b>${k}</b></div>`).join("")}</div>
+  <div class="honest" style="background:var(--teal-t)">${ico("tag")}<span><b>Before you hand in your next piece:</b> ${top.slice(0, 3).map(([c]) => "check " + c + ", " + esc(BY[c].s.toLowerCase().replace(/\?$/, ""))).join("; ")}.</span></div>` : `<p style="margin:0">Nothing saved yet. Finish a rewrite and choose <b>Save to my progress</b>.</p>`}</div>
+  ${S.done.slice().reverse().map((d, i) => `<details class="tgroup"><summary>${d.codes.map(c => badge(BY[c])).join(" ")} <span>${esc(d.date)}${d.plan ? " \u00b7 " + esc(d.plan) : ""}</span></summary><div><div class="dif">${diffHtml(d.before, d.after)}</div><div class="row" style="margin-top:10px"><button class="btn" data-del="${S.done.length - 1 - i}">Delete</button></div></div></details>`).join("")}`;
+}
+function printOne() {
+  const q = Q(), cs = S.codes.map(c => BY[c]);
+  $("#print").innerHTML = `<header><div><div class="sm2">HSC Legal Studies \u00b7 Rewrite Lab</div><h1>My rewrite</h1></div><div class="sm2">Name ____________________</div></header>${q ? `<p><b>Question.</b> ${esc(q)}</p>` : ""}<p><b>The comments I worked on.</b></p><ul>${cs.map(c => `<li><b>${c.c}</b> ${esc(c.t)}</li>`).join("")}</ul><h2>Before</h2><div class="bx">${esc(S.before)}</div><h2>After</h2><div class="bx" style="font-size:11.5pt;line-height:1.6">${esc(S.after)}</div><h2>What I changed, and why it is better</h2>${S.plan.trim() ? `<div class="bx">${esc(S.plan)}</div>` : `<div class="ln"></div><div class="ln"></div>`}<h2>Teacher or partner</h2><p>\u25a1 Fixed \u00a0\u00a0 \u25a1 Nearly \u00a0\u00a0 \u25a1 Try again \u00a0\u00a0 Comment</p><div class="ln"></div>`;
+  window.print();
+}
+
+/* ---------- wiring ---------- */
+function showTab(t) { document.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-selected", String(b.dataset.tab === t))); ["fix", "prac", "prog"].forEach(x => { $("#tab-" + x).hidden = x !== t; }); ({ fix: renderFix, prac: renderPrac, prog: renderProg })[t](); }
+document.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => showTab(b.dataset.tab)));
+const refocus = s => { const e = $(s); if (e) e.focus({ preventScroll: true }); };
+document.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return; const id = b.id, d = b.dataset;
+  if (d.code) { const has = S.codes.includes(d.code); S.codes = has ? S.codes.filter(x => x !== d.code) : S.codes.concat(d.code).slice(-3); checked = false; save(); renderFix(); refocus(`[data-code="${d.code}"]`); }
+  else if (d.prac) { S.pc = d.prac; P = null; save(); renderPrac(); refocus(`[data-prac="${d.prac}"]`); }
+  else if (d.go) { if (S.codes[0]) S.pc = S.codes[0]; P = null; save(); showTab("prac"); window.scrollTo(0, 0); }
+  else if (id === "copy") { if (S.after.trim() && S.after.trim() !== S.before.trim() && !confirm("Replace your rewrite with your old version?")) return; S.after = S.before; $("#af").value = S.after; save(); count(); $("#af").focus(); }
+  else if (id === "chk") { if (!S.after.trim()) { $("#af").focus(); return; } checked = true; renderRes(); refocus("#foc"); $("#res").scrollIntoView({ behavior: "smooth", block: "start" }); }
+  else if (id === "keep") { S.done.push({ codes: S.codes.slice(), q: S.q, before: S.before, after: S.after, plan: S.plan, date: new Date().toLocaleDateString("en-AU", { day: "numeric", month: "short", year: "numeric" }) }); S.done = S.done.slice(-20); save(); $("#kept").textContent = "Saved. You can find it in My progress."; b.disabled = true; }
+  else if (id === "prt") printOne();
+  else if (id === "trc") { const c = BY[S.pc] || CS[0], t = $("#tr").value; P = { t, hint: P && P.hint, r: checks(c.c, t, c.tr.w, c.tr.q) }; if (t.trim() && t.trim() !== c.tr.w) { S.tried[c.c] = t; save(); } renderPrac(); }
+  else if (id === "trh") { P = Object.assign({ r: null }, P, { t: $("#tr").value, hint: true }); renderPrac(); $("#tr").focus(); }
+  else if (id === "use1") { const c = S.pc; if (!S.codes.includes(c)) S.codes = S.codes.concat(c).slice(-3); save(); showTab("fix"); }
+  else if (d.del !== undefined) { if (confirm("Delete this rewrite?")) { S.done.splice(+d.del, 1); save(); renderProg(); } }
+});
+document.addEventListener("input", e => { const t = e.target; if (t.id === "bf") { S.before = t.value; save(); count(); } else if (t.id === "af") { S.after = t.value; save(); count(); } else if (t.id === "plan") { S.plan = t.value; save(); } });
+document.addEventListener("change", e => { const t = e.target; if (t.id === "q") { S.q = t.value; save(); if (checked) renderRes(); } else if (t.id === "codes") { S.codes = readCodes(t.value); checked = false; save(); renderFix(); } });
+document.addEventListener("keydown", e => { if (e.key === "Enter" && e.target.id === "codes") e.target.blur(); });
+showTab("fix");
+window.__rw = { CS, checks, diff, readCodes, get S() { return S; } };
+</script>
+<!-- Microsoft sign-in: off until signin/config.js holds both IDs -->
+<script src="../signin/config.js"></script>
+<script src="../signin/sync.js" data-tool="rewrite-lab"></script>
+</body>
+</html>
