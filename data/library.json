@@ -5831,6 +5831,54 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - 2309250 (Refugee) [2026] ARTA 3247 - Case Summary.pdf",
+   "name": "Year 11 - 2309250 (Refugee) [2026] ARTA 3247 - Case Summary",
+   "file": "Year 11 - 2309250 (Refugee) [2026] ARTA 3247 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 266762,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "hr.3.1"
+   ],
+   "dupe": "year112309250refugee2026arta3247casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - 2311172 (Refugee) [2026] ARTA 3112 - Case Summary.pdf",
+   "name": "Year 11 - 2311172 (Refugee) [2026] ARTA 3112 - Case Summary",
+   "file": "Year 11 - 2311172 (Refugee) [2026] ARTA 3112 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 277855,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "hr.3.1"
+   ],
+   "dupe": "year112311172refugee2026arta3112casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - 2311817 (Refugee) [2026] ARTA 3194 - Case Summary.pdf",
+   "name": "Year 11 - 2311817 (Refugee) [2026] ARTA 3194 - Case Summary",
+   "file": "Year 11 - 2311817 (Refugee) [2026] ARTA 3194 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 280992,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "hr.3.1"
+   ],
+   "dupe": "year112311817refugee2026arta3194casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - 2314087 (Refugee) [2026] ARTA 3092 - Case Summary.pdf",
    "name": "Year 11 - 2314087 (Refugee) [2026] ARTA 3092 - Case Summary",
    "file": "Year 11 - 2314087 (Refugee) [2026] ARTA 3092 - Case Summary.pdf",
@@ -5993,6 +6041,22 @@
     "hr.3.1"
    ],
    "dupe": "year112434631refugee2026arta3073casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - 2441684 (Refugee) [2026] ARTA 3132 - Case Summary.pdf",
+   "name": "Year 11 - 2441684 (Refugee) [2026] ARTA 3132 - Case Summary",
+   "file": "Year 11 - 2441684 (Refugee) [2026] ARTA 3132 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 268096,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "hr.3.1"
+   ],
+   "dupe": "year112441684refugee2026arta3132casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -6297,6 +6361,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - 2609000 (Refugee) [2026] ARTA 3245 - Case Summary.pdf",
+   "name": "Year 11 - 2609000 (Refugee) [2026] ARTA 3245 - Case Summary",
+   "file": "Year 11 - 2609000 (Refugee) [2026] ARTA 3245 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 264230,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "hr.3.1"
+   ],
+   "dupe": "year112609000refugee2026arta3245casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - 2612103 (Refugee) [2026] ARTA 3068 - Case Summary.pdf",
    "name": "Year 11 - 2612103 (Refugee) [2026] ARTA 3068 - Case Summary",
    "file": "Year 11 - 2612103 (Refugee) [2026] ARTA 3068 - Case Summary.pdf",
@@ -6342,6 +6422,22 @@
     "hr.3.1"
    ],
    "dupe": "year112614608refugee2026arta2986casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - 2629083 (Refugee) [2026] ARTA 3197 - Case Summary.pdf",
+   "name": "Year 11 - 2629083 (Refugee) [2026] ARTA 3197 - Case Summary",
+   "file": "Year 11 - 2629083 (Refugee) [2026] ARTA 3197 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 282868,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "hr.3.1"
+   ],
+   "dupe": "year112629083refugee2026arta3197casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -6729,6 +6825,20 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - Ashleigh Lynn Bent v Yuksel Ceper (No 2) [2026] NSWSC 1729 - Case Summary.pdf",
+   "name": "Year 11 - Ashleigh Lynn Bent v Yuksel Ceper (No 2) [2026] NSWSC 1729 - Case Summary",
+   "file": "Year 11 - Ashleigh Lynn Bent v Yuksel Ceper (No 2) [2026] NSWSC 1729 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 278062,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11ashleighlynnbentvyukselceperno22026nswsc1729casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - Austin v Victoria (No 3) [2026] FCA 1054 - Case Summary.pdf",
    "name": "Year 11 - Austin v Victoria (No 3) [2026] FCA 1054 - Case Summary",
    "file": "Year 11 - Austin v Victoria (No 3) [2026] FCA 1054 - Case Summary.pdf",
@@ -6760,6 +6870,22 @@
     "dis.2.3"
    ],
    "dupe": "year11australiandanceartsptyltdvgincopnominees3ptyltd2026nswsc1379casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - B Pty Ltd & Furnadjiev [2026] FedCFamC2F 1220 - Case Summary.pdf",
+   "name": "Year 11 - B Pty Ltd & Furnadjiev [2026] FedCFamC2F 1220 - Case Summary",
+   "file": "Year 11 - B Pty Ltd & Furnadjiev [2026] FedCFamC2F 1220 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 285428,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "year11bptyltdfurnadjiev2026fedcfamc2f1220casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -6863,6 +6989,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - BYNRZ and Child Support Registrar; QLVXW (Guidance and Appeals Panel) [2026] ARTA 3100 - Case Summary.pdf",
+   "name": "Year 11 - BYNRZ and Child Support Registrar; QLVXW (Guidance and Appeals Panel) [2026] ARTA 3100 - Case Summary",
+   "file": "Year 11 - BYNRZ and Child Support Registrar; QLVXW (Guidance and Appeals Panel) [2026] ARTA 3100 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 277987,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "fam.1.5"
+   ],
+   "dupe": "year11bynrzandchildsupportregistrarqlvxwguidanceandappealspanel2026arta3100casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - Baig v Minister for Immigration and Citizenship [2026] FedCFamC2G 2266 - Case Summary.pdf",
    "name": "Year 11 - Baig v Minister for Immigration and Citizenship [2026] FedCFamC2G 2266 - Case Summary",
    "file": "Year 11 - Baig v Minister for Immigration and Citizenship [2026] FedCFamC2G 2266 - Case Summary.pdf",
@@ -6876,6 +7018,22 @@
     "dis.3.1"
    ],
    "dupe": "year11baigvministerforimmigrationandcitizenship2026fedcfamc2g2266casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Bailey v Chartered Accountants Australia and New Zealand [2026] FCA 1965 - Case Summary.pdf",
+   "name": "Year 11 - Bailey v Chartered Accountants Australia and New Zealand [2026] FCA 1965 - Case Summary",
+   "file": "Year 11 - Bailey v Chartered Accountants Australia and New Zealand [2026] FCA 1965 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 265856,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime.2"
+   ],
+   "dupe": "year11baileyvcharteredaccountantsaustraliaandnewzealand2026fca1965casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -7162,6 +7320,20 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - Burwood Council v Dai (No 3) [2026] NSWLEC 175 - Case Summary.pdf",
+   "name": "Year 11 - Burwood Council v Dai (No 3) [2026] NSWLEC 175 - Case Summary",
+   "file": "Year 11 - Burwood Council v Dai (No 3) [2026] NSWLEC 175 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 275182,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11burwoodcouncilvdaino32026nswlec175casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - Byers and Minister for Immigration and Citizenship (Citizenship) [2026] ARTA 2905 - Case Summary.pdf",
    "name": "Year 11 - Byers and Minister for Immigration and Citizenship (Citizenship) [2026] ARTA 2905 - Case Summary",
    "file": "Year 11 - Byers and Minister for Immigration and Citizenship (Citizenship) [2026] ARTA 2905 - Case Summary.pdf",
@@ -7296,6 +7468,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - CGQJ v Minister for Immigration and Citizenship [2026] FCAFC 174 - Case Summary.pdf",
+   "name": "Year 11 - CGQJ v Minister for Immigration and Citizenship [2026] FCAFC 174 - Case Summary",
+   "file": "Year 11 - CGQJ v Minister for Immigration and Citizenship [2026] FCAFC 174 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 266266,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "hr.3.1"
+   ],
+   "dupe": "year11cgqjvministerforimmigrationandcitizenship2026fcafc174casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - CHS22 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2290 - Case Summary.pdf",
    "name": "Year 11 - CHS22 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2290 - Case Summary",
    "file": "Year 11 - CHS22 v Minister for Immigration and Citizenship [2026] FedCFamC2G 2290 - Case Summary.pdf",
@@ -7399,6 +7587,20 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - Caldwell v Director of Public Prosecutions (NSW) [2026] NSWSC 1680 - Case Summary.pdf",
+   "name": "Year 11 - Caldwell v Director of Public Prosecutions (NSW) [2026] NSWSC 1680 - Case Summary",
+   "file": "Year 11 - Caldwell v Director of Public Prosecutions (NSW) [2026] NSWSC 1680 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 284592,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11caldwellvdirectorofpublicprosecutionsnsw2026nswsc1680casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - Callan and Lancaster (Child support) [2026] ARTA 2698 - Case Summary.pdf",
    "name": "Year 11 - Callan and Lancaster (Child support) [2026] ARTA 2698 - Case Summary",
    "file": "Year 11 - Callan and Lancaster (Child support) [2026] ARTA 2698 - Case Summary.pdf",
@@ -7443,6 +7645,38 @@
    "kind": "case",
    "tags": [],
    "dupe": "year11careyvtransportfornsw2026nswcatod162casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Carrell & Bacri [2026] FedCFamC2F 1194 - Case Summary.pdf",
+   "name": "Year 11 - Carrell & Bacri [2026] FedCFamC2F 1194 - Case Summary",
+   "file": "Year 11 - Carrell & Bacri [2026] FedCFamC2F 1194 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 270554,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "year11carrellbacri2026fedcfamc2f1194casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Carruthers & Lethlean [2026] FedCFamC1F 739 - Case Summary.pdf",
+   "name": "Year 11 - Carruthers & Lethlean [2026] FedCFamC1F 739 - Case Summary",
+   "file": "Year 11 - Carruthers & Lethlean [2026] FedCFamC1F 739 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 271854,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "year11carrutherslethlean2026fedcfamc1f739casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -7581,6 +7815,20 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - Cho v Sethi (No 3) [2026] NSWSC 1714 - Case Summary.pdf",
+   "name": "Year 11 - Cho v Sethi (No 3) [2026] NSWSC 1714 - Case Summary",
+   "file": "Year 11 - Cho v Sethi (No 3) [2026] NSWSC 1714 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 274054,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11chovsethino32026nswsc1714casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - Chowdhury v Minister for Immigration and Citizenship [2026] FCA 1687 - Case Summary.pdf",
    "name": "Year 11 - Chowdhury v Minister for Immigration and Citizenship [2026] FCA 1687 - Case Summary",
    "file": "Year 11 - Chowdhury v Minister for Immigration and Citizenship [2026] FCA 1687 - Case Summary.pdf",
@@ -7675,6 +7923,36 @@
     "inv.1.7"
    ],
    "dupe": "year11commissioneroftheaustralianfederalpolicevyuanors2026nswsc1523casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Commonwealth Director of Public Prosecutions v Letizia [2026] FCA 1992 - Case Summary.pdf",
+   "name": "Year 11 - Commonwealth Director of Public Prosecutions v Letizia [2026] FCA 1992 - Case Summary",
+   "file": "Year 11 - Commonwealth Director of Public Prosecutions v Letizia [2026] FCA 1992 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 285037,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11commonwealthdirectorofpublicprosecutionsvletizia2026fca1992casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Compson & Compson [2026] FedCFamC1F 740 - Case Summary.pdf",
+   "name": "Year 11 - Compson & Compson [2026] FedCFamC1F 740 - Case Summary",
+   "file": "Year 11 - Compson & Compson [2026] FedCFamC1F 740 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 271036,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "year11compsoncompson2026fedcfamc1f740casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -8033,6 +8311,20 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - Dezfouli v Justice Health and Forensic Mental Health Network [2026] NSWCATAD 387 - Case Summary.pdf",
+   "name": "Year 11 - Dezfouli v Justice Health and Forensic Mental Health Network [2026] NSWCATAD 387 - Case Summary",
+   "file": "Year 11 - Dezfouli v Justice Health and Forensic Mental Health Network [2026] NSWCATAD 387 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 268564,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11dezfoulivjusticehealthandforensicmentalhealthnetwork2026nswcatad387casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - Director of Public Prosecutions (Cth) v MH [2026] NSWSC 1655 - Case Summary.pdf",
    "name": "Year 11 - Director of Public Prosecutions (Cth) v MH [2026] NSWSC 1655 - Case Summary",
    "file": "Year 11 - Director of Public Prosecutions (Cth) v MH [2026] NSWSC 1655 - Case Summary.pdf",
@@ -8158,6 +8450,20 @@
     "family"
    ],
    "dupe": "year11dwayneevonne2026fedcfamc1f644casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - D’Amore v Commonwealth Director of Public Prosecutions [2026] FCAFC 175 - Case Summary.pdf",
+   "name": "Year 11 - D’Amore v Commonwealth Director of Public Prosecutions [2026] FCAFC 175 - Case Summary",
+   "file": "Year 11 - D’Amore v Commonwealth Director of Public Prosecutions [2026] FCAFC 175 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 266393,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11damorevcommonwealthdirectorofpublicprosecutions2026fcafc175casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -8329,6 +8635,20 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - Edmonds v R [2026] NSWCCA 222 - Case Summary.pdf",
+   "name": "Year 11 - Edmonds v R [2026] NSWCCA 222 - Case Summary",
+   "file": "Year 11 - Edmonds v R [2026] NSWCCA 222 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 279772,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11edmondsvr2026nswcca222casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - Edmunds v The King [2026] HCA 47 - Case Summary.pdf",
    "name": "Year 11 - Edmunds v The King [2026] HCA 47 - Case Summary",
    "file": "Year 11 - Edmunds v The King [2026] HCA 47 - Case Summary.pdf",
@@ -8343,6 +8663,20 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - Ehsan v Locafy Limited [2026] FCA 2065 - Case Summary.pdf",
+   "name": "Year 11 - Ehsan v Locafy Limited [2026] FCA 2065 - Case Summary",
+   "file": "Year 11 - Ehsan v Locafy Limited [2026] FCA 2065 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 275909,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11ehsanvlocafylimited2026fca2065casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - Environment Protection Authority v Lee [2026] NSWLEC 165 - Case Summary.pdf",
    "name": "Year 11 - Environment Protection Authority v Lee [2026] NSWLEC 165 - Case Summary",
    "file": "Year 11 - Environment Protection Authority v Lee [2026] NSWLEC 165 - Case Summary.pdf",
@@ -8353,6 +8687,22 @@
    "kind": "case",
    "tags": [],
    "dupe": "year11environmentprotectionauthorityvlee2026nswlec165casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Erihe and Minister for Immigration and Citizenship (Migration) [2026] ARTA 3250 - Case Summary.pdf",
+   "name": "Year 11 - Erihe and Minister for Immigration and Citizenship (Migration) [2026] ARTA 3250 - Case Summary",
+   "file": "Year 11 - Erihe and Minister for Immigration and Citizenship (Migration) [2026] ARTA 3250 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 270206,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "hr.3.1"
+   ],
+   "dupe": "year11eriheandministerforimmigrationandcitizenshipmigration2026arta3250casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -8404,6 +8754,20 @@
     "dis.3.4"
    ],
    "dupe": "year11frn24vministerforimmigrationandcitizenship2026fedcfamc2g2348casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Feda v R [2026] NSWCCA 220 - Case Summary.pdf",
+   "name": "Year 11 - Feda v R [2026] NSWCCA 220 - Case Summary",
+   "file": "Year 11 - Feda v R [2026] NSWCCA 220 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 268609,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11fedavr2026nswcca220casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -8905,6 +9269,34 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - Glover v Al-Talebi (Interim Control Order) [2026] FCA 2014 - Case Summary.pdf",
+   "name": "Year 11 - Glover v Al-Talebi (Interim Control Order) [2026] FCA 2014 - Case Summary",
+   "file": "Year 11 - Glover v Al-Talebi (Interim Control Order) [2026] FCA 2014 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 267794,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11glovervaltalebiinterimcontrolorder2026fca2014casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Goldberg v R [2026] NSWCCA 216 - Case Summary.pdf",
+   "name": "Year 11 - Goldberg v R [2026] NSWCCA 216 - Case Summary",
+   "file": "Year 11 - Goldberg v R [2026] NSWCCA 216 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 271232,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11goldbergvr2026nswcca216casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - Goldmate Group Pty Ltd v Yang (Contempt) [2026] FCA 1733 - Case Summary.pdf",
    "name": "Year 11 - Goldmate Group Pty Ltd v Yang (Contempt) [2026] FCA 1733 - Case Summary",
    "file": "Year 11 - Goldmate Group Pty Ltd v Yang (Contempt) [2026] FCA 1733 - Case Summary.pdf",
@@ -8952,6 +9344,22 @@
     "dis.2.5"
    ],
    "dupe": "year11graysonfamilyltdpartnershiplllpvlynch2026fca1667casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Guetta & Vinstok [2026] FedCFamC1F 706 - Case Summary.pdf",
+   "name": "Year 11 - Guetta & Vinstok [2026] FedCFamC1F 706 - Case Summary",
+   "file": "Year 11 - Guetta & Vinstok [2026] FedCFamC1F 706 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 268753,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "year11guettavinstok2026fedcfamc1f706casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -9150,6 +9558,23 @@
     "dis.3.1"
    ],
    "dupe": "year11hanandministerforimmigrationandcitizenshipcitizenship2026arta2747casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Han v Minister for Immigration and Citizenship [2026] FedCFamC2G 2496 - Case Summary.pdf",
+   "name": "Year 11 - Han v Minister for Immigration and Citizenship [2026] FedCFamC2G 2496 - Case Summary",
+   "file": "Year 11 - Han v Minister for Immigration and Citizenship [2026] FedCFamC2G 2496 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 264029,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family",
+    "hr.3.1"
+   ],
+   "dupe": "year11hanvministerforimmigrationandcitizenship2026fedcfamc2g2496casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -9389,6 +9814,20 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - JH v R [2026] NSWCCA 225 - Case Summary.pdf",
+   "name": "Year 11 - JH v R [2026] NSWCCA 225 - Case Summary",
+   "file": "Year 11 - JH v R [2026] NSWCCA 225 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 273081,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11jhvr2026nswcca225casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - JHFS and Child Support Registrar (Child support second review) [2026] ARTA 2932 - Case Summary.pdf",
    "name": "Year 11 - JHFS and Child Support Registrar (Child support second review) [2026] ARTA 2932 - Case Summary",
    "file": "Year 11 - JHFS and Child Support Registrar (Child support second review) [2026] ARTA 2932 - Case Summary.pdf",
@@ -9567,6 +10006,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - KC v Minister for Immigration and Multicultural Affairs [2026] FCAFC 166 - Case Summary.pdf",
+   "name": "Year 11 - KC v Minister for Immigration and Multicultural Affairs [2026] FCAFC 166 - Case Summary",
+   "file": "Year 11 - KC v Minister for Immigration and Multicultural Affairs [2026] FCAFC 166 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 267817,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "hr.3.1"
+   ],
+   "dupe": "year11kcvministerforimmigrationandmulticulturalaffairs2026fcafc166casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - KJLV and Minister for Immigration and Citizenship [2026] ARTA 3095 - Case Summary.pdf",
    "name": "Year 11 - KJLV and Minister for Immigration and Citizenship [2026] ARTA 3095 - Case Summary",
    "file": "Year 11 - KJLV and Minister for Immigration and Citizenship [2026] ARTA 3095 - Case Summary.pdf",
@@ -9691,6 +10146,36 @@
    "kind": "case",
    "tags": [],
    "dupe": "year11kalantzisvbuildingcommissionnswdepartmentofcustomerservice2026nswlec158casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Kanon [2026] NSWDC 451 - Case Summary.pdf",
+   "name": "Year 11 - Kanon [2026] NSWDC 451 - Case Summary",
+   "file": "Year 11 - Kanon [2026] NSWDC 451 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 269037,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11kanon2026nswdc451casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Karipa v Minister for Immigration and Citizenship [2026] FCA 1957 - Case Summary.pdf",
+   "name": "Year 11 - Karipa v Minister for Immigration and Citizenship [2026] FCA 1957 - Case Summary",
+   "file": "Year 11 - Karipa v Minister for Immigration and Citizenship [2026] FCA 1957 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 264041,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "hr.3.1"
+   ],
+   "dupe": "year11karipavministerforimmigrationandcitizenship2026fca1957casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -10198,6 +10683,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - MZLNW and Child Support Registrar; FFMWZ (Guidance and Appeals Panel) [2026] ARTA 3215 - Case Summary.pdf",
+   "name": "Year 11 - MZLNW and Child Support Registrar; FFMWZ (Guidance and Appeals Panel) [2026] ARTA 3215 - Case Summary",
+   "file": "Year 11 - MZLNW and Child Support Registrar; FFMWZ (Guidance and Appeals Panel) [2026] ARTA 3215 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 281781,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "fam.1.5"
+   ],
+   "dupe": "year11mzlnwandchildsupportregistrarffmwzguidanceandappealspanel2026arta3215casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - Mabo v Queensland (No 2) [1992] HCA 23 - Case Summary.pdf",
    "name": "Year 11 - Mabo v Queensland (No 2) [1992] HCA 23 - Case Summary",
    "file": "Year 11 - Mabo v Queensland (No 2) [1992] HCA 23 - Case Summary.pdf",
@@ -10344,6 +10845,22 @@
     "fam.2.5"
    ],
    "dupe": "year11margaritravino32026fedcfamc1f678casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Margarit & Ravi (No 4) [2026] FedCFamC1F 728 - Case Summary.pdf",
+   "name": "Year 11 - Margarit & Ravi (No 4) [2026] FedCFamC1F 728 - Case Summary",
+   "file": "Year 11 - Margarit & Ravi (No 4) [2026] FedCFamC1F 728 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 273262,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "year11margaritravino42026fedcfamc1f728casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -10945,6 +11462,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - Oscar & Taryn [2026] FedCFamC1F 723 - Case Summary.pdf",
+   "name": "Year 11 - Oscar & Taryn [2026] FedCFamC1F 723 - Case Summary",
+   "file": "Year 11 - Oscar & Taryn [2026] FedCFamC1F 723 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 274728,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "year11oscartaryn2026fedcfamc1f723casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - PDYY v Minister for Immigration and Citizenship [2026] FCA 1735 - Case Summary.pdf",
    "name": "Year 11 - PDYY v Minister for Immigration and Citizenship [2026] FCA 1735 - Case Summary",
    "file": "Year 11 - PDYY v Minister for Immigration and Citizenship [2026] FCA 1735 - Case Summary.pdf",
@@ -10990,6 +11523,20 @@
     "fam.1.3"
    ],
    "dupe": "year11parasharadipaka2026fedcfamc1f699casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Parese v R [2026] NSWCCA 224 - Case Summary.pdf",
+   "name": "Year 11 - Parese v R [2026] NSWCCA 224 - Case Summary",
+   "file": "Year 11 - Parese v R [2026] NSWCCA 224 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 274242,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11paresevr2026nswcca224casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -11062,6 +11609,22 @@
     "dis.3.4"
    ],
    "dupe": "year11peersveasternhealth2026fca1677casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Pessoa-Firme v Minister for Immigration and Citizenship [2026] FCA 1997 - Case Summary.pdf",
+   "name": "Year 11 - Pessoa-Firme v Minister for Immigration and Citizenship [2026] FCA 1997 - Case Summary",
+   "file": "Year 11 - Pessoa-Firme v Minister for Immigration and Citizenship [2026] FCA 1997 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 269624,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "hr.3.1"
+   ],
+   "dupe": "year11pessoafirmevministerforimmigrationandcitizenship2026fca1997casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -11358,6 +11921,20 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - R v Brailey [2026] NSWDC 484 - Case Summary.pdf",
+   "name": "Year 11 - R v Brailey [2026] NSWDC 484 - Case Summary",
+   "file": "Year 11 - R v Brailey [2026] NSWDC 484 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 271172,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11rvbrailey2026nswdc484casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - R v Bright [2026] NSWDC 449 - Case Summary.pdf",
    "name": "Year 11 - R v Bright [2026] NSWDC 449 - Case Summary",
    "file": "Year 11 - R v Bright [2026] NSWDC 449 - Case Summary.pdf",
@@ -11421,6 +11998,36 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - R v Creighton [2026] NSWSC 1681 - Case Summary.pdf",
+   "name": "Year 11 - R v Creighton [2026] NSWSC 1681 - Case Summary",
+   "file": "Year 11 - R v Creighton [2026] NSWSC 1681 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 273828,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11rvcreighton2026nswsc1681casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - R v DD (Sentence) [2026] NSWSC 1705 - Case Summary.pdf",
+   "name": "Year 11 - R v DD (Sentence) [2026] NSWSC 1705 - Case Summary",
+   "file": "Year 11 - R v DD (Sentence) [2026] NSWSC 1705 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 278500,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime.4"
+   ],
+   "dupe": "year11rvddsentence2026nswsc1705casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - R v DL [2026] NSWDC 406 - Case Summary.pdf",
    "name": "Year 11 - R v DL [2026] NSWDC 406 - Case Summary",
    "file": "Year 11 - R v DL [2026] NSWDC 406 - Case Summary.pdf",
@@ -11449,6 +12056,20 @@
    "kind": "case",
    "tags": [],
    "dupe": "year11rvelmasri2026nswdc452casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - R v Fletcher (No 2) [2026] NSWSC 1731 - Case Summary.pdf",
+   "name": "Year 11 - R v Fletcher (No 2) [2026] NSWSC 1731 - Case Summary",
+   "file": "Year 11 - R v Fletcher (No 2) [2026] NSWSC 1731 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 281426,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11rvfletcherno22026nswsc1731casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -11496,6 +12117,20 @@
    "kind": "case",
    "tags": [],
    "dupe": "year11rvhachemrvmisa2026nswdc475casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - R v Haouchar [2026] NSWCCA 215 - Case Summary.pdf",
+   "name": "Year 11 - R v Haouchar [2026] NSWCCA 215 - Case Summary",
+   "file": "Year 11 - R v Haouchar [2026] NSWCCA 215 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 264731,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11rvhaouchar2026nswcca215casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -11734,6 +12369,20 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - R v Mayne [2026] NSWDC 467 - Case Summary.pdf",
+   "name": "Year 11 - R v Mayne [2026] NSWDC 467 - Case Summary",
+   "file": "Year 11 - R v Mayne [2026] NSWDC 467 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 269124,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11rvmayne2026nswdc467casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - R v McLeod [2026] NSWSC 1665 - Case Summary.pdf",
    "name": "Year 11 - R v McLeod [2026] NSWSC 1665 - Case Summary",
    "file": "Year 11 - R v McLeod [2026] NSWSC 1665 - Case Summary.pdf",
@@ -11804,6 +12453,20 @@
    "kind": "case",
    "tags": [],
    "dupe": "year11rvniulalarvmahrousseh2026nswdc446casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - R v RG; R v EF; R v RW; R v FM; R v KS [2026] NSWDC 486 - Case Summary.pdf",
+   "name": "Year 11 - R v RG; R v EF; R v RW; R v FM; R v KS [2026] NSWDC 486 - Case Summary",
+   "file": "Year 11 - R v RG; R v EF; R v RW; R v FM; R v KS [2026] NSWDC 486 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 275002,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11rvrgrvefrvrwrvfmrvks2026nswdc486casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -12053,6 +12716,20 @@
    "kind": "case",
    "tags": [],
    "dupe": "year11rvwatkins2026nswdc439casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - R v Wilson [2026] NSWDC 477 - Case Summary.pdf",
+   "name": "Year 11 - R v Wilson [2026] NSWDC 477 - Case Summary",
+   "file": "Year 11 - R v Wilson [2026] NSWDC 477 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 267917,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11rvwilson2026nswdc477casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -12407,6 +13084,20 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - SafeWork NSW v APM Design & Construction Pty Ltd [2026] NSWIC 80 - Case Summary.pdf",
+   "name": "Year 11 - SafeWork NSW v APM Design & Construction Pty Ltd [2026] NSWIC 80 - Case Summary",
+   "file": "Year 11 - SafeWork NSW v APM Design & Construction Pty Ltd [2026] NSWIC 80 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 289964,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11safeworknswvapmdesignconstructionptyltd2026nswic80casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - SafeWork NSW v Axentra Projects [2026] NSWDC 398 - Case Summary (updated 7Nov26).pdf",
    "name": "Year 11 - SafeWork NSW v Axentra Projects [2026] NSWDC 398 - Case Summary (updated 7Nov26)",
    "file": "Year 11 - SafeWork NSW v Axentra Projects [2026] NSWDC 398 - Case Summary (updated 7Nov26).pdf",
@@ -12436,6 +13127,20 @@
     "dis.1.7"
    ],
    "dupe": "year11safeworknswvaxentraprojects2026nswdc398casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - SafeWork NSW v Boral Cement Limited [2026] NSWDC 483 - Case Summary.pdf",
+   "name": "Year 11 - SafeWork NSW v Boral Cement Limited [2026] NSWDC 483 - Case Summary",
+   "file": "Year 11 - SafeWork NSW v Boral Cement Limited [2026] NSWDC 483 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 286680,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11safeworknswvboralcementlimited2026nswdc483casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -12731,6 +13436,38 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - Sigihild & Harish (No 3) [2026] FedCFamC1F 764 - Case Summary.pdf",
+   "name": "Year 11 - Sigihild & Harish (No 3) [2026] FedCFamC1F 764 - Case Summary",
+   "file": "Year 11 - Sigihild & Harish (No 3) [2026] FedCFamC1F 764 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 274783,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "year11sigihildharishno32026fedcfamc1f764casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Sika v Minister for Immigration and Citizenship [2026] FCA 2024 - Case Summary.pdf",
+   "name": "Year 11 - Sika v Minister for Immigration and Citizenship [2026] FCA 2024 - Case Summary",
+   "file": "Year 11 - Sika v Minister for Immigration and Citizenship [2026] FCA 2024 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 278480,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "hr.3.1"
+   ],
+   "dupe": "year11sikavministerforimmigrationandcitizenship2026fca2024casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - Silimoli and Minister for Immigration and Citizenship (Migration) [2026] ARTA 2913 - Case Summary.pdf",
    "name": "Year 11 - Silimoli and Minister for Immigration and Citizenship (Migration) [2026] ARTA 2913 - Case Summary",
    "file": "Year 11 - Silimoli and Minister for Immigration and Citizenship (Migration) [2026] ARTA 2913 - Case Summary.pdf",
@@ -12760,6 +13497,22 @@
     "dis.2.5"
    ],
    "dupe": "year11silvestreandmeadow2026fedcfamc1f642casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Simonsen & Pollack (No 2) [2026] FedCFamC2F 1496 - Case Summary.pdf",
+   "name": "Year 11 - Simonsen & Pollack (No 2) [2026] FedCFamC2F 1496 - Case Summary",
+   "file": "Year 11 - Simonsen & Pollack (No 2) [2026] FedCFamC2F 1496 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 277033,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "year11simonsenpollackno22026fedcfamc2f1496casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -12909,6 +13662,20 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - South East Forest Rescue Incorporated INC9894030 v Forestry Corporation of New South Wales [2026] NSWLEC 182 - Case Summary.pdf",
+   "name": "Year 11 - South East Forest Rescue Incorporated INC9894030 v Forestry Corporation of New South Wales [2026] NSWLEC 182 - Case Summary",
+   "file": "Year 11 - South East Forest Rescue Incorporated INC9894030 v Forestry Corporation of New South Wales [2026] NSWLEC 182 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 276098,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11southeastforestrescueincorporatedinc9894030vforestrycorporationofnewsouthwales2026nswlec182casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - Spring and Minister for Immigration and Citizenship [2026] ARTA 2743 - Case Summary.pdf",
    "name": "Year 11 - Spring and Minister for Immigration and Citizenship [2026] ARTA 2743 - Case Summary",
    "file": "Year 11 - Spring and Minister for Immigration and Citizenship [2026] ARTA 2743 - Case Summary.pdf",
@@ -12922,6 +13689,20 @@
     "dis.3.1"
    ],
    "dupe": "year11springandministerforimmigrationandcitizenship2026arta2743casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Stanton v R [2026] NSWCCA 221 - Case Summary.pdf",
+   "name": "Year 11 - Stanton v R [2026] NSWCCA 221 - Case Summary",
+   "file": "Year 11 - Stanton v R [2026] NSWCCA 221 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 269330,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11stantonvr2026nswcca221casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -13005,6 +13786,34 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - State of New South Wales v De Vries (Final) (No 2) [2026] NSWSC 1736 - Case Summary.pdf",
+   "name": "Year 11 - State of New South Wales v De Vries (Final) (No 2) [2026] NSWSC 1736 - Case Summary",
+   "file": "Year 11 - State of New South Wales v De Vries (Final) (No 2) [2026] NSWSC 1736 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 274513,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11stateofnewsouthwalesvdevriesfinalno22026nswsc1736casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - State of New South Wales v Lawrence (Preliminary) [2026] NSWSC 1693 - Case Summary.pdf",
+   "name": "Year 11 - State of New South Wales v Lawrence (Preliminary) [2026] NSWSC 1693 - Case Summary",
+   "file": "Year 11 - State of New South Wales v Lawrence (Preliminary) [2026] NSWSC 1693 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 273898,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11stateofnewsouthwalesvlawrencepreliminary2026nswsc1693casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - State of New South Wales v Warren (Preliminary) [2026] NSWSC 1471 - Case Summary.pdf",
    "name": "Year 11 - State of New South Wales v Warren (Preliminary) [2026] NSWSC 1471 - Case Summary",
    "file": "Year 11 - State of New South Wales v Warren (Preliminary) [2026] NSWSC 1471 - Case Summary.pdf",
@@ -13017,6 +13826,20 @@
     "crime.4.8"
    ],
    "dupe": "year11stateofnewsouthwalesvwarrenpreliminary2026nswsc1471casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - State of New South Wales v White (Final) [2026] NSWSC 1676 - Case Summary.pdf",
+   "name": "Year 11 - State of New South Wales v White (Final) [2026] NSWSC 1676 - Case Summary",
+   "file": "Year 11 - State of New South Wales v White (Final) [2026] NSWSC 1676 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 272186,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11stateofnewsouthwalesvwhitefinal2026nswsc1676casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -13055,6 +13878,20 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - Staunton v MHK (confirmation hearing) [2026] FCA 1877 - Case Summary.pdf",
+   "name": "Year 11 - Staunton v MHK (confirmation hearing) [2026] FCA 1877 - Case Summary",
+   "file": "Year 11 - Staunton v MHK (confirmation hearing) [2026] FCA 1877 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 268834,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11stauntonvmhkconfirmationhearing2026fca1877casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - Staunton v Zahab (No 3) [2026] FCA 1639 - Case Summary.pdf",
    "name": "Year 11 - Staunton v Zahab (No 3) [2026] FCA 1639 - Case Summary",
    "file": "Year 11 - Staunton v Zahab (No 3) [2026] FCA 1639 - Case Summary.pdf",
@@ -13073,6 +13910,20 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - Stewart v R [2026] NSWCCA 210 - Case Summary.pdf",
+   "name": "Year 11 - Stewart v R [2026] NSWCCA 210 - Case Summary",
+   "file": "Year 11 - Stewart v R [2026] NSWCCA 210 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 257356,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11stewartvr2026nswcca210casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - TQPQ and Child Support Registrar (Child support second review) [2026] ARTA 2987 - Case Summary.pdf",
    "name": "Year 11 - TQPQ and Child Support Registrar (Child support second review) [2026] ARTA 2987 - Case Summary",
    "file": "Year 11 - TQPQ and Child Support Registrar (Child support second review) [2026] ARTA 2987 - Case Summary.pdf",
@@ -13085,6 +13936,20 @@
     "fam.1.5"
    ],
    "dupe": "year11tqpqandchildsupportregistrarchildsupportsecondreview2026arta2987casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - TS v R [2026] NSWCCA 226 - Case Summary.pdf",
+   "name": "Year 11 - TS v R [2026] NSWCCA 226 - Case Summary",
+   "file": "Year 11 - TS v R [2026] NSWCCA 226 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 269519,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11tsvr2026nswcca226casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -13117,6 +13982,20 @@
     "hr.3.1"
    ],
    "dupe": "year11tetevanovassistantministerforimmigration2026fcafc156casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - The Commissioner of the Australian Federal Police v Yuan [2026] NSWSC 1690 - Case Summary.pdf",
+   "name": "Year 11 - The Commissioner of the Australian Federal Police v Yuan [2026] NSWSC 1690 - Case Summary",
+   "file": "Year 11 - The Commissioner of the Australian Federal Police v Yuan [2026] NSWSC 1690 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 276019,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11thecommissioneroftheaustralianfederalpolicevyuan2026nswsc1690casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -13283,6 +14162,22 @@
     "dis.2.8"
    ],
    "dupe": "year11veleryvelery2026fedcfamc1a205casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Viatrix & Nonso [2026] FedCFamC1F 743 - Case Summary.pdf",
+   "name": "Year 11 - Viatrix & Nonso [2026] FedCFamC1F 743 - Case Summary",
+   "file": "Year 11 - Viatrix & Nonso [2026] FedCFamC1F 743 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 268548,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "year11viatrixnonso2026fedcfamc1f743casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -13705,6 +14600,20 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - Yousif v R [2026] NSWCCA 218 - Case Summary.pdf",
+   "name": "Year 11 - Yousif v R [2026] NSWCCA 218 - Case Summary",
+   "file": "Year 11 - Yousif v R [2026] NSWCCA 218 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 277960,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [],
+   "dupe": "year11yousifvr2026nswcca218casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - Ysmaiylova & Sedlakova [2026] FedCFamC1F 664 - Case Summary.pdf",
    "name": "Year 11 - Ysmaiylova & Sedlakova [2026] FedCFamC1F 664 - Case Summary",
    "file": "Year 11 - Ysmaiylova & Sedlakova [2026] FedCFamC1F 664 - Case Summary.pdf",
@@ -13781,6 +14690,22 @@
     "fam.2.5"
    ],
    "dupe": "year11ziemniaksmets2026fedcfamc1f683casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Year 11/Year 11 - Zimmerman & Landauer [2026] FedCFamC1F 746 - Case Summary.pdf",
+   "name": "Year 11 - Zimmerman & Landauer [2026] FedCFamC1F 746 - Case Summary",
+   "file": "Year 11 - Zimmerman & Landauer [2026] FedCFamC1F 746 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 268889,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "year11zimmermanlandauer2026fedcfamc1f746casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -13914,6 +14839,39 @@
     "fam.2.5"
    ],
    "dupe": "ashdownmarkinno32026fedcfamc1f393casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Family/B Pty Ltd & Furnadjiev [2026] FedCFamC2F 1220 - Case Summary.pdf",
+   "name": "B Pty Ltd & Furnadjiev [2026] FedCFamC2F 1220 - Case Summary",
+   "file": "B Pty Ltd & Furnadjiev [2026] FedCFamC2F 1220 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 297374,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "bptyltdfurnadjiev2026fedcfamc2f1220casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Family/BYNRZ and Child Support Registrar; QLVXW (Guidance and Appeals Panel) [2026] ARTA 3100 - Case Summary.pdf",
+   "name": "BYNRZ and Child Support Registrar; QLVXW (Guidance and Appeals Panel) [2026] ARTA 3100 - Case Summary",
+   "file": "BYNRZ and Child Support Registrar; QLVXW (Guidance and Appeals Panel) [2026] ARTA 3100 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 303368,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family",
+    "fam.1.5"
+   ],
+   "dupe": "bynrzandchildsupportregistrarqlvxwguidanceandappealspanel2026arta3100casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -14169,6 +15127,38 @@
    "primary": true
   },
   {
+   "path": "Cases/Family/Carrell & Bacri [2026] FedCFamC2F 1194 - Case Summary.pdf",
+   "name": "Carrell & Bacri [2026] FedCFamC2F 1194 - Case Summary",
+   "file": "Carrell & Bacri [2026] FedCFamC2F 1194 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 292644,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "carrellbacri2026fedcfamc2f1194casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Family/Carruthers & Lethlean [2026] FedCFamC1F 739 - Case Summary.pdf",
+   "name": "Carruthers & Lethlean [2026] FedCFamC1F 739 - Case Summary",
+   "file": "Carruthers & Lethlean [2026] FedCFamC1F 739 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 296323,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "carrutherslethlean2026fedcfamc1f739casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Family/Cassar & Gilsson [2026] FedCFamC2F 1425 - Case Summary.pdf",
    "name": "Cassar & Gilsson [2026] FedCFamC2F 1425 - Case Summary",
    "file": "Cassar & Gilsson [2026] FedCFamC2F 1425 - Case Summary.pdf",
@@ -14313,6 +15303,22 @@
     "fam.2.4"
    ],
    "dupe": "coercivecontrolworkedexamplecrimefamily",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Family/Compson & Compson [2026] FedCFamC1F 740 - Case Summary.pdf",
+   "name": "Compson & Compson [2026] FedCFamC1F 740 - Case Summary",
+   "file": "Compson & Compson [2026] FedCFamC1F 740 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 296965,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "compsoncompson2026fedcfamc1f740casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -14937,6 +15943,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Family/Guetta & Vinstok [2026] FedCFamC1F 706 - Case Summary.pdf",
+   "name": "Guetta & Vinstok [2026] FedCFamC1F 706 - Case Summary",
+   "file": "Guetta & Vinstok [2026] FedCFamC1F 706 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 290387,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "guettavinstok2026fedcfamc1f706casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Family/Gulshan & Gulshan (No 3) [2026] FedCFamC1F 667 - Case Summary.pdf",
    "name": "Gulshan & Gulshan (No 3) [2026] FedCFamC1F 667 - Case Summary",
    "file": "Gulshan & Gulshan (No 3) [2026] FedCFamC1F 667 - Case Summary.pdf",
@@ -15314,6 +16336,23 @@
    "primary": true
   },
   {
+   "path": "Cases/Family/MZLNW and Child Support Registrar; FFMWZ (Guidance and Appeals Panel) [2026] ARTA 3215 - Case Summary.pdf",
+   "name": "MZLNW and Child Support Registrar; FFMWZ (Guidance and Appeals Panel) [2026] ARTA 3215 - Case Summary",
+   "file": "MZLNW and Child Support Registrar; FFMWZ (Guidance and Appeals Panel) [2026] ARTA 3215 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 309510,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family",
+    "fam.1.5"
+   ],
+   "dupe": "mzlnwandchildsupportregistrarffmwzguidanceandappealspanel2026arta3215casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Family/Maikel & Onerva [2026] FedCFamC1F 726 - Case Summary.pdf",
    "name": "Maikel & Onerva [2026] FedCFamC1F 726 - Case Summary",
    "file": "Maikel & Onerva [2026] FedCFamC1F 726 - Case Summary.pdf",
@@ -15360,6 +16399,22 @@
     "fam.2.5"
    ],
    "dupe": "margaritravino32026fedcfamc1f678casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Family/Margarit & Ravi (No 4) [2026] FedCFamC1F 728 - Case Summary.pdf",
+   "name": "Margarit & Ravi (No 4) [2026] FedCFamC1F 728 - Case Summary",
+   "file": "Margarit & Ravi (No 4) [2026] FedCFamC1F 728 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 304358,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "margaritravino42026fedcfamc1f728casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -15672,6 +16727,22 @@
     "fam.3.3"
    ],
    "dupe": "onebirthtwopregnanciestwosetsofparents",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Family/Oscar & Taryn [2026] FedCFamC1F 723 - Case Summary.pdf",
+   "name": "Oscar & Taryn [2026] FedCFamC1F 723 - Case Summary",
+   "file": "Oscar & Taryn [2026] FedCFamC1F 723 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 302428,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "oscartaryn2026fedcfamc1f723casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -16072,6 +17143,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Family/Sigihild & Harish (No 3) [2026] FedCFamC1F 764 - Case Summary.pdf",
+   "name": "Sigihild & Harish (No 3) [2026] FedCFamC1F 764 - Case Summary",
+   "file": "Sigihild & Harish (No 3) [2026] FedCFamC1F 764 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 301322,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "sigihildharishno32026fedcfamc1f764casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Family/Silvestre and Meadow [2026] FedCFamC1F 642 - Case Summary.pdf",
    "name": "Silvestre and Meadow [2026] FedCFamC1F 642 - Case Summary",
    "file": "Silvestre and Meadow [2026] FedCFamC1F 642 - Case Summary.pdf",
@@ -16085,6 +17172,22 @@
     "fam.2.2"
    ],
    "dupe": "silvestreandmeadow2026fedcfamc1f642casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Family/Simonsen & Pollack (No 2) [2026] FedCFamC2F 1496 - Case Summary.pdf",
+   "name": "Simonsen & Pollack (No 2) [2026] FedCFamC2F 1496 - Case Summary",
+   "file": "Simonsen & Pollack (No 2) [2026] FedCFamC2F 1496 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 308682,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "simonsenpollackno22026fedcfamc2f1496casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -16367,6 +17470,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Family/Viatrix & Nonso [2026] FedCFamC1F 743 - Case Summary.pdf",
+   "name": "Viatrix & Nonso [2026] FedCFamC1F 743 - Case Summary",
+   "file": "Viatrix & Nonso [2026] FedCFamC1F 743 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 283098,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "viatrixnonso2026fedcfamc1f743casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Family/Vora and Vora [2026] FedCFamC1A 188 - Case Summary.pdf",
    "name": "Vora and Vora [2026] FedCFamC1A 188 - Case Summary",
    "file": "Vora and Vora [2026] FedCFamC1A 188 - Case Summary.pdf",
@@ -16627,6 +17746,22 @@
     "fam.2.5"
    ],
    "dupe": "ziemniaksmets2026fedcfamc1f683casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Family/Zimmerman & Landauer [2026] FedCFamC1F 746 - Case Summary.pdf",
+   "name": "Zimmerman & Landauer [2026] FedCFamC1F 746 - Case Summary",
+   "file": "Zimmerman & Landauer [2026] FedCFamC1F 746 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 298091,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "zimmermanlandauer2026fedcfamc1f746casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -17119,6 +18254,57 @@
    "primary": true
   },
   {
+   "path": "Cases/Human Rights/2309250 (Refugee) [2026] ARTA 3247 - Case Summary.pdf",
+   "name": "2309250 (Refugee) [2026] ARTA 3247 - Case Summary",
+   "file": "2309250 (Refugee) [2026] ARTA 3247 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 291128,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "humanrights",
+    "hr.3.1"
+   ],
+   "dupe": "2309250refugee2026arta3247casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Human Rights/2311172 (Refugee) [2026] ARTA 3112 - Case Summary.pdf",
+   "name": "2311172 (Refugee) [2026] ARTA 3112 - Case Summary",
+   "file": "2311172 (Refugee) [2026] ARTA 3112 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 301774,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "humanrights",
+    "hr.3.1"
+   ],
+   "dupe": "2311172refugee2026arta3112casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Human Rights/2311817 (Refugee) [2026] ARTA 3194 - Case Summary.pdf",
+   "name": "2311817 (Refugee) [2026] ARTA 3194 - Case Summary",
+   "file": "2311817 (Refugee) [2026] ARTA 3194 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 302549,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "humanrights",
+    "hr.3.1"
+   ],
+   "dupe": "2311817refugee2026arta3194casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Human Rights/2317447 (Refugee) [2026] ARTA 2811 - Case Summary.pdf",
    "name": "2317447 (Refugee) [2026] ARTA 2811 - Case Summary",
    "file": "2317447 (Refugee) [2026] ARTA 2811 - Case Summary.pdf",
@@ -17218,6 +18404,23 @@
     "hr.3.1"
    ],
    "dupe": "2434631refugee2026arta3073casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Human Rights/2441684 (Refugee) [2026] ARTA 3132 - Case Summary.pdf",
+   "name": "2441684 (Refugee) [2026] ARTA 3132 - Case Summary",
+   "file": "2441684 (Refugee) [2026] ARTA 3132 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 296798,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "humanrights",
+    "hr.3.1"
+   ],
+   "dupe": "2441684refugee2026arta3132casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -17514,6 +18717,23 @@
    "primary": true
   },
   {
+   "path": "Cases/Human Rights/2609000 (Refugee) [2026] ARTA 3245 - Case Summary.pdf",
+   "name": "2609000 (Refugee) [2026] ARTA 3245 - Case Summary",
+   "file": "2609000 (Refugee) [2026] ARTA 3245 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 288130,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "humanrights",
+    "hr.3.1"
+   ],
+   "dupe": "2609000refugee2026arta3245casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Human Rights/2614252 (Refugee) [2026] ARTA 2808 - Case Summary.pdf",
    "name": "2614252 (Refugee) [2026] ARTA 2808 - Case Summary",
    "file": "2614252 (Refugee) [2026] ARTA 2808 - Case Summary.pdf",
@@ -17544,6 +18764,23 @@
     "hr.3.1"
    ],
    "dupe": "2614608refugee2026arta2986casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Human Rights/2629083 (Refugee) [2026] ARTA 3197 - Case Summary.pdf",
+   "name": "2629083 (Refugee) [2026] ARTA 3197 - Case Summary",
+   "file": "2629083 (Refugee) [2026] ARTA 3197 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 308046,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "humanrights",
+    "hr.3.1"
+   ],
+   "dupe": "2629083refugee2026arta3197casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -17599,6 +18836,23 @@
    "primary": true
   },
   {
+   "path": "Cases/Human Rights/Bailey v Chartered Accountants Australia and New Zealand [2026] FCA 1965 - Case Summary.pdf",
+   "name": "Bailey v Chartered Accountants Australia and New Zealand [2026] FCA 1965 - Case Summary",
+   "file": "Bailey v Chartered Accountants Australia and New Zealand [2026] FCA 1965 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 298904,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "humanrights",
+    "crime.2"
+   ],
+   "dupe": "baileyvcharteredaccountantsaustraliaandnewzealand2026fca1965casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Human Rights/Bechelli v CBA; Giordano v CBA [2026] NSWCATAD 347 - Case Summary.pdf",
    "name": "Bechelli v CBA; Giordano v CBA [2026] NSWCATAD 347 - Case Summary",
    "file": "Bechelli v CBA; Giordano v CBA [2026] NSWCATAD 347 - Case Summary.pdf",
@@ -17630,6 +18884,23 @@
     "hr.2.11"
    ],
    "dupe": "cfs25vministerforimmigrationandcitizenship2026fedcfamc2g2190casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Human Rights/CGQJ v Minister for Immigration and Citizenship [2026] FCAFC 174 - Case Summary.pdf",
+   "name": "CGQJ v Minister for Immigration and Citizenship [2026] FCAFC 174 - Case Summary",
+   "file": "CGQJ v Minister for Immigration and Citizenship [2026] FCAFC 174 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 290308,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "humanrights",
+    "hr.3.1"
+   ],
+   "dupe": "cgqjvministerforimmigrationandcitizenship2026fcafc174casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -17680,6 +18951,22 @@
     "hr.2.11"
    ],
    "dupe": "dti21vministerforimmigrationandcitizenship2026fedcfamc2g2272casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Human Rights/Dezfouli v Justice Health and Forensic Mental Health Network [2026] NSWCATAD 387 - Case Summary.pdf",
+   "name": "Dezfouli v Justice Health and Forensic Mental Health Network [2026] NSWCATAD 387 - Case Summary",
+   "file": "Dezfouli v Justice Health and Forensic Mental Health Network [2026] NSWCATAD 387 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 301676,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "humanrights"
+   ],
+   "dupe": "dezfoulivjusticehealthandforensicmentalhealthnetwork2026nswcatad387casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -18652,6 +19939,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Crime/Caldwell v Director of Public Prosecutions (NSW) [2026] NSWSC 1680 - Case Summary.pdf",
+   "name": "Caldwell v Director of Public Prosecutions (NSW) [2026] NSWSC 1680 - Case Summary",
+   "file": "Caldwell v Director of Public Prosecutions (NSW) [2026] NSWSC 1680 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 310508,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "caldwellvdirectorofpublicprosecutionsnsw2026nswsc1680casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Crime/Campbell v Winch (No 2) [2026] NSWSC 1319 - Evidence Summary.pdf",
    "name": "Campbell v Winch (No 2) [2026] NSWSC 1319 - Evidence Summary",
    "file": "Campbell v Winch (No 2) [2026] NSWSC 1319 - Evidence Summary.pdf",
@@ -18700,6 +20003,22 @@
     "crime.4.5"
    ],
    "dupe": "chimmaleevr2026nswcca188casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Crime/Commonwealth Director of Public Prosecutions v Letizia [2026] FCA 1992 - Case Summary.pdf",
+   "name": "Commonwealth Director of Public Prosecutions v Letizia [2026] FCA 1992 - Case Summary",
+   "file": "Commonwealth Director of Public Prosecutions v Letizia [2026] FCA 1992 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 312101,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "commonwealthdirectorofpublicprosecutionsvletizia2026fca1992casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -18820,6 +20139,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Crime/D’Amore v Commonwealth Director of Public Prosecutions [2026] FCAFC 175 - Case Summary.pdf",
+   "name": "D’Amore v Commonwealth Director of Public Prosecutions [2026] FCAFC 175 - Case Summary",
+   "file": "D’Amore v Commonwealth Director of Public Prosecutions [2026] FCAFC 175 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 295821,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "damorevcommonwealthdirectorofpublicprosecutions2026fcafc175casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Crime/EPA v Wollongong Resources Pty Ltd [2026] NSWLEC 146 - Case Summary.pdf",
    "name": "EPA v Wollongong Resources Pty Ltd [2026] NSWLEC 146 - Case Summary",
    "file": "EPA v Wollongong Resources Pty Ltd [2026] NSWLEC 146 - Case Summary.pdf",
@@ -18834,6 +20169,22 @@
     "crime.1.3"
    ],
    "dupe": "epavwollongongresourcesptyltd2026nswlec146casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Crime/Edmonds v R [2026] NSWCCA 222 - Case Summary.pdf",
+   "name": "Edmonds v R [2026] NSWCCA 222 - Case Summary",
+   "file": "Edmonds v R [2026] NSWCCA 222 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 306825,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "edmondsvr2026nswcca222casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -18900,6 +20251,22 @@
     "crime.4.8"
    ],
    "dupe": "fardonvattorneygeneralqld2004hca46casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Crime/Feda v R [2026] NSWCCA 220 - Case Summary.pdf",
+   "name": "Feda v R [2026] NSWCCA 220 - Case Summary",
+   "file": "Feda v R [2026] NSWCCA 220 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 296401,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "fedavr2026nswcca220casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -19023,6 +20390,38 @@
    "primary": true
   },
   {
+   "path": "Cases/Crime/Glover v Al-Talebi (Interim Control Order) [2026] FCA 2014 - Case Summary.pdf",
+   "name": "Glover v Al-Talebi (Interim Control Order) [2026] FCA 2014 - Case Summary",
+   "file": "Glover v Al-Talebi (Interim Control Order) [2026] FCA 2014 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 296628,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "glovervaltalebiinterimcontrolorder2026fca2014casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Crime/Goldberg v R [2026] NSWCCA 216 - Case Summary.pdf",
+   "name": "Goldberg v R [2026] NSWCCA 216 - Case Summary",
+   "file": "Goldberg v R [2026] NSWCCA 216 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 297490,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "goldbergvr2026nswcca216casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Crime/Hamzy v Commissioner of Corrective Services [2026] NSWCA 140 - Case Summary.pdf",
    "name": "Hamzy v Commissioner of Corrective Services [2026] NSWCA 140 - Case Summary",
    "file": "Hamzy v Commissioner of Corrective Services [2026] NSWCA 140 - Case Summary.pdf",
@@ -19104,6 +20503,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Crime/JH v R [2026] NSWCCA 225 - Case Summary.pdf",
+   "name": "JH v R [2026] NSWCCA 225 - Case Summary",
+   "file": "JH v R [2026] NSWCCA 225 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 297394,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "jhvr2026nswcca225casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Crime/Jarrett v State of New South Wales [2026] NSWCA 62 - Case Summary.pdf",
    "name": "Jarrett v State of New South Wales [2026] NSWCA 62 - Case Summary",
    "file": "Jarrett v State of New South Wales [2026] NSWCA 62 - Case Summary.pdf",
@@ -19164,6 +20579,22 @@
     "crime"
    ],
    "dupe": "kalantzisvbuildingcommissionnswdepartmentofcustomerservice2026nswlec158casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Crime/Kanon [2026] NSWDC 451 - Case Summary.pdf",
+   "name": "Kanon [2026] NSWDC 451 - Case Summary",
+   "file": "Kanon [2026] NSWDC 451 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 298276,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "kanon2026nswdc451casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -19508,6 +20939,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Crime/Parese v R [2026] NSWCCA 224 - Case Summary.pdf",
+   "name": "Parese v R [2026] NSWCCA 224 - Case Summary",
+   "file": "Parese v R [2026] NSWCCA 224 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 302011,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "paresevr2026nswcca224casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Crime/Pele v R [2026] NSWCCA 172 - Evidence Summary.pdf",
    "name": "Pele v R [2026] NSWCCA 172 - Evidence Summary",
    "file": "Pele v R [2026] NSWCCA 172 - Evidence Summary.pdf",
@@ -19774,6 +21221,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Crime/R v Brailey [2026] NSWDC 484 - Case Summary.pdf",
+   "name": "R v Brailey [2026] NSWDC 484 - Case Summary",
+   "file": "R v Brailey [2026] NSWDC 484 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 298551,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "rvbrailey2026nswdc484casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Crime/R v Bright [2026] NSWDC 449 - Case Summary.pdf",
    "name": "R v Bright [2026] NSWDC 449 - Case Summary",
    "file": "R v Bright [2026] NSWDC 449 - Case Summary.pdf",
@@ -19842,6 +21305,39 @@
    "primary": true
   },
   {
+   "path": "Cases/Crime/R v Creighton [2026] NSWSC 1681 - Case Summary.pdf",
+   "name": "R v Creighton [2026] NSWSC 1681 - Case Summary",
+   "file": "R v Creighton [2026] NSWSC 1681 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 300822,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "rvcreighton2026nswsc1681casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Crime/R v DD (Sentence) [2026] NSWSC 1705 - Case Summary.pdf",
+   "name": "R v DD (Sentence) [2026] NSWSC 1705 - Case Summary",
+   "file": "R v DD (Sentence) [2026] NSWSC 1705 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 303273,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime",
+    "crime.4"
+   ],
+   "dupe": "rvddsentence2026nswsc1705casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Crime/R v DL [2026] NSWDC 406 - Case Summary.pdf",
    "name": "R v DL [2026] NSWDC 406 - Case Summary",
    "file": "R v DL [2026] NSWDC 406 - Case Summary.pdf",
@@ -19894,6 +21390,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Crime/R v Fletcher (No 2) [2026] NSWSC 1731 - Case Summary.pdf",
+   "name": "R v Fletcher (No 2) [2026] NSWSC 1731 - Case Summary",
+   "file": "R v Fletcher (No 2) [2026] NSWSC 1731 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 307621,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "rvfletcherno22026nswsc1731casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Crime/R v Franklin [2026] NSWDC 428 - Case Summary.pdf",
    "name": "R v Franklin [2026] NSWDC 428 - Case Summary",
    "file": "R v Franklin [2026] NSWDC 428 - Case Summary.pdf",
@@ -19939,6 +21451,22 @@
     "crime"
    ],
    "dupe": "rvhachemrvmisa2026nswdc475casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Crime/R v Haouchar [2026] NSWCCA 215 - Case Summary.pdf",
+   "name": "R v Haouchar [2026] NSWCCA 215 - Case Summary",
+   "file": "R v Haouchar [2026] NSWCCA 215 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 292988,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "rvhaouchar2026nswcca215casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -20256,6 +21784,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Crime/R v Mayne [2026] NSWDC 467 - Case Summary.pdf",
+   "name": "R v Mayne [2026] NSWDC 467 - Case Summary",
+   "file": "R v Mayne [2026] NSWDC 467 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 294873,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "rvmayne2026nswdc467casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Crime/R v McLeod [2026] NSWSC 1665 - Case Summary.pdf",
    "name": "R v McLeod [2026] NSWSC 1665 - Case Summary",
    "file": "R v McLeod [2026] NSWSC 1665 - Case Summary.pdf",
@@ -20364,6 +21908,22 @@
     "crime.4.6"
    ],
    "dupe": "rvpullen2018nswcca264casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Crime/R v RG; R v EF; R v RW; R v FM; R v KS [2026] NSWDC 486 - Case Summary.pdf",
+   "name": "R v RG; R v EF; R v RW; R v FM; R v KS [2026] NSWDC 486 - Case Summary",
+   "file": "R v RG; R v EF; R v RW; R v FM; R v KS [2026] NSWDC 486 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 298908,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "rvrgrvefrvrwrvfmrvks2026nswdc486casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -20723,6 +22283,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Crime/R v Wilson [2026] NSWDC 477 - Case Summary.pdf",
+   "name": "R v Wilson [2026] NSWDC 477 - Case Summary",
+   "file": "R v Wilson [2026] NSWDC 477 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 295204,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "rvwilson2026nswdc477casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Crime/R v XY [2026] NSWCCA 174 - Evidence Summary.pdf",
    "name": "R v XY [2026] NSWCCA 174 - Evidence Summary",
    "file": "R v XY [2026] NSWCCA 174 - Evidence Summary.pdf",
@@ -20892,6 +22468,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Crime/SafeWork NSW v APM Design & Construction Pty Ltd [2026] NSWIC 80 - Case Summary.pdf",
+   "name": "SafeWork NSW v APM Design & Construction Pty Ltd [2026] NSWIC 80 - Case Summary",
+   "file": "SafeWork NSW v APM Design & Construction Pty Ltd [2026] NSWIC 80 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 318454,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "safeworknswvapmdesignconstructionptyltd2026nswic80casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Crime/SafeWork NSW v Axentra Projects [2026] NSWDC 398 - Case Summary (updated 7Nov26).pdf",
    "name": "SafeWork NSW v Axentra Projects [2026] NSWDC 398 - Case Summary (updated 7Nov26)",
    "file": "SafeWork NSW v Axentra Projects [2026] NSWDC 398 - Case Summary (updated 7Nov26).pdf",
@@ -20921,6 +22513,22 @@
     "crime"
    ],
    "dupe": "safeworknswvaxentraprojects2026nswdc398casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Crime/SafeWork NSW v Boral Cement Limited [2026] NSWDC 483 - Case Summary.pdf",
+   "name": "SafeWork NSW v Boral Cement Limited [2026] NSWDC 483 - Case Summary",
+   "file": "SafeWork NSW v Boral Cement Limited [2026] NSWDC 483 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 317632,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "safeworknswvboralcementlimited2026nswdc483casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -21108,6 +22716,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Crime/Stanton v R [2026] NSWCCA 221 - Case Summary.pdf",
+   "name": "Stanton v R [2026] NSWCCA 221 - Case Summary",
+   "file": "Stanton v R [2026] NSWCCA 221 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 293248,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "stantonvr2026nswcca221casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Crime/State of NSW v Leuthwaite (preliminary) [2026] NSWSC 1388 - Case Summary.pdf",
    "name": "State of NSW v Leuthwaite (preliminary) [2026] NSWSC 1388 - Case Summary",
    "file": "State of NSW v Leuthwaite (preliminary) [2026] NSWSC 1388 - Case Summary.pdf",
@@ -21205,6 +22829,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Crime/State of New South Wales v De Vries (Final) (No 2) [2026] NSWSC 1736 - Case Summary.pdf",
+   "name": "State of New South Wales v De Vries (Final) (No 2) [2026] NSWSC 1736 - Case Summary",
+   "file": "State of New South Wales v De Vries (Final) (No 2) [2026] NSWSC 1736 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 302221,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "stateofnewsouthwalesvdevriesfinalno22026nswsc1736casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Crime/State of New South Wales v Doherty (Preliminary) [2026] NSWSC 1584 - Case Summary.pdf",
    "name": "State of New South Wales v Doherty (Preliminary) [2026] NSWSC 1584 - Case Summary",
    "file": "State of New South Wales v Doherty (Preliminary) [2026] NSWSC 1584 - Case Summary.pdf",
@@ -21217,6 +22857,22 @@
     "crime"
    ],
    "dupe": "stateofnewsouthwalesvdohertypreliminary2026nswsc1584casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Crime/State of New South Wales v Lawrence (Preliminary) [2026] NSWSC 1693 - Case Summary.pdf",
+   "name": "State of New South Wales v Lawrence (Preliminary) [2026] NSWSC 1693 - Case Summary",
+   "file": "State of New South Wales v Lawrence (Preliminary) [2026] NSWSC 1693 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 299454,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "stateofnewsouthwalesvlawrencepreliminary2026nswsc1693casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -21237,6 +22893,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Crime/State of New South Wales v White (Final) [2026] NSWSC 1676 - Case Summary.pdf",
+   "name": "State of New South Wales v White (Final) [2026] NSWSC 1676 - Case Summary",
+   "file": "State of New South Wales v White (Final) [2026] NSWSC 1676 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 294028,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "stateofnewsouthwalesvwhitefinal2026nswsc1676casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Crime/Staunton v El Matari [2026] FCA 1622 - Case Summary.pdf",
    "name": "Staunton v El Matari [2026] FCA 1622 - Case Summary",
    "file": "Staunton v El Matari [2026] FCA 1622 - Case Summary.pdf",
@@ -21250,6 +22922,22 @@
     "crime.6.1"
    ],
    "dupe": "stauntonvelmatari2026fca1622casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Crime/Staunton v MHK (confirmation hearing) [2026] FCA 1877 - Case Summary.pdf",
+   "name": "Staunton v MHK (confirmation hearing) [2026] FCA 1877 - Case Summary",
+   "file": "Staunton v MHK (confirmation hearing) [2026] FCA 1877 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 292094,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "stauntonvmhkconfirmationhearing2026fca1877casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -21272,6 +22960,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Crime/Stewart v R [2026] NSWCCA 210 - Case Summary.pdf",
+   "name": "Stewart v R [2026] NSWCCA 210 - Case Summary",
+   "file": "Stewart v R [2026] NSWCCA 210 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 282817,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "stewartvr2026nswcca210casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Crime/Symons v R; McDonald v R [2024] NSWCCA 212 - Case Summary.pdf",
    "name": "Symons v R; McDonald v R [2024] NSWCCA 212 - Case Summary",
    "file": "Symons v R; McDonald v R [2024] NSWCCA 212 - Case Summary.pdf",
@@ -21284,6 +22988,22 @@
     "crime.3.8"
    ],
    "dupe": "symonsvrmcdonaldvr2024nswcca212casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Crime/TS v R [2026] NSWCCA 226 - Case Summary.pdf",
+   "name": "TS v R [2026] NSWCCA 226 - Case Summary",
+   "file": "TS v R [2026] NSWCCA 226 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 298455,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "tsvr2026nswcca226casesummary",
    "copyOf": null,
    "primary": true
   },
@@ -21469,6 +23189,22 @@
     "crime.3.6"
    ],
    "dupe": "woolmingtonvdpp1935ac462casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Crime/Yousif v R [2026] NSWCCA 218 - Case Summary.pdf",
+   "name": "Yousif v R [2026] NSWCCA 218 - Case Summary",
+   "file": "Yousif v R [2026] NSWCCA 218 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 314955,
+   "mtime": 1798191427,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "crime"
+   ],
+   "dupe": "yousifvr2026nswcca218casesummary",
    "copyOf": null,
    "primary": true
   },
