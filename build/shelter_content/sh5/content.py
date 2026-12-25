@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Shelter 3 – Resolving disputes. Program Lessons 12-14.
+# Shelter 3 – Resolving disputes. Program Lessons 9-11 (six-week program).
 VERSION = "v1 · 12 Nov 2026"
 LAWDATE = "Law current at 12 November 2026"
 BOOK = dict(n=3, code="3", series="Booklet 3 of 4", header="SHELTER 3 · RESOLVING DISPUTES", file="Shelter 3 Resolving Disputes",

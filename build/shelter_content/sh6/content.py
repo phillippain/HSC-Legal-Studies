@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Shelter 4A – Affordability and social housing. Program Lessons 16-18.
+# Shelter 4A – Affordability and social housing. Program Lessons 12-14 (six-week program).
 VERSION = "v1 · 12 Nov 2026"
 LAWDATE = "Law current at 12 November 2026"
 BOOK = dict(n=4, code="4A", series="Booklet 4 of 4 · Part A", header="SHELTER 4A · AFFORDABILITY AND SOCIAL HOUSING", file="Shelter 4A Affordability and Social Housing",

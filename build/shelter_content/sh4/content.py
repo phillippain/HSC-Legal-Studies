@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Shelter 2C – Securing other types of shelter: aged care, residential parks, squats. Program Lessons 10-11.
+# Shelter 2C – Securing other types of shelter: aged care, residential parks, squats. Program Lesson 8 (six-week program).
 VERSION = "v1 · 12 Nov 2026"
 LAWDATE = "Law current at 12 November 2026"
 BOOK = dict(n=2, code="2C", series="Booklet 2 of 4 · Part C", header="SHELTER 2C · OTHER TYPES OF SHELTER", file="Shelter 2C Other Types of Shelter",

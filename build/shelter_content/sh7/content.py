@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Shelter 4B – Homelessness and discrimination. Program Lessons 19-20.
+# Shelter 4B – Homelessness and discrimination. Program Lessons 15-16 (six-week program).
 VERSION = "v1 · 12 Nov 2026"
 LAWDATE = "Law current at 12 November 2026"
 BOOK = dict(n=4, code="4B", series="Booklet 4 of 4 · Part B", header="SHELTER 4B · HOMELESSNESS AND DISCRIMINATION", file="Shelter 4B Homelessness and Discrimination",
