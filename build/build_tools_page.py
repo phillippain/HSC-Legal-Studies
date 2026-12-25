@@ -20,6 +20,7 @@ TOPICS = {
     "all":     ("Whole course", "#1b2559", "#e6e9f6"),
     "crime":   ("Crime",        "#a3212b", "#fde6e7"),
     "shelter": ("Shelter",      "#1B5E63", "#E3EFEF"),
+    "hr":      ("Human Rights", "#1d5fa8", "#e3eefb"),
     "family":  ("Family",       "#6A3D6E", "#f3e8f4"),
 }
 
@@ -40,6 +41,7 @@ I = dict(
     essay='<path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/>',
     rewrite='<path d="M4 8h14l-3-3M20 16H6l3 3"/>',
     marker='<circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/>',
+    hrmcq='<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.300 3 14.700 0 18M12 3c-3 3.300-3 14.700 0 18"/>',
     mcq='<path d="M4 6.5l1.5 1.5L8 5M4 12.5l1.5 1.5L8 11M4 18.5l1.5 1.5L8 17M11.5 6.5H20M11.5 12.5H20M11.5 18.5H20"/>',
     recall='<path d="M12 5.5A3 3 0 006.5 6a3.2 3.2 0 00-2 5.5A3.3 3.3 0 006 17a3 3 0 006 1.5zM12 5.5A3 3 0 0117.5 6a3.2 3.2 0 012 5.5A3.3 3.3 0 0118 17a3 3 0 01-6 1.5M8.5 11H12M15.5 13H12"/>',
     bench='<path d="M4 20h16M6 20v-7h12v7M9 13V9h6v4"/><circle cx="12" cy="5.5" r="2"/>',
@@ -125,6 +127,9 @@ GROUPS = [
         ("mcq", "Crime Multiple Choice Practice", "crime", "crime-mcq/",
          "Multiple choice questions in the style of Section I of the HSC exam, across all six Crime topics. Every question has an explanation of the right answer.",
          "Use it for quick revision and to find the topics you need to revisit."),
+        ("hrmcq", "Human Rights Multiple Choice Practice", "hr", "hr-mcq/",
+         "Every Human Rights multiple choice question from the HSC, 2011 to 2026, plus extra practice questions. Every question has an explanation of the right answer.",
+         "Use it to revise the Human Rights topic and to find the parts you need to revisit."),
         ("recall", "Evidence Recall", "shelter", "evidence-recall/",
          "In the exam there is no Evidence Finder. Learn a core set of evidence a few pieces at a time, practise citing it correctly and use it in a sentence that makes a judgement.",
          "Use it for a few minutes a day in the weeks before a task."),

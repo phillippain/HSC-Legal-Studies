@@ -302,6 +302,14 @@ and a printable term list, in the same look as the other Crime tools.
 - **Links out:** every meaning links to past HSC questions on its syllabus point
   (`index.html#tags=…`), the Topic Map, and the matching Crime tool.
 
+## Human Rights multiple choice — `build/build_hr_mcq.py`
+
+`hr-mcq/index.html` is the Crime multiple choice page (`crime-mcq/template.html`) with the title, the
+five topics and the storage key swapped, so the two tools always match. Content is in
+`build/hr_mcq_content.py`: an explanation for every Human Rights Section I question from 2011 to 2026
+(the build stops if a paper question has none) and 45 practice questions. A past question's topic comes
+from its syllabus tag. Run `python3 build/build_hr_mcq.py`; it keeps the page's own menu.
+
 ## The Home button and "Other tools" menu — `build/build_sitemenu.py`
 
 Every sub-site carries the same two gold buttons. **Home** goes back to the main HSC Legal
