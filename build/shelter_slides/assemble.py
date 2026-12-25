@@ -1,6 +1,6 @@
 import sys,re
 n,name,short,frag,out=sys.argv[1:6]
-COL={'6':'1B5E63','7':'8A6100','8':'B04A2F','9':'6A3D6E'}[n]   # title and section slide colour for each set
+COL={'1':'3E6B3A','6':'1B5E63','7':'8A6100','8':'B04A2F','9':'6A3D6E'}[n]   # title and section slide colour for each set
 import os
 s=open('build6.js' if os.path.exists('build6.js') else 'build_slide_set_6.js',encoding='utf-8').read()
 m=s.index('  /* ------------------------------------------------------------ 1 title */')

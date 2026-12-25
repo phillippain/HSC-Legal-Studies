@@ -16,3 +16,5 @@ three key terms, three pieces of law or evidence.
 
 Each set has its own colour for its title and section slides (`SETCOL`): 6 teal, 7 gold,
 8 terracotta, 9 plum, matching the Shelter hub colours.
+
+Set 1 (The Nature of Shelter, green) is built the same way: `./mk.sh 1 "The Nature of Shelter" slides1.js`. Its content comes from Shelter booklet 1 (2027 edition, v2).
