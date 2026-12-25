@@ -310,6 +310,11 @@ Games and Reference), the same design as the HSC Economics menu. Each shows how 
 holds. The sub menu with the page you are on starts open, opening one closes the others, and the
 list ends with a link back to the main HSC Legal Studies website.
 
+The first row, **All tools**, opens `tools/index.html`: a page with a card for every tool (icon, what it
+does, when to use it, link), built by `python3 build/build_tools_page.py` from the `GROUPS` list in that
+script. `tools/embed.html` is the same page with full web addresses, pasted into the class Google Site
+("Online tools" page) as embed code. **A new tool needs a row in both lists.**
+
 The list lives in one place, `SITES` in `build/build_sitemenu.py`. To add, rename or reorder
 a sub-site, edit it there and run:
 

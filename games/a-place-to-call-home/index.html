@@ -154,6 +154,7 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eceeff;outline:none}
 .sm-cur{background:#fff3c9}
 .sm-cur em{color:#7d5f00;font-weight:700}
 .sm-ext{border-top:1px solid #dcdfea;margin-top:6px;padding-top:10px;border-radius:0 0 9px 9px}
+.sm-all{border-bottom:1px solid #dcdfea;margin-bottom:6px;padding-bottom:10px;border-radius:9px 9px 0 0}
 :root[data-theme="dark"] .sm-list{background:#1a1d2c;color:#eceefa;border-color:#313654}
 :root[data-theme="dark"] .sm-a em,:root[data-theme="dark"] .sm-g>summary i,:root[data-theme="dark"] .sm-g>summary .sm-gc{color:#aab0c8}
 :root[data-theme="dark"] .sm-g>summary i,:root[data-theme="dark"] .sm-g>summary:hover,:root[data-theme="dark"] .sm-g>summary:focus-visible{background:#24264a}
@@ -162,7 +163,7 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eceeff;outline:none}
 :root[data-theme="dark"] a.sm-a:hover,:root[data-theme="dark"] a.sm-a:focus-visible{background:#24264a}
 :root[data-theme="dark"] .sm-cur{background:#3a3010}
 :root[data-theme="dark"] .sm-cur em{color:#e6bd45}
-:root[data-theme="dark"] .sm-ext{border-color:#313654}
+:root[data-theme="dark"] .sm-ext,:root[data-theme="dark"] .sm-all{border-color:#313654}
 @media (prefers-color-scheme:dark){
 :root:not([data-theme="light"]) .sm-list{background:#1a1d2c;color:#eceefa;border-color:#313654}
 :root:not([data-theme="light"]) .sm-a em,:root:not([data-theme="light"]) .sm-g>summary i,:root:not([data-theme="light"]) .sm-g>summary .sm-gc{color:#aab0c8}
@@ -172,7 +173,7 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eceeff;outline:none}
 :root:not([data-theme="light"]) a.sm-a:hover,:root:not([data-theme="light"]) a.sm-a:focus-visible{background:#24264a}
 :root:not([data-theme="light"]) .sm-cur{background:#3a3010}
 :root:not([data-theme="light"]) .sm-cur em{color:#e6bd45}
-:root:not([data-theme="light"]) .sm-ext{border-color:#313654}
+:root:not([data-theme="light"]) .sm-ext,:root:not([data-theme="light"]) .sm-all{border-color:#313654}
 }
 .smw--corner{position:absolute;top:14px;right:20px}
 .smw--row{margin-left:auto}
@@ -185,6 +186,7 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eceeff;outline:none}
 <span class="smw smw--bar"><a class="sm-btn sm-home" href="https://sites.google.com/education.nsw.gov.au/hsc-legal-studies-at-sscbwb/home" aria-label="Home: back to the main HSC Legal Studies website"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg>Home</a>
 <details class="sm" id="sitemenu"><summary class="sm-btn" aria-label="Other tools: open the list of HSC Legal Studies sites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>Other tools<svg class="sm-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
 <div class="sm-list">
+  <a class="sm-a sm-all" href="../../tools/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg><span><b>All tools</b><em>What each tool does, on one page</em></span></a>
   <details class="sm-g" name="sm-g"><summary><b>Finders</b><i>2</i><svg class="sm-gc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
     <a class="sm-a" href="../../index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M9.5 12h6M9.5 16h6"/></svg><span><b>Question Finder</b><em>Every HSC question, 2011 to 2026</em></span></a>
     <a class="sm-a" href="../../evidence.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg><span><b>Evidence Finder</b><em>Legislation, cases, media and reports</em></span></a>

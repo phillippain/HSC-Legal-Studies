@@ -124,6 +124,7 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eceeff;outline:none}
 .sm-cur{background:#fff3c9}
 .sm-cur em{color:#7d5f00;font-weight:700}
 .sm-ext{border-top:1px solid #dcdfea;margin-top:6px;padding-top:10px;border-radius:0 0 9px 9px}
+.sm-all{border-bottom:1px solid #dcdfea;margin-bottom:6px;padding-bottom:10px;border-radius:9px 9px 0 0}
 :root[data-theme="dark"] .sm-list{background:#1a1d2c;color:#eceefa;border-color:#313654}
 :root[data-theme="dark"] .sm-a em,:root[data-theme="dark"] .sm-g>summary i,:root[data-theme="dark"] .sm-g>summary .sm-gc{color:#aab0c8}
 :root[data-theme="dark"] .sm-g>summary i,:root[data-theme="dark"] .sm-g>summary:hover,:root[data-theme="dark"] .sm-g>summary:focus-visible{background:#24264a}
@@ -132,7 +133,7 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eceeff;outline:none}
 :root[data-theme="dark"] a.sm-a:hover,:root[data-theme="dark"] a.sm-a:focus-visible{background:#24264a}
 :root[data-theme="dark"] .sm-cur{background:#3a3010}
 :root[data-theme="dark"] .sm-cur em{color:#e6bd45}
-:root[data-theme="dark"] .sm-ext{border-color:#313654}
+:root[data-theme="dark"] .sm-ext,:root[data-theme="dark"] .sm-all{border-color:#313654}
 @media (prefers-color-scheme:dark){
 :root:not([data-theme="light"]) .sm-list{background:#1a1d2c;color:#eceefa;border-color:#313654}
 :root:not([data-theme="light"]) .sm-a em,:root:not([data-theme="light"]) .sm-g>summary i,:root:not([data-theme="light"]) .sm-g>summary .sm-gc{color:#aab0c8}
@@ -142,7 +143,7 @@ a.sm-a:hover,a.sm-a:focus-visible{background:#eceeff;outline:none}
 :root:not([data-theme="light"]) a.sm-a:hover,:root:not([data-theme="light"]) a.sm-a:focus-visible{background:#24264a}
 :root:not([data-theme="light"]) .sm-cur{background:#3a3010}
 :root:not([data-theme="light"]) .sm-cur em{color:#e6bd45}
-:root:not([data-theme="light"]) .sm-ext{border-color:#313654}
+:root:not([data-theme="light"]) .sm-ext,:root:not([data-theme="light"]) .sm-all{border-color:#313654}
 }
 .smw--corner{position:absolute;top:14px;right:20px}
 .smw--row{margin-left:auto}
@@ -191,7 +192,8 @@ def menu(key):
             href = pg["up"] + path + (pg.get("gloss", "") if k == "gloss" else "")
             groups[-1][1].append(f'    <a class="sm-a" href="{href}">{svg(icon)}<span><b>{label}</b><em>{desc}</em></span></a>')
     down = '<path d="M6 9l6 6 6-6"/>'
-    rows = []
+    rows = [f'  <a class="sm-a sm-all" href="{pg["up"]}tools/">{svg(grid)}'
+            '<span><b>All tools</b><em>What each tool does, on one page</em></span></a>']
     for g, items, here in groups:   # the group that holds this page starts open; opening one closes the others
         rows.append(f'  <details class="sm-g{" sm-here" if here else ""}" name="sm-g"{" open" if here else ""}><summary><b>{g}</b><i>{len(items)}</i>{svg(down, "sm-gc")}</summary>')
         rows += items
