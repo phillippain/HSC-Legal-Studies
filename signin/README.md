@@ -22,7 +22,7 @@ To turn it off again, empty the two IDs. Work saved in browsers is not affected.
 
 ## What is saved, and where
 One JSON file for each tool, in the app's own folder in the student's OneDrive (`Apps/<app name>/`):
-`paragraph-lab.json`, `question-lab.json`, `be-the-marker.json`, `response-builder.json`, `evidence-recall.json`, `rewrite-lab.json`, `counterpoint.json`.
+`paragraph-lab.json`, `question-lab.json`, `be-the-marker.json`, `response-builder.json`, `evidence-recall.json`, `rewrite-lab.json`, `counterpoint.json`, `intro-lab.json`.
 Each holds everything that tool keeps in the browser: activities done, self-marks, plans, **and the writing itself**
 (paragraphs, theses, reasons and any typed timed response). If a student chooses between two versions, the one they
 did not keep may be saved beside it as `<tool>-replaced.json`.

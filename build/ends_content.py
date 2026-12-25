@@ -1,0 +1,127 @@
+"""Content for the Introduction and Conclusion Lab (intro-lab/).
+
+CUT    long introductions, one sentence at a time. k = answer, reason, limit, areas (keep); def, back, say, ask, early,
+       empty, twice (cut); either (keep or cut, both accepted). real = taken word for word from a de-identified
+       student response that is already in Be the Marker (build/marker_content.py); the build checks that it still matches.
+PAIRS  an introduction and conclusion with one fault, f = moved, new, copy, list, narrow, or ok (nothing wrong)
+MODELS an introduction and a conclusion for a Shelter HSC question (year + part)
+rec    Evidence Finder records behind any figure. build_ends.py stops if a figure is not in them, if a model has a
+       colon, or if a model runs past 80 words.
+"""
+
+KINDS = {
+    "answer": ("Answers the question", "Your judgement. This is what a marker looks for first."),
+    "reason": ("Gives the reason", "It says why, so the judgement is an argument and not an opinion."),
+    "limit": ("Shows the limit", "It says where the judgement stops being true, so the argument is balanced."),
+    "areas": ("Names the areas", "It tells the marker what is coming in a few words."),
+    "def": ("Definition", "The marker knows what shelter is. A definition earns nothing here."),
+    "back": ("Background", "It is true of any question on shelter, so it does not answer this one."),
+    "say": ("Announcement", "'This essay will' talks about the essay. Do it, do not announce it."),
+    "ask": ("Repeats the question", "Turn the question into an answer. Copying it uses up your time."),
+    "early": ("Evidence too early", "Good evidence in the wrong place. Save it for a body paragraph, where you can explain it."),
+    "empty": ("Says nothing", "Take it out and nothing is lost."),
+    "twice": ("Says it twice", "You have already made this judgement. Once is enough."),
+    "either": ("Keep or cut", "It fits the question, but it is long. A short phrase would do the same job."),
+}
+KEEP = ("answer", "reason", "limit", "areas")
+
+CUT = [
+    dict(id="real1", lab="A real one, 22 out of 25", real="student-lawreform",
+         s=[("Law reform is mostly effective at protecting those seeking shelter.", "answer"),
+            ("However at times it fails to adjust to changing values and ethical standards of society.", "limit"),
+            ("Shelter is a fundamental human right as mentioned in Article 25 of the UDHR, which states that everyone has the right to an adequate standard of living.", "early"),
+            ("As such Australian domestic legislation should reflect the standard set by the international community in order to aim to provide safe and secure housing for citizens.", "back"),
+            ("However, as a result of a housing affordability crisis, access to this is becoming harder to reach for Australians.", "back")],
+         note="The teacher wrote that it was a sound introduction but too long, and to just answer the question. The sentence by sentence notes were added for this tool.",
+         miss="What is left is short and clear, but it gives no reason and does not name the areas the response will cover.",
+         fix="Law reform is mostly effective in protecting those seeking shelter, because it has given buyers and tenants stronger rights, although at times it fails to keep up with changing values and ethical standards. This is evident in reform to purchasing, renting and residential parks."),
+    dict(id="disputes", lab="Resolving disputes", q="2023b",
+         s=[("Shelter is defined as a place that gives protection from the weather or danger.", "def"),
+            ("People have always needed somewhere to live and disagreements will always happen.", "back"),
+            ("Dispute resolution mechanisms play a largely effective role in achieving justice for people seeking and providing shelter.", "answer"),
+            ("This is because they are quick and affordable, although many people face them without help.", "reason"),
+            ("This essay will discuss dispute resolution and then it will reach a conclusion.", "say"),
+            ("NCAT, mediation and tenancy advice services show both this strength and this limit.", "areas")],
+         miss="Nothing is missing. Now join the first two sentences you kept.",
+         fix="Dispute resolution mechanisms play a largely effective role in achieving justice for people seeking and providing shelter, because they are quick and affordable, although many people face them without help. NCAT, mediation and tenancy advice services show both this strength and this limit."),
+    dict(id="afford", lab="Affordability and social housing", q="2024b", rec=["housing-australia-future-fund-act-2023", "anao-haff-2026"],
+         s=[("This question asks to what extent legal responses are effective in addressing the issues of affordability and social housing.", "ask"),
+            ("Housing is very expensive in Sydney and a lot of people are struggling.", "back"),
+            ("Legal responses are effective only to a limited extent, because the law can promise homes faster than governments can build them.", "answer"),
+            ("The Housing Australia Future Fund Act 2023 (Cth) pays at least $500 million a year for housing, but only 1,432 homes had been delivered by May 2026.", "early"),
+            ("Tax law, the federal housing fund and the social housing waiting list all show this gap between promise and result.", "areas")],
+         miss="Nothing is missing. Add the question's own words so the marker can see you are answering it.",
+         fix="Legal responses are effective only to a limited extent in addressing affordability and social housing, because the law can promise homes faster than governments can build them. Tax law, the federal housing fund and the social housing waiting list all show this gap between promise and result."),
+    dict(id="real2", lab="A real one, 21 out of 25", real="student-lawreform-2",
+         s=[("Law reform keeps pace with changing values and ethical standards to a moderate extent in protecting those seeking and providing shelter.", "answer"),
+            ("Values and ethical standards concerning habitability and rights of shelter have shifted, with modern society being increasingly concerned that all people have access to safe and habitable shelter and are entitled to an adequate standard of living.", "either"),
+            ("This notion has been reflected in law reform concerning purchasing and residential parks, but less reflected in shelter related to aged care.", "areas"),
+            ("Thus, it can be seen that law reform keeps pace with changing values and ethical standards to a moderate extent in protecting those seeking and providing shelter.", "twice")],
+         note="The teacher called this a sound introduction and asked about renting. The sentence by sentence notes were added for this tool.",
+         miss="It says where reform has kept pace, but not why. One 'because' would fix that.",
+         fix="Law reform keeps pace with changing values and ethical standards to a moderate extent in protecting those seeking and providing shelter, because it has responded to concern about safe and fair housing more quickly in some areas than in others. This is reflected in reform to purchasing and residential parks, but less so in aged care."),
+    dict(id="protect", lab="Protecting both sides", q="2018b",
+         s=[("There are many laws about shelter in Australia.", "empty"),
+            ("The legal system protects those securing and providing shelter to a significant extent.", "answer"),
+            ("Both sides hold rights that a court or tribunal can enforce, although boarders and lodgers are largely left out.", "reason"),
+            ("The Residential Tenancies Act 2010 (NSW) covers tenants and the Boarding Houses Act 2012 (NSW) covers some boarding houses.", "early"),
+            ("In this essay I will explain these laws and then give my opinion.", "say"),
+            ("This can be seen in buying a home, renting one and living in a boarding house.", "areas")],
+         rec=["residential-tenancies-act-2010", "boarding-houses-act-2012"],
+         miss="Nothing is missing. Now join the first two sentences you kept with 'because'.",
+         fix="The legal system protects those securing and providing shelter to a significant extent, because both sides hold rights that a court or tribunal can enforce, although boarders and lodgers are largely left out. This can be seen in buying a home, renting one and living in a boarding house."),
+]
+
+FAULTS = [("moved", "The judgement moved", "The two ends give different answers."),
+          ("new", "New evidence", "Something appears for the first time."),
+          ("copy", "Copied", "It is the introduction again, word for word."),
+          ("list", "Only a list", "It says what was covered, not what was proved."),
+          ("narrow", "Half the question", "Part of the question has gone missing."),
+          ("ok", "Nothing wrong", "Same judgement, new reasoning.")]
+
+PAIRS = [
+    dict(q="2023b", i="Dispute resolution mechanisms play a largely effective role in achieving justice for people seeking and providing shelter, because they are quick and affordable.",
+         c="In conclusion, this essay has discussed NCAT, mediation and tenancy advice services. These are all important dispute resolution mechanisms.", f="list",
+         why="It never says how effective they were. A marker cannot find the judgement.",
+         fix="Dispute resolution mechanisms are therefore largely effective in achieving justice for people seeking and providing shelter, because most disputes end without the cost of a court, although justice is less accessible to people who face the tribunal alone."),
+    dict(real="student-lawreform-2",
+         i="Law reform keeps pace with changing values and ethical standards to a moderate extent in protecting those seeking and providing shelter.",
+         c="Thus, it can be seen that law reform has been overall mostly effective in protecting the rights of those seeking and providing shelter as a reflection of changing values and ethical standards. While it has kept pace with standards regarding purchasing and residential parks, it has not reflected values of the protection of the elderly in regards to aged care.", f="moved",
+         why="It opens with 'a moderate extent' and closes with 'mostly effective'. The second sentence is strong, because it weighs one area against another.",
+         fix="Law reform has therefore kept pace with changing values and ethical standards to a moderate extent. It has protected people through reform to purchasing and residential parks, but it has been slower to protect the elderly in aged care, so its responsiveness is uneven."),
+    dict(q="2016b", rec=["kelly-v-nsw-lahc-2026"], i="The law is effective only to a limited extent in dealing with issues related to social housing, because it gives no person a right to a home.",
+         c="The law is therefore effective only to a limited extent in dealing with social housing. In Kelly v NSW Land and Housing Corporation (2026) an 87-year-old tenant lost her appeal but was given more time to leave.", f="new",
+         why="Kelly is good evidence, but there is no room left to explain it. Move it into a body paragraph.",
+         fix="The law is therefore effective only to a limited extent in dealing with issues related to social housing. It can give a tenant more time, but it cannot create a home that has not been built, so its greatest weakness is a lack of resources."),
+    dict(q="2018b", i="The legal system protects those securing and providing shelter to a significant extent, because both sides hold rights that a court or tribunal can enforce.",
+         c="The legal system therefore protects tenants to a significant extent, because they can take a landlord to NCAT and must be given a reason before they are evicted.", f="narrow",
+         why="The question asks about securing and providing. Landlords, sellers and buyers have disappeared.",
+         fix="The legal system therefore protects those securing and providing shelter to a significant extent, because tenants and landlords, like buyers and sellers, can rely on rules that bind the other side. Enforceability is its greatest strength."),
+    dict(q="2025a", i="It is accurate to a great extent that non-compliance challenges the effectiveness of the law in relation to shelter, because many breaches are never reported.",
+         c="It is therefore accurate to a great extent that non-compliance challenges the effectiveness of the law in relation to shelter. The rules are often well designed, so the weakness lies in enforceability and in the confidence of people to complain, which suggests that the answer is stronger enforcement and not more rules.", f="ok",
+         why="The judgement is the same at both ends. The conclusion also goes one step further and says what it means.",
+         fix=""),
+    dict(q="2024b", i="Legal responses are effective only to a limited extent in addressing affordability and social housing, because the law can promise homes faster than governments can build them.",
+         c="In conclusion, legal responses are effective only to a limited extent in addressing affordability and social housing, because the law can promise homes faster than governments can build them.", f="copy",
+         why="The judgement is right, but the marker has read this sentence already. Say it in new words and add your strongest reason.",
+         fix="Legal responses are therefore effective only to a limited extent in addressing affordability and social housing. The problem is no longer a lack of law but a lack of finished homes, so responsiveness and resources will decide whether these reforms meet society's needs."),
+    dict(q="2026b", i="Law reform has been highly effective in protecting the rights of those seeking shelter, because it has given tenants and owners rights they can enforce.",
+         c="Therefore law reform has mostly failed to protect the rights of those seeking shelter, because it has not helped people who are homeless.", f="moved",
+         why="Homelessness changed the writer's mind at the last minute. If it matters that much, it belongs in the judgement from the start.",
+         fix="Law reform has therefore been highly effective in protecting the rights of those seeking shelter who rent or own a home. Its limit is accessibility, because a person who is homeless holds none of the interests that those reforms protect."),
+]
+
+MODELS = {
+    "2026b": ("Law reform has been effective to a moderate extent in protecting the rights of those seeking shelter, because it has made rights more enforceable for people who rent or buy a home but has done little for those with no home at all. This is evident in reform to tenancy law, the rules on building defects and the response to homelessness.",
+              "Law reform has therefore protected the rights of those seeking shelter to a moderate extent. Its greatest success is enforceability, since tenants and apartment owners now hold rights they can take to a tribunal or a court. Its weakness is accessibility, because most of those rights begin with a lease or a title, which suggests that reform still follows the security people have and not the need they are in."),
+    "2025a": ("The statement that non-compliance challenges the effectiveness of the law is accurate to a great extent in relation to shelter, because many breaches are never reported and some that are reported go unpunished. This is seen in the conduct of landlords, the sale of homes and the repair of building defects.",
+              "It is therefore accurate to a great extent that non-compliance challenges the effectiveness of the law in relation to shelter. The rules are often well designed, so the weakness lies in enforceability and in the confidence of people to complain. A regulator that can act without waiting for a complaint takes that burden away, which suggests that the answer is stronger enforcement and not more rules."),
+    "2024b": ("Legal responses are effective only to a limited extent in addressing the issues of affordability and social housing, because governments can promise homes faster than they can build them and the law gives no person a right to one. This is shown by tax law, the federal housing fund and the waiting list for social housing.",
+              "Legal responses are therefore effective only to a limited extent in addressing affordability and social housing. They have been too slow to meet society's needs, because a lack of resources now matters more than a lack of law. Changes to tax and funding show that the problem is recognised, yet recognition will only become effectiveness when finished homes reach the people who are waiting for them."),
+    "2023a": ("Legal responses address discrimination to a moderate extent but homelessness only to a limited extent, because the law gives people a way to challenge unfair treatment while offering no enforceable right to a home. This is evident in anti-discrimination law, the powers used to move on people sleeping rough and the funding of homelessness services.",
+              "In the end, legal responses address discrimination to a moderate extent and homelessness only to a limited extent. The difference is enforceability, since a renter who is refused a home can make a complaint but a person with no home has no right to claim one. Until that changes, justice for people who are homeless will depend on services that are short of resources."),
+    "2023b": ("Dispute resolution mechanisms play a largely effective role in achieving justice for people seeking and providing shelter, because they are quick and affordable, although the people who need them most often face them without help. This is clear from the work of NCAT, the use of mediation and the role of tenancy advice services.",
+              "Dispute resolution mechanisms are therefore largely effective in achieving justice for people seeking and providing shelter. Resource efficiency is their clearest strength, because most disputes end without the cost of a court. Accessibility is their limit, since a fair process is worth less to a person who does not understand it, so advice matters as much as the tribunal itself."),
+    "2018b": ("The legal system protects those securing and providing shelter to a significant extent, because both sides hold rights that a court or tribunal can enforce, although protection is weakest for people without a standard lease. This can be seen in the purchase of a home, the relationship between landlords and tenants, and the position of boarders and lodgers.",
+              "On balance, the legal system protects those securing and providing shelter to a significant extent. Buyers, sellers, landlords and tenants all benefit from clear rules, which is why enforceability is the system's greatest strength. That protection fades for boarders and lodgers, so the system is strong for people with a recognised interest in a home and uneven for those without one."),
+}
