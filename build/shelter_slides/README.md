@@ -10,5 +10,9 @@ Rebuilt December 2026 from booklets 4A and 4B and the Evidence Finder. See the p
 - `mk.sh N "Name" slidesN.js`: assemble, build, validate and render one deck.
 
 Needs Node with pptxgenjs, react-icons and sharp, and the pptx skill's `apply_theme.js`.
-Every section opens with a "Key notes" slide (the `notes()` helper): five ideas to copy,
+Every section opens with a "Key notes" slide (the `notes()` helper): five dot points, each a bold
+lead-in and a full sentence,
 three key terms, three pieces of law or evidence.
+
+Each set has its own colour for its title and section slides (`SETCOL`): 6 teal, 7 gold,
+8 terracotta, 9 plum, matching the Shelter hub colours.

@@ -18,6 +18,7 @@ const THEME = {
 };
 const HEX = THEME.colors;
 const TINT = { accent1: "E3EFEF", accent2: "F5E6E0", accent3: "F5ECD4", accent4: "EFE4F0", accent5: "E3E9EC", accent6: "E4EEE2" };
+const SETCOL = "1B5E63"; // the colour of this set's title and section slides
 const FOOT = "HSC Legal Studies · Shelter · Slide Set 6: Affordability · Law current at 12 November 2026";
 
 async function icon(Comp, hex = "FFFFFF") {
@@ -36,17 +37,17 @@ async function icon(Comp, hex = "FFFFFF") {
   const AC = { accent1: C.accent1, accent2: C.accent2, accent3: C.accent3, accent4: C.accent4, accent5: C.accent5, accent6: C.accent6 };
 
   pres.defineSlideMaster({
-    title: "TITLE", background: { color: C.text2 },
+    title: "TITLE", background: { color: SETCOL },
     objects: [
       { placeholder: { options: { name: "title", type: "title", x: 0.8, y: 2.3, w: 9.2, h: 1.7, fontSize: 48, bold: true, color: C.background1, align: "left", valign: "top", margin: 0 }, text: "" } },
-      { placeholder: { options: { name: "body", type: "body", x: 0.8, y: 4.25, w: 9.2, h: 1.6, fontSize: 20, color: C.background2, align: "left", valign: "top", margin: 0 }, text: "" } },
+      { placeholder: { options: { name: "body", type: "body", x: 0.8, y: 4.25, w: 9.2, h: 1.6, fontSize: 20, color: C.background1, align: "left", valign: "top", margin: 0 }, text: "" } },
     ],
   });
   pres.defineSlideMaster({
-    title: "SECTION", background: { color: C.accent1 },
+    title: "SECTION", background: { color: SETCOL },
     objects: [
       { placeholder: { options: { name: "title", type: "title", x: 2.6, y: 2.5, w: 9.8, h: 1.3, fontSize: 44, bold: true, color: C.background1, align: "left", valign: "top", margin: 0 }, text: "" } },
-      { placeholder: { options: { name: "body", type: "body", x: 2.6, y: 3.9, w: 9.8, h: 1.6, fontSize: 20, color: C.background2, align: "left", valign: "top", margin: 0 }, text: "" } },
+      { placeholder: { options: { name: "body", type: "body", x: 2.6, y: 3.9, w: 9.8, h: 1.6, fontSize: 20, color: C.background1, align: "left", valign: "top", margin: 0 }, text: "" } },
     ],
   });
   pres.defineSlideMaster({
@@ -66,7 +67,7 @@ async function icon(Comp, hex = "FFFFFF") {
     const s = pres.addSlide({ masterName: "SECTION", sectionTitle: sec });
     s.addText(title, { placeholder: "title" }); s.addText(sub, { placeholder: "body" });
     s.addShape(pres.shapes.OVAL, { x: 0.8, y: 2.5, w: 1.4, h: 1.4, fill: { color: C.background1 }, line: { color: C.background1 }, objectName: "Icon disc" });
-    s.addImage({ data: await icon(Ico, HEX.accent1), x: 1.15, y: 2.85, w: 0.7, h: 0.7, altText: "" });
+    s.addImage({ data: await icon(Ico, SETCOL), x: 1.15, y: 2.85, w: 0.7, h: 0.7, altText: "" });
     return s;
   };
   const card = (s, x, y, w, h, key) => s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y, w, h, rectRadius: 0.08, fill: { color: TINT[key] }, line: { color: TINT[key] }, objectName: "Card" });
@@ -97,13 +98,12 @@ async function icon(Comp, hex = "FFFFFF") {
     s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: 10.3, y: 0.55, w: 2.4, h: 0.6, rectRadius: 0.3, fill: { color: AC[key] }, line: { color: AC[key] }, objectName: "Notes badge" });
     s.addImage({ data: await icon(fa.FaPen), x: 10.5, y: 0.72, w: 0.26, h: 0.26, altText: "Pen icon" });
     T(s, "WRITE THESE DOWN", { x: 10.85, y: 0.55, w: 1.75, h: 0.6, fontSize: 12, bold: true, color: C.background1, valign: "middle" });
-    const rowH = 4.95 / ideas.length;
+    const rowH = 4.8 / ideas.length;
     ideas.forEach((t, i) => {
       const y = 1.5 + i * rowH;
-      card(s, 0.6, y, 7.5, rowH - 0.15, key);
-      s.addShape(pres.shapes.OVAL, { x: 0.8, y: y + (rowH - 0.15 - 0.55) / 2, w: 0.55, h: 0.55, fill: { color: AC[key] }, line: { color: AC[key] }, objectName: "Note number" });
-      T(s, String(i + 1), { x: 0.8, y: y + (rowH - 0.15 - 0.55) / 2, w: 0.55, h: 0.55, fontSize: 18, bold: true, color: C.background1, align: "center", valign: "middle" });
-      T(s, t, { x: 1.55, y, w: 6.4, h: rowH - 0.15, fontSize: 16, valign: "middle" });
+      card(s, 0.6, y, 7.5, rowH - 0.14, key);
+      s.addShape(pres.shapes.OVAL, { x: 0.85, y: y + (rowH - 0.14) / 2 - 0.09, w: 0.18, h: 0.18, fill: { color: AC[key] }, line: { color: AC[key] }, objectName: "Dot" });
+      T(s, [{ text: t[0] + " ", options: { bold: true, color: AC[key] } }, { text: t[1], options: {} }], { x: 1.25, y, w: 6.7, h: rowH - 0.14, fontSize: 14.5, valign: "middle" });
     });
     card(s, 8.4, 1.5, 4.3, 2.55, "accent5");
     T(s, "Key terms", { x: 8.65, y: 1.62, w: 3.8, h: 0.4, fontFace: THEME.headFontFace, fontSize: 18, bold: true, color: C.accent5 });
@@ -123,9 +123,9 @@ async function icon(Comp, hex = "FFFFFF") {
     const s = pres.addSlide({ masterName: "TITLE", sectionTitle: sec });
     s.addText("Slide Set 6: Affordability", { placeholder: "title" });
     s.addText("Option: Shelter · Contemporary issues\n2027 edition, rebuilt December 2026. Law current at 12 November 2026.", { placeholder: "body" });
-    s.addShape(pres.shapes.OVAL, { x: 10.3, y: 2.2, w: 2.3, h: 2.3, fill: { color: C.accent1 }, line: { color: C.accent1 }, objectName: "Icon disc" });
-    s.addImage({ data: await icon(fa.FaHome), x: 10.9, y: 2.8, w: 1.1, h: 1.1, altText: "House icon" });
-    T(s, "Sydney Secondary College Blackwattle Bay · HSC Legal Studies", { x: 0.8, y: 6.6, w: 11, h: 0.4, fontSize: 14, color: C.background2 });
+    s.addShape(pres.shapes.OVAL, { x: 10.3, y: 2.2, w: 2.3, h: 2.3, fill: { color: C.background1 }, line: { color: C.background1 }, objectName: "Icon disc" });
+    s.addImage({ data: await icon(fa.FaHome, SETCOL), x: 10.9, y: 2.8, w: 1.1, h: 1.1, altText: "House icon" });
+    T(s, "Sydney Secondary College Blackwattle Bay · HSC Legal Studies", { x: 0.8, y: 6.6, w: 11, h: 0.4, fontSize: 14, color: C.background1 });
   }
   { /* 2 syllabus */
     const s = content("What the syllabus asks");
@@ -151,7 +151,7 @@ async function icon(Comp, hex = "FFFFFF") {
   /* ------------------------------------------------------------ A home ownership */
   section("1 Home ownership");
   await divider("Home ownership", "How bad is it, and why does shelter cost so much?", fa.FaKey);
-  await notes("Home ownership", ["Affordability is the share of income a household must spend on shelter", "Housing stress is measured by the 30/40 rule: more than 30% of income on housing, in the bottom 40% of incomes", "The problem is long term and getting worse: housing stress reached a record 11.2% in 2024", "Prices rise when demand grows faster than supply. Law shapes both sides: tax law lifts demand and planning law limits supply", "There is no enforceable right to affordable housing in Australia, so every response is a political choice"], [["Housing stress", "the 30/40 rule"], ["Demand and supply", "who is buying, and what is built"], ["Benchmark", "a yardstick that gives a figure meaning, such as 3× income"]], ["ICESCR art 11(1)", "HILDA 2026: 11.2% in stress", "Anglicare Snapshot 2026"], "accent1");
+  await notes("Home ownership", [["Affordability is about income.", "Shelter is affordable when a household can pay for it and still meet its other needs, so it is measured as a share of income."], ["Housing stress has a precise test.", "Under the 30/40 rule a household is in housing stress when it spends more than 30% of its income on housing and is in the bottom 40% of incomes."], ["The problem is long term.", "Housing stress reached a record 11.2% of Australians in 2024, which shows a steady worsening and not a short shock."], ["Law shapes both demand and supply.", "Prices rise when demand grows faster than supply: tax law lifts demand from investors, and planning law limits what can be built."], ["There is no enforceable right.", "Australia has ratified the right to adequate housing in the ICESCR, but no Australian Act lets a person enforce it, so every response is a political choice."]], [["Housing stress", "the 30/40 rule"], ["Demand and supply", "who is buying, and what is built"], ["Benchmark", "a yardstick that gives a figure meaning, such as 3× income"]], ["ICESCR art 11(1)", "HILDA 2026: 11.2% in stress", "Anglicare Snapshot 2026"], "accent1");
   { /* housing stress */
     const s = content("Housing stress: the 30/40 rule");
     card(s, 0.6, 1.5, 5.6, 4.9, "accent1");
@@ -203,7 +203,7 @@ async function icon(Comp, hex = "FFFFFF") {
   /* ------------------------------------------------------------ B buyers */
   section("2 Helping buyers");
   await divider("Helping buyers", "Grants, guarantees and forty years of argument about tax", fa.FaHandHoldingUsd);
-  await notes("Helping buyers", ["Governments help first home buyers with tax relief, grants, deposit guarantees and shared equity", "The help mostly adds to what buyers can bid, so much of it is capitalised into prices", "Negative gearing and the capital gains discount reward investors who borrow to buy property", "The 2026 Tax Reform Act limits both for established homes from 1 July 2027. Existing investors are grandfathered", "First home buyers gain. Renters and people waiting for social housing gain nothing directly"], [["Negative gearing", "deducting a rental loss from other income"], ["Capitalised", "a subsidy that ends up in the price"], ["Grandfathered", "old rules continue for what is already owned"]], ["Tax Reform No. 1 Act 2026 (Cth)", "Duties Act 1997 (NSW)", "Help to Buy Act 2024 (Cth)"], "accent2");
+  await notes("Helping buyers", [["Governments help buyers directly.", "First home buyers can get stamp duty relief, a grant, a deposit guarantee or shared equity from the NSW and Commonwealth governments."], ["Help can end up in the price.", "These schemes mostly add to what buyers can bid, so economists find that much of the help is capitalised into higher prices."], ["Tax law rewards investors.", "Negative gearing and the capital gains tax discount together reward people who borrow heavily to buy property that rises in value."], ["The 2026 reform limits those rewards.", "From 1 July 2027 both are limited for established homes, although property that investors already hold is grandfathered."], ["Not everyone gains.", "First home buyers face less competition from investors, but renters and people waiting for social housing gain nothing directly."]], [["Negative gearing", "deducting a rental loss from other income"], ["Capitalised", "a subsidy that ends up in the price"], ["Grandfathered", "old rules continue for what is already owned"]], ["Tax Reform No. 1 Act 2026 (Cth)", "Duties Act 1997 (NSW)", "Help to Buy Act 2024 (Cth)"], "accent2");
   { /* four schemes */
     const s = content("Four schemes for first home buyers");
     stats(s, [["$0 duty", "NSW stamp duty exemption on homes up to $800,000; concession to $1 million. Duties Act 1997 (NSW)", "accent1", 30], ["$10,000", "NSW First Home Owner Grant, new homes only. First Home Owner Grant (New Homes) Act 2000 (NSW)", "accent2", 30], ["5% deposit", "First Home Guarantee, open to all first home buyers from 1 October 2025; Sydney price cap $1.5 million. Housing Australia Act 2018 (Cth)", "accent3", 30], ["40% share", "Help to Buy: the Commonwealth takes up to 40% of a new home, 30% of an existing one. Help to Buy Act 2024 (Cth)", "accent4", 30]], 1.5, 2.3, 2);
@@ -265,7 +265,7 @@ async function icon(Comp, hex = "FFFFFF") {
   /* ------------------------------------------------------------ C supply */
   section("3 Supply");
   await divider("Supply", "Parliament can rewrite the planning Act in a year. A home still takes years to build", fa.FaCity);
-  await notes("Supply", ["Planning law decides what can be built, where, and who approves it", "Since 2023 NSW has moved power from councils to the State to speed up housing", "The Housing Delivery Authority fast-tracks large projects, but an approval is not a home", "Supply is judged against targets. The Accord aims for 1.2 million homes by mid-2029 and is behind", "Governments mostly do not build. They change rules and incentives, then wait for the market"], [["Zoning", "rules on what may be built on land"], ["State significant", "decided by the State, not the council"], ["Build to rent", "apartments built to lease, with tax concessions"]], ["EP&A Act 1979 (NSW), amended 2025", "ANAO 2026: 307,635 of 420,000", "Build to Rent Act 2024 (Cth)"], "accent3");
+  await notes("Supply", [["Planning law controls supply.", "It decides what can be built, where it can be built, and who has the power to approve it."], ["Power has moved to the State.", "Since 2023 NSW has shifted planning decisions away from councils and towards the State in order to speed up housing."], ["An approval is not a home.", "The Housing Delivery Authority fast-tracks large projects, but a project still has to be financed and built after it is approved."], ["Supply is judged against targets.", "The National Housing Accord aims for 1.2 million homes by mid-2029, and completions so far are well behind the pace needed."], ["Governments mostly do not build.", "They change rules and tax incentives, such as those for build to rent, and then wait for the market to respond."]], [["Zoning", "rules on what may be built on land"], ["State significant", "decided by the State, not the council"], ["Build to rent", "apartments built to lease, with tax concessions"]], ["EP&A Act 1979 (NSW), amended 2025", "ANAO 2026: 307,635 of 420,000", "Build to Rent Act 2024 (Cth)"], "accent3");
   { /* pathways */
     const s = content("Planning law: who decides?");
     await col(s, 0.6, 1.5, 5.9, 4.0, "accent5", "Council pathway", ["Council or local planning panel decides", "Rezoning by the usual, slower process", "Neighbours notified; objections can trigger referral", "Local voice is strong; speed is not"], fa.FaLandmark);
@@ -300,7 +300,7 @@ async function icon(Comp, hex = "FFFFFF") {
   /* ------------------------------------------------------------ D leasing */
   section("4 Leasing");
   await divider("Leasing", "Tenancy law controls how often rent rises, not how high", fa.FaFileSignature);
-  await notes("Leasing", ["Most low-income households rent privately, where almost nothing is affordable to them", "Tenancy law now gives renters security: no-grounds evictions ended on 19 May 2025", "It limits how often rent rises (once every 12 months), not how high", "Governments subsidise renters instead of regulating rents: Commonwealth Rent Assistance and NSW rent subsidies", "A subsidy indexed to inflation falls behind when rents rise faster, and it does not add a home"], [["No-grounds eviction", "ending a lease without a reason"], ["Rent Assistance", "a Commonwealth income supplement for renters"], ["Demand-side", "help that raises what a tenant can pay"]], ["Residential Tenancies Amendment Act 2024 (NSW)", "Anglicare 2026: 1 of 49,000", "NSW Government 2026: 45% to 84%"], "accent4");
+  await notes("Leasing", [["Renting is out of reach on a low income.", "Most low-income households rent in the private market, and almost none of the homes advertised there are affordable to them."], ["Renters now have more security.", "Since 19 May 2025 a landlord in NSW must give a valid reason before ending a lease, so no-grounds evictions have ended."], ["The law limits how often, not how much.", "Rent can rise only once every 12 months, but the law does not limit how much it can rise by."], ["Governments subsidise instead of regulating.", "Rather than control rents, governments help renters pay through Commonwealth Rent Assistance and NSW rent subsidies."], ["A subsidy does not add a home.", "Because Rent Assistance is indexed to inflation, it falls behind whenever rents rise faster than prices."]], [["No-grounds eviction", "ending a lease without a reason"], ["Rent Assistance", "a Commonwealth income supplement for renters"], ["Demand-side", "help that raises what a tenant can pay"]], ["Residential Tenancies Amendment Act 2024 (NSW)", "Anglicare 2026: 1 of 49,000", "NSW Government 2026: 45% to 84%"], "accent4");
   { /* Anglicare */
     const s = content("Renting on a low income");
     card(s, 0.6, 1.5, 5.2, 4.9, "accent4");
@@ -348,7 +348,7 @@ async function icon(Comp, hex = "FFFFFF") {
   /* ------------------------------------------------------------ E social housing */
   section("5 Social housing");
   await divider("Social housing", "The law says how a home is allocated. It does not say how many homes there must be", fa.FaBuilding);
-  await notes("Social housing", ["Social housing is rental housing from government or a regulated non-profit, with rent below market, given by need", "It has shrunk to about 4% of Australian homes, from about 6% in 1996", "The law says how homes are allocated, not how many there must be. No one can sue for a home", "The queue is a record: 72,232 households on the NSW Housing Register", "The Commonwealth's lever is money. Its Future Fund has delivered under 4% of its target"], [["Public housing", "owned by the State (Homes NSW)"], ["Community housing", "run by registered non-profits"], ["Housing Register", "the NSW waiting list"]], ["Housing Act 2001 (NSW)", "Housing Australia Future Fund Act 2023 (Cth)", "CPX26 v NSW [2026] FCA 352"], "accent5");
+  await notes("Social housing", [["Social housing is a safety net.", "It is rental housing provided by government or a regulated non-profit, with rent set below market and places given according to need."], ["It is a shrinking share.", "Social housing has fallen to about 4% of Australian homes, down from about 6% in 1996."], ["The law allocates but does not guarantee.", "It sets out how homes are allocated, not how many there must be, so no one can sue for a home."], ["The queue is at a record.", "At 30 September 2026 there were 72,232 households on the NSW Housing Register."], ["The Commonwealth's lever is money.", "Its Housing Australia Future Fund had delivered under 4% of its target of 40,000 homes by May 2026."]], [["Public housing", "owned by the State (Homes NSW)"], ["Community housing", "run by registered non-profits"], ["Housing Register", "the NSW waiting list"]], ["Housing Act 2001 (NSW)", "Housing Australia Future Fund Act 2023 (Cth)", "CPX26 v NSW [2026] FCA 352"], "accent5");
   { /* figures */
     const s = content("The safety net in six figures");
     stats(s, [["4%", "of Australian homes are social housing, down from about 6% in 1996", "accent5"], ["155,000", "social housing dwellings in NSW, about 100,000 of them public housing", "accent1", 32], ["72,232", "households on the NSW Housing Register at 30 September 2026, a record", "accent2", 32], ["14,155", "approved for priority housing", "accent4", 32], ["143,900", "NSW households with unmet need for social housing (Pawson, UNSW)", "accent3", 32], ["8,400", "public homes promised: Building Homes for NSW, $6.6 billion", "accent6", 32]], 1.5, 2.3, 3);
@@ -367,7 +367,7 @@ async function icon(Comp, hex = "FFFFFF") {
   /* ------------------------------------------------------------ F judging */
   section("6 Judging it");
   await divider("Judging it", "Non-legal responses, your verdict and the evidence to prove it", fa.FaBalanceScale);
-  await notes("Judging it", ["Non-legal responses measure the problem, propose solutions and pressure governments. Only Parliament can tax, zone and fund", "Judge every response against a criterion, such as responsiveness, resource efficiency, accessibility or protection of rights", "Ask two questions each time: does it add homes, or only change who gets them? How long until anyone moves in?", "Reform has done most for buyers and for people who already rent, and least for people with no home", "In every paragraph give a judgement, a law, a figure and a counterpoint"], [["Non-legal response", "action by NGOs, researchers and the media"], ["Criterion", "the test you judge effectiveness by"], ["LCMID", "legislation, cases, media, international, documents"]], ["Anglicare Australia", "CHIA NSW: $26 billion proposal", "Four Corners, 'Unaffordable' (2026)"], "accent6");
+  await notes("Judging it", [["Non-legal responses have limits.", "They measure the problem, propose solutions and pressure governments, but only Parliament can tax, zone and fund."], ["Judge against a criterion.", "Test each response for qualities such as responsiveness, resource efficiency, accessibility or the protection of rights."], ["Ask two questions each time.", "Does the response add homes or only change who gets them, and how long will it be until anyone moves in?"], ["Reform has helped some more than others.", "It has done most for buyers and for people who already rent, and least for people who have no home."], ["Build every paragraph the same way.", "Give a judgement, name a law, use a figure and then offer a counterpoint."]], [["Non-legal response", "action by NGOs, researchers and the media"], ["Criterion", "the test you judge effectiveness by"], ["LCMID", "legislation, cases, media, international, documents"]], ["Anglicare Australia", "CHIA NSW: $26 billion proposal", "Four Corners, 'Unaffordable' (2026)"], "accent6");
   { /* non-legal */
     const s = content("Non-legal responses");
     const items = [["Anglicare Australia", "Measures the problem every year with the Rental Affordability Snapshot", "accent4", fa.FaChartBar], ["CHIA NSW", "Proposes a $26 billion fund for 50,000 homes by 2050, and a 7.5% levy on short-stay rentals", "accent1", fa.FaBullhorn], ["ACOSS and Shelter NSW", "Speak for renters and people on the waiting list when reforms favour buyers", "accent2", fa.FaUsers], ["Grattan Institute", "Research showing buyer subsidies are capitalised into prices", "accent3", fa.FaUniversity], ["Four Corners", "'Unaffordable' (13 July 2026): investigative journalism that keeps the gap on the agenda", "accent5", fa.FaTv], ["The limit", "They can measure, propose and pressure. Only Parliament can tax, zone and fund", "accent6", fa.FaExclamation]];
