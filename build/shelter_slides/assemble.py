@@ -1,9 +1,11 @@
 import sys,re
 n,name,short,frag,out=sys.argv[1:6]
+COL={'6':'1B5E63','7':'8A6100','8':'B04A2F','9':'6A3D6E'}[n]   # title and section slide colour for each set
 import os
 s=open('build6.js' if os.path.exists('build6.js') else 'build_slide_set_6.js',encoding='utf-8').read()
 m=s.index('  /* ------------------------------------------------------------ 1 title */')
 head=s[:m]; tail=s[s.index('  await pres.writeFile'):]
+head=head.replace('const SETCOL = "1B5E63";','const SETCOL = "'+COL+'";')
 head=head.replace('Slide Set 6: Affordability',f'Slide Set {n}: {name}').replace('pres.title = "Shelter Slide Set 6: Affordability (2027 edition)"',f'pres.title = "Shelter Slide Set {n}: {name} (2027 edition)"')
 extra=r'''
   const timeline = (s, items, key, hotFrom, note) => {
@@ -53,9 +55,9 @@ extra=r'''
   const titleSlide = async (title, sub, Ico) => {
     const s = pres.addSlide({ masterName: "TITLE", sectionTitle: sec });
     s.addText(title, { placeholder: "title" }); s.addText(sub, { placeholder: "body" });
-    s.addShape(pres.shapes.OVAL, { x: 10.3, y: 2.2, w: 2.3, h: 2.3, fill: { color: C.accent1 }, line: { color: C.accent1 }, objectName: "Icon disc" });
-    s.addImage({ data: await icon(Ico), x: 10.9, y: 2.8, w: 1.1, h: 1.1, altText: "" });
-    T(s, "Sydney Secondary College Blackwattle Bay · HSC Legal Studies", { x: 0.8, y: 6.6, w: 11, h: 0.4, fontSize: 14, color: C.background2 });
+    s.addShape(pres.shapes.OVAL, { x: 10.3, y: 2.2, w: 2.3, h: 2.3, fill: { color: C.background1 }, line: { color: C.background1 }, objectName: "Icon disc" });
+    s.addImage({ data: await icon(Ico, SETCOL), x: 10.9, y: 2.8, w: 1.1, h: 1.1, altText: "" });
+    T(s, "Sydney Secondary College Blackwattle Bay · HSC Legal Studies", { x: 0.8, y: 6.6, w: 11, h: 0.4, fontSize: 14, color: C.background1 });
   };
   const iconRows = async (s, items) => { // 6 items in a 2 x 3 grid: [head, text, key, Icon]
     for (let i = 0; i < items.length; i++) {
