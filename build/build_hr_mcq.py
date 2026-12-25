@@ -21,6 +21,12 @@ items = json.load(open(R / "data/items-papers-tagged.json"))
 items = items if isinstance(items, list) else items.get("items", items)
 recs = json.load(open(R / "data/records.json"))
 short = {k: v["short"] for k, v in recs.items()}
+# data/records.json is not rebuilt with the Evidence Finder, so newer records are read from their own file
+for f in (R / "evidence").glob("*/*.md"):
+    if f.stem not in short:
+        m = re.search(r"^short:\s*(.+)$", f.read_text(encoding="utf-8"), re.M)
+        if m:
+            short[f.stem] = m.group(1).strip()
 clean = lambda s: re.sub(r"\s+", " ", s).strip()
 
 

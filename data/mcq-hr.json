@@ -1572,7 +1572,12 @@
   ],
   "a": 0,
   "x": "In a dualist system international law and domestic law are separate. In a monist system a ratified treaty becomes part of domestic law automatically.",
-  "ev": []
+  "ev": [
+   {
+    "id": "australian-constitution-rights-and-powers",
+    "t": "Australian Constitution"
+   }
+  ]
  },
  {
   "id": "n4-2",
@@ -1587,7 +1592,12 @@
   ],
   "a": 0,
   "x": "The High Court confirmed in the <i>Tasmanian Dam Case</i> (1983) that the external affairs power lets the Commonwealth legislate to implement a treaty, even on a subject otherwise left to the states.",
-  "ev": []
+  "ev": [
+   {
+    "id": "australian-constitution-rights-and-powers",
+    "t": "Australian Constitution"
+   }
+  ]
  },
  {
   "id": "n4-3",
@@ -1602,7 +1612,12 @@
   ],
   "a": 0,
   "x": "Section 109 resolves clashes where powers are concurrent. The state law is inoperative only as far as it is inconsistent.",
-  "ev": []
+  "ev": [
+   {
+    "id": "australian-constitution-rights-and-powers",
+    "t": "Australian Constitution"
+   }
+  ]
  },
  {
   "id": "n4-4",
@@ -1617,7 +1632,12 @@
   ],
   "a": 0,
   "x": "Section 80 is an express right, but a narrow one. It applies only to Commonwealth offences tried on indictment, not to state offences.",
-  "ev": []
+  "ev": [
+   {
+    "id": "australian-constitution-rights-and-powers",
+    "t": "Australian Constitution"
+   }
+  ]
  },
  {
   "id": "n4-5",
@@ -1632,7 +1652,12 @@
   ],
   "a": 0,
   "x": "Section 51(xxxi) lets the Commonwealth acquire property only on just terms, which means fair compensation. It is one of the few express rights.",
-  "ev": []
+  "ev": [
+   {
+    "id": "australian-constitution-rights-and-powers",
+    "t": "Australian Constitution"
+   }
+  ]
  },
  {
   "id": "n4-6",
@@ -1647,7 +1672,12 @@
   ],
   "a": 0,
   "x": "The freedom is implied, not written. It restricts laws that unreasonably burden political discussion; it is not a general personal right to free speech (<i>Lange v ABC</i> 1997).",
-  "ev": []
+  "ev": [
+   {
+    "id": "australian-constitution-rights-and-powers",
+    "t": "Australian Constitution"
+   }
+  ]
  },
  {
   "id": "n4-7",
@@ -1662,7 +1692,12 @@
   ],
   "a": 0,
   "x": "Residual powers cover areas such as schools, hospitals and most criminal law. This is why much human rights protection depends on state law.",
-  "ev": []
+  "ev": [
+   {
+    "id": "australian-constitution-rights-and-powers",
+    "t": "Australian Constitution"
+   }
+  ]
  },
  {
   "id": "p2011q15",
@@ -1677,7 +1712,12 @@
   ],
   "a": 2,
   "x": "Australia has a dualist system, so ratifying a treaty binds Australia internationally but does not change Australian law. Ratification gives the Commonwealth Parliament the basis to <b>enact legislation</b> under the external affairs power, s 51(xxix). Rights become enforceable only once that legislation is passed.",
-  "ev": []
+  "ev": [
+   {
+    "id": "australian-constitution-rights-and-powers",
+    "t": "Australian Constitution"
+   }
+  ]
  },
  {
   "id": "p2011q9",
@@ -1692,7 +1732,12 @@
   ],
   "a": 0,
   "x": "Section 116 of the Constitution stops the Commonwealth from making laws that establish a religion or prohibit the free exercise of religion. It is one of the few <b>express rights</b>. Assembly, marriage and education are not mentioned as rights in the Constitution.",
-  "ev": []
+  "ev": [
+   {
+    "id": "australian-constitution-rights-and-powers",
+    "t": "Australian Constitution"
+   }
+  ]
  },
  {
   "id": "p2012q19",
@@ -1727,7 +1772,12 @@
   ],
   "a": 2,
   "x": "The separation of powers divides power between the <b>legislature</b> (makes law), the <b>executive</b> (administers law) and the <b>judiciary</b> (interprets law). Splitting power between local, state and federal governments is the division of powers.",
-  "ev": []
+  "ev": [
+   {
+    "id": "australian-constitution-rights-and-powers",
+    "t": "Australian Constitution"
+   }
+  ]
  },
  {
   "id": "p2013q14",
@@ -1742,7 +1792,12 @@
   ],
   "a": 0,
   "x": "The Constitution requires both houses to be \"directly chosen by the people\" (ss 7 and 24) and s 41 refers to the <b>right to vote</b>. Privacy and assembly are not in the Constitution, and freedom of political communication is only implied, not directly stated.",
-  "ev": []
+  "ev": [
+   {
+    "id": "australian-constitution-rights-and-powers",
+    "t": "Australian Constitution"
+   }
+  ]
  },
  {
   "id": "p2013q19",
@@ -1757,7 +1812,12 @@
   ],
   "a": 0,
   "x": "<b>Concurrent</b> powers are shared by the Commonwealth and the states, so both can legislate on discrimination. Exclusive powers belong only to the Commonwealth, and residual powers are left to the states.",
-  "ev": []
+  "ev": [
+   {
+    "id": "australian-constitution-rights-and-powers",
+    "t": "Australian Constitution"
+   }
+  ]
  },
  {
   "id": "p2013q20",
@@ -1772,7 +1832,12 @@
   ],
   "a": 1,
   "x": "Under the separation of powers the legislature makes and amends legislation, the <b>executive applies</b> (administers) it and the judiciary interprets it. The other options give a branch the wrong job.",
-  "ev": []
+  "ev": [
+   {
+    "id": "australian-constitution-rights-and-powers",
+    "t": "Australian Constitution"
+   }
+  ]
  },
  {
   "id": "p2014q11",
@@ -1807,7 +1872,12 @@
   ],
   "a": 2,
   "x": "Parliament (the legislature) and the High Court (the judiciary) must stay independent of each other. A member of parliament trying to influence a court breaches the <b>separation of powers</b>.",
-  "ev": []
+  "ev": [
+   {
+    "id": "australian-constitution-rights-and-powers",
+    "t": "Australian Constitution"
+   }
+  ]
  },
  {
   "id": "p2018q1",
@@ -1842,7 +1912,12 @@
   ],
   "a": 0,
   "x": "Ratifying does not change Australian law directly. It <b>allows domestic laws to incorporate protections</b>, because the external affairs power lets Parliament legislate to carry out the treaty.",
-  "ev": []
+  "ev": [
+   {
+    "id": "australian-constitution-rights-and-powers",
+    "t": "Australian Constitution"
+   }
+  ]
  },
  {
   "id": "p2020q17",
@@ -1857,7 +1932,12 @@
   ],
   "a": 0,
   "x": "Dividing and separating power means no person or body holds all of it and each is checked by the others. This <b>maintains the rule of law</b>, which in turn protects rights.",
-  "ev": []
+  "ev": [
+   {
+    "id": "australian-constitution-rights-and-powers",
+    "t": "Australian Constitution"
+   }
+  ]
  },
  {
   "id": "p2022q20",
@@ -1872,7 +1952,12 @@
   ],
   "a": 3,
   "x": "A court independently reviewing and overruling a Minister's decision shows the <b>separation of powers</b>: the judiciary checks the executive. Compare <i>Minister for Immigration v Teoh</i> (1995).",
-  "ev": []
+  "ev": [
+   {
+    "id": "australian-constitution-rights-and-powers",
+    "t": "Australian Constitution"
+   }
+  ]
  },
  {
   "id": "p2022q7",
@@ -1927,7 +2012,12 @@
   ],
   "a": 3,
   "x": "Currency is a Commonwealth power, and s 115 stops a state from making its own legal tender: that is the <b>division of powers</b>. The High Court deciding the dispute independently of both governments is the <b>separation of powers</b>.",
-  "ev": []
+  "ev": [
+   {
+    "id": "australian-constitution-rights-and-powers",
+    "t": "Australian Constitution"
+   }
+  ]
  },
  {
   "id": "p2025q3",
@@ -1942,7 +2032,12 @@
   ],
   "a": 1,
   "x": "<b>Freedom of religion</b> is stated in s 116. Freedom of speech is not express, s 80 guarantees trial by jury (not by judge alone), and s 92 on trade between the states is not a personal right.",
-  "ev": []
+  "ev": [
+   {
+    "id": "australian-constitution-rights-and-powers",
+    "t": "Australian Constitution"
+   }
+  ]
  },
  {
   "id": "p2026q15",
@@ -2297,7 +2392,12 @@
   ],
   "a": 0,
   "x": "The High Court has found rights implied by the text and structure of the Constitution, such as the freedom of political communication (<i>Australian Capital Television v Commonwealth</i> 1992; <i>Lange v ABC</i> 1997). So it can establish enforceable rights <b>through constitutional interpretation</b>, though the Constitution does not expressly say so.",
-  "ev": []
+  "ev": [
+   {
+    "id": "australian-constitution-rights-and-powers",
+    "t": "Australian Constitution"
+   }
+  ]
  },
  {
   "id": "p2020q15",
@@ -2392,6 +2492,11 @@
   ],
   "a": 0,
   "x": "The Constitution can only be changed under s 128, so a Charter could only be in it if <b>a referendum</b> had passed. A state law inconsistent with it would be invalid.",
-  "ev": []
+  "ev": [
+   {
+    "id": "australian-constitution-rights-and-powers",
+    "t": "Australian Constitution"
+   }
+  ]
  }
 ]
