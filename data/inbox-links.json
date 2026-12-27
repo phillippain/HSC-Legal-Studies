@@ -1,12 +1,18 @@
 {
- "generated": "2026-12-17T03:12:25.242Z",
- "count": 1,
+ "generated": "2026-12-27T23:52:25.864Z",
+ "count": 2,
  "files": {
-  "Year 11 - Luscombe v Secretary, Department of Communities and Justice 2026 - Case Summary.pdf": {
-   "id": "17FQYgKIlmdqmdclUsCW2iQp4SWIgLmK1",
+  "Year 11 - Madar & Kershen 2026 - Case Summary.pdf": {
+   "id": "1hiGy6zESXvUAx7hO6uPiSmMQ2y0zNdKK",
    "mime": "application/pdf",
-   "bytes": 278577,
-   "added": "2026-12-17T03:07:17.261Z"
+   "bytes": 268786,
+   "added": "2026-12-27T23:51:02.723Z"
+  },
+  "family_unacceptable-risk-childs-views-sole-parental-responsibility_Madar-and-Kershen-2026_case-summary.pdf": {
+   "id": "1VuVBXx8ZpaOuL9N5uJZkikTC4kaIu-gY",
+   "mime": "application/pdf",
+   "bytes": 294551,
+   "added": "2026-12-27T23:51:02.163Z"
   }
  }
 }
