@@ -10767,6 +10767,22 @@
    "primary": true
   },
   {
+   "path": "Cases/Year 11/Year 11 - Madar & Kershen [2026] FedCFamC2F 1743 - Case Summary.pdf",
+   "name": "Year 11 - Madar & Kershen [2026] FedCFamC2F 1743 - Case Summary",
+   "file": "Year 11 - Madar & Kershen [2026] FedCFamC2F 1743 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 268786,
+   "mtime": 1798415462,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "year11madarkershen2026fedcfamc2f1743casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
    "path": "Cases/Year 11/Year 11 - Magaming v The Queen [2013] HCA 40 - Case Summary.pdf",
    "name": "Year 11 - Magaming v The Queen [2013] HCA 40 - Case Summary",
    "file": "Year 11 - Magaming v The Queen [2013] HCA 40 - Case Summary.pdf",
@@ -16349,6 +16365,22 @@
     "fam.1.5"
    ],
    "dupe": "mzlnwandchildsupportregistrarffmwzguidanceandappealspanel2026arta3215casesummary",
+   "copyOf": null,
+   "primary": true
+  },
+  {
+   "path": "Cases/Family/Madar & Kershen [2026] FedCFamC2F 1743 - Case Summary.pdf",
+   "name": "Madar & Kershen [2026] FedCFamC2F 1743 - Case Summary",
+   "file": "Madar & Kershen [2026] FedCFamC2F 1743 - Case Summary.pdf",
+   "ext": "pdf",
+   "bytes": 294551,
+   "mtime": 1798415462,
+   "bucket": "evidence",
+   "kind": "case",
+   "tags": [
+    "family"
+   ],
+   "dupe": "madarkershen2026fedcfamc2f1743casesummary",
    "copyOf": null,
    "primary": true
   },
