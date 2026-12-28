@@ -165,11 +165,16 @@ details.fold.res .more a{background:#F4FAFB}
 @media (max-width:350px){.tabs{flex-wrap:wrap !important}}
 @media (max-width:640px){.tabs{position:sticky;gap:5px;flex-wrap:nowrap;justify-content:flex-start}.tabs .tn{display:none}.tabs a{padding:4px;min-height:42px;min-width:42px;justify-content:center}.tabs a i{width:30px;height:30px}.tdl{grid-template-columns:minmax(0,1fr)}.hero.sm{padding-bottom:84px}.hero.sm svg{height:84px}.pager a{font-size:14.5px;padding:8px 13px}}
 @media (max-width:640px){.g2,.terms dl,.notes,.split,.cg,.ev,.grid6,.vid{grid-template-columns:minmax(0,1fr)}.part{margin-left:10px;padding-left:16px}.pb .node{left:-42px;width:44px;height:44px;margin-top:-22px;font-size:22px}.sub>h3 .n{left:-35px;width:30px;height:30px;margin-top:-15px;font-size:11px}.card.anchor:before{left:-30px}td:first-child{width:auto}}
+#viewer{display:none;position:fixed;inset:0;z-index:50;background:#F4FAFB;flex-direction:column}#viewer.on{display:flex}
+.vbar{display:flex;align-items:center;gap:12px;padding:8px 12px;background:#17323B;color:#fff}.vbar b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#vback{flex:none;font:800 15px Nunito,Arial,sans-serif;color:#17323B;background:#fff;border:0;border-radius:999px;padding:8px 16px;min-height:44px;cursor:pointer}
+#vframe{flex:1;width:100%;border:0;background:#fff}html.vopen{overflow:hidden}
 """
 JS = """
 document.querySelectorAll('.mcq').forEach(function(m){var done=false;m.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){if(done)return;var ok=b.dataset.ok==='1';b.classList.add(ok?'ok':'no');var fb=m.querySelector('.fb');if(ok){done=true;fb.textContent='Correct.';}else{fb.textContent='Not quite. Try again.';}});});});
 var oa=document.getElementById('openall');if(oa){oa.addEventListener('click',function(){var on=oa.getAttribute('aria-pressed')!=='true';document.querySelectorAll('details.fold').forEach(function(d){d.open=on;});oa.setAttribute('aria-pressed',on?'true':'false');oa.textContent=on?'Close all':'Open all';});}
 (function(){if(window.top===window)return;var P='__PAGES__/family-explainers/';document.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey)return;var a=e.target.closest?e.target.closest('a'):null;if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf(P)!==0||a.getAttribute('target')==='_blank')return;e.preventDefault();fetch(h,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.text();}).then(function(t){document.open();document.write(t);document.close();window.scrollTo(0,0);}).catch(function(){window.open(h,'_blank');});});})();
+(function(){document.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey)return;var a=e.target.closest?e.target.closest('a[data-view]'):null;if(!a)return;e.preventDefault();var v=document.getElementById('viewer');if(!v){v=document.createElement('div');v.id='viewer';v.setAttribute('role','dialog');v.setAttribute('aria-modal','true');v.innerHTML='<div class="vbar"><button type="button" id="vback">\u2190 Back to the page</button><b id="vtitle"></b></div><iframe id="vframe" title="Viewer" allow="fullscreen"></iframe>';document.body.appendChild(v);v.querySelector('#vback').addEventListener('click',function(){v.classList.remove('on');v.querySelector('#vframe').src='about:blank';document.documentElement.classList.remove('vopen');if(v._from)v._from.focus();});}v._from=a;v.querySelector('#vtitle').textContent=a.getAttribute('data-vt')||a.textContent;v.querySelector('#vframe').src=a.getAttribute('data-view');v.classList.add('on');document.documentElement.classList.add('vopen');v.querySelector('#vback').focus();});document.addEventListener('keydown',function(e){var v=document.getElementById('viewer');if(e.key==='Escape'&&v&&v.classList.contains('on'))v.querySelector('#vback').click();});})();
 """.replace('__PAGES__', PAGES_URL)
 def scene(code, sky):
     sun = '#fff' if sky.upper() == '#F5B82E' else '#F5B82E'
@@ -195,7 +200,7 @@ def visual(v):
     return h + '</section>'
 def card(c):
     anchor = c['kind'].startswith('ANCHOR'); rid = SHORT.get(c['finder'])
-    finder = f'<div class="law">Evidence Finder: <a href="{EV}{rid}" target="_blank" rel="noopener"><b>{c["finder"]}</b></a></div>' if rid else ''
+    finder = f'<div class="law">Evidence Finder: <a href="{EV}{rid}" data-view="{EV}{rid}" data-vt="Evidence Finder"><b>{c["finder"]}</b></a></div>' if rid else ''
     return f'''<section class="card {'anchor' if anchor else ''}"><span class="tag">{c['kind']}</span><h4>{c['title']}</h4><div class="sb">{c['sub']}</div>
 <div class="cg"><div><div class="lab">The facts</div><ul>{''.join(f'<li>{f}</li>' for f in c['facts'])}</ul><div class="law"><b>Law:</b> {c['law']}</div>{finder}<div class="stat"><b>{c['stat'][0]}</b><span>{c['stat'][1]}</span></div></div>
 <div class="how"><div class="lab">{c['how_title']}</div><p style="margin:4px 0 0">{c['how']}</p><details><summary>Your turn: {c['turn']}</summary><p class="ans">{c['ans']}</p></details></div></div></section>'''
@@ -219,11 +224,15 @@ def pages_of(c, slug):
 def extras_for(code, key):
     x = EXTRAS.get(code) or {}
     return {k: [i for i in x.get(k, []) if str(i.get('part', '0')) == str(key)] for k in ('videos', 'files', 'links')}
+def view_attr(u, title):
+    # pages on the class GitHub site open in the in-page viewer; Drive and outside sites refuse to load inside it, so they open a new tab
+    if u.startswith(PAGES_URL): return f' data-view="{html.escape(u)}" data-vt="{html.escape(title)}"'
+    return ' target="_blank" rel="noopener"'
 def extras_inner(x):
     h = ''
     if x.get('videos'): h += '<div class="lab" style="margin-top:6px">Videos</div><div class="vid">' + ''.join(f'<iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/{v["id"]}" title="{html.escape(v.get("title", "Video"))}" allowfullscreen></iframe>' for v in x['videos']) + '</div>'
     for key, lab in (('files', 'Files'), ('links', 'Further reading')):
-        if x.get(key): h += f'<div class="lab" style="margin-top:10px">{lab}</div><div class="more">' + ''.join(f'<a href="{html.escape(i["url"])}" target="_blank" rel="noopener">{html.escape(i["title"])}</a>' for i in x[key]) + '</div>'
+        if x.get(key): h += f'<div class="lab" style="margin-top:10px">{lab}</div><div class="more">' + ''.join(f'<a href="{html.escape(i["url"])}"{view_attr(i["url"], i["title"])}>{html.escape(i["title"])}</a>' for i in x[key]) + '</div>'
     return h
 def extras_fold(code, key, label):
     x = extras_for(code, key); n = sum(len(v) for v in x.values())
@@ -290,7 +299,7 @@ def writing_page(c, code, slug, sky, ink, pgs, entry):
     h += f'<div class="sub"><h3><span class="n">2</span>Practise with sentence starters</h3><p class="q">{w["wedo"]}</p>' + fold('Sentence starters and answers', starters, dot='#E0A21A', cls='wide') + '</div>'
     h += f'<div class="sub"><h3><span class="n">3</span>Your paragraph</h3><div class="card"><span class="tag">HSC QUESTION</span><p class="q" style="margin:8px 0">{w["youdo"]}</p><div class="bank"><b>Word bank:</b> {" · ".join(w["bank"])}</div><details><summary>Write your own paragraph first</summary><p class="ans">{w["youans"]}</p></details></div></div>'
     cells = ''.join(f'<div><h4><i>{k}</i>{lab}</h4><ul>' + ''.join(f'<li>{x}</li>' for x in ev[k]) + '</ul></div>' for k, lab in [('L', 'Legislation'), ('C', 'Cases'), ('M', 'Media'), ('I', 'International instruments'), ('D', 'Data and documents')] if ev.get(k))
-    evh = f'<div class="ev">{cells}</div><p style="margin:10px 0 0"><b>Non-legal responses:</b> {ev["nonlegal"]}</p><p class="src">Find every item in the <a href="{PAGES_URL}/evidence.html" target="_blank" rel="noopener">Evidence Finder</a>.</p>'
+    evh = f'<div class="ev">{cells}</div><p style="margin:10px 0 0"><b>Non-legal responses:</b> {ev["nonlegal"]}</p><p class="src">Find every item in the <a href="{PAGES_URL}/evidence.html" data-view="{PAGES_URL}/evidence.html" data-vt="Evidence Finder">Evidence Finder</a>.</p>'
     h += f'<div class="sub"><h3><span class="n">4</span>Evidence for this booklet</h3><p class="note" style="margin-top:0"><b>Anchors to learn well:</b> {ev["anchors"]}</p>' + fold('The full evidence list', evh, dot='#0E7C97', cls='wide') + '</div>'
     r = extras_fold(code, key, 'More writing resources')
     if r: h += f'<div class="sub"><h3><span class="n">+</span>Go further</h3>{r}</div>'
@@ -359,7 +368,7 @@ def overview(mods):
 <div class="grid6">{cards}</div>
 <section class="box terms" style="--pc:#0E7C97;margin-top:22px"><h3>Themes and challenges</h3><p style="margin:6px 0 0">HSC questions are usually built from these five themes combined with the content. Use them in every response.</p><ul>{''.join(f'<li>{x}</li>' for x in THEMES)}</ul></section>
 <div style="--pc:#C8402F;margin-top:14px">{fold('Past HSC questions: Family, 2015 to 2026', '<p style="margin:0">You answer one question, (a) or (b).</p><div class="scroll"><table>' + past + '</table></div>', dot='#C8402F', cls='wide')}</div>
-<section class="box goals" style="--pc:#2F7A44;--pt:#E6F3E9"><h3>Tools</h3><div class="more">{''.join(f'<a href="{PAGES_URL}{u}" target="_blank" rel="noopener">{n}<br><span style="font-weight:400">{dsc}</span></a>' for n, u, dsc in tools)}</div></section>
+<section class="box goals" style="--pc:#2F7A44;--pt:#E6F3E9"><h3>Tools</h3><div class="more">{''.join(f'<a href="{PAGES_URL}{u}" data-view="{PAGES_URL}{u}" data-vt="{n}">{n}<br><span style="font-weight:400">{dsc}</span></a>' for n, u, dsc in tools)}</div></section>
 <div style="--pc:#0E7C97">{extras_fold('0', '0', 'Resources for the whole topic')}</div><p class="foot">Sydney Secondary College Blackwattle Bay · HSC Legal Studies · {mods[0].LAWDATE}</p>'''
     os.makedirs(OUT, exist_ok=True)
     open(os.path.join(OUT, 'index.html'), 'w', encoding='utf8').write(page('Family overview', h, desc='HSC Legal Studies Option 3: Family. Six explainer pages, themes and challenges, and past HSC questions.'))
