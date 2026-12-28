@@ -59,7 +59,7 @@ a{color:#0A6177}b{font-weight:800}
 .care{background:#FFF3D1;border-radius:14px;padding:12px 16px;margin:16px 0 0;font-size:15px}
 .idea{background:#fff;border:2px solid #0E7C97;border-radius:16px;padding:14px 18px;margin:18px 0}
 .idea .lab,.lab{font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12.5px;color:#3D6C7A}
-.tabs{position:sticky;top:0;z-index:5;background:#F4FAFB;padding:10px 0;display:flex;gap:8px;overflow-x:auto;margin:6px 0 4px}
+.tabs{top:0;z-index:5;background:#F4FAFB;padding:10px 0;display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}
 .tabs a{flex:none;display:flex;align-items:center;gap:7px;text-decoration:none;font-weight:800;font-size:14.5px;color:#17323B;background:#fff;border:2px solid var(--c);border-radius:999px;padding:5px 14px 5px 5px;min-height:44px}
 .tabs a i{font-style:normal;width:30px;height:30px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font:800 15px "Baloo 2",sans-serif}
 .tabs a.on{background:var(--c);color:#fff}.tabs a.on i{background:#fff;color:var(--c)}
@@ -158,13 +158,13 @@ details.fold .fin>.fig{border:0;padding:6px 8px}details.fold .fin>.fig>h3{displa
 .tdl{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 22px}.tdl dt{font:800 17px "Baloo 2",sans-serif;color:var(--pc)}.tdl dd{margin:0;font-size:15px}
 details.fold.res .more a{background:#F4FAFB}
 .tabs a.on{background:var(--c);color:#fff}
-@media (max-width:640px){.tdl{grid-template-columns:minmax(0,1fr)}.hero.sm{padding-bottom:84px}.hero.sm svg{height:84px}.pager a{font-size:14.5px;padding:8px 13px}}
+@media (max-width:350px){.tabs{flex-wrap:wrap !important}}
+@media (max-width:640px){.tabs{position:sticky;gap:5px;flex-wrap:nowrap;justify-content:flex-start}.tabs .tn{display:none}.tabs a{padding:4px;min-height:42px;min-width:42px;justify-content:center}.tabs a i{width:30px;height:30px}.tdl{grid-template-columns:minmax(0,1fr)}.hero.sm{padding-bottom:84px}.hero.sm svg{height:84px}.pager a{font-size:14.5px;padding:8px 13px}}
 @media (max-width:640px){.g2,.terms dl,.notes,.split,.cg,.ev,.grid6,.vid{grid-template-columns:minmax(0,1fr)}.part{margin-left:10px;padding-left:16px}.pb .node{left:-42px;width:44px;height:44px;margin-top:-22px;font-size:22px}.sub>h3 .n{left:-35px;width:30px;height:30px;margin-top:-15px;font-size:11px}.card.anchor:before{left:-30px}td:first-child{width:auto}}
 """
 JS = """
 document.querySelectorAll('.mcq').forEach(function(m){var done=false;m.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){if(done)return;var ok=b.dataset.ok==='1';b.classList.add(ok?'ok':'no');var fb=m.querySelector('.fb');if(ok){done=true;fb.textContent='Correct.';}else{fb.textContent='Not quite. Try again.';}});});});
 var oa=document.getElementById('openall');if(oa){oa.addEventListener('click',function(){var on=oa.getAttribute('aria-pressed')!=='true';document.querySelectorAll('details.fold').forEach(function(d){d.open=on;});oa.setAttribute('aria-pressed',on?'true':'false');oa.textContent=on?'Close all':'Open all';});}
-var cur=document.querySelector('.tabs a.on');if(cur&&cur.scrollIntoView){try{cur.scrollIntoView({block:'nearest',inline:'center'});}catch(e){}}
 """
 def scene(code, sky):
     sun = '#fff' if sky.upper() == '#F5B82E' else '#F5B82E'
@@ -232,7 +232,7 @@ def nav(code, slug, B, pgs, cur):
         lab = key if key.isdigit() else ('✓' if key == 'check' else '✎')
         col = p['colour'] if key.isdigit() else ('#2F7A44' if key == 'check' else '#C8402F')
         on = ' class="on" aria-current="page"' if key == cur else ''
-        h += f'<a href="{site(path)}" target="_top" style="--c:{col}"{on}><i>{lab}</i>{short}</a>'
+        h += f'<a href="{site(path)}" target="_top" title="{short}" style="--c:{col}"{on}><i>{lab}</i><span class="tn">{short}</span></a>'
     return h + '</nav>'
 def pager(code, slug, pgs, cur):
     keys = [p[0] for p in pgs]; i = keys.index(cur)
