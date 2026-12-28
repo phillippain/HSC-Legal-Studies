@@ -1,0 +1,226 @@
+[
+ {
+  "book": "1",
+  "name": "Part 1: Defining human rights",
+  "path": "human-rights/1-nature-and-development/1-defining-human-rights",
+  "slug": "1-defining-human-rights",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/1-nature-and-development/1-defining-human-rights/"
+ },
+ {
+  "book": "1",
+  "name": "Part 2: Developing recognition: individual rights",
+  "path": "human-rights/1-nature-and-development/2-developing-recognition-individual-rights",
+  "slug": "2-developing-recognition-individual-rights",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/1-nature-and-development/2-developing-recognition-individual-rights/"
+ },
+ {
+  "book": "1",
+  "name": "Part 3: Developing recognition: collective rights",
+  "path": "human-rights/1-nature-and-development/3-developing-recognition-collective-rights",
+  "slug": "3-developing-recognition-collective-rights",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/1-nature-and-development/3-developing-recognition-collective-rights/"
+ },
+ {
+  "book": "1",
+  "name": "Part 4: Formal statements of human rights",
+  "path": "human-rights/1-nature-and-development/4-formal-statements-of-human-rights",
+  "slug": "4-formal-statements-of-human-rights",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/1-nature-and-development/4-formal-statements-of-human-rights/"
+ },
+ {
+  "book": "1",
+  "name": "Check yourself",
+  "path": "human-rights/1-nature-and-development/check-yourself",
+  "slug": "check-yourself",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/1-nature-and-development/check-yourself/"
+ },
+ {
+  "book": "1",
+  "name": "Write about it",
+  "path": "human-rights/1-nature-and-development/write-about-it",
+  "slug": "write-about-it",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/1-nature-and-development/write-about-it/"
+ },
+ {
+  "book": "2A",
+  "name": "Part 1: State sovereignty",
+  "path": "human-rights/2a-international-responses/1-state-sovereignty",
+  "slug": "1-state-sovereignty",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/2a-international-responses/1-state-sovereignty/"
+ },
+ {
+  "book": "2A",
+  "name": "Part 2: The United Nations",
+  "path": "human-rights/2a-international-responses/2-the-united-nations",
+  "slug": "2-the-united-nations",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/2a-international-responses/2-the-united-nations/"
+ },
+ {
+  "book": "2A",
+  "name": "Part 3: Courts, tribunals and intergovernmental organisations",
+  "path": "human-rights/2a-international-responses/3-courts-tribunals-and-intergovernmental-organisations",
+  "slug": "3-courts-tribunals-and-intergovernmental-organisations",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/2a-international-responses/3-courts-tribunals-and-intergovernmental-organisations/"
+ },
+ {
+  "book": "2A",
+  "name": "Part 4: Non-government organisations and the media",
+  "path": "human-rights/2a-international-responses/4-non-government-organisations-and-the-media",
+  "slug": "4-non-government-organisations-and-the-media",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/2a-international-responses/4-non-government-organisations-and-the-media/"
+ },
+ {
+  "book": "2A",
+  "name": "Check yourself",
+  "path": "human-rights/2a-international-responses/check-yourself",
+  "slug": "check-yourself",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/2a-international-responses/check-yourself/"
+ },
+ {
+  "book": "2A",
+  "name": "Write about it",
+  "path": "human-rights/2a-international-responses/write-about-it",
+  "slug": "write-about-it",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/2a-international-responses/write-about-it/"
+ },
+ {
+  "book": "2B",
+  "name": "Part 1: Incorporation and the Constitution",
+  "path": "human-rights/2b-australian-responses/1-incorporation-and-the-constitution",
+  "slug": "1-incorporation-and-the-constitution",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/2b-australian-responses/1-incorporation-and-the-constitution/"
+ },
+ {
+  "book": "2B",
+  "name": "Part 2: Statute law and common law",
+  "path": "human-rights/2b-australian-responses/2-statute-law-and-common-law",
+  "slug": "2-statute-law-and-common-law",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/2b-australian-responses/2-statute-law-and-common-law/"
+ },
+ {
+  "book": "2B",
+  "name": "Part 3: Courts, tribunals and the Human Rights Commission",
+  "path": "human-rights/2b-australian-responses/3-courts-tribunals-and-the-human-rights-commission",
+  "slug": "3-courts-tribunals-and-the-human-rights-commission",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/2b-australian-responses/3-courts-tribunals-and-the-human-rights-commission/"
+ },
+ {
+  "book": "2B",
+  "name": "Part 4: NGOs, the media and a Charter of Rights",
+  "path": "human-rights/2b-australian-responses/4-ngos-the-media-and-a-charter-of-rights",
+  "slug": "4-ngos-the-media-and-a-charter-of-rights",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/2b-australian-responses/4-ngos-the-media-and-a-charter-of-rights/"
+ },
+ {
+  "book": "2B",
+  "name": "Check yourself",
+  "path": "human-rights/2b-australian-responses/check-yourself",
+  "slug": "check-yourself",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/2b-australian-responses/check-yourself/"
+ },
+ {
+  "book": "2B",
+  "name": "Write about it",
+  "path": "human-rights/2b-australian-responses/write-about-it",
+  "slug": "write-about-it",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/2b-australian-responses/write-about-it/"
+ },
+ {
+  "book": "3A",
+  "name": "Part 1: What modern slavery is",
+  "path": "human-rights/3a-modern-slavery/1-what-modern-slavery-is",
+  "slug": "1-what-modern-slavery-is",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/3a-modern-slavery/1-what-modern-slavery-is/"
+ },
+ {
+  "book": "3A",
+  "name": "Part 2: International responses",
+  "path": "human-rights/3a-modern-slavery/2-international-responses",
+  "slug": "2-international-responses",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/3a-modern-slavery/2-international-responses/"
+ },
+ {
+  "book": "3A",
+  "name": "Part 3: Australian responses",
+  "path": "human-rights/3a-modern-slavery/3-australian-responses",
+  "slug": "3-australian-responses",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/3a-modern-slavery/3-australian-responses/"
+ },
+ {
+  "book": "3A",
+  "name": "Part 4: How effective are the responses?",
+  "path": "human-rights/3a-modern-slavery/4-how-effective-are-the-responses",
+  "slug": "4-how-effective-are-the-responses",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/3a-modern-slavery/4-how-effective-are-the-responses/"
+ },
+ {
+  "book": "3A",
+  "name": "Check yourself",
+  "path": "human-rights/3a-modern-slavery/check-yourself",
+  "slug": "check-yourself",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/3a-modern-slavery/check-yourself/"
+ },
+ {
+  "book": "3A",
+  "name": "Write about it",
+  "path": "human-rights/3a-modern-slavery/write-about-it",
+  "slug": "write-about-it",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/3a-modern-slavery/write-about-it/"
+ },
+ {
+  "book": "3B",
+  "name": "Part 1: The issue",
+  "path": "human-rights/3b-asylum-seekers-and-refugees/1-the-issue",
+  "slug": "1-the-issue",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/3b-asylum-seekers-and-refugees/1-the-issue/"
+ },
+ {
+  "book": "3B",
+  "name": "Part 2: Responses and their effectiveness",
+  "path": "human-rights/3b-asylum-seekers-and-refugees/2-responses-and-their-effectiveness",
+  "slug": "2-responses-and-their-effectiveness",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/3b-asylum-seekers-and-refugees/2-responses-and-their-effectiveness/"
+ },
+ {
+  "book": "3B",
+  "name": "Check yourself",
+  "path": "human-rights/3b-asylum-seekers-and-refugees/check-yourself",
+  "slug": "check-yourself",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/3b-asylum-seekers-and-refugees/check-yourself/"
+ },
+ {
+  "book": "3B",
+  "name": "Write about it",
+  "path": "human-rights/3b-asylum-seekers-and-refugees/write-about-it",
+  "slug": "write-about-it",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/3b-asylum-seekers-and-refugees/write-about-it/"
+ },
+ {
+  "book": "3C",
+  "name": "Part 1: The issue",
+  "path": "human-rights/3c-child-soldiers/1-the-issue",
+  "slug": "1-the-issue",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/3c-child-soldiers/1-the-issue/"
+ },
+ {
+  "book": "3C",
+  "name": "Part 2: Responses and their effectiveness",
+  "path": "human-rights/3c-child-soldiers/2-responses-and-their-effectiveness",
+  "slug": "2-responses-and-their-effectiveness",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/3c-child-soldiers/2-responses-and-their-effectiveness/"
+ },
+ {
+  "book": "3C",
+  "name": "Check yourself",
+  "path": "human-rights/3c-child-soldiers/check-yourself",
+  "slug": "check-yourself",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/3c-child-soldiers/check-yourself/"
+ },
+ {
+  "book": "3C",
+  "name": "Write about it",
+  "path": "human-rights/3c-child-soldiers/write-about-it",
+  "slug": "write-about-it",
+  "url": "https://phillippain.github.io/HSC-Legal-Studies/hr-explainers/3c-child-soldiers/write-about-it/"
+ }
+]

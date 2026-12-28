@@ -1,0 +1,201 @@
+# -*- coding: utf-8 -*-
+# Human Rights 3B – Contemporary issue: asylum seekers and refugees. A shorter, second issue.
+VERSION = "v1 · 28 Dec 2026"
+LAWDATE = "Law current at 28 December 2026"
+BOOK = dict(n=5, code="3B", series="Booklet 5 of 6", header="HUMAN RIGHTS 3B · ASYLUM SEEKERS AND REFUGEES", file="Human Rights 3B Asylum Seekers and Refugees",
+            glance="Two questions, one argument",
+            questions=["Who is a refugee, and what does Australia do?", "How effective are the responses?", "Can you answer it for marks?"],
+            idea="<b>The right to seek asylum meets the state's right to control its borders.</b> This is the clearest issue for state sovereignty: Australia has signed the treaties and still decides who enters, and where they are held.",
+            title="Asylum seekers and refugees", strap="A second contemporary issue: the right to seek asylum, Australia's response, and how well it protects people",
+            care="This booklet deals with detention and persecution. If anything in it affects you, talk to your teacher or the wellbeing team. Kids Helpline 1800 55 1800.",
+            stamp=dict(top="GENEVA", mids=["REFUGEE", "28 JUL", "1951"], bot="CONVENTION"), stamp2=("MIGRATION ACT", "CTH 1958"))
+
+def B(a): return ('?', a)
+
+PARTS = []
+
+# ------------------------------------------------------------------ PART 1
+PARTS.append(dict(
+ n=1, key='p1', title="The issue", colour="#7B3F8C", tint="#F1E6F4", icon="route",
+ strap="A person fleeing persecution has rights in international law. Whether they can use them depends on where they arrive.",
+ syl="contemporary issues concerning human rights: treatment of refugees; asylum seekers", learnto="investigate a contemporary issue relating to human rights",
+ li=["define refugee, asylum seeker and non-refoulement", "describe how Australia responds to people seeking asylum"],
+ ican=["define a refugee using the Convention", "explain non-refoulement", "quote two global figures", "describe mandatory detention and offshore processing"],
+ terms=[("Refugee", "A person outside their country who cannot return because of a well-founded fear of persecution for race, religion, nationality, political opinion or membership of a particular social group."),
+        ("Asylum seeker", "A person who has asked for protection and whose claim has not yet been decided."),
+        ("Non-refoulement", "A state must not return a person to a place where they face persecution (Refugee Convention art 33)."),
+        ("Mandatory detention", "A non-citizen without a valid visa must be detained (Migration Act 1958 (Cth) s 189)."),
+        ("Offshore processing", "Asylum seekers who arrive by boat are taken to another country, such as Nauru, to have their claims decided."),
+        ("Stateless", "Not recognised as a citizen by any country.")],
+ recall=("From Booklets 2A and 2B: no notes", [
+        ("What did NZYQ v Minister (2023) decide?", "Hint: Booklet 2B, Anchor H8", "Indefinite immigration detention with no real prospect of removal is unconstitutional, because only a court can punish."),
+        ("What did the UN Human Rights Committee find in M.I. v Australia (2025)?", "Hint: Booklet 2A, Anchor H5", "Australia was responsible for the arbitrary detention of asylum seekers it sent to Nauru (ICCPR art 9)."),
+        ("Why are that Committee's findings not enforced in Australia?", "Hint: views", "They are not legally binding and have no force in Australian law.")]),
+ subs=[
+  dict(id="1.1", title="Refugees and the right to seek asylum",
+   notes=dict(
+     what="A <b>refugee</b> has fled their country and cannot return because of a <b>well-founded fear of persecution</b>. An <b>asylum seeker</b> is waiting for a decision.",
+     law="<b>UDHR art 14</b>: the right to seek asylum. <b>Refugee Convention 1951</b> and 1967 Protocol: art 1A (definition), <b>art 33 (non-refoulement)</b>, art 31 (no penalty for unlawful entry).",
+     example="UNHCR: <b>123.2 million</b> people were forcibly displaced at the end of 2024, including <b>42.7 million refugees</b>. About 40% of displaced people are children.",
+     why="Seeking asylum is <b>lawful</b>. But the Convention has no court and no complaints body: each state decides claims under its own law."),
+   visual=dict(kind="seven", title="Forced displacement in numbers",
+     items=[("123.2 million", "people forcibly displaced at the end of 2024"), ("1 in 67", "people on Earth"), ("42.7 million", "refugees"), ("73.5 million", "displaced inside their own country"), ("8.4 million", "asylum seekers waiting for a decision"), ("40%", "of displaced people are children"), ("20,000", "places a year in Australia's Humanitarian Program")],
+     source="Sources: UNHCR, Global Trends: Forced Displacement in 2024 (June 2025); Department of Home Affairs", use="Use the UNHCR figure with its date."),
+   tasks=[("apply", "Know the terms", [
+     ("table", "1. Refugee, asylum seeker, or neither?", ["Person", "Status", "Why"], [
+        ["Farid fled the Taliban, reached Australia and has applied for protection.", B("Asylum seeker"), B("His claim has not been decided")],
+        ["Amina's claim was accepted; she holds a protection visa.", B("Refugee"), B("Found to have a well-founded fear of persecution")],
+        ["Tom moved to Australia for a better-paid job.", B("Neither: a migrant"), B("No fear of persecution")]], [46, 22, 32]),
+     ("q", "2. Explain the principle of non-refoulement.", 2,
+        "A state must not return a refugee to a place where their life or freedom would be threatened because of their race, religion, nationality, political opinion or social group (Refugee Convention art 33).")])]),
+  dict(id="1.2", title="Australia's response",
+   notes=dict(
+     what="Australia <b>resettles</b> refugees through a planned program, and <b>deters</b> people who arrive without a visa through detention and offshore processing.",
+     law="<b><i>Migration Act 1958</i> (Cth)</b>: s 36 protection visas; <b>s 189 mandatory detention</b> (since 1992); s 198AD transfer of boat arrivals offshore. Refused claims go to the Administrative Review Tribunal.",
+     example="Over 25 years more than <b>5,000</b> asylum seekers were sent to Nauru and Papua New Guinea. Since 19 July 2013, no one arriving by boat has been allowed to settle in Australia.",
+     why="Parliament has used its <b>sovereignty</b> to set policy by statute. Courts can check it only against the Constitution, since no bill of rights applies."),
+   visual=dict(kind="split", title="Two pathways, two treatments",
+     left=("Arrive with a visa, then apply", ["Lives in the community while the claim is decided", "Decision by the Department; review by the Administrative Review Tribunal", "If accepted: a protection visa", "Courts can review errors of law"]),
+     right=("Arrive by boat without a visa", ["Mandatory detention (s 189)", "Taken offshore: Nauru decides the claim", "Never settled in Australia (policy since 2013)", "UN bodies: arbitrary detention (M.I. v Australia, 2025)"]),
+     mid="The Refugee Convention says a refugee must not be penalised for unlawful entry (art 31); Australian law treats the two groups very differently"),
+   tasks=[("apply", "Law and policy", [
+     ("q", "1. Outline two ways Australian law treats boat arrivals differently from other asylum seekers.", 3,
+        "They are subject to mandatory detention under s 189 of the Migration Act 1958 (Cth) and must be taken to a regional processing country such as Nauru (s 198AD), where their claim is decided, and under policy since 2013 they are never settled in Australia. Asylum seekers who arrive with a visa usually live in the community and have their claims decided in Australia."),
+     ("q", "2. Which rights does offshore detention put at risk? Name the instrument for each.", 3,
+        "Freedom from arbitrary detention (ICCPR art 9); the right to seek asylum (UDHR art 14); no penalty for unlawful entry (Refugee Convention art 31); non-refoulement (art 33); and for children, detention only as a last resort (Convention on the Rights of the Child art 37).")])]),
+ ]))
+
+# ------------------------------------------------------------------ PART 2
+PARTS.append(dict(
+ n=2, key='p2', title="Responses and their effectiveness", colour="#1F6F8B", tint="#E4EEF5", icon="scales",
+ strap="International bodies criticise, Australian courts set limits, and NGOs and the media move public opinion.",
+ syl="contemporary issues: evaluate the effectiveness of legal and non-legal responses", learnto="evaluate the effectiveness of legal and non-legal responses to a contemporary issue",
+ li=["describe international, Australian and non-legal responses", "evaluate their effectiveness in protecting asylum seekers and refugees"],
+ ican=["explain what UNHCR and the UN committees can do", "use NZYQ and Abdel-Hady to judge the courts", "give one NGO or media response that changed policy", "link the issue to state sovereignty"],
+ terms=[("UNHCR", "The UN refugee agency (1950). It protects and assists refugees and supervises the Convention."),
+        ("Resettlement", "Moving a refugee to a third country that agrees to accept them permanently."),
+        ("Judicial review", "A court checks that a decision was made lawfully. It does not re-decide the claim."),
+        ("False imprisonment", "Detaining a person without lawful authority. The person can sue for damages."),
+        ("Effective control", "Where a state controls what happens to people, it remains responsible for them, even outside its territory."),
+        ("Advocacy", "Publicly arguing for a person or a cause.")],
+ recall=("From Part 1: no notes", [
+        ("Which article of the Refugee Convention contains non-refoulement?", "Hint: 33", "Article 33."),
+        ("Which section of the Migration Act requires detention?", "Hint: 189", "Section 189."),
+        ("How many people were forcibly displaced at the end of 2024?", "Hint: UNHCR", "123.2 million.")]),
+ subs=[
+  dict(id="2.1", title="International responses",
+   notes=dict(
+     what="<b>UNHCR</b> protects refugees and runs resettlement. <b>UN committees</b> examine complaints against Australia. Neither can change Australian law.",
+     law="Refugee Convention 1951; ICCPR art 9; Convention against Torture art 3. Committee findings are <b>views</b>. Australia relies on <b>sovereignty</b> to set its own border policy.",
+     example="<b><i>M.I. v Australia</i> (2025)</b>: Australia kept <b>effective control</b> on Nauru, so it was responsible for arbitrary detention there. In December 2026 Chinese asylum seekers on Nauru feared forced return.",
+     why="International responses <b>set the standard and expose breaches</b>. They are weak on enforcement, and other states are now copying Australia's model."),
+   visual=dict(kind="flow", title="Why the international response stops short",
+     steps=["Australia ratifies the Refugee Convention and the ICCPR", "Parliament legislates its own rules in the Migration Act", "A UN committee finds a breach", "Australia is asked to respond; nothing compels it"], breakat=3,
+     notehead="The mechanism", note="Sovereignty: treaties bind Australia internationally, but only Australian law is enforced in Australian courts."),
+   tasks=[("apply", "Judge the international response", [
+     ("q", "1. HSC 2019 Q23: How effective are international responses in enforcing human rights? In your answer, refer to at least ONE contemporary issue. [7 marks] Write a plan using asylum seekers.", 6,
+        "Plan: Judgement: effective at setting standards and exposing breaches, ineffective at enforcing them. (1) Standards: Refugee Convention 1951 art 33; ICCPR art 9. (2) Monitoring: UNHCR; M.I. v Australia (2025) found arbitrary detention on Nauru. (3) Limit: views are not binding; Australia continues offshore processing under the Migration Act; Europe is copying it. (4) Counter: findings add pressure and inform Australian court cases and campaigns.")])]),
+  dict(id="2.2", title="Australian courts",
+   notes=dict(
+     what="Courts cannot rewrite refugee policy, but they can hold government to the <b>Constitution</b> and to the words of the <b>Migration Act</b>.",
+     law="<i>Al-Kateb v Godwin</i> (2004): indefinite detention valid, 4 to 3. <b><i>NZYQ</i> (2023)</b>: overruled; about 350 people released. <b><i>Abdel-Hady v Commonwealth</i> [2026] HCA 17</b>: no defence for officers who followed the old law.",
+     example="In 2026 the Ombudsman reported an Australian-born <b>citizen held in immigration detention for 945 days</b>; wrongful detentions rose from 11 to 30 in a year.",
+     why="Court orders are <b>binding and immediate</b>. But it took 19 years to overturn <i>Al-Kateb</i>, and Parliament answered <i>NZYQ</i> with new visa laws."),
+   visual=dict(kind="timeline", title="The courts and immigration detention",
+     items=[("1992", "Mandatory detention", "Added to the Migration Act"), ("2004", "Al-Kateb", "Indefinite detention valid, 4 to 3"), ("2011", "Plaintiff M70", "'Malaysia solution' struck down"), ("2023", "NZYQ", "Indefinite detention unconstitutional"), ("2026", "Abdel-Hady", "Former detainees can sue")],
+     notice="<b>Notice:</b> the Constitution's separation of powers, not a human rights instrument, ended indefinite detention."),
+   card=dict(kind="ANCHOR H14", title="Abdel-Hady v Commonwealth [2026] HCA 17", sub="If the detention was unlawful, the government must answer for it",
+     facts=["After <i>NZYQ</i> (2023), about 350 people were released from immigration detention",
+            "Mr Abdel-Hady, detained until 8 November 2023, sued for false imprisonment",
+            "The Commonwealth admitted his detention was unlawful from 28 July 2022",
+            "It argued its officers had a defence because they were following <i>Al-Kateb</i>"],
+     law="Constitution Chapter III; <i>Migration Act 1958</i> (Cth) ss 189, 196; High Court, 2026", finder="Abdel-Hady v Commonwealth",
+     stat=("7–0", "no defence: the Commonwealth is liable; damages not yet decided"),
+     how_title="How this shows courts protecting rights",
+     how="The sections <b>never authorised</b> that detention, so officers had no lawful authority. The decision opens false imprisonment claims for <b>hundreds</b> of former detainees: a real remedy, from the common law and the Constitution together.",
+     turn="How does this case show both the strength and the limit of courts?",
+     ans="Strength: a unanimous, binding ruling that gives former detainees a path to compensation and holds the government to the law. Limit: it came years after the harm, damages are still undecided, it helps only those who can sue, and it does nothing for people held offshore."),
+   tasks=[("apply", "Judge the courts", [
+     ("q", "1. HSC 2026 Q23: Assess the effectiveness of courts in protecting human rights. In your answer, refer to ONE contemporary issue. [7 marks]", 10,
+        "Courts have been partly effective in protecting the rights of asylum seekers. Their strength is that their orders bind the government. In NZYQ v Minister (2023) the High Court held that indefinite immigration detention with no real prospect of removal is unconstitutional, because only a court can punish, and about 350 people were released. In Abdel-Hady v Commonwealth (2026) it held unanimously that officers had no defence, opening claims for false imprisonment. However, courts are limited. They can apply only existing law: in Al-Kateb v Godwin (2004) the Court upheld indefinite detention, and that stood for 19 years. They act only when a case is brought, and Parliament can respond with new legislation. International bodies are weaker still: the Human Rights Committee's finding in M.I. v Australia (2025) is not binding. Courts therefore protect liberty where the Constitution gives them a foothold, but cannot create rights that Parliament has not provided.")])]),
+  dict(id="2.3", title="NGOs and the media",
+   notes=dict(
+     what="NGOs give <b>legal help, run test cases and campaign</b>. The media reports what happens in places the public cannot see.",
+     law="No legal power. Access to offshore centres has been tightly controlled, which limits reporting.",
+     example="<b>'The Nauru files'</b> (The Guardian, 2016) published over 2,000 leaked incident reports. The <b>'Kids Off Nauru'</b> campaign (2018) ended with all children removed by early 2019.",
+     why="Public pressure achieved what years of UN criticism did not. But the policy itself remained, and attention moved on."),
+   visual=dict(kind="split", title="Non-legal responses: what they achieved",
+     left=("Achieved", ["Evidence made public: the Nauru files (2016)", "Children removed from Nauru by early 2019", "Legal help for individuals: Asylum Seeker Resource Centre, Human Rights Law Centre", "The Refugee Council of Australia briefs Parliament and the UN"]),
+     right=("Could not achieve", ["An end to offshore processing", "Binding remedies for those detained", "Access for journalists to the centres", "Lasting public attention"]),
+     mid="Non-legal responses changed how the policy was applied to children, not the policy itself"),
+   card=dict(kind="ANCHOR H15", title="'Kids Off Nauru' (2018)", sub="A public campaign moved a government that courts and UN bodies had not",
+     facts=["In August 2018 more than 100 children were still held on Nauru, some for five years",
+            "A coalition of charities, doctors and churches launched 'Kids Off Nauru'",
+            "Doctors reported children with severe mental illness, widely covered by the media",
+            "By early 2019 all children had been moved from Nauru"],
+     law="Convention on the Rights of the Child arts 3, 37; <i>Migration Act 1958</i> (Cth)", finder="Offshore processing at 25",
+     stat=("2018–19", "from over 100 children on Nauru to none"),
+     how_title="How this shows a non-legal response",
+     how="No law changed and no court ordered it. <b>Publicity, medical evidence and voter pressure</b> made the political cost too high. It shows non-legal responses can be faster than legal ones, and also their limit: adults remained, and transfers to Nauru resumed in later years.",
+     turn="Was 'Kids Off Nauru' more effective than the legal responses? Explain.",
+     ans="For the children involved, yes: it achieved their removal within months, when UN findings had been ignored and court cases dealt with individuals one at a time. Overall, no: it left the Migration Act and offshore processing unchanged, whereas NZYQ (2023) permanently changed the law on indefinite detention."),
+   tasks=[("apply", "Judge the non-legal response", [
+     ("q", "1. HSC 2018 Q24: How effective have non-government organisations and the media been in promoting human rights? Use appropriate examples to support your answer. [6 marks] Write a plan using asylum seekers.", 6,
+        "Plan: Judgement: effective at promoting awareness and winning specific changes; unable to change the law. (1) Media: the Nauru files (2016) exposed conditions. (2) NGOs: 'Kids Off Nauru' (2018) led to all children leaving by early 2019; ASRC and HRLC run cases. (3) Limit: offshore processing continues; access is restricted; attention fades. (4) Compare: NZYQ (2023) shows only courts and Parliament change the law.")])]),
+ ]))
+
+# ------------------------------------------------------------------ PART 5
+PART5 = dict(
+ n=3, key='p5', title="Bringing it together", colour="#23395B", tint="#E8ECF3", icon="pencil",
+ strap="How much to write, a scenario, a model seven-mark answer, your evidence and six questions.",
+ syl="themes and challenges: the changing understanding of the relationship between state sovereignty and human rights; issues of compliance and non-compliance",
+ learnto="evaluate the effectiveness of legal and non-legal responses to a contemporary issue",
+ marks=[("2", "Define · Identify · Outline", "Two clear sentences. Say what it is, then give one example or source.", "About 40 words"),
+        ("3–4", "Outline · Describe · How", "A point, an explanation and one piece of evidence with a date.", "About 80 to 100 words"),
+        ("5–6", "Explain · Discuss", "Two developed points, each with evidence. Link them to the question.", "About 150 to 180 words"),
+        ("7–8", "Evaluate · Assess · Analyse", "A judgement, two or three points with evidence, and a limit or counterpoint.", "About 220 to 250 words")],
+ scenario=dict(
+   worked_title="Worked example: Yusuf",
+   worked="Yusuf is stateless. He arrived by boat in 2013, was found to be a refugee, and was refused a visa after a criminal conviction. No country will accept him. He has been in immigration detention for nine years.",
+   rows=[("Which Act required his detention?", "<i>Migration Act 1958</i> (Cth) ss 189 and 196: detain until removed or granted a visa."),
+         ("Can Australia send him home?", "No. Non-refoulement (Refugee Convention art 33), and he has no country to return to."),
+         ("Is his detention lawful after 2023?", "No. <i>NZYQ v Minister</i> (2023): with no real prospect of removal, detention is punishment, which only a court can impose."),
+         ("Does he have a remedy for the years already spent?", "Possibly: a false imprisonment claim, after <i>Abdel-Hady v Commonwealth</i> (2026)."),
+         ("Which international body could he have complained to?", "The UN Human Rights Committee (ICCPR art 9). Its views would not have been binding.")],
+   yours_title="Your turn: Lin",
+   yours="Lin fled her country after being arrested for protesting. She arrived in Australian waters by boat in 2025 and was taken to Nauru. Nauru's tribunal rejected her claim. She fears being sent back.",
+   yrows=[("Which Australian law sent her to Nauru?", "<i>Migration Act 1958</i> (Cth) s 198AD: boat arrivals must be taken to a regional processing country."),
+          ("Which right is most at risk?", "Non-refoulement (Refugee Convention art 33); also the right to seek asylum (UDHR art 14)."),
+          ("Is Australia still responsible for her?", "A UN committee would say yes, if Australia has effective control (M.I. v Australia, 2025). Australia argues Nauru is responsible."),
+          ("What can an Australian court do?", "Very little: Nauru decides the claim, and Nauru's courts review only points of law."),
+          ("Which theme does this best illustrate?", "State sovereignty: Australia uses its own sovereignty to send her away, and Nauru's to decide her claim.")]),
+ writing=dict(
+   question="HSC 2024 Q23: Analyse the impact of state sovereignty on a contemporary human rights issue. (7 marks)",
+   model=[("T", "Topic", "State sovereignty has a decisive impact on the rights of asylum seekers, because it allows Australia to accept international obligations and still set its own border policy."),
+          ("E", "Explain", "Sovereignty is a state's authority to govern itself. Australia has ratified the Refugee Convention 1951 and the ICCPR, but these bind it only in international law; within Australia the <i>Migration Act 1958</i> (Cth) governs."),
+          ("E", "Evidence", "The Act requires mandatory detention (s 189) and the transfer of boat arrivals to Nauru (s 198AD). In <i>M.I. v Australia</i> (2025) the UN Human Rights Committee found Australia responsible for arbitrary detention on Nauru."),
+          ("A", "Analysis", "Because the Committee's views are not binding, Australia was not compelled to change, which shows sovereignty limiting enforcement. Sovereignty is also used twice over: Australia sends people offshore, and Nauru, which has not ratified the ICCPR, decides their claims."),
+          ("C", "Counter", "However, sovereignty also protects rights when exercised through Australia's own institutions. In <i>NZYQ v Minister</i> (2023) the High Court ended indefinite detention, and Australia resettles about 20,000 refugees a year."),
+          ("L", "Link", "State sovereignty therefore determines the outcome: international law sets the standard, but asylum seekers are protected only as far as Australian law and courts allow.")],
+   wedo="HSC 2026 Q23: Assess the effectiveness of courts in protecting human rights. In your answer, refer to ONE contemporary issue. (7 marks)",
+   starters=[("T", "Courts have been partly effective in protecting asylum seekers because…", "…their orders bind the government, but they can apply only the law that exists."),
+             ("E", "The High Court can strike down laws that breach…", "…the Constitution, including the rule in Chapter III that only a court can punish."),
+             ("E", "For example, in NZYQ v Minister (2023)…", "…it held indefinite immigration detention unconstitutional, and about 350 people were released."),
+             ("A", "However, Al-Kateb v Godwin (2004) shows…", "…that for 19 years the Court upheld the same detention, so protection depends on the law available and on a case being brought.")],
+   youdo="HSC 2016 Q23: 'The law aims to protect human rights. However, human rights are not always enforced in practice.' Assess this statement with reference to ONE contemporary issue. (7 marks)",
+   bank=["Refugee Convention 1951 art 33", "ICCPR art 9", "<i>Migration Act 1958</i> (Cth) ss 189, 198AD", "<i>M.I. v Australia</i> (2025): not binding", "<i>NZYQ</i> (2023); <i>Abdel-Hady</i> (2026)", "945 days: Ombudsman 2026", "'Kids Off Nauru' (2018)"],
+   youans="Sample: The statement is accurate for asylum seekers. The law aims to protect them: the Refugee Convention 1951 prohibits returning refugees to persecution (art 33) and the ICCPR prohibits arbitrary detention (art 9), and Australia has ratified both. In practice enforcement is uneven. The Migration Act 1958 (Cth) requires mandatory detention and offshore processing, and when the UN Human Rights Committee found arbitrary detention on Nauru in M.I. v Australia (2025), its views were not binding. Even Australian law has not always been followed: the Ombudsman reported in 2026 that a citizen was wrongly detained for 945 days. However, rights are sometimes enforced. In NZYQ (2023) the High Court ended indefinite detention, and Abdel-Hady (2026) opened compensation claims. Non-legal pressure also worked: 'Kids Off Nauru' saw all children removed by early 2019. Overall the law protects asylum seekers on paper, while enforcement depends on Australian courts and political will."),
+ evidence=dict(
+   L=["<i>Migration Act 1958</i> (Cth) ss 36, 189, 196, 198AD", "Constitution Chapter III"],
+   C=["<i>NZYQ v Minister</i> [2023] HCA 37", "<i>Abdel-Hady v Commonwealth</i> [2026] HCA 17", "<i>Al-Kateb v Godwin</i> (2004)", "<i>Plaintiff M70/2011 v Minister</i> (2011)", "<i>M.I. et al v Australia</i> (UN Human Rights Committee, 2025)"],
+   M=["The Guardian, 'The Nauru files' (2016)", "AFP, 7 December 2026: Chinese asylum seekers on Nauru fear forced return", "AFP, 7 December 2026: offshore processing at 25"],
+   I=["Refugee Convention (1951) arts 1A, 31, 33; 1967 Protocol", "UDHR art 14", "ICCPR art 9", "Convention on the Rights of the Child arts 3, 37", "Convention against Torture art 3"],
+   D=["UNHCR: 123.2 million forcibly displaced; 42.7 million refugees (end 2024)", "Australia's Humanitarian Program: 20,000 places a year", "More than 5,000 people sent to Nauru and PNG over 25 years", "Ombudsman 2026: a citizen detained 945 days; wrongful detentions up from 11 to 30"],
+   nonlegal="Refugee Council of Australia; Asylum Seeker Resource Centre; Human Rights Law Centre; Amnesty International; 'Kids Off Nauru'; investigative journalism",
+   anchors="H5 M.I. v Australia · H8 NZYQ v Minister · H14 Abdel-Hady v Commonwealth · H15 'Kids Off Nauru'"),
+ mcq=[("Under the Refugee Convention, a refugee is a person who", ["has moved to another country for work", "is outside their country and has a well-founded fear of persecution", "has been displaced by a natural disaster", "has been granted citizenship of a new country"], 1),
+      ("The principle of non-refoulement means a state must not", ["detain asylum seekers", "refuse a visa to a refugee", "return a refugee to a place where they face persecution", "process claims in another country"], 2),
+      ("Which section of the Migration Act 1958 (Cth) requires the detention of a non-citizen without a visa?", ["Section 36", "Section 109", "Section 189", "Section 51"], 2),
+      ("Why did the finding in M.I. v Australia (2025) not change Australian law?", ["The complaint was withdrawn", "The Committee's views are not legally binding", "The High Court overruled it", "Nauru is not a member of the United Nations"], 1),
+      ("Which constitutional principle did the High Court apply in NZYQ v Minister (2023)?", ["The division of powers", "The implied freedom of political communication", "The separation of powers", "Freedom of religion"], 2),
+      ("'Kids Off Nauru' (2018) is best described as", ["a legal response by the High Court", "a non-legal response by NGOs and the media", "a finding of a UN treaty body", "an amendment to the Migration Act"], 1)])
