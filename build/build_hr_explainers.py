@@ -11,7 +11,8 @@ Drive file ids for the Slides / Workbook / Condensed buttons are in build/hr_con
 
 No link opens a new tab. Inside the Google Site frame the frame must never change address (the Site blanks it), so:
  links between these pages fetch the next page and write it into the same document;
- files and tools (Drive, Evidence Finder, Question Finder) open in a viewer layer inside the page, with a Back button.
+ the Evidence Finder, Question Finder and other tools open in a viewer layer inside the page, with a Back button;
+ Drive files open in a new tab (tested live 28 Dec 2026: Drive shows blank inside the viewer, because its sign-in is blocked in a nested frame).
 """
 import textwrap, os, sys, re, html, json, glob, importlib.util
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
@@ -279,7 +280,6 @@ def extras_for(code, key):
     return {k: [i for i in x.get(k, []) if str(i.get('part', '0')) == str(key)] for k in ('videos', 'files', 'links')}
 def view_attr(u, title):
     m = re.search(r'drive\.google\.com/(?:file/d/|open\?id=)([\w-]+)', u)
-    if m: return f' data-view="{dview(m.group(1))}" data-vt="{html.escape(title)}"'
     if u.startswith(PAGES_URL): return f' data-view="{html.escape(u)}" data-vt="{html.escape(title)}"'
     return ' target="_blank" rel="noopener"'
 def extras_inner(x):
@@ -366,7 +366,7 @@ def writing_page(c, code, slug, sky, ink, pgs, entry):
 MANIFEST = []
 def book_page(d, code, slug, sky, ink):
     c = load(d); B = c.BOOK; ids = IDS.get(code, {}); pgs = pages_of(c, slug); STAMPS[code] = B.get('stamp')
-    btn = ''.join(f'<a class="btn{" alt" if i else ""}" href="{drive(ids[k])}" data-view="{dview(ids[k])}" data-vt="{lab}">{lab}</a>' for i, (k, lab) in enumerate([('slides', 'Slides (PDF)'), ('workbook', 'Workbook'), ('condensed', 'Condensed workbook'), ('pptx', 'Slides (PowerPoint)')]) if ids.get(k))
+    btn = ''.join(f'<a class="btn{" alt" if i else ""}" href="{drive(ids[k])}" target="_blank" rel="noopener">{lab}</a>' for i, (k, lab) in enumerate([('slides', 'Slides (PDF)'), ('workbook', 'Workbook'), ('condensed', 'Condensed workbook'), ('pptx', 'Slides (PowerPoint)')]) if ids.get(k))
     h = hero(code, sky, 'HSC Legal Studies · Core Part II: Human Rights', B['title'], B['strap'], pill=f'<div class="pill"><i>{code}</i>{B["series"]}</div>', btn=btn)
     h += f'<p class="crumb"><a href="{site("hr-overview")}" target="_self">← Human Rights overview</a></p>'
     if B.get('care'): h += f'<div class="care"><b>Look after yourself.</b> {B["care"]}</div>'
