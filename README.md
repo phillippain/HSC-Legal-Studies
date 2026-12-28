@@ -528,3 +528,9 @@ Twenty-two of them are linked from the question finder and every link resolves. 
 
 Questions, papers and marking guidelines © NSW Education Standards Authority. Content points and
 themes from the Legal Studies Stage 6 Syllabus (Board of Studies NSW, 2009).
+
+## Family explainer pages (`family-explainers/`)
+
+Seven pages for the Family option: `family-explainers/index.html` (overview, drawn as a tree, with themes and challenges and past HSC questions 2015 to 2026) and one page per booklet (1, 2A, 2B, 2C, 3A, 3B). Each page stands alone with the full four-step notes, diagrams, key terms, anchors and case studies, scenario answers, model and sample paragraphs, the evidence list and six multiple-choice questions. They are embedded in the Google Site under Family.
+
+Build: `python3 build/build_family_explainers.py`. Content comes from `build/family_content/<fam1|fam2a|...>/content.py`, the same files that build the booklets and slide decks, so a booklet change is copied there and the pages rebuilt. `drive_ids.json` holds the Drive ids for the Slides, Workbook and Condensed buttons; `extras.json` holds the videos, files and links carried over from the old Family pages.
