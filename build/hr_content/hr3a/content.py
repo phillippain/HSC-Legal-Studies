@@ -167,7 +167,7 @@ PARTS.append(dict(
             "She cooked, cleaned and cared for the children, and was not free to leave",
             "She was found in July 2015 weighing 40 kg, with untreated diabetes and septicaemia",
             "A jury convicted the couple on 23 April 2021 of possessing and using a slave"],
-     law="<i>Criminal Code Act 1995</i> (Cth) s 270.3; Supreme Court of Victoria, Champion J, sentenced 21 July 2021", finder="Modern slavery in Australia",
+     law="<i>Criminal Code Act 1995</i> (Cth) s 270.3; Supreme Court of Victoria, Champion J, sentenced 21 July 2021", finder="DPP (Cth) v Kannan",
      stat=("8 and 6 years", "the sentences for the wife and the husband"),
      how_title="How this shows the criminal law working, and its limits",
      how="The law applied to <b>domestic servitude</b>, with no chains or sale: control was enough. But the offence went <b>undetected for eight years</b>, was discovered only when she collapsed, and took <b>six more years</b> to reach sentence.",

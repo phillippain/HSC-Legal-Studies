@@ -133,7 +133,7 @@ PARTS.append(dict(
             "A coalition of charities, doctors and churches launched 'Kids Off Nauru'",
             "Doctors reported children with severe mental illness, widely covered by the media",
             "By early 2019 all children had been moved from Nauru"],
-     law="Convention on the Rights of the Child arts 3, 37; <i>Migration Act 1958</i> (Cth)", finder="Offshore processing at 25",
+     law="Convention on the Rights of the Child arts 3, 37; <i>Migration Act 1958</i> (Cth)", finder="Kids Off Nauru campaign",
      stat=("2018–19", "from over 100 children on Nauru to none"),
      how_title="How this shows a non-legal response",
      how="No law changed and no court ordered it. <b>Publicity, medical evidence and voter pressure</b> made the political cost too high. It shows non-legal responses can be faster than legal ones, and also their limit: adults remained, and transfers to Nauru resumed in later years.",
