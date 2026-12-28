@@ -20,8 +20,9 @@ BOOKS = [('fam1', '1', '1-the-nature-of-family-law', '#0E7C97', '#fff'), ('fam2a
          ('fam2b', '2B', '2b-domestic-violence', '#0A4F63', '#fff'), ('fam2c', '2C', '2c-courts-dispute-resolution-ngos-and-the-media', '#3C8A4E', '#fff'),
          ('fam3a', '3A', '3a-same-sex-relationships-and-parental-responsibility', '#F5B82E', '#17323B'), ('fam3b', '3B', '3b-surrogacy-birth-technologies-care-and-protection', '#3FA9BD', '#10303A')]
 def site(slug):
-    # Links between these pages stay inside the frame the Google Site shows them in. The Site's frame is sandboxed
-    # and blocks target="_self", so a link to a Site address would do nothing; a link to the page itself loads in place.
+    # Links between these pages point at the GitHub Pages address. The Google Site shows each page in a sandboxed frame
+    # that blocks target="_top" (nothing happens) and blanks the frame if it navigates to another address. So inside a
+    # frame the script in JS fetches the next page and writes it into the same frame; opened directly, links work normally.
     return f'{PAGES_URL}/family-explainers/' if slug == 'family-overview' else f'{PAGES_URL}/family-explainers/{slug}/'
 def load(d):
     spec = importlib.util.spec_from_file_location('content_' + d, os.path.join(SRC, d, 'content.py')); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
@@ -168,7 +169,8 @@ details.fold.res .more a{background:#F4FAFB}
 JS = """
 document.querySelectorAll('.mcq').forEach(function(m){var done=false;m.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){if(done)return;var ok=b.dataset.ok==='1';b.classList.add(ok?'ok':'no');var fb=m.querySelector('.fb');if(ok){done=true;fb.textContent='Correct.';}else{fb.textContent='Not quite. Try again.';}});});});
 var oa=document.getElementById('openall');if(oa){oa.addEventListener('click',function(){var on=oa.getAttribute('aria-pressed')!=='true';document.querySelectorAll('details.fold').forEach(function(d){d.open=on;});oa.setAttribute('aria-pressed',on?'true':'false');oa.textContent=on?'Close all':'Open all';});}
-"""
+(function(){if(window.top===window)return;var P='__PAGES__/family-explainers/';document.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey)return;var a=e.target.closest?e.target.closest('a'):null;if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf(P)!==0||a.getAttribute('target')==='_blank')return;e.preventDefault();fetch(h,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.text();}).then(function(t){document.open();document.write(t);document.close();window.scrollTo(0,0);}).catch(function(){window.open(h,'_blank');});});})();
+""".replace('__PAGES__', PAGES_URL)
 def scene(code, sky):
     sun = '#fff' if sky.upper() == '#F5B82E' else '#F5B82E'
     return f'''<svg viewBox="0 0 760 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="690" cy="26" r="24" fill="{sun}"/><path d="M0 70C120 30 280 34 420 68S670 100 760 56V150H0z" fill="#3FA9BD" opacity=".9"/><path d="M0 106C150 70 320 80 470 106S690 122 760 100V150H0z" fill="#4C9A5B"/><path d="M0 134C200 112 420 120 760 130V150H0z" fill="#2F7A44"/><g fill="none" stroke="#DFF3E4" stroke-width="5" stroke-linecap="round"><path d="M560 140V58"/><path d="M560 112C560 88 506 92 506 66"/><path d="M560 112C560 88 614 92 614 66"/></g><circle cx="506" cy="60" r="11" fill="#fff"/><circle cx="560" cy="50" r="11" fill="#fff"/><circle cx="614" cy="60" r="11" fill="#fff"/><g fill="#fff"><circle cx="150" cy="96" r="8"/><rect x="143.500" y="105" width="13" height="24" rx="6.500"/><circle cx="172" cy="107" r="6"/><rect x="167" y="114" width="10" height="16" rx="5"/><circle cx="194" cy="96" r="8"/><rect x="187.500" y="105" width="13" height="24" rx="6.500"/></g><path d="M70 30l15 19-15 19-15-19z" fill="#F26B5B"/></svg>'''
