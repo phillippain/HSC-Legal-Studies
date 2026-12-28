@@ -19,7 +19,10 @@ EV = PAGES_URL + '/evidence.html#ev-'
 BOOKS = [('fam1', '1', '1-the-nature-of-family-law', '#0E7C97', '#fff'), ('fam2a', '2A', '2a-divorce-and-separation', '#D9503F', '#fff'),
          ('fam2b', '2B', '2b-domestic-violence', '#0A4F63', '#fff'), ('fam2c', '2C', '2c-courts-dispute-resolution-ngos-and-the-media', '#3C8A4E', '#fff'),
          ('fam3a', '3A', '3a-same-sex-relationships-and-parental-responsibility', '#F5B82E', '#17323B'), ('fam3b', '3B', '3b-surrogacy-birth-technologies-care-and-protection', '#3FA9BD', '#10303A')]
-def site(slug): return f'{SITE}/family/{slug}'
+def site(slug):
+    # Links between these pages stay inside the frame the Google Site shows them in. The Site's frame is sandboxed
+    # and blocks target="_self", so a link to a Site address would do nothing; a link to the page itself loads in place.
+    return f'{PAGES_URL}/family-explainers/' if slug == 'family-overview' else f'{PAGES_URL}/family-explainers/{slug}/'
 def load(d):
     spec = importlib.util.spec_from_file_location('content_' + d, os.path.join(SRC, d, 'content.py')); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
 def jload(name, default):
@@ -226,20 +229,20 @@ def extras_fold(code, key, label):
 def hero(code, sky, kick, title, strap, pill='', btn='', small=False):
     return f'''<header class="hero{' sm' if small else ''}">{scene(code, sky)}<div class="kick">{kick}</div>{pill}<h1>{title}</h1><p>{strap}</p>{f'<div class="btns">{btn}</div>' if btn else ''}</header>'''
 def nav(code, slug, B, pgs, cur):
-    h = f'<p class="crumb"><a href="{site("family-overview")}" target="_top">← Family overview</a> &nbsp;·&nbsp; <a href="{site(slug)}" target="_top">← {code} {B["title"]}</a></p>'
+    h = f'<p class="crumb"><a href="{site("family-overview")}" target="_self">← Family overview</a> &nbsp;·&nbsp; <a href="{site(slug)}" target="_self">← {code} {B["title"]}</a></p>'
     h += '<nav class="tabs" aria-label="Pages in this booklet">'
     for key, path, name, short, p in pgs:
         lab = key if key.isdigit() else ('✓' if key == 'check' else '✎')
         col = p['colour'] if key.isdigit() else ('#2F7A44' if key == 'check' else '#C8402F')
         on = ' class="on" aria-current="page"' if key == cur else ''
-        h += f'<a href="{site(path)}" target="_top" title="{short}" style="--c:{col}"{on}><i>{lab}</i><span class="tn">{short}</span></a>'
+        h += f'<a href="{site(path)}" target="_self" title="{short}" style="--c:{col}"{on}><i>{lab}</i><span class="tn">{short}</span></a>'
     return h + '</nav>'
 def pager(code, slug, pgs, cur):
     keys = [p[0] for p in pgs]; i = keys.index(cur)
     prev = (site(pgs[i - 1][1]), pgs[i - 1][3]) if i else (site(slug), f'Booklet {code}')
     bi = [b[1] for b in BOOKS].index(code)
     nxt = (site(pgs[i + 1][1]), pgs[i + 1][3]) if i < len(pgs) - 1 else ((site(BOOKS[bi + 1][2]), f'Booklet {BOOKS[bi + 1][1]}') if bi < 5 else (site('family-overview'), 'Family overview'))
-    return f'<p class="pager"><a href="{prev[0]}" target="_top">← {prev[1]}</a><a href="{nxt[0]}" target="_top">{nxt[1]} →</a></p>'
+    return f'<p class="pager"><a href="{prev[0]}" target="_self">← {prev[1]}</a><a href="{nxt[0]}" target="_self">{nxt[1]} →</a></p>'
 OPENALL = '<p class="tools"><button type="button" id="openall" aria-pressed="false">Open all</button><span>Tap a row to open it.</span></p>'
 def write_page(path, title, body, sky, ink, desc):
     d = os.path.join(OUT, path); os.makedirs(d, exist_ok=True)
@@ -296,22 +299,22 @@ def book_page(d, code, slug, sky, ink):
     c = load(d); B = c.BOOK; ids = IDS.get(code, {}); pgs = pages_of(c, slug)
     btn = ''.join(f'<a class="btn{" alt" if i else ""}" href="{drive(ids[k])}" target="_blank" rel="noopener">{lab}</a>' for i, (k, lab) in enumerate([('slides', 'Slides (PDF)'), ('workbook', 'Workbook'), ('condensed', 'Condensed workbook'), ('pptx', 'Slides (PowerPoint)')]) if ids.get(k))
     h = hero(code, sky, 'HSC Legal Studies · Option 3: Family', B['title'], B['strap'], pill=f'<div class="pill"><i>{code}</i>{B["series"]}</div>', btn=btn)
-    h += f'<p class="crumb"><a href="{site("family-overview")}" target="_top">← Family overview</a></p>'
+    h += f'<p class="crumb"><a href="{site("family-overview")}" target="_self">← Family overview</a></p>'
     if B.get('care'): h += f'<div class="care"><b>Look after yourself.</b> {B["care"]}</div>'
     h += f'<div class="idea"><div class="lab">The idea to carry through</div><p style="margin:4px 0 0;font-size:18px">{B["idea"]}</p></div>'
     h += '<h2 class="sec">Start here: one page for each part</h2><div class="grid6">'
     for key, path, name, short, p in pgs:
         if key.isdigit():
-            h += f'<a class="bk" href="{site(path)}" target="_top" style="--c:{p["colour"]};--f:#fff"><span class="num">{p["n"]}</span><h3>{p["title"]}</h3><div>{p["strap"]}</div><ul>' + ''.join(f'<li>{s["title"]}</li>' for s in p['subs']) + '</ul><span class="go">Open part ' + str(p['n']) + ' →</span></a>'
+            h += f'<a class="bk" href="{site(path)}" target="_self" style="--c:{p["colour"]};--f:#fff"><span class="num">{p["n"]}</span><h3>{p["title"]}</h3><div>{p["strap"]}</div><ul>' + ''.join(f'<li>{s["title"]}</li>' for s in p['subs']) + '</ul><span class="go">Open part ' + str(p['n']) + ' →</span></a>'
         elif key == 'check':
-            h += f'<a class="bk" href="{site(path)}" target="_top" style="--c:#2F7A44;--f:#fff"><span class="num">✓</span><h3>Check yourself</h3><div>Apply the law to a scenario, then answer six multiple-choice questions.</div><span class="go">Open →</span></a>'
+            h += f'<a class="bk" href="{site(path)}" target="_self" style="--c:#2F7A44;--f:#fff"><span class="num">✓</span><h3>Check yourself</h3><div>Apply the law to a scenario, then answer six multiple-choice questions.</div><span class="go">Open →</span></a>'
         else:
-            h += f'<a class="bk" href="{site(path)}" target="_top" style="--c:#C8402F;--f:#fff"><span class="num">✎</span><h3>Write about it</h3><div>A model paragraph, sentence starters, a past HSC question with a sample answer, and the evidence list.</div><span class="go">Open →</span></a>'
+            h += f'<a class="bk" href="{site(path)}" target="_self" style="--c:#C8402F;--f:#fff"><span class="num">✎</span><h3>Write about it</h3><div>A model paragraph, sentence starters, a past HSC question with a sample answer, and the evidence list.</div><span class="go">Open →</span></a>'
     h += '</div>'
     r = extras_fold(code, '0', 'Resources for the whole booklet')
     if r: h += '<h2 class="sec">Go further</h2>' + r
     i = [b[1] for b in BOOKS].index(code); prev = BOOKS[i - 1] if i else None; nxt = BOOKS[i + 1] if i < 5 else None
-    h += '<p class="pager">' + (f'<a href="{site(prev[2])}" target="_top">← Booklet {prev[1]}</a>' if prev else '<span></span>') + (f'<a href="{site(nxt[2])}" target="_top">Booklet {nxt[1]} →</a>' if nxt else '<span></span>') + '</p>' + foot(c)
+    h += '<p class="pager">' + (f'<a href="{site(prev[2])}" target="_self">← Booklet {prev[1]}</a>' if prev else '<span></span>') + (f'<a href="{site(nxt[2])}" target="_self">Booklet {nxt[1]} →</a>' if nxt else '<span></span>') + '</p>' + foot(c)
     write_page(slug, B['title'], h, sky, ink, B['strap'])
     for e in pgs:
         (part_page if e[0].isdigit() else check_page if e[0] == 'check' else writing_page)(c, code, slug, sky, ink, pgs, e)
@@ -338,14 +341,14 @@ def overview(mods):
     for (d, code, slug, col, ink), (x, y), m in zip(BOOKS, pos, mods):
         words = m.BOOK['title'].split(); mid = (len(words) + 1) // 2 if len(m.BOOK['title']) > 22 else len(words)
         lines = [' '.join(words[:mid]), ' '.join(words[mid:])]
-        t += f'<a href="{site(slug)}" target="_top"><circle cx="{x}" cy="{y}" r="42" fill="{col}"/><text x="{x}" y="{y + 10}" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="28" fill="{ink}">{code}</text>'
+        t += f'<a href="{site(slug)}" target="_self"><circle cx="{x}" cy="{y}" r="42" fill="{col}"/><text x="{x}" y="{y + 10}" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="28" fill="{ink}">{code}</text>'
         for i, ln in enumerate(l for l in lines if l): t += f'<text x="{x}" y="{y - (74 if lines[1] else 56) + i * 19}" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="15.500" fill="#17323B">{html.escape(ln)}</text>'
         t += '</a>'
     t += '<rect x="470" y="478" width="180" height="36" rx="18" fill="#17323B"/><text x="560" y="502" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="18" fill="#fff">Family</text></svg>'
     cards = ''
     for (d, code, slug, col, ink), m in zip(BOOKS, mods):
         parts = m.PARTS
-        cards += f'<a class="bk" href="{site(slug)}" target="_top" style="--c:{col};--f:{ink}"><span class="num">{code}</span><h3>{m.BOOK["title"]}</h3><div>{m.BOOK["strap"]}</div><ul>' + ''.join(f'<li>{p["title"]}</li>' for p in parts) + '</ul><span class="go">Open the booklet →</span></a>'
+        cards += f'<a class="bk" href="{site(slug)}" target="_self" style="--c:{col};--f:{ink}"><span class="num">{code}</span><h3>{m.BOOK["title"]}</h3><div>{m.BOOK["strap"]}</div><ul>' + ''.join(f'<li>{p["title"]}</li>' for p in parts) + '</ul><span class="go">Open the booklet →</span></a>'
     past = ''.join(f'<tr><td style="width:4.500em">{y}</td><td style="font-weight:400">(a) {a}<br>(b) {b}</td></tr>' for y, a, b in PAST)
     tools = [('Evidence Finder', '/evidence.html', 'Every case, Act, article and report, tagged to the syllabus'), ('Question Finder', '/index.html', 'Past HSC questions by topic and year'), ('All the online tools', '/tools/', 'Writing tools, games and quizzes')]
     h = f'''<header class="hero">{scene('', '#0E7C97')}<div class="kick">HSC Legal Studies · Option 3</div><h1 style="margin-top:8px">Family</h1><p>Through contemporary examples, investigate the legal nature of family relationships and how well the law achieves justice. One extended response in the HSC, worth 25 marks.</p></header>

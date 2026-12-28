@@ -534,3 +534,10 @@ themes from the Legal Studies Stage 6 Syllabus (Board of Studies NSW, 2009).
 39 pages for the Family option. `family-explainers/index.html` is the overview (drawn as a tree, with themes and challenges and past HSC questions 2015 to 2026). Each booklet (1, 2A, 2B, 2C, 3A, 3B) has a short landing page at `family-explainers/<booklet>/`, one page per part at `family-explainers/<booklet>/<n>-<part>/`, and two practice pages, `check-yourself/` (scenario and six multiple-choice questions) and `write-about-it/` (model paragraph, sentence starters, past HSC question, evidence list). On a part page each section shows "What it is"; the law, an example, why it matters, the diagram and the case open on tap ("Open all" opens everything). They are embedded in the Google Site under Family, one Site page per page here; `build/family_content/site_pages.json` lists the part pages with their Site paths.
 
 Build: `python3 build/build_family_explainers.py`. Content comes from `build/family_content/<fam1|fam2a|...>/content.py`, the same files that build the booklets and slide decks, so a booklet change is copied there and the pages rebuilt. `drive_ids.json` holds the Drive ids for the Slides, Workbook and Condensed buttons; `extras.json` holds the videos, files and links carried over from the old Family pages; each item's `part` says which page shows it (`0` = the booklet landing page, a number = that part, `write` = Write about it).
+
+
+## Front page (`front/`)
+
+`python3 build/build_home.py` writes three small pages: `front/index.html` (the Home page of the Google Site: two finder buttons, a tile per topic, three more tiles, and What's New with the latest three lines showing and older ones folded), `front/human-rights/` (Human Rights overview) and `front/revision-and-reference/`. What's New reads `data/whats-new.json`.
+
+The Google Site shows embedded pages in a sandboxed frame that blocks `target="_top"`. So these pages open every link in a new tab, and the Family explainer pages link to each other by their GitHub Pages addresses so the next page loads in place inside the frame.
