@@ -43,7 +43,7 @@ a{color:inherit}
 .flow div.brk{background:#fde6e7;border-left-color:#A3262A;color:#A3262A}
 .note{margin-top:8px;font-size:13.5px}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.split>div{background:#fff;border:1px solid var(--line);border-top:3px solid var(--c);padding:8px 12px}
+.split>div{background:#fff;border:1px solid var(--line);border-top:3px solid var(--c);padding:8px 12px;min-width:0}.split ul{padding-left:18px}
 .split h4{font-family:Lora,serif;color:var(--c);margin-bottom:4px}
 .mid{grid-column:1/-1;text-align:center;background:var(--t);padding:6px;font-weight:600}
 .ladder .r{display:flex;align-items:center;gap:8px;margin:4px 0}
@@ -75,7 +75,7 @@ td.open .ans{display:inline}td.open button{display:none}
 .cards h3{font-size:18px;color:var(--c)}
 .q{margin:10px 0}.q .o{display:block;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);padding:6px 10px;margin:4px 0;cursor:pointer;font:inherit}
 .q .o.right{background:#E4EFE6;border-color:#2E6B3A}.q .o.wrong{background:#fde6e7;border-color:#A3262A}
-.teeacl{margin-top:8px}.teeacl div{display:flex;gap:10px;margin:6px 0}
+.teeacl{margin-top:8px}.teeacl div{display:flex;gap:10px;margin:6px 0}.teeacl div div{display:block;margin:0;min-width:0}
 .teeacl b.l{flex:none;width:30px;height:30px;border-radius:15px 15px 3px 3px;color:#fff;display:grid;place-items:center;font-family:Lora,serif}
 .ev{columns:2;column-gap:20px;font-size:13.5px}
 @media(max-width:620px){.ev{columns:1}}
